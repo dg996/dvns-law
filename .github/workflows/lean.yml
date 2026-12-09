@@ -39,8 +39,31 @@ jobs:
             exit 1
           fi
 
+      # A few modules need several GB of memory each. With the default parallelism Lake compiles
+      # several of them at once, which can exhaust the runner's memory. A large swap file gives the
+      # build room to spill instead of being killed.
+      - name: Add swap
+        run: |
+          sudo swapoff -a || true
+          if mountpoint -q /mnt && [ "$(df --output=avail -BG /mnt | tail -1 | tr -dc 0-9)" -ge 20 ]; then
+            SWAP=/mnt/swapfile
+          else
+            SWAP=/swapfile
+          fi
+          sudo fallocate -l 16G "$SWAP"
+          sudo chmod 600 "$SWAP"
+          sudo mkswap "$SWAP"
+          sudo swapon "$SWAP"
+          echo "swap file: $SWAP"
+          df -h / /mnt
+          free -h
+
       # lake build on the default targets of lakefile.toml: DvnsLean, DvnsLeanEsempi, DvnsLeanReperti.
+      # LEAN_NUM_THREADS sets the size of Lean's task pool, which Lake uses to run build jobs, so "1"
+      # makes Lake compile one module at a time and keeps the memory peak to that of a single module.
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        env:
+          LEAN_NUM_THREADS: "1"
         with:
           auto-config: false
           build: true
