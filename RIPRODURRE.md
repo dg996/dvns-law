@@ -42,3 +42,7 @@ python3 scripts/statistiche_pubblicati.py && python3 scripts/scrivi_risultati.py
 ```
 
 `build_risultati.py` parte dall'elenco del primo giro statale (`errori_v1.json`, la versione precedente di `risultati/errori.json`) e dagli esiti delle verifiche sul testo ufficiale. Alcuni script sono stati scritti per una sessione di lavoro e non sono stati ripuliti: il punto di riferimento dei risultati è `risultati/`, non gli script.
+
+## 3. Rifare la doppia lettura del campione
+
+Il campione di 400 commi (200 statali e 200 regionali) su cui si basa la stima degli errori non visti dai controlli automatici è in [campione/](campione/): i testi, i link alle fonti e le [istruzioni per il lettore](campione/istruzioni_lettore.md). Gli esiti delle nostre due letture sono in `risultati/lettura_doppia.json` e `risultati/lettura_doppia_regioni.json`. Se rifai la lettura, scrivi gli esiti in un file TSV come descritto nelle istruzioni e confrontali con i nostri.
