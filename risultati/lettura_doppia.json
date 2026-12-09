@@ -1,0 +1,1397 @@
+{
+ "campione": [
+  {
+   "n": 1,
+   "atto": "000G0116",
+   "dove": "art_7__para_4"
+  },
+  {
+   "n": 2,
+   "atto": "000G0304",
+   "dove": "art_273__para_6"
+  },
+  {
+   "n": 3,
+   "atto": "000G0324",
+   "dove": "art_39__para_2"
+  },
+  {
+   "n": 4,
+   "atto": "000G0335",
+   "dove": "art_1__para_1"
+  },
+  {
+   "n": 5,
+   "atto": "000G0358",
+   "dove": "art_15__para_1"
+  },
+  {
+   "n": 6,
+   "atto": "000G0441",
+   "dove": "art_50__para_8"
+  },
+  {
+   "n": 7,
+   "atto": "000G0441",
+   "dove": "art_73__para_1"
+  },
+  {
+   "n": 8,
+   "atto": "000G0441",
+   "dove": "art_85__para_15"
+  },
+  {
+   "n": 9,
+   "atto": "000G0441",
+   "dove": "art_85__para_25"
+  },
+  {
+   "n": 10,
+   "atto": "001G0157",
+   "dove": "art_8__para_5"
+  },
+  {
+   "n": 11,
+   "atto": "001G0254",
+   "dove": "art_7__para_3"
+  },
+  {
+   "n": 12,
+   "atto": "002G0139",
+   "dove": "art_265__para_6"
+  },
+  {
+   "n": 13,
+   "atto": "002G0326",
+   "dove": "art_15__para_4"
+  },
+  {
+   "n": 14,
+   "atto": "002G0326",
+   "dove": "art_30__para_10"
+  },
+  {
+   "n": 15,
+   "atto": "002G0326",
+   "dove": "art_8__para_10"
+  },
+  {
+   "n": 16,
+   "atto": "003G0033",
+   "dove": "art_8__para_1"
+  },
+  {
+   "n": 17,
+   "atto": "003G0090",
+   "dove": "art_6__para_2"
+  },
+  {
+   "n": 18,
+   "atto": "003G0093",
+   "dove": "art_9__para_1"
+  },
+  {
+   "n": 19,
+   "atto": "003G0280",
+   "dove": "art_1__para_3"
+  },
+  {
+   "n": 20,
+   "atto": "003G0314",
+   "dove": "art_11__para_1"
+  },
+  {
+   "n": 21,
+   "atto": "003G0333",
+   "dove": "art_12__para_1"
+  },
+  {
+   "n": 22,
+   "atto": "003G0335",
+   "dove": "art_7__para_6"
+  },
+  {
+   "n": 23,
+   "atto": "004G0034",
+   "dove": "art_8__para_1"
+  },
+  {
+   "n": 24,
+   "atto": "004G0066",
+   "dove": "art_184__para_1"
+  },
+  {
+   "n": 25,
+   "atto": "004G0187",
+   "dove": "art_21__para_1"
+  },
+  {
+   "n": 26,
+   "atto": "004G0200",
+   "dove": "art_11__para_1"
+  },
+  {
+   "n": 27,
+   "atto": "004G0342",
+   "dove": "art_1__para_163"
+  },
+  {
+   "n": 28,
+   "atto": "005G0100",
+   "dove": "art_3__para_4"
+  },
+  {
+   "n": 29,
+   "atto": "005G0133",
+   "dove": "art_7__para_1"
+  },
+  {
+   "n": 30,
+   "atto": "005G0219",
+   "dove": "art_16__para_3"
+  },
+  {
+   "n": 31,
+   "atto": "005G0293",
+   "dove": "art_1__para_228"
+  },
+  {
+   "n": 32,
+   "atto": "005G0293",
+   "dove": "art_1__para_237"
+  },
+  {
+   "n": 33,
+   "atto": "005G0308",
+   "dove": "art_1-bis__para_1"
+  },
+  {
+   "n": 34,
+   "atto": "006G0050",
+   "dove": "art_5__para_2"
+  },
+  {
+   "n": 35,
+   "atto": "006G0089",
+   "dove": "art_29__para_1"
+  },
+  {
+   "n": 36,
+   "atto": "006G0124",
+   "dove": "art_19__para_1"
+  },
+  {
+   "n": 37,
+   "atto": "006G0182",
+   "dove": "art_4__para_3"
+  },
+  {
+   "n": 38,
+   "atto": "006G0237",
+   "dove": "art_151__para_2"
+  },
+  {
+   "n": 39,
+   "atto": "006G0318",
+   "dove": "art_1__para_112"
+  },
+  {
+   "n": 40,
+   "atto": "006G0318",
+   "dove": "art_1__para_549"
+  },
+  {
+   "n": 41,
+   "atto": "007G0033",
+   "dove": "art_13__para_3"
+  },
+  {
+   "n": 42,
+   "atto": "007G0179",
+   "dove": "art_9__para_3"
+  },
+  {
+   "n": 43,
+   "atto": "007G0187",
+   "dove": "art_7__para_1"
+  },
+  {
+   "n": 44,
+   "atto": "007G0219",
+   "dove": "art_13__para_3"
+  },
+  {
+   "n": 45,
+   "atto": "007G0264",
+   "dove": "art_1__para_238"
+  },
+  {
+   "n": 46,
+   "atto": "007G0264",
+   "dove": "art_1__para_49"
+  },
+  {
+   "n": 47,
+   "atto": "007G0264",
+   "dove": "art_2__para_553"
+  },
+  {
+   "n": 48,
+   "atto": "007G0264",
+   "dove": "art_2__para_632"
+  },
+  {
+   "n": 49,
+   "atto": "007G0264",
+   "dove": "art_3__para_5"
+  },
+  {
+   "n": 50,
+   "atto": "007G0268",
+   "dove": "art_50__para_1"
+  },
+  {
+   "n": 51,
+   "atto": "008G0126",
+   "dove": "art_4-ter__para_7"
+  },
+  {
+   "n": 52,
+   "atto": "008G0126",
+   "dove": "art_4__para_4"
+  },
+  {
+   "n": 53,
+   "atto": "009G0061",
+   "dove": "art_18__para_1"
+  },
+  {
+   "n": 54,
+   "atto": "009G0091",
+   "dove": "art_17__para_17"
+  },
+  {
+   "n": 55,
+   "atto": "009G0091",
+   "dove": "art_24__para_31"
+  },
+  {
+   "n": 56,
+   "atto": "009G0190",
+   "dove": "art_13__para_2-bis"
+  },
+  {
+   "n": 57,
+   "atto": "009G0205",
+   "dove": "art_2__para_68"
+  },
+  {
+   "n": 58,
+   "atto": "009G0206",
+   "dove": "art_2__para_7-bis"
+  },
+  {
+   "n": 59,
+   "atto": "009G0206",
+   "dove": "art_9__para_2"
+  },
+  {
+   "n": 60,
+   "atto": "010G0089",
+   "dove": "art_1849__para_1"
+  },
+  {
+   "n": 61,
+   "atto": "010G0089",
+   "dove": "art_198__para_6"
+  },
+  {
+   "n": 62,
+   "atto": "010G0091",
+   "dove": "art_56__para_1"
+  },
+  {
+   "n": 63,
+   "atto": "010G0091",
+   "dove": "art_758__para_1"
+  },
+  {
+   "n": 64,
+   "atto": "010G0170",
+   "dove": "art_15__para_5"
+  },
+  {
+   "n": 65,
+   "atto": "010G0170",
+   "dove": "art_18__para_1"
+  },
+  {
+   "n": 66,
+   "atto": "010G0170",
+   "dove": "art_25__para_1"
+  },
+  {
+   "n": 67,
+   "atto": "010G0170",
+   "dove": "art_26__para_4-quater"
+  },
+  {
+   "n": 68,
+   "atto": "010G0209",
+   "dove": "art_22__para_1"
+  },
+  {
+   "n": 69,
+   "atto": "010G0209",
+   "dove": "art_31__para_17"
+  },
+  {
+   "n": 70,
+   "atto": "010G0226",
+   "dove": "art_93__para_1"
+  },
+  {
+   "n": 71,
+   "atto": "011G0066",
+   "dove": "art_8__para_5"
+  },
+  {
+   "n": 72,
+   "atto": "011G0087",
+   "dove": "art_18__para_6"
+  },
+  {
+   "n": 73,
+   "atto": "011G0092",
+   "dove": "art_22__para_5"
+  },
+  {
+   "n": 74,
+   "atto": "011G0112",
+   "dove": "art_13__para_3"
+  },
+  {
+   "n": 75,
+   "atto": "011G0112",
+   "dove": "art_36__para_2"
+  },
+  {
+   "n": 76,
+   "atto": "011G0160",
+   "dove": "art_63__para_7"
+  },
+  {
+   "n": 77,
+   "atto": "011G0234",
+   "dove": "art_4__para_3"
+  },
+  {
+   "n": 78,
+   "atto": "011G0260",
+   "dove": "art_6__para_2-bis"
+  },
+  {
+   "n": 79,
+   "atto": "012G0016",
+   "dove": "art_1__para_2"
+  },
+  {
+   "n": 80,
+   "atto": "012G0088",
+   "dove": "art_22__para_1"
+  },
+  {
+   "n": 81,
+   "atto": "072U0633",
+   "dove": "art_34__para_3"
+  },
+  {
+   "n": 82,
+   "atto": "073U0050",
+   "dove": "art_5__para_1"
+  },
+  {
+   "n": 83,
+   "atto": "073U0600",
+   "dove": "art_26-quater__para_3"
+  },
+  {
+   "n": 84,
+   "atto": "086U0917",
+   "dove": "art_101__para_5"
+  },
+  {
+   "n": 85,
+   "atto": "086U0917",
+   "dove": "art_88__para_3"
+  },
+  {
+   "n": 86,
+   "atto": "087U0526",
+   "dove": "art_1__para_2"
+  },
+  {
+   "n": 87,
+   "atto": "088G0117",
+   "dove": "art_17__para_36"
+  },
+  {
+   "n": 88,
+   "atto": "090G0147",
+   "dove": "art_35__para_1"
+  },
+  {
+   "n": 89,
+   "atto": "090G0278",
+   "dove": "art_49__para_2"
+  },
+  {
+   "n": 90,
+   "atto": "090G0290",
+   "dove": "art_2__para_1"
+  },
+  {
+   "n": 91,
+   "atto": "090G0363",
+   "dove": "art_85-bis__para_1"
+  },
+  {
+   "n": 92,
+   "atto": "091G0158",
+   "dove": "art_5__para_1"
+  },
+  {
+   "n": 93,
+   "atto": "091G0353",
+   "dove": "art_14-quater__para_4"
+  },
+  {
+   "n": 94,
+   "atto": "092G0306",
+   "dove": "art_115__para_2-bis"
+  },
+  {
+   "n": 95,
+   "atto": "092G0306",
+   "dove": "art_93__para_1-ter"
+  },
+  {
+   "n": 96,
+   "atto": "092G0539",
+   "dove": "art_2__para_2"
+  },
+  {
+   "n": 97,
+   "atto": "093G0437",
+   "dove": "art_13__para_1"
+  },
+  {
+   "n": 98,
+   "atto": "093G0621",
+   "dove": "art_14__para_17"
+  },
+  {
+   "n": 99,
+   "atto": "094G0291",
+   "dove": "art_399__para_3-ter"
+  },
+  {
+   "n": 100,
+   "atto": "094G0291",
+   "dove": "art_563__para_1"
+  },
+  {
+   "n": 101,
+   "atto": "094G0374",
+   "dove": "art_6__para_1"
+  },
+  {
+   "n": 102,
+   "atto": "094G0549",
+   "dove": "art_1__para_6"
+  },
+  {
+   "n": 103,
+   "atto": "094G0760",
+   "dove": "art_6__para_4"
+  },
+  {
+   "n": 104,
+   "atto": "095G0213",
+   "dove": "art_64__para_1"
+  },
+  {
+   "n": 105,
+   "atto": "095G0450",
+   "dove": "art_10__para_5"
+  },
+  {
+   "n": 106,
+   "atto": "095G0523",
+   "dove": "art_17__para_3-bis"
+  },
+  {
+   "n": 107,
+   "atto": "095G0613",
+   "dove": "art_1__para_1"
+  },
+  {
+   "n": 108,
+   "atto": "096G0359",
+   "dove": "art_11__para_1"
+  },
+  {
+   "n": 109,
+   "atto": "096G0619",
+   "dove": "art_62__para_1"
+  },
+  {
+   "n": 110,
+   "atto": "096G0644",
+   "dove": "art_23__para_1"
+  },
+  {
+   "n": 111,
+   "atto": "096G0686",
+   "dove": "art_1__para_241"
+  },
+  {
+   "n": 112,
+   "atto": "097G0136",
+   "dove": "art_6__para_3"
+  },
+  {
+   "n": 113,
+   "atto": "097G0342",
+   "dove": "art_8__para_1"
+  },
+  {
+   "n": 114,
+   "atto": "097G0462",
+   "dove": "art_4__para_1"
+  },
+  {
+   "n": 115,
+   "atto": "097G0468",
+   "dove": "art_5__para_4"
+  },
+  {
+   "n": 116,
+   "atto": "098G0098",
+   "dove": "art_2__para_1"
+  },
+  {
+   "n": 117,
+   "atto": "098G0261",
+   "dove": "art_18__para_10"
+  },
+  {
+   "n": 118,
+   "atto": "098G0283",
+   "dove": "art_9__para_1"
+  },
+  {
+   "n": 119,
+   "atto": "098G0502",
+   "dove": "art_26__para_16"
+  },
+  {
+   "n": 120,
+   "atto": "098G0502",
+   "dove": "art_40__para_3"
+  },
+  {
+   "n": 121,
+   "atto": "098G0502",
+   "dove": "art_71__para_2"
+  },
+  {
+   "n": 122,
+   "atto": "098G0502",
+   "dove": "art_8__para_13"
+  },
+  {
+   "n": 123,
+   "atto": "099G0056",
+   "dove": "art_5__para_2"
+  },
+  {
+   "n": 124,
+   "atto": "099G0136",
+   "dove": "art_12__para_12"
+  },
+  {
+   "n": 125,
+   "atto": "099G0322",
+   "dove": "art_32__para_4"
+  },
+  {
+   "n": 126,
+   "atto": "099G0328",
+   "dove": "art_2__para_4"
+  },
+  {
+   "n": 127,
+   "atto": "099G0372",
+   "dove": "art_22__para_1"
+  },
+  {
+   "n": 128,
+   "atto": "099G0372",
+   "dove": "art_71__para_3"
+  },
+  {
+   "n": 129,
+   "atto": "099G0581",
+   "dove": "art_7__para_6"
+  },
+  {
+   "n": 130,
+   "atto": "13G00076",
+   "dove": "art_15__para_2"
+  },
+  {
+   "n": 131,
+   "atto": "13G00191",
+   "dove": "art_1__para_129"
+  },
+  {
+   "n": 132,
+   "atto": "13G00191",
+   "dove": "art_1__para_228"
+  },
+  {
+   "n": 133,
+   "atto": "13G00191",
+   "dove": "art_1__para_459"
+  },
+  {
+   "n": 134,
+   "atto": "13G00191",
+   "dove": "art_1__para_531"
+  },
+  {
+   "n": 135,
+   "atto": "14G00056",
+   "dove": "art_15__para_11"
+  },
+  {
+   "n": 136,
+   "atto": "14G00203",
+   "dove": "art_1__para_176"
+  },
+  {
+   "n": 137,
+   "atto": "14G00203",
+   "dove": "art_1__para_490"
+  },
+  {
+   "n": 138,
+   "atto": "14G00203",
+   "dove": "art_1__para_725"
+  },
+  {
+   "n": 139,
+   "atto": "15G00121",
+   "dove": "art_13__para_3"
+  },
+  {
+   "n": 140,
+   "atto": "15G00222",
+   "dove": "art_1__para_605"
+  },
+  {
+   "n": 141,
+   "atto": "15G00222",
+   "dove": "art_1__para_840"
+  },
+  {
+   "n": 142,
+   "atto": "16G00091",
+   "dove": "art_1__para_3"
+  },
+  {
+   "n": 143,
+   "atto": "16G00192",
+   "dove": "art_26__para_1"
+  },
+  {
+   "n": 144,
+   "atto": "16G00242",
+   "dove": "art_1__para_550"
+  },
+  {
+   "n": 145,
+   "atto": "16G00242",
+   "dove": "art_1__para_565"
+  },
+  {
+   "n": 146,
+   "atto": "17G00005",
+   "dove": "art_23__para_1"
+  },
+  {
+   "n": 147,
+   "atto": "17G00064",
+   "dove": "art_11__para_5"
+  },
+  {
+   "n": 148,
+   "atto": "17G00064",
+   "dove": "art_2__para_1"
+  },
+  {
+   "n": 149,
+   "atto": "17G00069",
+   "dove": "art_13__para_1"
+  },
+  {
+   "n": 150,
+   "atto": "17G00074",
+   "dove": "art_19__para_7-bis"
+  },
+  {
+   "n": 151,
+   "atto": "17G00089",
+   "dove": "art_22__para_7"
+  },
+  {
+   "n": 152,
+   "atto": "17G00176",
+   "dove": "art_13__para_1"
+  },
+  {
+   "n": 153,
+   "atto": "17G00176",
+   "dove": "art_20__para_1"
+  },
+  {
+   "n": 154,
+   "atto": "17G00222",
+   "dove": "art_12__para_8"
+  },
+  {
+   "n": 155,
+   "atto": "17G00222",
+   "dove": "art_18__para_37"
+  },
+  {
+   "n": 156,
+   "atto": "17G00222",
+   "dove": "art_1__para_1140"
+  },
+  {
+   "n": 157,
+   "atto": "17G00222",
+   "dove": "art_1__para_121"
+  },
+  {
+   "n": 158,
+   "atto": "17G00222",
+   "dove": "art_1__para_229"
+  },
+  {
+   "n": 159,
+   "atto": "18G00004",
+   "dove": "art_2__para_26"
+  },
+  {
+   "n": 160,
+   "atto": "18G00012",
+   "dove": "art_3__para_4"
+  },
+  {
+   "n": 161,
+   "atto": "18G00019",
+   "dove": "art_13__para_1"
+  },
+  {
+   "n": 162,
+   "atto": "18G00063",
+   "dove": "art_18__para_2"
+  },
+  {
+   "n": 163,
+   "atto": "18G00117",
+   "dove": "art_3__para_4"
+  },
+  {
+   "n": 164,
+   "atto": "18G00172",
+   "dove": "art_1__para_1049"
+  },
+  {
+   "n": 165,
+   "atto": "18G00172",
+   "dove": "art_1__para_108"
+  },
+  {
+   "n": 166,
+   "atto": "18G00172",
+   "dove": "art_1__para_695"
+  },
+  {
+   "n": 167,
+   "atto": "19G00007",
+   "dove": "art_317__para_2"
+  },
+  {
+   "n": 168,
+   "atto": "19G00007",
+   "dove": "art_368__para_4"
+  },
+  {
+   "n": 169,
+   "atto": "19G00020",
+   "dove": "art_13__para_6"
+  },
+  {
+   "n": 170,
+   "atto": "19G00165",
+   "dove": "art_1__para_218"
+  },
+  {
+   "n": 171,
+   "atto": "19G00165",
+   "dove": "art_1__para_245"
+  },
+  {
+   "n": 172,
+   "atto": "19G00165",
+   "dove": "art_1__para_322"
+  },
+  {
+   "n": 173,
+   "atto": "19G00165",
+   "dove": "art_1__para_554"
+  },
+  {
+   "n": 174,
+   "atto": "19G00165",
+   "dove": "art_1__para_783"
+  },
+  {
+   "n": 175,
+   "atto": "19G00165",
+   "dove": "art_1__para_863"
+  },
+  {
+   "n": 176,
+   "atto": "19G00165",
+   "dove": "art_5__para_2"
+  },
+  {
+   "n": 177,
+   "atto": "20G00202",
+   "dove": "art_1__para_249"
+  },
+  {
+   "n": 178,
+   "atto": "20G00202",
+   "dove": "art_1__para_385"
+  },
+  {
+   "n": 179,
+   "atto": "21G00137",
+   "dove": "art_2__para_7"
+  },
+  {
+   "n": 180,
+   "atto": "21G00256",
+   "dove": "art_1__para_476"
+  },
+  {
+   "n": 181,
+   "atto": "22G00211",
+   "dove": "art_1__para_368"
+  },
+  {
+   "n": 182,
+   "atto": "22G00211",
+   "dove": "art_1__para_64"
+  },
+  {
+   "n": 183,
+   "atto": "23G00025",
+   "dove": "art_2__para_1"
+  },
+  {
+   "n": 184,
+   "atto": "23G00040",
+   "dove": "art_12__para_3"
+  },
+  {
+   "n": 185,
+   "atto": "23G00065",
+   "dove": "art_19__para_1"
+  },
+  {
+   "n": 186,
+   "atto": "23G00122",
+   "dove": "art_17__para_2"
+  },
+  {
+   "n": 187,
+   "atto": "23G00142",
+   "dove": "art_14-bis__para_2"
+  },
+  {
+   "n": 188,
+   "atto": "23G00223",
+   "dove": "art_1__para_121"
+  },
+  {
+   "n": 189,
+   "atto": "23G00223",
+   "dove": "art_9__para_10"
+  },
+  {
+   "n": 190,
+   "atto": "23G00227",
+   "dove": "art_3__para_12-sexies"
+  },
+  {
+   "n": 191,
+   "atto": "24G00026",
+   "dove": "art_1__para_6"
+  },
+  {
+   "n": 192,
+   "atto": "24G00028",
+   "dove": "art_4__para_6"
+  },
+  {
+   "n": 193,
+   "atto": "24G00136",
+   "dove": "art_7-ter__para_1"
+  },
+  {
+   "n": 194,
+   "atto": "24G00147",
+   "dove": "art_4__para_2"
+  },
+  {
+   "n": 195,
+   "atto": "24G00227",
+   "dove": "art_9__para_2"
+  },
+  {
+   "n": 196,
+   "atto": "24G00229",
+   "dove": "art_1__para_768"
+  },
+  {
+   "n": 197,
+   "atto": "24G00229",
+   "dove": "art_1__para_80"
+  },
+  {
+   "n": 198,
+   "atto": "25G00212",
+   "dove": "art_13__para_5"
+  },
+  {
+   "n": 199,
+   "atto": "25G00212",
+   "dove": "art_1__para_353"
+  },
+  {
+   "n": 200,
+   "atto": "25G00212",
+   "dove": "art_1__para_462"
+  }
+ ],
+ "lettura1": [
+  {
+   "n": "2",
+   "verdetto": "rinvio_atto_abrogato_transitorio",
+   "nota": "TUEL art.273 c.6 rinvia ad articoli del R.D. 148/1915 abrogato, ma come regola transitoria fino agli statuti: voluto"
+  },
+  {
+   "n": "4",
+   "verdetto": "rumore_dati",
+   "nota": "rubrica bersaglio presa dalle note (artefatto estrazione)"
+  },
+  {
+   "n": "5",
+   "verdetto": "conferma_errore",
+   "nota": "art.76 d.lgs 300/1999 (IRRE) abrogato; inoltre \"articolo 1, comma 5, del decreto legislativo.\" senza estremi: rinvio incompleto"
+  },
+  {
+   "n": "6",
+   "verdetto": "nuovo_errore_refuso",
+   "nota": "articolo 19. comma 4: punto al posto della virgola, il resolver non lo legge"
+  },
+  {
+   "n": "10",
+   "verdetto": "conferma_errore_atto",
+   "nota": "cita art.22 L.675/1996 e art.4 d.lgs 135/1999, atti abrogati dal d.lgs 196/2003"
+  },
+  {
+   "n": "15",
+   "verdetto": "falso_positivo_resolver",
+   "nota": "art.54 quinto comma DPR 633/1972: comma ordinale contato male, la rubrica coincide"
+  },
+  {
+   "n": "17",
+   "verdetto": "conferma_errore_atto",
+   "nota": "d.lgs 70/2003 art.6 c.2 cita DPR 318/1997 abrogato (d.lgs 259/2003)"
+  },
+  {
+   "n": "20",
+   "verdetto": "lacuna_corpus",
+   "nota": "d.lgs 165/2001 risulta \"non in corpus\": errore di risoluzione"
+  },
+  {
+   "n": "21",
+   "verdetto": "ok_storico",
+   "nota": "delega esaurita che cita L.675/1996: corretto all'epoca"
+  },
+  {
+   "n": "24",
+   "verdetto": "rumore_resolver",
+   "nota": "lista di abrogazioni: \"articolo 9; - d.lgs 285\" attribuito male, nessun errore nella legge"
+  },
+  {
+   "n": "26",
+   "verdetto": "da_verificare",
+   "nota": "modifica al TUF che introduce rinvio all'art.34 d.lgs 213/1998, oggi abrogato: il rinvio vive nel TUF (fuori corpus)"
+  },
+  {
+   "n": "27",
+   "verdetto": "falso_positivo_probabile",
+   "nota": "art.8 c.4-bis DL 148/1993: comma aggiunto in conversione, assente nel nostro testo"
+  },
+  {
+   "n": "38",
+   "verdetto": "obsolescenza",
+   "nota": "EMEA: l'agenzia oggi si chiama EMA"
+  },
+  {
+   "n": "41",
+   "verdetto": "conferma_errore",
+   "nota": "d.lgs 30/2007 art.13 c.3 cita art.2 c.1 d.lgs 181/2000, abrogato"
+  },
+  {
+   "n": "42",
+   "verdetto": "lacuna_corpus",
+   "nota": "TUF d.lgs 58/1998 risulta fuori corpus"
+  },
+  {
+   "n": "43",
+   "verdetto": "falso_positivo_probabile",
+   "nota": "L.417/1978 art.1 c.3: commi non numerati, conteggio ordinale incerto"
+  },
+  {
+   "n": "54",
+   "verdetto": "falso_positivo_probabile",
+   "nota": "art.66 c.14 DL 112/2008: comma da conversione o rinumerato, la rubrica coincide"
+  },
+  {
+   "n": "70",
+   "verdetto": "nuovo_errore",
+   "nota": "DPR 207/2010 art.93 c.1: \"libro V del titolo V, capi 3 e seguenti del codice civile\": ordine invertito, e' il titolo V del libro V"
+  },
+  {
+   "n": "71",
+   "verdetto": "refuso_redazionale",
+   "nota": "PRESENTRE nella nota di Normattiva (non nella legge)"
+  },
+  {
+   "n": "72",
+   "verdetto": "falso_positivo",
+   "nota": "art.3-bis L.53/1994 esiste (inserito nel 2012): il nostro testo del bersaglio non lo contiene"
+  },
+  {
+   "n": "77",
+   "verdetto": "ok_storico",
+   "nota": "riduzione di spesa 2012 sul DPR 215/1967, abrogato solo nel 2017"
+  },
+  {
+   "n": "82",
+   "verdetto": "falso_positivo_dati",
+   "nota": "lo Statuto del Trentino-Alto Adige (DPR 670/1972) risulta \"abrogato\" nei metadati: dato sbagliato (classe atto abrogato non pubblicata anche per questo)"
+  },
+  {
+   "n": "84",
+   "verdetto": "rinvio_superato_salvato",
+   "nota": "TUIR art.101 c.5 cita artt.182-bis e 67 della legge fallimentare, sostituita dal Codice della crisi (clausola generale di rinvio): da aggiornare"
+  },
+  {
+   "n": "97",
+   "verdetto": "refuso_tipografico",
+   "nota": "succes- sive: sillabazione rimasta nel testo"
+  },
+  {
+   "n": "100",
+   "verdetto": "rinvio_superato_salvato",
+   "nota": "T.U. scuola art.563 cita art.71 d.lgs 29/1993, abrogato dal d.lgs 165/2001 (che ha una clausola di corrispondenza)"
+  },
+  {
+   "n": "101",
+   "verdetto": "conferma_errore",
+   "nota": "cita art.80 DPR 382/1980, abrogato"
+  },
+  {
+   "n": "102",
+   "verdetto": "conferma_errore_atto",
+   "nota": "cita art.25 L.468/1978, legge abrogata dalla L.196/2009"
+  },
+  {
+   "n": "103",
+   "verdetto": "rinvio_superato_salvato",
+   "nota": "cita art.34 d.lgs 29/1993 abrogato (clausola di corrispondenza del d.lgs 165/2001)"
+  },
+  {
+   "n": "109",
+   "verdetto": "lacuna_corpus",
+   "nota": "regolamento del Codice della strada (DPR 495/1992) fuori corpus"
+  },
+  {
+   "n": "111",
+   "verdetto": "falso_positivo",
+   "nota": "art.3-ter DL 384/1992 aggiunto dalla legge di conversione, assente nel testo originale del DL"
+  },
+  {
+   "n": "112",
+   "verdetto": "conferma_errore",
+   "nota": "art.15 c.1 L.59/1997 abrogato (gia' nell'elenco)"
+  },
+  {
+   "n": "117",
+   "verdetto": "nuovo_errore",
+   "nota": "d.lgs 213/1998 art.18 c.10 rinvia al \"secondo comma, secondo periodo, dell'articolo 76\" TUIR per le stabili organizzazioni all'estero; dopo la rinumerazione del 2004 l'art.76 e' \"Periodo d'imposta\": il contenuto e' passato all'art.110. Rinvio che punta all'articolo sbagliato"
+  },
+  {
+   "n": "118",
+   "verdetto": "conferma_errore",
+   "nota": "art.19 d.lgs 398/1997 abrogato"
+  },
+  {
+   "n": "125",
+   "verdetto": "lacuna_corpus",
+   "nota": "L.155/1981 risulta fuori corpus"
+  },
+  {
+   "n": "128",
+   "verdetto": "rinvio_superato_salvato",
+   "nota": "d.lgs 300/1999 art.71 c.3 rinvia ai principi del d.lgs 29/1993 abrogato (clausola d.lgs 165/2001)"
+  },
+  {
+   "n": "129",
+   "verdetto": "falso_positivo_dati",
+   "nota": "DPR 602/1973 risulta \"abrogato\" nei metadati: l'abrogazione (TU versamenti) decorre dal 2027"
+  },
+  {
+   "n": "130",
+   "verdetto": "lacuna_corpus",
+   "nota": "d.lgs 165/2001 di nuovo \"fuori corpus\""
+  },
+  {
+   "n": "133",
+   "verdetto": "falso_positivo",
+   "nota": "art.5 c.10-ter DL 95/2012 aggiunto in conversione"
+  },
+  {
+   "n": "135",
+   "verdetto": "lacuna_corpus",
+   "nota": "TUF fuori corpus"
+  },
+  {
+   "n": "139",
+   "verdetto": "ok_storico",
+   "nota": "norma transitoria che cita il d.lgs 334/1999 abrogato dallo stesso atto: voluto"
+  },
+  {
+   "n": "141",
+   "verdetto": "nuovo_errore_refuso",
+   "nota": "L.208/2015 c.840: \"All'articolo-2-bis\": trattino spurio"
+  },
+  {
+   "n": "165",
+   "verdetto": "rinvio_superato_salvato",
+   "nota": "L.145/2018 c.108 cita artt.21, 36 e 37 del vecchio codice appalti (d.lgs 50/2016), abrogato dal d.lgs 36/2023 (clausola di rinvio art.226)"
+  },
+  {
+   "n": "170",
+   "verdetto": "falso_positivo",
+   "nota": "art.18-quater DL 8/2017 aggiunto in conversione"
+  },
+  {
+   "n": "179",
+   "verdetto": "lacuna_corpus",
+   "nota": "d.lgs 165/2001 fuori corpus"
+  },
+  {
+   "n": "184",
+   "verdetto": "falso_positivo_dati",
+   "nota": "d.lgs 471/1997 \"abrogato\" nei metadati: abrogazione dal 2027"
+  },
+  {
+   "n": "188",
+   "verdetto": "lacuna_corpus",
+   "nota": "Codice delle assicurazioni (d.lgs 209/2005) fuori corpus"
+  },
+  {
+   "n": "191",
+   "verdetto": "falso_positivo_dati",
+   "nota": "DPR 602/1973 \"abrogato\" nei metadati: abrogazione dal 2027"
+  },
+  {
+   "n": "195",
+   "verdetto": "falso_positivo",
+   "nota": "art.75 c.3 DL 73/2021: comma da conversione"
+  },
+  {
+   "n": "200",
+   "verdetto": "falso_positivo",
+   "nota": "art.16-bis DL 124/2023 aggiunto in conversione"
+  }
+ ],
+ "lettura2": [
+  {
+   "verdetto": "sospetto_abrogato",
+   "nota": "articolo sul concorso per uditore giudiziario: disciplina sostituita dal d.lgs 160/2006, probabile rinvio a norma abrogata",
+   "n": 118
+  },
+  {
+   "verdetto": "ok",
+   "nota": "art.3-bis L.53/1994 esiste (notifiche via PEC)",
+   "n": 72
+  },
+  {
+   "verdetto": "refuso",
+   "nota": "articolo 19. comma 4",
+   "n": 6
+  },
+  {
+   "verdetto": "obsolescenza",
+   "nota": "concessionario delle attivita' riservate allo Stato nel settore elettrico (art.14 DL 333/1992): figura superata dalla liberalizzazione del 1999",
+   "n": 116
+  },
+  {
+   "verdetto": "rumore_dati",
+   "nota": "rubrica presa dalle note",
+   "n": 4
+  },
+  {
+   "verdetto": "sospetto_abrogato",
+   "nota": "art.34 d.lgs 213/1998 (vincoli su strumenti dematerializzati): disciplina poi spostata, probabile rinvio superato",
+   "n": 26
+  },
+  {
+   "verdetto": "abrogato",
+   "nota": "DPR 318/1997 sulle telecomunicazioni sostituito dal Codice delle comunicazioni elettroniche 2003",
+   "n": 17
+  },
+  {
+   "verdetto": "ok",
+   "nota": "limite di bilancio 1996, rinvio storico",
+   "n": 107
+  },
+  {
+   "verdetto": "superato_salvato",
+   "nota": "legge fallimentare sostituita dal Codice della crisi",
+   "n": 84
+  },
+  {
+   "verdetto": "superato_salvato",
+   "nota": "vecchio codice appalti d.lgs 50/2016 sostituito dal d.lgs 36/2023",
+   "n": 165
+  },
+  {
+   "verdetto": "rinvio_sbagliato",
+   "nota": "la rubrica dell'art.76 TUIR (\"Periodo d'imposta\") non c'entra con stabili organizzazioni ed elementi monetari: rinumerazione",
+   "n": 117
+  },
+  {
+   "verdetto": "sospetto_abrogato",
+   "nota": "art.15 c.1 L.59/1997 (rete unitaria): disciplina assorbita dal CAD",
+   "n": 112
+  },
+  {
+   "verdetto": "abrogato",
+   "nota": "IRRE soppressi, art.76 d.lgs 300/1999 abrogato; e \"del decreto legislativo.\" senza estremi",
+   "n": 5
+  },
+  {
+   "verdetto": "dubbio",
+   "nota": "rubrica \"licenziamenti collettivi\" per interventi di manutenzione idraulica: possibile rinvio all'articolo sbagliato, non verificabile qui",
+   "n": 27
+  },
+  {
+   "verdetto": "superato_salvato",
+   "nota": "art.34 d.lgs 29/1993 (oggi d.lgs 165/2001)",
+   "n": 103
+  },
+  {
+   "verdetto": "ok",
+   "nota": "d.lgs 471/1997 in vigore fino al 31/12/2026 (poi testo unico sanzioni)",
+   "n": 184
+  },
+  {
+   "verdetto": "abrogato",
+   "nota": "L.675/1996 e d.lgs 135/1999 sostituiti dal Codice privacy 2003",
+   "n": 10
+  },
+  {
+   "verdetto": "superato_salvato",
+   "nota": "art.71 d.lgs 29/1993 (aspettativa per mandato parlamentare), oggi d.lgs 165/2001",
+   "n": 100
+  },
+  {
+   "verdetto": "errore",
+   "nota": "libro V del titolo V: nel codice civile i titoli stanno dentro i libri, ordine invertito",
+   "n": 70
+  },
+  {
+   "verdetto": "superato_salvato",
+   "nota": "principi del d.lgs 29/1993, oggi d.lgs 165/2001",
+   "n": 128
+  },
+  {
+   "verdetto": "refuso",
+   "nota": "All'articolo-2-bis",
+   "n": 141
+  },
+  {
+   "verdetto": "obsolescenza",
+   "nota": "EMEA, oggi EMA",
+   "n": 38
+  },
+  {
+   "verdetto": "refuso_tipografico",
+   "nota": "succes- sive",
+   "n": 97
+  },
+  {
+   "verdetto": "abrogato",
+   "nota": "art.25 L.468/1978, legge abrogata dalla L.196/2009",
+   "n": 102
+  },
+  {
+   "verdetto": "refuso_redazionale",
+   "nota": "PRESENTRE nella nota",
+   "n": 71
+  },
+  {
+   "verdetto": "ok",
+   "nota": "rinvio transitorio al R.D. 148/1915, voluto",
+   "n": 2
+  },
+  {
+   "verdetto": "obsolescenza",
+   "nota": "imputato contumace: la contumacia e' stata sostituita dall'assenza (L.67/2014)",
+   "n": 3
+  }
+ ],
+ "matrice": {
+  "False_False": 175,
+  "True_False": 3,
+  "False_True": 3,
+  "True_True": 19
+ },
+ "accordo": 0.97,
+ "kappa": 0.8467824310520938,
+ "nota": "Due letture dello stesso agente AI: indipendenza limitata. Lettura 2 cieca agli esiti automatici, ordine mescolato."
+}

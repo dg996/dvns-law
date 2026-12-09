@@ -1,0 +1,55 @@
+{
+ "universo": {
+  "atti_statali_1861_2026": 200156,
+  "atti_statali_vigenti": 76921,
+  "atti_statali_abrogati": 123235,
+  "leggi_regionali_stimate": 52783,
+  "leggi_regionali_vigenti_fine_2025": 24869,
+  "totale": 252939,
+  "vigenti_tutti_i_livelli": 101790
+ },
+ "analizzati": {
+  "statale_vigente": 76844,
+  "statale_abrogati": 123234,
+  "regionali_letti": 45112,
+  "regionali_con_articolato": 31720,
+  "regionali_vigenti_letti": 20271,
+  "regionali_raccolti": 46919
+ },
+ "quote": {
+  "statale_vigente": 0.9989989729722702,
+  "statale_abrogati": 0.9999918854221609,
+  "regionale": 0.8546691169505333,
+  "regionale_con_articolato": 0.6009510637894777,
+  "tutto": 0.9693641549938918,
+  "tutto_in_vigore": 0.954072109244523
+ },
+ "note": [
+  "Gli atti regionali letti comprendono anche alcuni regolamenti e atti delle Province autonome: la quota regionale e un ordine di grandezza.",
+  "Lacune regionali: Bolzano (pagine non leggibili), Abruzzo (solo copia archiviata del sito ufficiale), Campania (nessun link per articolo), Sardegna (stato vigente non affidabile).",
+  "Totali: Normattiva; Camera dei deputati, Rapporto sulla legislazione 2026, tab. 9a, piu circa 600 leggi regionali nel 2026."
+ ],
+ "stima": {
+  "statale_vigente": [
+   2623,
+   6421,
+   14258
+  ],
+  "regionale_vigente_letti": [
+   5166,
+   8933,
+   15171
+  ],
+  "regionale_vigente_tutti": [
+   6338,
+   10959,
+   18612
+  ],
+  "tutto_vigente": [
+   8961,
+   17380,
+   32870
+  ],
+  "metodo": "tasso di commi con errore stretto nella doppia lettura (statale 11/200, regionale 12/200), intervallo di Wilson al 95%, applicato ai commi con rinvii; per le Regioni riscalato ai vigenti non letti"
+ }
+}

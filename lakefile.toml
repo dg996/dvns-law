@@ -1,0 +1,21 @@
+name = "DvnsLean"
+version = "0.1.0"
+defaultTargets = ["DvnsLean", "DvnsLeanEsempi", "DvnsLeanReperti"]
+
+[[lean_lib]]
+name = "DvnsLean"
+
+# Esempi piccoli, committati nel repo.
+[[lean_lib]]
+name = "DvnsLeanEsempi"
+roots = ["DvnsLean.Esempi"]
+
+# Corpus completo generato (non committato): python3 scripts/gen_lean.py, poi lake build DvnsLeanGen
+[[lean_lib]]
+name = "DvnsLeanGen"
+roots = ["DvnsLean.Gen"]
+
+# Un teorema per ogni reperto pubblicato (generato da pipeline, committato).
+[[lean_lib]]
+name = "DvnsLeanReperti"
+roots = ["DvnsLean.Reperti"]

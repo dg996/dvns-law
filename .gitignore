@@ -1,0 +1,7 @@
+/.lake
+__pycache__/
+# corpus Lean generato: rigenerabile con scripts/gen_lean.py
+/DvnsLean/Gen.lean
+/DvnsLean/Gen/Rinvii/
+/DvnsLean/Gen/Bersagli/*
+!/DvnsLean/Gen/Bersagli/B0007.lean

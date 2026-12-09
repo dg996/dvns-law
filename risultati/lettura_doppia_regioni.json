@@ -1,0 +1,57 @@
+{
+ "confronto": {
+  "n": 200,
+  "popolazione_commi_con_rinvio": 232629,
+  "lettura1": [
+   26,
+   88,
+   106,
+   121,
+   129,
+   161,
+   192
+  ],
+  "lettura2": [
+   17,
+   26,
+   63,
+   76,
+   78,
+   88,
+   106,
+   121,
+   129,
+   161,
+   163,
+   192
+  ],
+  "entrambe": 7,
+  "solo1": 0,
+  "solo2": 5,
+  "accordo": 195,
+  "kappa": 0.72,
+  "errori_unione": 12,
+  "tasso": 0.06,
+  "wilson95": [
+   0.0347,
+   0.1019
+  ],
+  "tipi": {
+   "rinvio_abrogato": 1,
+   "rinvio_impreciso": 1,
+   "refuso": 7,
+   "errore_data": 1,
+   "rinvio_abrogato_atto": 1,
+   "numerazione": 1
+  },
+  "stima_commi_con_errore": {
+   "basso": 8061,
+   "centrale": 13958,
+   "alto": 23712
+  },
+  "trovati_dai_controlli_automatici_pubblicati": 0,
+  "nota": "stesso lettore, ordine rimescolato (seed 6262), seconda lettura con testo piu lungo; i controlli automatici certi non trovano nessuno dei 12 errori del campione: quasi tutti sono refusi o rinvii che solo la lettura vede"
+ },
+ "lettura1": "n\tverdetto\tnota\n26\terrore_data\tL.R. Abruzzo 5/2010 cita \"L.R. 31 ottobre 1994, n. 32 (Nuove norme in materia di agriturismo)\": la legge e' del 31 maggio 1994\n88\trefuso\t\"agggiunto\", \"massofiosioterapisti\" (l.r. Sicilia 36/1990, testo GU)\n106\trefuso\t\"Ferma restante l'osservanza\" invece di \"Fermo restando\" (l.r. Basilicata 43/2015, testo vigente)\n121\trefuso\trubrica: \"funzioni e compiti e amministrativi\" (titolo vero: \"funzioni e compiti amministrativi\") l.r. Veneto 12/2022\n129\trinvio_impreciso\t\"art. 7 della legge 26 marzo 1999, n. 10\": e' la l.r. Veneto 10/1999, manca \"regionale\"\n161\trinvio_abrogato_atto\tl.r. Lazio 39/1996 (vigente) attua \"art. 17, comma 6 ter, legge 183/1989\": legge abrogata (d.lgs. 152/2006); Normattiva la da' abrogata senza nota datata\n192\trinvio_abrogato\tl.r. Sardegna 2011: \"ai sensi dell'articolo 69 del d.lgs. 163/2006\" ancora nel testo, codice abrogato 2016\n122\terrore_banca_dati\tnota redazionale Lombardia \"l.r. 31 dicembre 2009, n. 33\": la legge e' del 30 dicembre (nota della banca dati, non testo di legge)\n160\terrore_banca_dati\t\"tributi erTimes New Romani\": residuo di formattazione nella pagina ufficiale (Puglia 1/1980)\n177\tda_verificare\tl.r. Marche 16/2023 finanzia l.r. 4/2022 che la banca dati marca abrogata (data ignota)\n75\tok_storico\tL. 319/1976 citata nel 1995, allora in vigore\n46\tok_voluto\ttermine 31/12/1976 in legge 1982: disciplina retroattiva voluta\n",
+ "lettura2": "n\tverdetto\tnota\n26\terrore_data\t\"L.R. 31 ottobre 1994, n. 32\" per la legge del 31 maggio 1994 (agriturismo Abruzzo)\n88\trefuso\t\"agggiunto\", \"massofiosioterapisti\"\n106\trefuso\t\"Ferma restante\", \"o invece\", \"lett . c\"\n121\trefuso\t\"funzioni e compiti e amministrativi\"\n129\trinvio_impreciso\t\"legge 26 marzo 1999, n. 10\" senza \"regionale\"\n161\trinvio_abrogato_atto\tart. 17 L. 183/1989, legge abrogata\n192\trinvio_abrogato\tart. 69 d.lgs. 163/2006 nel testo 2011\n163\tnumerazione\tnota ufficiale Sardegna: \"tale comma e' erroneamente indicato come 1-bis\" nella l.r. 5/1997\n78\trefuso\t\"Il termine di cui di cui all'articolo 8\"\n63\trefuso\t\"su conforme deliberazioni della Giunta\" (Campania 27/1977)\n76\trefuso\t\"restano sospesi fini a quando\" (Calabria 6/1996)\n17\trefuso\t\"sono sostituite dalla seguenti\" (FVG 18/2005)\n164\terrore_banca_dati\t\"Sezioni 1\" nell'intestazione (Puglia)\n11\terrore_banca_dati\t\"II comma\" per \"Il comma\" (Sardegna)\n109\tstato_errato_banca_dati\tlegge Sardegna 5/2007 abrogata nel 2018 ma marcata vigente nei metadati\n21\tda_verificare\t\"ricalcalo perimetrale\" in nota che cita l.r. Abruzzo 1/2010\n"
+}

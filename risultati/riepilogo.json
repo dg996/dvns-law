@@ -1,0 +1,222 @@
+{
+ "nome_studio": "DVNS Law",
+ "metodo": "DVNS Lean v1",
+ "data_riferimento": "2026-12-08",
+ "pubblicati": 1658,
+ "per_blocco": {
+  "statale_vigente": 781,
+  "statale_abrogati": 302,
+  "regionale": 575
+ },
+ "per_blocco_categoria": {
+  "statale_vigente|rinvio_a_norma_abrogata": 681,
+  "statale_vigente|rinvio_a_disposizione_inesistente": 3,
+  "statale_vigente|numerazione_doppia": 1,
+  "statale_vigente|termine_scaduto_alla_pubblicazione": 17,
+  "statale_vigente|parola_ripetuta": 60,
+  "statale_vigente|rinvio_che_si_rompera_il_2027": 9,
+  "statale_abrogati|rinvio_a_norma_abrogata": 297,
+  "regionale|rinvio_a_norma_abrogata": 446,
+  "statale_vigente|data_impossibile": 10,
+  "statale_abrogati|data_impossibile": 5,
+  "regionale|data_impossibile": 9,
+  "regionale|parola_ripetuta": 120
+ },
+ "verifica": {
+  "statale_vigente|online": 776,
+  "statale_vigente|copia_ufficiale": 5,
+  "statale_abrogati|online": 302,
+  "regionale|copia_ufficiale": 535,
+  "regionale|lettura_manuale": 15,
+  "regionale|online": 25
+ },
+ "esclusi": {
+  "v1_verifica_online_non_conclusiva": 125,
+  "v1_bersaglio_non_confermato_online": 12,
+  "v1_nota_ufficiale_non_lean": 4,
+  "v1_rifiutato_da_lean": 1,
+  "b1_verifica_online_non_conclusiva": 45,
+  "b1_bersaglio_non_confermato_online": 2,
+  "reg_storico_falso_alla_lettura": 1,
+  "date_stato_in_nota_redazionale_banca_dati": 2,
+  "date_regionali_copia_archiviata_solo_conteggio": 10,
+  "ripetizioni_regionali_probabili_solo_conteggio": 41,
+  "statale_vigente_rinvio_nel_preambolo": 5,
+  "statale_abrogati_rinvio_nel_preambolo": 9
+ },
+ "lean": {
+  "teoremi": {
+   "StatoVigente": 694,
+   "Testo": 221,
+   "Abrogati": 297,
+   "Regioni": 446
+  },
+  "totale": 1658,
+  "saltati": []
+ },
+ "blocco1": {
+  "classe": {
+   "taglia_leggi": 62,
+   "salvato_da_clausola": 79,
+   "rotto_mai_corretto": 79,
+   "abrogante_fuori_corpus": 77
+  },
+  "anni_rotto": {
+   "mediana": 2.3,
+   "media": 6.7,
+   "max": 53.9,
+   "oltre_10": 60
+  },
+  "decennio_rottura": {
+   "2000": 173,
+   "2010": 90,
+   "1990": 15,
+   "2020": 7,
+   "1960": 2,
+   "1970": 2,
+   "1950": 8
+  }
+ },
+ "blocco2": {
+  "ente": [
+   [
+    "Molise",
+    74
+   ],
+   [
+    "Veneto",
+    63
+   ],
+   [
+    "Lazio",
+    61
+   ],
+   [
+    "Basilicata",
+    45
+   ],
+   [
+    "Friuli-Venezia Giulia",
+    38
+   ],
+   [
+    "Piemonte",
+    36
+   ],
+   [
+    "Marche",
+    31
+   ],
+   [
+    "Emilia-Romagna",
+    30
+   ],
+   [
+    "Puglia",
+    23
+   ],
+   [
+    "Calabria",
+    19
+   ],
+   [
+    "Valle d'Aosta",
+    15
+   ],
+   [
+    "Lombardia",
+    9
+   ],
+   [
+    "Provincia di Bolzano",
+    1
+   ],
+   [
+    "Campania",
+    1
+   ]
+  ],
+  "classe": {
+   "rotto_mai_corretto": 345,
+   "taglia_leggi": 37,
+   "abrogante_fuori_corpus": 30,
+   "salvato_da_clausola": 34
+  },
+  "ripetizioni_ente": [
+   [
+    "Puglia",
+    22
+   ],
+   [
+    "Toscana",
+    20
+   ],
+   [
+    "Friuli-Venezia Giulia",
+    13
+   ],
+   [
+    "Basilicata",
+    8
+   ],
+   [
+    "Lazio",
+    8
+   ],
+   [
+    "Umbria",
+    8
+   ],
+   [
+    "Emilia-Romagna",
+    6
+   ],
+   [
+    "Lombardia",
+    6
+   ],
+   [
+    "Molise",
+    6
+   ],
+   [
+    "Sardegna",
+    6
+   ],
+   [
+    "Veneto",
+    6
+   ],
+   [
+    "Marche",
+    4
+   ],
+   [
+    "Piemonte",
+    4
+   ],
+   [
+    "Valle d'Aosta",
+    2
+   ],
+   [
+    "Liguria",
+    1
+   ]
+  ]
+ },
+ "precisione": {
+  "statale_vigente_rinvii": "20/20 articolo abrogato (testi consolidati), 11/12 e 9/10 (testi originali), 10/12 comma abrogato; poi conferma sul testo ufficiale in vigore",
+  "parole_ripetute_statali": "20/22",
+  "termini_scaduti": "16/22",
+  "blocco1": "15/15 su campione dopo la verifica online (24 + 20 letti prima della verifica)",
+  "regionali_rinvii": "46/47 (campioni di 30 e 20), certo_storico 7/8 letti tutti",
+  "date_impossibili": "36/36 lette tutte",
+  "ripetizioni_regionali": "23/25 su campione nuovo (campioni di taratura 20/30 e 23/30)"
+ },
+ "verifiche_a_mano": {
+  "reperti_letti_in_questo_giro": 238,
+  "commi_letti_due_volte": 200,
+  "link_aperti_campione": "18/22 (4 pagine regionali non leggibili da qui: risposta vuota o pagina dinamica)"
+ }
+}
