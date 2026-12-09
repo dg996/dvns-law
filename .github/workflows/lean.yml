@@ -1,0 +1,32 @@
+name: Lean
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # Il README promette: nessun `sorry`, nessun `native_decide`.
+      - name: Nessun sorry, admit o native_decide
+        run: |
+          if grep -rnwE 'sorry|admit|native_decide' --include='*.lean' DvnsLean DvnsLean.lean; then
+            echo "::error::trovato sorry, admit o native_decide nei sorgenti Lean"
+            exit 1
+          fi
+
+      # lake build sui target predefiniti di lakefile.toml: DvnsLean, DvnsLeanEsempi, DvnsLeanReperti.
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: false
+          build: true
