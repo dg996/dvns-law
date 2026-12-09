@@ -1,0 +1,46 @@
+name: Lean
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A new push to the same branch or PR cancels the run it supersedes.
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # The README promises no `sorry` and no `native_decide`. This is a text check on every tracked
+      # .lean file: git grep exit 0 (a match) and exit >1 (an error) both fail the step; only exit 1
+      # (no match) passes. It also matches the words inside comments; there are none today.
+      - name: No sorry, admit or native_decide
+        run: |
+          set +e
+          git grep -nwE 'sorry|admit|native_decide' -- '*.lean'
+          rc=$?
+          set -e
+          if [ "$rc" -eq 0 ]; then
+            echo "::error::sorry, admit or native_decide found in the Lean sources"
+            exit 1
+          elif [ "$rc" -ne 1 ]; then
+            echo "::error::the check could not scan the Lean sources (grep exit $rc)"
+            exit 1
+          fi
+
+      # lake build on the default targets of lakefile.toml: DvnsLean, DvnsLeanEsempi, DvnsLeanReperti.
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: false
+          build: true
