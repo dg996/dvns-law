@@ -81,9 +81,16 @@ jobs:
           path: .axiom-audit
           persist-credentials: false
 
+      # The tool is built with this repository's Lean version, so that it can read the .olean files.
+      # If a Lean upgrade breaks this build, move the axiom-audit pin to a release that supports it.
+      # The module lists are the roots of the default targets in lakefile.toml: a module that no
+      # root imports is not built, so it cannot be audited. A new default target goes here too.
+      # Both runs always execute, so one report does not hide the other.
       - name: Axiom audit
         run: |
           cp lean-toolchain .axiom-audit/lean-toolchain
           (cd .axiom-audit && lake build)
-          lake env .axiom-audit/.lake/build/bin/axiom-audit --modules DvnsLean,DvnsLean.Reperti
-          lake env .axiom-audit/.lake/build/bin/axiom-audit --modules DvnsLean.Esempi
+          rc=0
+          lake env .axiom-audit/.lake/build/bin/axiom-audit --root DvnsLean --modules DvnsLean,DvnsLean.Reperti || rc=1
+          lake env .axiom-audit/.lake/build/bin/axiom-audit --root DvnsLean --modules DvnsLean.Esempi || rc=1
+          exit "$rc"
