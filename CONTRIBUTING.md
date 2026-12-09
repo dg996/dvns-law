@@ -28,7 +28,7 @@ DVNS Law è un esperimento, non un parere legale e non un elenco ufficiale. Un c
 lake build
 ```
 
-Serve [elan](https://github.com/leanprover/elan); la versione di Lean è in [lean-toolchain](lean-toolchain). La build deve passare senza `sorry`, `admit` o `native_decide`. La stessa verifica gira in CI su ogni PR ([.github/workflows/lean.yml](.github/workflows/lean.yml)).
+Serve [elan](https://github.com/leanprover/elan); la versione di Lean è in [lean-toolchain](lean-toolchain). La build deve passare senza `sorry`, `admit`, `native_decide` o assiomi nuovi: i teoremi possono usare solo `propext`, `Classical.choice` e `Quot.sound`. La stessa verifica gira in CI su ogni PR ([.github/workflows/lean.yml](.github/workflows/lean.yml)).
 
 Per rigenerare i dati dalle fonti vedi [RIPRODURRE.md](RIPRODURRE.md).
 
