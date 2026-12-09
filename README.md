@@ -23,6 +23,8 @@ Ispirato a [Lexifina](https://github.com/lexifina/lean-us-law) e al suo articolo
 | **1.658** | **96,9%** | **circa 17.400** (stima) | **12,7** (mediana) |
 | ognuno con un teorema Lean | dal 1861; 95,4% di quello in vigore | tra 9.000 e 32.900 | rinvii statali in vigore |
 
+**Come si leggono questi numeri.** I 1.658 errori sono quelli che i controlli automatici sanno riconoscere (soprattutto rinvii a norme abrogate), provati in Lean e confermati uno per uno sul testo ufficiale: sono un minimo, non il totale. Il 96,9% dice quanta parte del diritto è passata da questi controlli. La stima di circa 17.400 commi viene da un'altra misura: abbiamo letto per intero, due volte, un campione casuale di 400 commi con rinvii (200 statali e 200 regionali) e trovato errori in 11 statali e 12 regionali, cioè circa il 5,5% e il 6%. Applicata a tutti i commi in vigore con rinvii, quella quota dà circa 17.400, con un intervallo ampio (9.000-32.900) perché il campione è piccolo.
+
 ## Contenuto
 
 - [Risultati in breve](#risultati-in-breve)
