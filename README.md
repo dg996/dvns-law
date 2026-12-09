@@ -10,8 +10,8 @@
 
 **Dove trovare i risultati**
 
-- Pagina del progetto: [dovevannoinostrisoldi.com/studi/dvns-law](https://dovevannoinostrisoldi.com/studi/dvns-law) (in arrivo)
-- Report completo: [dovevannoinostrisoldi.com/studi/dvns-law/report](https://dovevannoinostrisoldi.com/studi/dvns-law/report) (in arrivo)
+- Pagina del progetto: [dovevannoinostrisoldi.com/studi/dvns-law](https://dovevannoinostrisoldi.com/studi/dvns-law) 
+- Report completo: [dovevannoinostrisoldi.com/studi/dvns-law/report](https://dovevannoinostrisoldi.com/studi/dvns-law/report) 
 - Avanzamento: [issue #995](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi/issues/995)
 - Sito e codice del sito: [dovevannoinostrisoldi.com](https://dovevannoinostrisoldi.com) · [Italian-Builders-Org/DoveVannoINostriSoldi](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi)
 - Tutti gli errori in questo repository: [risultati/](risultati/)
