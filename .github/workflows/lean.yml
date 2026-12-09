@@ -67,3 +67,23 @@ jobs:
         with:
           auto-config: false
           build: true
+
+      # The text check above cannot see `sorryAx` or a new `axiom`. axiom-audit reads the compiled
+      # environment and fails if any declaration depends on an axiom other than propext,
+      # Classical.choice and Quot.sound (so `sorry`, `native_decide` and new axioms all fail).
+      # The root module DvnsLean does not import DvnsLean.Reperti or DvnsLean.Esempi, so the modules
+      # are listed explicitly. Two runs, because DvnsLean.Esempi (through DvnsLean.Gen.Numerazione)
+      # and DvnsLean.Reperti.Numerazione define the same names and cannot be imported together.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: leanprover-community/axiom-audit
+          ref: 46024e005996495c65ef609368e11ab39c4222e3 # v0.1.2
+          path: .axiom-audit
+          persist-credentials: false
+
+      - name: Axiom audit
+        run: |
+          cp lean-toolchain .axiom-audit/lean-toolchain
+          (cd .axiom-audit && lake build)
+          lake env .axiom-audit/.lake/build/bin/axiom-audit --modules DvnsLean,DvnsLean.Reperti
+          lake env .axiom-audit/.lake/build/bin/axiom-audit --modules DvnsLean.Esempi
