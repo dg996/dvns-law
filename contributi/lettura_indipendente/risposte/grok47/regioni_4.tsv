@@ -1,0 +1,51 @@
+n	esito	nota
+101	ok	
+104	ok	
+21	refuso	"sostitutito" per "sostituito" nella nota sull'art. 17, comma 1, L.R. 42/2011; anche "ricalcalo perimetrale" per "ricalcolo perimetrale" nella citazione della L.R. 1/2010
+33	errore_banca_dati	Virgolette corrotte nel testo sostitutivo: "â€œ" e "â€•" al posto delle virgolette tipografiche
+118	ok	
+69	ok	
+31	ok	
+184	ok	
+2	da_verificare	Rinvii all'art. 11 della l.r. 31 luglio 1978, n. 47, e all'art. 50 della l.r. 1 agosto 1979, n. 42, non trovati nel corpus: atti di caccia e di ordinamento verosimilmente abrogati o sostituiti (la l.r. 10/1987 risulta invece vigente)
+87	ok	
+108	ok	
+146	rinvio_abrogato	"allart. 4 della legge n. 390 del 1991": l'art. 4 della legge 2 dicembre 1991, n. 390 è stato abrogato dal d.lgs. 29 marzo 2012, n. 68, senza clausola di corrispondenza indicata; anche refuso "allart." per "all'art."
+96	refuso	"Norme per l'esercizio della -7- pesca": segno o numero di pagina spurio nel titolo della l.p. 60/1978
+177	rinvio_abrogato	Rinvio alla legge regionale 17 marzo 2022, n. 4, e al suo articolo 2: la fonte indica la l.r. 4/2022 abrogata, senza clausola di corrispondenza
+29	da_verificare	"comma 3 dellart. 3 del decreto legislativo 30 dicembre 1992, n. 502" sul coordinatore dei servizi sociali: l'art. 3 è stato sostituito dal d.lgs. 229/1999 e il comma non riguarda più quella figura; anche "dellUnità" e "dellart."
+30	ok	
+46	da_verificare	"Fino al 31 dicembre 1976" in legge regionale del 19 maggio 1982: termine anteriore all'entrata in vigore, possibile data errata
+127	ok	
+26	errore_data	"L.R. 31 ottobre 1994, n. 32": la fonte indica la l.r. 32/1994 con data 31 maggio 1994 e stato abrogato
+3	ok	
+194	da_verificare	"art. 296 del T.U. 14.9.1931, n. 1175": il testo unico della finanza locale è abrogato dal d.lgs. 267/2000; da accertare se operi una clausola di corrispondenza. Apostrofi cadute in modo sistematico ("dellammenda", "allart.", "nellart.", "loccupazione")
+134	ok	
+37	ok	
+170	ok	
+180	refuso	Sillabazione rimasta nel testo bilingue interfogliato: "pro- vinciale", "be- standen", "mo- mento", "conces- sione", "cubatu- ra"; testo troncato a "quest'ult"
+130	ok	
+117	ok	
+120	errore_banca_dati	Il testo del comma è solo la nota redazionale "L'articolo è stato aggiunto dall'art. 1, comma 1, lett. m) della l.r. 4 luglio 2018, n. 9", non la disposizione
+102	ok	
+35	ok	
+78	refuso	"Il termine di cui di cui all'articolo 8": parole ripetute
+80	numerazione	Due commi entrambi numerati "3." nello stesso articolo; anche sillabazione rimasta "indi- cate"
+119	errore_banca_dati	Al comma 3-bis sono accodate, ripetute, note su "La lettera" non pertinenti al comma, relative ad altre disposizioni modificate dalle l.r. 14/2008 e 12/2020
+20	ok	
+116	ok	
+57	ok	
+141	refuso	"2 bis.Il programma": manca lo spazio dopo il punto
+188	rinvio_abrogato	Rinvio all'art. 29 e all'art. 30 della L.R. 11 settembre 1986, n. 55, indicata abrogata dalla fonte; inoltre "modificata dall'art. 5 della presente legge" mentre l'art. 5 non contiene quella modifica
+143	ok	
+97	ok	
+181	errore_banca_dati	Caduta sistematica di accenti e apostrofi rispetto al testo di legge: "e suscettibile", "all 8%", "l ottava", "e determinato", "e concessa", "dello art. 50"
+85	ok	
+125	ok	
+61	ok	
+13	ok	
+6	refuso	Sillabazione rimasta ("provin- ciale", "Lan- desgesetzes", "aufgeho-") e "geiindert" per "geändert"
+19	ok	
+109	errore_banca_dati	Stato dichiarato vigente, ma il testo annota l'abrogazione dall'art. 54, comma 1, lett. c), legge regionale 13 marzo 2018, n. 8, dal 14 aprile 2018; nota di abrogazione duplicata e parentesi "]" spuria
+147	ok	
+200	ok	

@@ -1,0 +1,51 @@
+n	esito	nota
+182	ok	
+154	ok	
+157	errore_banca_dati	Il testo non è il comma ma un frammento di metadati («[25] - Sostituzione (testo inserito) da:», «[26] - Abrogazione da:») sulla l.r. Umbria 14 aprile 1986, n. 16, estraneo all'atto 1979.
+39	refuso	«classificati "Montani.» (punto spurio e virgolette non chiuse) e «"N>>» al posto della zona «N»; «Piomba e fino Ente» per «Piomba e Fino, Ente».
+11	refuso	«II comma 11» per «Il comma 11» dell'art. 8 della l.r. 26 gennaio 1995, n. 5.
+162	ok	
+169	ok	
+142	errore_banca_dati	«-9-» numero di pagina inserito nel testo tra le lettere c) e d).
+92	ok	
+71	ok	
+23	rinvio_abrogato	Fondo individuato con l'«articolo 2 della legge regionale 2 agosto 1982, n. 51», atto abrogato, senza clausola di corrispondenza. Inoltre «legge 11 novembre 1982, n. 828» non trovata su Normattiva (solo nel titolo della l.r. 70/1983).
+191	ok	
+15	refuso	«ISPELS» per «ISPESL» (tre volte). Inoltre obsolescenza: l'ISPESL è stato soppresso dal d.l. 31 maggio 2010, n. 78, convertito dalla legge 122/2010, e assorbito dall'INAIL.
+7	ok	
+121	refuso	Nel titolo citato: «funzioni e compiti e amministrativi» («e» in più; atteso «funzioni e compiti amministrativi»).
+9	da_verificare	Rinvio alla «legge 25 luglio 1956, n. 860»: motivo di ritenere l'atto abrogato dalla legge-quadro 8 agosto 1985, n. 443. In chiusura compare anche «]».
+12	ok	
+40	errore_banca_dati	Al comma 2 sono accodati i commi 3-7; «- 16 -» (numero di pagina) in «modifiche - 16 - sostanziali».
+112	ok	
+124	da_verificare	«art. 27 della legge 8 giugno 1990, n. 142» (accordi di programma): la l. 142/1990 è abrogata dal d.lgs. 18 agosto 2000, n. 267; da verificare se il TUEL riconduce i rinvii alle norme corrispondenti (superato_salvato) o no (rinvio_abrogato). Apostrofi mancanti («loccupazione», «dellart.», «lautorizzazione») da trascrizione.
+14	ok	
+164	errore_banca_dati	Il testo del comma prosegue in note e nel capo successivo («lanno», «]», «(25) (26)», «Abrogata dalla 13/2000», «CAPO 2»).
+43	errore_banca_dati	Apostrofi elise in trascrizione: «limpegno», «lanno», «all articolo» per «l'impegno», «l'anno», «all'articolo». Il rinvio alla L.R. n. 28/2001 risulta vigente (16 novembre 2001).
+89	ok	
+178	ok	
+105	rinvio_abrogato	«legge regionale 28 marzo 1975, n. 9»: atto citato abrogato; il comma ne dichiara la vigenza residua ma non c'è clausola di corrispondenza dell'atto abrogante.
+114	ok	
+171	ok	
+174	ok	
+54	ok	
+76	refuso	«restano sospesi fini a quando» per «fino a quando».
+17	refuso	«sono sostituite dalla seguenti» per «dalle seguenti».
+150	ok	
+51	errore_banca_dati	«- 17 -» numero di pagina inserito in «come da ultimo - 17 - modificato».
+156	refuso	«capannoni e sene inamovibili» per «serre inamovibili». Il comma è inoltre mescolato con la nota sulla l.r. 1° dicembre 2025, n. 47 e con commi successivi (errore_banca_dati).
+161	ok	
+175	rinvio_abrogato	Rinvio all'«articolo 10 della legge regionale n. 12 del 2005», atto abrogato; nel testo compare «abrogato», senza clausola di corrispondenza.
+45	ok	
+5	ok	
+183	ok	
+74	rinvio_abrogato	«decreto legislativo 5 febbraio 1997, n. 22», citato come fonte dei compiti di coordinamento sui rifiuti, abrogato il 3 aprile 2006; nei fatti non risulta clausola di corrispondenza.
+145	ok	
+151	errore_banca_dati	Testo bilingue a colonne letto riga per riga («Nach Artikel 64 des Landesgesetzes vom 1. Dopo l'articolo 64») e sillabazione rimasta («inse- rito», «amministra- zione», «consolida- to», «Dek- retes»).
+160	errore_banca_dati	«tributi erTimes New Romani» (nome del font al posto di «erariali»); apostrofi mancanti («nell esercizio», «all art.»).
+113	ok	
+83	ok	
+66	errore_banca_dati	Note di modifica contraddittorie accodate al comma: risulta insieme più volte «aggiunto» e «modificato» da leggi diverse (dalla l.r. 15/2017 alla l.r. 22 giugno 2026, n. 15).
+28	ok	
+131	ok	
+59	ok	

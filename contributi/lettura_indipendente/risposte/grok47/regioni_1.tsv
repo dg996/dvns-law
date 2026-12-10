@@ -1,0 +1,51 @@
+n	esito	nota
+187	errore_banca_dati	Dopo la citazione, chiusa dalle virgolette, è accodato il titolo estraneo "Capo VIII Disposizioni relative al ciclo dei rifiuti". La l.r. n. 13 del 2015 risulta vigente.
+163	numerazione	Nota ufficiale nel testo: "Nel testo della suddetta legge, tale comma è erroneamente indicato come 1-bis" (comma aggiunto dalla l.r. 2 gennaio 1997, n. 5).
+16	ok	
+90	ok	
+139	ok	
+172	ok	
+195	rinvio_abrogato	"L.R. 16 luglio 2008, n. 11" risulta abrogata (dato del file): la novella sostituisce il comma 76 dell'art. 1 senza clausola di corrispondenza. I rinvii alla l. 241/1990, art. 19, e alla l. 69/2009, art. 9, risultano in vigore.
+94	ok	
+34	obsolescenza	"I.A.C.P.": gli istituti autonomi case popolari del Lazio sono stati trasformati in ATER; ente superato, non è un errore di rinvio. L'art. 9 della l.r. 29 agosto 1991, n. 42 risulta vigente.
+50	ok	
+149	ok	
+176	errore_banca_dati	Apostrofi cadute nella trascrizione: "dellesercizio", "loccupazione", "dellallegato", "lacquisto". Difetto della banca dati; l'atto è dichiarato abrogato. La "legge 1° giugno 1977, n. 285" è citata in modo coerente.
+138	ok	
+22	errore_banca_dati	Testo troncato a metà frase: "dopo le parole << in caso di inadempimento >> so". La l.r. 8 aprile 2011, n. 5, risulta vigente.
+158	errore_banca_dati	All'art. 10 è accodato l'art. 11 e il testo si interrompe a "fam". Nel brano accodato, "legge 6 ottobre 1981, n. 568" non è trovata su Normattiva: sospetto di rinvio errato, da verificare sulla fonte.
+86	ok	
+165	ok	
+115	ok	
+63	ok	
+75	ok	
+129	rinvio_sbagliato	"legge 26 marzo 1999, n. 10" non trovata su Normattiva. Il rinvio alla l.r. 21 gennaio 2000, n. 3, che ne sostituisce l'art. 7, indica una legge regionale veneta: manca "regionale" e, come legge statale, l'atto non esiste.
+103	ok	
+199	errore_banca_dati	Testo italiano e tedesco accorpati e corrotti ("Janner 1976 an e che sia stato", "Bolz~no", "iiber"): trascrizione della banca dati, non refuso della legge. La l. 23 dicembre 1975, n. 698, art. 6, risulta in vigore.
+122	errore_data	"l.r. 31 dicembre 2009, n. 33": la data non coincide con l'atto, che risulta del 30 dicembre 2009 (dato del file).
+36	rinvio_abrogato	"L.R. 31 ottobre 1986, n. 59" risulta abrogata (dato del file); la data citata coincide, ma non risulta una clausola di corrispondenza. Anche l'atto che contiene il comma è dichiarato abrogato.
+1	ok	
+65	ok	
+133	ok	
+110	ok	
+159	errore_banca_dati	Testo troncato a metà parola: "dopo le parole "inse"". I rinvii completi (l.r. 14 maggio 2009, n. 1; l. 24 dicembre 2007, n. 244; l.r. 5 marzo 2008, n. 3) risultano vigenti.
+111	ok	
+48	errore_banca_dati	Colonne bilingui lette per righe, con sillabazione di fine riga rimasta ("ac- quisto", "Er- werb", "Finanzie- rungsleasingvertrag"): difetto di trascrizione, non del testo ufficiale.
+44	ok	
+10	ok	
+100	ok	
+193	ok	
+189	ok	
+41	ok	
+106	refuso	"Ferma restante" per "Ferma restando"; spazi spuri prima del punto in "D. Lgs ." e "lett .".
+99	ok	
+4	ok	
+60	errore_banca_dati	Colonne bilingui accorpate, con sillabazione rimasta ("del- la", "aggiun- to", "se- gnalazione"). La l.p. 22 ottobre 1993, n. 17, ha data coerente con il dato del file.
+73	rinvio_abrogato	"Titolo II della legge 10 aprile 1981, n. 151" (Fondo nazionale trasporti): legge abrogata dal d.lgs. 19 novembre 1997, n. 422, e non trovata su Normattiva (dato del file), senza clausola di corrispondenza. L'art. 49 è inoltre indicato come abrogato dall'art. 36, comma 1, l.r. 20/1997.
+192	da_verificare	"articolo 69 del decreto legislativo 12 aprile 2006, n. 163": atto e articolo abrogati il 18 aprile 2016 (dato del file). Va verificato se la clausola di corrispondenza del d.lgs. 50/2016, e poi del d.lgs. 36/2023, salvi ancora al 8 dicembre 2026 il rinvio diretto al codice del 2006. In coda, avviso di rettifica che riguarda il comma 8, non il comma 9.
+136	ok	
+137	ok	
+67	rinvio_abrogato	"articolo 25, comma primo, del regio decreto 11 dicembre 1933, n. 1775": dato del file "NON PRESENTE". Lo stesso rinvio è nell'art. 12 del d.lgs. 79/1999, quindi l'articolo esisteva; nel testo vigente non risulta, senza clausola di corrispondenza indicata.
+95	errore_banca_dati	Testo bilingue illeggibile per OCR ("1l'art. 1 del.18", "1'9·62", "bnn", "for. mazione"). La data ricostruibile è la legge provinciale 27 agosto 1962, n. 9.
+58	rinvio_abrogato	"articolo 5, comma 2, della legge regionale 17 dicembre 1990, n. 55": la l.r. 55/1990 risulta abrogata (dato del file); il comma vi rinvia per le indennità, senza clausola di corrispondenza. Gli altri rinvii (l.r. 45/1988 e l.r. 16/1996) risultano vigenti.
+91	errore_banca_dati	Testo bilingue corrotto e troncato ("deUa", "19 7 2", "D.P~G.P.", "zum Landesgesetz vo"). Le date della l.p. 6 dicembre 1972, n. 36, e della l.p. 11 luglio 1972, n. 14, coincidono con i dati del file.

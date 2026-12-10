@@ -1,0 +1,51 @@
+n	esito	nota
+78	refuso	"di cui di cui": parole ripetute nel testo
+39	errore_banca_dati	Atto già abrogato secondo la fonte; nel testo evidenti errori di trascrizione OCR ("Montani., "N>>, "Piomba e fino")
+110	rinvio_abrogato	"articolo 13, comma 1, lettera a) della legge 27.7.1978, n. 392": articolo abrogato dall'art. 14, comma 4, della legge 9 dicembre 1998, n. 431 senza clausola di corrispondenza (nel testo anche "-calcolati" senza spazio)
+147	errore_banca_dati	Atto già abrogato dalla l.r. 4/2013; il comma 13 è privo di errori ma il testo nel file incorpora parentesi quadra e note redazionali (4)-(6)
+25	ok	Disposizione transitoria esaurita al 31 dicembre 1994; l.r. Sicilia 65/1981 e 66/1984 non presenti nella tabella del corpus
+97	ok	
+146	errore_banca_dati	Atto già abrogato secondo la fonte (la l. 390/1991 è stata abrogata successivamente dal d.lgs. 68/2012); "allart." senza apostrofo è un errore sistematico di trascrizione della banca dati Puglia
+7	ok	Articolo novellistico reso con omissis e nota redazionale; l.r. 21/2011 vigente
+3	ok	
+157	errore_banca_dati	Non è il testo di un comma di legge ma un frammento di note redazionali estratte dall'XML e troncato dopo "[26] - Abrogazione da:"
+121	refuso	"compiti e amministrativi": congiunzione "e" ripetuta/spuria nel titolo della l.r. 11/2001 citata nella rubrica
+133	ok	Disposizione transitoria con termine di 90 giorni dal 1995; l.r. 20/1990 indicata vigente nella banca dati
+200	ok	
+15	refuso	"ISPELS" (ripetuto alle lett. b e c) anziché "ISPESL" e trattino spurio in "art. 1- comma 1"; inoltre obsolescenza (ISPESL soppresso e accorpato all'INAIL dal d.l. 78/2010, art. 7, comma 1)
+177	ok	Autorizzazione di spesa storica limitata all'anno 2023 (la l.r. 4/2022 risulta successivamente abrogata)
+26	errore_data	"L.R. 31 ottobre 1994, n. 32": data errata, la l.r. Abruzzo n. 32/1994 è del 31 maggio 1994 (successivamente abrogata)
+49	da_verificare	Verificare la vigenza dell'art. 11 del d.P.R. 23 agosto 1988, n. 395 (disapplicato per il pubblico impiego contrattualizzato ex art. 71 e Allegato B del d.lgs. 165/2001 e possibile abrogazione); l'art. 12 della l. 93/1983 (citato nel titolo del d.P.R.) è stato abrogato dal d.lgs. 29/1993 e dal d.lgs. 165/2001; spazio anomalo in "e/ o"
+64	ok	Comma integro e rinvio alla l.r. 12/1999 vigente; il refuso "Bolletino" è nella nota redazionale accorpata in coda, non nel testo di legge
+91	errore_banca_dati	Testo estratto via OCR da PDF bilingue a due colonne mescolate riga per riga, con errori di scansione ("deUa", "D.P~G.P.", "duroh", "ausschu/3"), intestazione di pagina del B.U. e sillabazioni tipografiche
+2	da_verificare	Stato della l.r. Lombardia 41/1988 ignoto; sospetta abrogazione della l.r. 47/1978 (caccia, sostituita dalla l.r. 26/1993), della l.r. 42/1979 (uffici regionali) e verosimilmente della stessa l.r. 41/1988
+28	ok	
+161	rinvio_abrogato	"articolo 17, comma 6 ter, della legge n. 183 del 1989": legge abrogata dall'art. 175, comma 1, lett. l), del d.lgs. 3 aprile 2006, n. 152 senza clausola di corrispondenza per i rinvii normativi
+31	ok	
+81	ok	
+122	errore_banca_dati	Nota redazionale della banca dati Normelombardia ("Si rinvia alla l.r. ... per il testo coordinato") al posto del testo di legge, con data errata "31 dicembre 2009" anziché 30 dicembre 2009 per la l.r. 33/2009
+194	rinvio_abrogato	"art. 296 del T.U. 14.9.1931, n. 1175": disposizione abrogata (taglia-leggi d.lgs. 212/2010 / l. 246/2005 e riforma sanzioni d.lgs. 472-473/1997) senza clausola di corrispondenza; inoltre apostrofi omessi ("dellammenda", "allart.", ecc.) per errore sistematico della banca dati Puglia
+184	ok	
+117	ok	Comma 2-bis integro e rinvio al d.lgs. 82/2005 vigente; le note 37-39 accorpate in coda riguardano altre parti dell'art. 19
+116	ok	Approvazione storica del rendiconto 2003; l.r. 34/2001 vigente (spazio mancante in "L.R.6")
+186	ok	
+34	obsolescenza	Cita gli "I.A.C.P.", trasformati nel Lazio in ATER dalla l.r. 3 settembre 2002, n. 30
+100	ok	Proroga storica di termine scaduto il 30 aprile 2009
+66	ok	Comma 3 integro; le note storiche accorpate in coda sono apparato redazionale della banca dati e tutti gli atti citati risultano vigenti
+48	errore_banca_dati	Estrazione da PDF bilingue a due colonne mescolate riga per riga con sillabazioni di stampa ("ac- quisto", "Er- werb", "Finanzie- rungsleasingvertrag")
+99	ok	
+13	ok	
+20	ok	Atto già abrogato secondo la fonte; comma 4 privo di errori (nota redazionale 15 accorpata in coda)
+14	ok	Rinvii all'art. 3 della l. 1098/1940 e all'art. 6, lett. q), della l. 833/1978 entrambi in vigore; spaziature irregolari dovute alla banca dati
+52	errore_banca_dati	Nota redazionale della banca dati Normelombardia ("Si rinvia alla l.r. ... per il testo coordinato") al posto del testo del comma novellistico
+83	ok	Testo integro; data della l.r. 21/1978 corrispondente, stato non noto nella banca dati
+21	errore_banca_dati	Atto già abrogato dalla l.r. 42/2011; il comma 1 sull'entrata in vigore è integro mentre il resto è composto da allegato e note redazionali (1)-(5) accorpate dalla banca dati (con "sostitutito" e "ricalcalo" nelle note)
+107	ok	Sostituzione storica di tabella di bilancio 2005
+164	errore_banca_dati	Atto già abrogato dalla l.r. 13/2000; "lanno" senza apostrofo (errore sistematico della banca dati Puglia) e note redazionali e rubrica successiva accorpate al comma
+30	ok	
+61	ok	Soppressione storica di azioni di un programma del 1989
+163	numerazione	Nota ufficiale segnala errore di numerazione: "Nel testo della suddetta legge [l.r. 5/1997], tale comma è erroneamente indicato come 1-bis" anziché 1-ter
+168	errore_banca_dati	Mancano le denominazioni dei capitoli 26162 e 26163, sostituite dal carattere spurio ">" per probabile rimozione di testo tra parentesi angolari scambiato per tag HTML nella banca dati
+140	ok	
+137	ok	
+129	rinvio_sbagliato	"della legge 26 marzo 1999, n. 10": omesso "regionale" (si tratta della l.r. Veneto 26 marzo 1999, n. 10 e non di una legge statale; su Normattiva l'atto statale non esiste)

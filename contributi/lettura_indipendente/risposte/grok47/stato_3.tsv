@@ -1,0 +1,51 @@
+n	esito	nota
+20	ok	
+109	ok	
+155	errore_data	Il Commissario straordinario per il sisma del 24 agosto 2016 è nominato con D.P.R. 9 settembre 2016 (Vasco Errani), non con «decreto del Presidente della Repubblica 11 settembre 2017»; il comunicato in G.U. n. 233 del 5 ottobre 2017 non corrisponde a quella nomina.
+154	rinvio_sbagliato	L'articolo 613 del d.lgs. 15 marzo 2010, n. 66 (codice dell'ordinamento militare) disciplina le norme transitorie sull'applicazione del codice, non i prelevamenti dai fondi a disposizione delle Forze armate; la materia è dell'articolo 616.
+49	rinvio_sbagliato	Il comma 5, nel testo mostrato, non contiene i rinvii a «articolo 10 del decreto legislativo 4 dicembre 1997, n. 460» e «articolo 7 della legge 7 dicembre 2000, n. 383» indicati dal programma: il testo è incompleto o i rinvii sono fuori posto rispetto al comma.
+166	ok	
+182	ok	
+89	ok	
+157	ok	
+141	refuso	«All'articolo-2-bis»: trattino spurio tra «articolo» e «2-bis» del decreto-legge 5 gennaio 2015, n. 1.
+126	rinvio_abrogato	L'«elenco speciale di cui all'articolo 107 del decreto legislativo 1 settembre 1993, n. 385» è stato abrogato dal d.lgs. 13 agosto 2010, n. 141, senza clausola di corrispondenza che faccia salvi i rinvii; sopravvive il riferimento all'albo delle S.F.I.S. di cui alla legge n. 317/1991, anch'esso superato.
+180	ok	
+187	ok	
+92	refuso	«garanzie pre- state»: sillabazione rimasta nel testo («prestate»).
+69	ok	
+34	ok	
+131	ok	
+81	ok	
+184	ok	
+110	ok	
+80	rinvio_abrogato	L'articolo 13 della legge 31 dicembre 2009, n. 196, che istituiva la banca dati delle amministrazioni pubbliche, è stato abrogato dall'articolo 33 del d.lgs. 25 maggio 2016, n. 97, senza clausola di corrispondenza.
+4	da_verificare	Il regolamento attua l'articolo 6 della legge 7 marzo 1996, n. 108 (mediazione creditizia), ma quella disciplina è stata sostituita dal titolo VI-bis del TUB (d.lgs. n. 141/2010): sospetto che l'atto, o i rinvii all'articolo 16 della legge n. 108/1996, non siano più vigenti all'8 dicembre 2026.
+88	ok	
+84	rinvio_abrogato	Il rinvio all'«articolo 182-bis» e all'«articolo 67, terzo comma, lettera d), del regio decreto 16 marzo 1942, n. 267» punta alla legge fallimentare, abrogata dal d.lgs. 12 gennaio 2019, n. 14 (codice della crisi), senza che il testo aggiorni i rinvii agli articoli corrispondenti del nuovo codice.
+25	ok	
+162	ok	
+22	ok	
+35	ok	
+183	ok	
+194	ok	
+1	ok	
+111	ok	
+149	ok	
+43	ok	
+61	ok	
+83	ok	
+169	rinvio_sbagliato	«legge n. 228 del 2012» senza data; il comma 219 dell'articolo 1 della legge 24 dicembre 2012, n. 228 non riguarda finalità antifrode sulla nautica da diporto (è norma di altra materia), quindi il rinvio non corrisponde alla materia del comma.
+97	refuso	«succes- sive»: sillabazione rimasta nel testo.
+47	refuso	«a quello dalla stessa amministrato»: manca «personale» («a quello del personale dalla stessa amministrato»).
+196	ok	
+125	da_verificare	Il rinvio all'«articolo 8, comma 8, della legge 23 aprile 1981, n. 155» è sospetto: l'articolo 8 di quella legge ha meno commi e i contributi figurativi per il distacco sindacale sono disciplinati da altra norma (articolo 8, comma 8, della legge 23 maggio 1997, n. 135, o analoga).
+45	ok	
+178	ok	
+181	ok	
+142	ok	
+179	da_verificare	Il rinvio all'«articolo 5, comma 6, del decreto legislativo 30 luglio 1999, n. 300» combinato con l'articolo 16, comma 5, del d.lgs. n. 165/2001 è sospetto: l'articolo 5 del d.lgs. n. 300/1999 è stato più volte sostituito e il comma 6 potrebbe non corrispondere più ai poteri dei capi dipartimento citati.
+44	ok	
+175	errore_data	La legge di conversione del decreto-legge 29 novembre 2004, n. 282 è la legge 27 dicembre 2004, n. 307, ma la rubrica associata («Proroga di termini in materia di definizione di illeciti edilizi») non è quella della legge n. 307/2004: il rinvio all'«articolo 10, comma 5, del decreto-legge 29 novembre 2004, n. 282» va verificato perché quel comma non riguarda gli interessi passivi sul debito pubblico di cui parla il testo.
+19	ok	
+91	ok	

@@ -1,0 +1,51 @@
+n	esito	nota
+115	ok	
+99	ok	
+194	ok	
+28	ok	
+31	errore_banca_dati	Comma abrogato dalla legge 27 dicembre 2006, n. 296: il testo riportato e' una nota redazionale di Normattiva, non una norma vigente con rinvio
+43	ok	
+63	ok	
+121	da_verificare	Il rinvio a "l'ultimo periodo dell'articolo 9-bis del decreto legislativo 30 dicembre 1992, n. 502" e' dubbio perche' l'art. 9-bis e' stato integralmente sostituito dal d.lgs. 19 giugno 1999, n. 229 e poi modificato dalla legge 16 novembre 2001, n. 405, articolandosi in piu' commi il cui ultimo periodo ha contenuto diverso da quello originario del 1998
+159	ok	
+95	errore_banca_dati	Comma abrogato dalla legge 23 dicembre 2021, n. 238: il testo riportato e' una nota redazionale di Normattiva, non una norma vigente con rinvio
+178	ok	
+57	ok	
+93	ok	
+124	ok	Abrogazione espressa dei commi 1, 2, 3, 5 e 11 dell'art. 9 del DPR 18 marzo 1965, n. 342
+81	errore_banca_dati	Comma abrogato dal d.l. 14 marzo 2005, n. 35, conv. dalla legge 14 maggio 2005, n. 80: il testo riportato e' una nota redazionale di Normattiva, non una norma vigente con rinvio
+103	superato_salvato	Il rinvio all'art. 34 del d.lgs. 3 febbraio 1993, n. 29, abrogato dall'art. 72, comma 1, lett. t), del d.lgs. 30 marzo 2001, n. 165, e' salvato dalla norma di rinvio dell'art. 73 dello stesso d.lgs. 165/2001
+89	ok	
+120	ok	
+127	ok	
+122	ok	
+107	rinvio_abrogato	Rinvio all'art. 11 della legge 5 agosto 1978, n. 468 (come sostituito dall'art. 5 della legge 23 agosto 1988, n. 362): la legge n. 468 del 1978 e' stata abrogata dall'art. 51, comma 1, lett. a), della legge 31 dicembre 2009, n. 196 senza clausola generale di corrispondenza (disposizione relativa all'anno finanziario 1996)
+68	ok	Novella soppressiva del richiamo all'art. 16 del d.lgs. 30 dicembre 1992, n. 503 nell'art. 15-nonies del d.lgs. 30 dicembre 1992, n. 502
+75	ok	
+186	ok	
+18	refuso	Nell'art. 71-ter introdotto: "su terminali aventi tale unica finzione" per "funzione"; nell'art. 68, co. 4: "le associazione delle categorie interessate" per "associazioni"; inoltre "e sostituito", "non e soggetto" (senza accento/apostrofo), "dall' handicap" e "Art.71-decies"
+94	errore_banca_dati	Comma abrogato dal d.l. 9 febbraio 2012, n. 5, conv. dalla legge 4 aprile 2012, n. 35: il testo riportato e' una nota redazionale di Normattiva, non una norma vigente con rinvio
+129	ok	
+9	refuso	"al CEPE": refuso per "al CIPE" (Comitato interministeriale per la programmazione economica)
+163	ok	
+27	ok	
+61	ok	
+144	errore_banca_dati	Comma abrogato dalla legge 30 dicembre 2018, n. 145: il testo riportato e' una nota redazionale di Normattiva, non una norma vigente con rinvio
+199	ok	
+164	ok	
+21	superato_salvato	La legge 31 dicembre 1996, n. 675 (e il suo art. 22, comma 1) e' stata abrogata dall'art. 183, comma 1, lett. a), del d.lgs. 30 giugno 2003, n. 196, ma i rinvii erano salvati dalla clausola di corrispondenza dell'art. 184, comma 2, del d.lgs. 196/2003 (e poi dall'art. 22, comma 2, del d.lgs. 10 agosto 2018, n. 101)
+30	ok	Abrogazione espressa dell'art. 1 del d.m. 6 agosto 1994 attuativo del DPR 26 agosto 1993, n. 412
+17	rinvio_abrogato	Il decreto del Presidente della Repubblica 19 settembre 1997, n. 318 e' stato abrogato dall'art. 218 del d.lgs. 1 agosto 2003, n. 259 (Codice delle comunicazioni elettroniche) senza clausola di corrispondenza
+53	ok	
+16	ok	
+33	rinvio_sbagliato	Il rinvio all'"articolo 172, comma 1, lettera e)" del d.lgs. 18 agosto 2000, n. 267 (TUEL) non corrisponde piu' ai servizi a domanda individuale dopo la sostituzione del comma 1 dell'art. 172 operata dall'art. 74, comma 1, n. 19), del d.lgs. 10 agosto 2014, n. 126, che ha spostato la materia alla lettera c)
+13	ok	
+165	superato_salvato	Il d.lgs. 18 aprile 2016, n. 50 (artt. 21, 36, comma 2, lett. b), e 37, comma 1) e' stato abrogato dall'art. 226, comma 1, del d.lgs. 31 marzo 2023, n. 36, ma il comma 5 dello stesso art. 226 contiene la clausola di corrispondenza verso le disposizioni del nuovo codice
+173	ok	Riferimento storico all'introduzione della TASI di cui all'art. 1, comma 639, della legge 27 dicembre 2013, n. 147
+187	ok	
+156	ok	
+80	ok	
+131	rinvio_sbagliato	"sono determinati i criteri e le modalita' di attuazione di cui al comma 128": rinvio interno errato al comma 128 (che riguarda la riduzione dei premi INAIL) anziche' al presente comma 129 (aumento straordinario dell'indennizzo del danno biologico)
+74	ok	
+184	ok	
+88	ok	

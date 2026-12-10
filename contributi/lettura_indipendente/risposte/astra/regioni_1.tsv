@@ -1,0 +1,51 @@
+n	esito	nota
+81	ok	
+173	errore_banca_dati	Lo stato dichiarato "vigente" contraddice la nota: legge abrogata dall'art. 4, comma 4, l.r. 20 ottobre 2016, n. 24; la nota è inoltre duplicata. La salvezza dei rapporti pregressi non equivale alla vigenza della legge.
+129	rinvio_sbagliato	"legge 26 marzo 1999, n. 10": manca "regionale"; il rinvio riguarda la legge regionale veneta n. 10/1999, non una legge statale.
+66	errore_banca_dati	Al comma sono accodate più note che lo dichiarano ripetutamente "aggiunto" in anni diversi; probabile aggregazione delle note di altri commi dell'art. 42.
+154	ok	
+167	ok	
+21	errore_banca_dati	Il testo dell'art. 19 è seguito dalle note dell'intera legge e da una citazione interrotta. "sostitutito" compare nella nota editoriale sull'abrogazione, non nel comma.
+176	errore_banca_dati	"dellesercizio", "loccupazione", "dellallegato" e "lacquisto": perdita sistematica degli apostrofi, compatibile con un difetto di trascrizione.
+85	errore_banca_dati	Il testo mostrato termina con "per il compl": estrazione incompleta dell'art. 75, non un riferimento normativo incompleto imputabile alla legge.
+47	ok	
+168	errore_banca_dati	Dopo "con le denominazioni" i capitoli 26162 e 26163 riportano soltanto ">": le denominazioni risultano perse nel testo mostrato.
+126	errore_banca_dati	Il presunto art. 13, comma 1, incorpora anche gli articoli modificativi 8 e 9 e termina con una citazione aperta: confini dell'estrazione errati.
+51	errore_banca_dati	"come da ultimo - 17 - modificato": un numero di pagina è confluito nel testo del comma.
+75	ok	Il riferimento identifica autorizzazioni già rilasciate alla data di entrata in vigore della legge; la successiva abrogazione della legge n. 319/1976 non rende errato questo richiamo storico.
+156	errore_banca_dati	Dopo il comma 6 compaiono una nota, un periodo iniziato con "l'inizio dei lavori" e un altro comma 2; il testo termina con "autorizzazion". Estrazione mescolata e incompleta; anche "sene inamovibili" richiede confronto con l'originale.
+161	superato_salvato	La legge n. 183/1989 è stata abrogata dall'art. 175, comma 1, del d.lgs. n. 152/2006; il comma 2 conserva i rinvii riferendoli alle corrispondenti disposizioni della parte terza.
+157	errore_banca_dati	Il testo contiene soltanto frammenti di annotazioni, tra cui "Sostituzione (testo inserito)" e "Abrogazione da:", senza il contenuto normativo dell'articolo.
+42	ok	Il comma conserva per il 2006 articolazioni di spesa già effettuate: i richiami hanno funzione storica.
+180	errore_banca_dati	Le colonne italiana e tedesca sono intercalate, con parole spezzate come "pro- ... vinciale"; il testo termina con "quest’ult".
+172	ok	
+175	ok	È riportata espressamente l'abrogazione dell'articolo modificativo; il titolo non costituisce un rinvio operativo a una norma abrogata.
+74	superato_salvato	La legge n. 36/1994 e il d.lgs. n. 22/1997 sono stati abrogati dal d.lgs. n. 152/2006, rispettivamente agli artt. 175 e 264; i commi 2 dei due articoli conservano i rinvii alle disposizioni corrispondenti. Anche la legge regionale risulta abrogata.
+94	ok	
+150	errore_banca_dati	La data dell'atto "1973-02-23" contrasta con l'identificativo "1975_lr1975-08.xml" e con la modifica di una legge del 1974: incongruenza nei metadati.
+35	ok	
+58	da_verificare	Il rinvio all'art. 5, comma 2, l.r. n. 55/1990 determina le indennità, ma i dati indicano la legge come abrogata. Occorre controllare l'atto abrogante per eventuali disposizioni di corrispondenza o salvezza.
+70	errore_banca_dati	L'identificativo dell'atto è "2005_14", ma la data assegnata è "2001-11-15", coincidente con quella della legge n. 40/2001 citata nel titolo; il comma dispone una spesa per il 2005.
+114	ok	
+65	ok	
+30	ok	Il comma dispone l'abrogazione: non è un rinvio operativo erroneo a una disposizione abrogata.
+145	ok	
+199	errore_banca_dati	Testo italiano e tedesco intercalato, inizio del comma mancante e difetti di riconoscimento quali "Bolz~no" e "iiber": problemi di estrazione.
+130	ok	
+46	ok	La scadenza del 1976 in una legge del 1982 non dimostra da sola un errore: può trattarsi di disciplina retroattiva; la nota segnala inoltre la sospensione degli effetti.
+44	ok	
+181	errore_banca_dati	Perdita sistematica di apostrofi e accenti: "dall articolo", "e suscettibile", "quantita", "anzianita". Il difetto appare nella trascrizione dell'intero articolo.
+193	ok	
+108	refuso	"La trasparenza e l'imparzialità [...] è garantita": il verbo e il participio devono concordare con il soggetto plurale, "sono garantite".
+165	ok	
+76	refuso	"restano sospesi fini a quando": "fini" deve essere "fino".
+140	ok	
+152	ok	
+7	ok	
+98	ok	"omissis" è spiegato dalla nota: le modificazioni sono riportate nella legge modificata. "- 11 -" è un numero di pagina nella nota.
+101	ok	
+188	rinvio_sbagliato	"così come modificata dall'art. 5 della presente legge": l'articolo mostrato è proprio l'art. 5 e non modifica l'art. 29 della l.r. n. 55/1986; il rinvio interno non corrisponde al contenuto riportato.
+89	ok	
+1	ok	
+162	ok	
+80	numerazione	Il testo presenta due commi consecutivi numerati "3."; occorre confrontare l'originale per attribuire il difetto alla legge o all'estrazione. È presente anche "indi- cate", con sillabazione residua.

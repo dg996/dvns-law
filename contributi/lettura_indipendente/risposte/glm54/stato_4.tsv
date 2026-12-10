@@ -1,0 +1,51 @@
+n	esito	nota
+32	ok	
+184	ok	
+55	ok	comma soppresso dalla legge di conversione (L. 3 agosto 2009, n. 102): estremi corretti, esito storico
+160	ok	
+3	ok	
+67	da_verificare	rinvio all'art. 128-quater, comma 6, del d.lgs. 385/1993: l'articolo (elenco degli agenti in attività finanziaria, figura abolita dal d.lgs. 3 agosto 2017, n. 129) è stato riscritto per i soli mediatori creditizi; verificare che il comma 6 contenga ancora le disposizioni attuative e se il rinvio va considerato solo superato (obsolescenza)
+98	ok	
+170	ok	
+26	ok	
+46	ok	
+12	refuso	virgola spuria in «articolo 3, della legge 24 marzo 2001, n. 89»; verificare nel testo ufficiale del d.P.R. 115/2002 (se assente, errore di banca dati)
+70	ok	
+182	ok	
+197	ok	
+115	ok	
+66	obsolescenza	comma che inserisce nel d.lgs. 385/1993 il capo IV-bis «Agenti in attività finanziaria e mediatori creditizi»: la figura dell'agente in attività finanziaria è abolita dal d.lgs. 3 agosto 2017, n. 129; i rinvii interni (artt. 128-quater e 128-sexies, comma 2) sono formalmente esatti
+64	obsolescenza	rinvio all'«elenco degli agenti in attività finanziaria di cui all'articolo 128-quater, comma 2» del d.lgs. 385/1993: figura abolita dal d.lgs. 3 agosto 2017, n. 129; l'art. 128-quater riguarda ora solo i mediatori creditizi
+178	ok	
+187	ok	
+169	ok	
+120	ok	
+109	ok	
+33	ok	
+122	ok	
+185	ok	
+103	ok	
+50	ok	
+134	ok	
+165	ok	
+157	ok	
+162	ok	
+127	ok	
+61	ok	
+52	ok	
+84	da_verificare	rinvii agli artt. 182-bis e 67, terzo comma, lettera d), del r.d. 16 marzo 1942, n. 267: dopo il codice della crisi d'impresa (d.lgs. 14/2019, art. 389) la legge fallimentare è in gran parte abrogata e resta applicabile solo alle procedure pregresse (art. 388); verificare se i rinvii del TUIR sono superati (artt. 57 e 373 del codice) o salvati
+136	ok	
+10	rinvio_abrogato	rinvii all'art. 22 della legge 31 dicembre 1996, n. 675 e all'art. 4 del d.lgs. 11 maggio 1999, n. 135, abrogati dall'art. 185 del d.lgs. 196/2003 (codice privacy); verificare se esiste una clausola di corrispondenza, altrimenti rinvio rotto
+116	obsolescenza	«concessionario delle attività riservate allo Stato nel settore elettrico» (ENEL, art. 14 del d.l. 333/1993, rinvio corretto): la concessione è venuta meno con il d.l. 79/1999; superati anche il «Ministero dell'industria, del commercio e dell'artigianato» e l'«ufficio tecnico di finanza» (soppresso dal d.l. 98/2011)
+114	ok	
+110	errore_banca_dati	«legge n.136 del 1953»: manca lo spazio dopo «n.» (legge 11 febbraio 1953, n. 136, ENI: rinvio corretto); probabile artefatto di trascrizione, verificare sulla Gazzetta
+15	ok	i rinvii sono nelle lettere, non incluse nel testo del comma
+102	ok	
+174	ok	«del citato decreto-legge n. 201 del 2011»: il decreto-legge 6 dicembre 2011, n. 201 non è citato prima nel comma; imprecisione redazionale, l'atto è comunque identificabile
+195	ok	
+51	ok	
+105	ok	
+121	ok	
+166	ok	
+99	ok	
+196	ok

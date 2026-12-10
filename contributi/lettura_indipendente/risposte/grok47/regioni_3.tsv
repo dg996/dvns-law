@@ -1,0 +1,51 @@
+n	esito	nota
+107	ok	
+135	obsolescenza	"intendente di finanza": ufficio soppresso dal riordino del Ministero delle finanze (d.lgs. 300/1999; funzioni alle agenzie fiscali dal 2001). Il rinvio all'art. 84 del d.P.R. 28 gennaio 1988, n. 43 risulta in vigore.
+93	errore_banca_dati	La nota "Legge abrogata dall'art. 68, comma 1, lettera h), legge regionale 2 agosto 2006, n. 11" è ripetuta due volte; la seconda è preceduta dal numero spurio "23". Rumore di banca dati, non testo della legge. Lo stato dichiarato è vigente.
+42	ok	
+190	ok	
+148	ok	
+155	ok	
+128	errore_banca_dati	Nota fusa nel testo: "5 Si richiama l'art. 43, comma 6, legge regionale 13 dicembre 1994, n. 38 ... secondo cui:" e citazione troncata. La l.r. 38/1994 non è nella tabella.
+47	ok	
+52	rinvio_abrogato	"Si rinvia alla l.r. 5 dicembre 2008, n. 31" per il testo coordinato: i fatti indicano quell'atto abrogato (data 2008-12-05, stato abrogato). Non risulta una clausola di corrispondenza.
+186	ok	
+140	ok	
+198	ok	
+82	ok	
+98	ok	
+49	da_verificare	Rinvio operativo all'"articolo 11 del DPR 23 agosto 1988, n. 395" (accordo intercompartimentale 1988/90): sospetto abrogato o superato da d.lgs. 29/1993 e d.lgs. 165/2001. I fatti confermano solo l'art. 25 della l. 29 marzo 1983, n. 93, non il d.P.R.
+62	ok	
+167	ok	
+179	ok	
+27	ok	
+24	ok	
+123	ok	
+152	ok	
+168	errore_banca_dati	Segno ">" spurio prima degli importi: "capitolo n. 26162: > L. 650.000.000" e "capitolo n. 26163: > L. 350.000.000".
+77	rinvio_abrogato	"Si rinvia alla l.r. 5 dicembre 2008, n. 31" per il testo coordinato: i fatti indicano quell'atto abrogato (data 2008-12-05). Non risulta una clausola di corrispondenza.
+55	ok	
+144	errore_banca_dati	Trascrizione alterata: "I1 personale" e "I1 concorso" per "Il"; "30giornidalla" senza spazi. Non è formulazione plausibile del testo ufficiale.
+79	errore_banca_dati	Il comma 3 dell'art. 19 della l.r. n. 16 del 2004 "è sostituito dal seguente:" ma il testo sostitutivo manca (restano solo le virgolette).
+70	ok	
+72	errore_banca_dati	Nota di modifica (art. 58, comma 1, lettera a), l.r. 23 ottobre 2023, n. 9) ripetuta due volte; la seconda è preceduta da "2" spurio.
+153	ok	
+25	ok	
+53	ok	
+56	ok	
+38	rinvio_abrogato	Delega le funzioni "di cui alla legge regionale 27 gennaio 1999, n. 5", che i fatti indicano abrogata, senza clausola di corrispondenza. In più "provincia di Venezia" è ente superato dalla città metropolitana (l. 56/2014): obsolescenza secondaria.
+166	errore_banca_dati	In coda al comma è accodato il banner del sito: "Questo sito utilizza cookies propri e di terze parti. Continuando ad usare questo sito...".
+173	errore_banca_dati	Nota di abrogazione (art. 4, comma 4, l.r. 20 ottobre 2016, n. 24) duplicata; la seconda è preceduta da "3" spurio. Lo stato dichiarato "vigente" contrasta con l'abrogazione (resta l'ultrattività dell'art. 4, comma 5).
+84	ok	
+32	ok	
+18	ok	
+196	ok	
+197	ok	
+88	refuso	"e' agggiunto" per "aggiunto"; "massofiosioterapisti" per "massofisioterapisti".
+126	refuso	Nel titolo citato del d.lgs. 387/2003: "dell`elettricità" (apice rovescio al posto dell'apostrofo). L'art. 12 del d.lgs. 29 dicembre 2003, n. 387 risulta in vigore.
+185	errore_banca_dati	Testo italiano e tedesco intercalati ("della legge provin- 16. Oktober 1990, Nr. 19, erhält folgende Fassung: ciale 16 ottobre 1990") e sillabazione di fine riga ("provin-", "segreta-", "spor-"). Estrazione del bollettino bilingue, non testo della legge. La citazione della l.p. 16 ottobre 1990, n. 19, art. 3 comma 8 è ricostruibile.
+64	refuso	Nella nota (1): "Bolletino ufficiale" per "Bollettino".
+68	rinvio_abrogato	Collocamento in aspettativa "ai sensi dell'articolo 19, comma 9, della legge regionale 26 novembre 2001, n. 43": i fatti indicano la l.r. 43/2001 abrogata. Non risulta una clausola di corrispondenza.
+132	ok	
+8	refuso	"entrata i vigore" per "entrata in vigore".
+81	ok	

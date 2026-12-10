@@ -1,0 +1,26 @@
+n	esito	nota
+21	da_verificare	rinvio alla legge 31 dicembre 1996, n. 675, citata come oggetto della delega e abrogata dal d.lgs. 30 giugno 2003, n. 196 (art. 138): verificare se il codice del 2003 contiene clausola di corrispondenza (in tal caso superato_salvato, altrimenti rinvio_abrogato); delega comunque storica, scaduta
+146	ok	rinvio all'art. 1, comma 110, della legge 23 agosto 2004, n. 239 (contributo a carico del richiedente): pertinente; "Ministero dello sviluppo economico" denominazione superata (non conta)
+25	ok	rinvio all'art. 4 del d.lgs. 281/1997 (accordi Stato-regioni): corretto e in vigore
+13	ok	data 16 aprile 2003 coerente con la legge finanziaria 2003; nessun rinvio nel testo del comma
+176	ok	d.lgs. 149/2015 e 150/2015, entrambi del 14 settembre 2015: estremi corretti
+4	ok	comma introduttivo delle definizioni, senza rinvii nel testo
+192	ok	rinvio all'art. 10 c.p. (legge penale per lo straniero): corretto e in vigore
+78	ok	d.l.l. 1 luglio 2009, n. 78 convertito dalla legge 3 agosto 2009, n. 102: estremi corretti; "(5) (8) (13)" sono note di rimando della banca dati, non refusi
+93	ok	rinvio all'art. 37, paragrafo 4, della direttiva 2014/29/UE: esiste (esercizio della delega); "Ministero dello sviluppo economico" denominazione superata (non conta)
+91	ok	rinvii all'art. 444 c.p.p., all'art. 73 e all'art. 240-bis c.p.: corretti; "((...))" è segno di multiversione della banca dati
+133	ok	legge 370/1999, d.l. 95/2012 convertito dalla legge 7 agosto 2012, n. 135: estremi corretti
+193	ok	legge 27 dicembre 2017, n. 205, art. 1, comma 857 sostituito: estremi corretti, rinvii interni ai commi 853 e 858 coerenti
+23	ok	clausola di abrogazione: r.d. 29 dicembre 1927, n. 2452 e articoli citati corretti
+117	ok	rinvio all'art. 76, comma 2, secondo periodo, del DPR 917/1986 (periodo d'imposta): corretto
+7	ok	rinvii all'art. 1, comma 43, della legge 335/1995 e all'art. 85 del DPR 1124/1965: corretti e in vigore
+148	ok	rinvio all'art. 2 del d.lgs. 21 marzo 2005, n. 66: corretto
+18	refuso	"e le associazione delle categorie interessate" (art. 68, comma 4, del testo sostitutivo): manca la "s" (associazioni); verificare se il refuso è nel testo del d.lgs. 68/2003 o nella banca dati (in tal caso errore_banca_dati). Minori: "non e soggetto" (art. 69, apostrofo mancante) e "Art.71-decies" senza spazio
+60	ok	rinvio all'art. 39 del DPR 1092/1973: corretto, in vigore per il personale militare
+97	refuso	"e succes- sive modificazioni": sillabazione rimasta nel testo
+179	ok	rinvii all'art. 5, commi 1, 3 e 6, del d.lgs. 300/1999 e all'art. 16, commi 1 e 5, del d.lgs. 165/2001: corretti
+24	ok	elenco di abrogazioni: atti, date e articoli corretti (L. 1089/1939 art. 40, DPR 1409/1963, DPR 3/1972, d.lgs. 285/1992, L. 127/1997, L. 352/1997, d.lgs. 112/1998, d.lgs. 490/1999, DPR 283/2000, d.lgs. 196/2003, L. 172/2003)
+126	ok	rinvii all'art. 107 del d.lgs. 385/1993 (elenco speciale) e all'art. 2, comma 3, della legge 5 ottobre 1991, n. 317 (albo S.F.I.S.): nessun errore evidente
+17	da_verificare	rinvio al DPR 19 settembre 1997, n. 318 (regolamento telecomunicazioni), abrogato dal d.lgs. 1 agosto 2003, n. 259 e in via residuale dal DPR 280/2005 (oggi codice delle comunicazioni elettroniche): verificare se l'atto abrogante contiene clausola di corrispondenza; in tal caso superato_salvato, altrimenti rinvio_abrogato
+100	rinvio_sbagliato	"dall'articolo 71 del decreto legislativo 3 febbraio 1993, n. 29": il decreto non ha un articolo 71 (è un decreto di una dozzina di articoli; l'aspettativa per mandato parlamentare è verosimilmente nell'art. 7); verificare se l'errore è nel testo della legge o nella banca dati. Inoltre il DPR 10 gennaio 1957, n. 3 è abrogato dal d.lgs. 165/2001, che contiene clausola di corrispondenza (superato_salvato)
+175	ok	d.l. 23 dicembre 2016, n. 237, art. 27, comma 3, convertito dalla legge 17 febbraio 2017, n. 15: estremi corretti

@@ -1,0 +1,51 @@
+n	esito	nota
+169	ok	
+54	errore_banca_dati	Al comma è accodata l'intestazione "SEZIONE XVI", relativa alla legge regionale 69/2011. Il richiamo alla l.r. 1/2005 è nel titolo della legge modificata, non è un rinvio operativo autonomo.
+79	errore_banca_dati	Il testo termina con "è sostituito dal seguente:" e una virgoletta aperta: manca il testo sostitutivo del comma 3 dell'articolo 19 della l.r. 16/2004.
+3	ok	
+55	errore_banca_dati	Il testo termina a metà parola con "progetti affida": la lettera h) del comma 4 è incompleta nel campione.
+111	ok	
+128	errore_banca_dati	Il comma è presentato insieme a note redazionali. La nota dichiara che è stato abrogato dall'articolo 1, comma 1, della l.r. 7 giugno 1989, n. 27; non va trattato come disposizione vigente.
+179	ok	
+83	ok	
+12	ok	
+6	errore_banca_dati	I testi italiano e tedesco sono mescolati: "1976, 3. Das Landesgesetz". Le parole spezzate "provin- ... ciale" derivano dall'estrazione delle colonne.
+119	errore_banca_dati	Dopo il comma 3 bis sono accodate cinque note che iniziano con "La lettera è stata". Si riferiscono a lettere non presenti nel comma.
+78	refuso	"di cui di cui": ripetizione nel primo periodo dell'articolo 7, comma 1.
+67	ok	L'articolo 25 del r.d. 1775/1933 disciplina le opere che passano in proprietà pubblica alla fine della concessione; l'indicazione "NON PRESENTE" non dimostra l'inesistenza dell'articolo.
+117	errore_banca_dati	Dopo il comma 2 bis sono accodate note su altre disposizioni, comprese "37 Lettera aggiunta" e la nota sulle "acque costiere". Non sono parte del comma.
+73	errore_banca_dati	Il campione contiene l'intero articolo e note, con una nota interrotta a "nei limiti pr". La nota 2 segnala un'abrogazione disposta dall'articolo 36, comma 1, della l.r. 20/1997, ma non ne conserva i limiti.
+141	refuso	"2 bis.Il": manca lo spazio dopo il punto nel testo sostitutivo.
+48	errore_banca_dati	I testi tedesco e italiano sono mescolati. "ac- quisto" ed "Er- werb" sono parole spezzate dall'impaginazione, non difetti accertati della legge.
+143	ok	L'abrogazione del comma citato è l'effetto espressamente disposto dal testo.
+17	refuso	"sono sostituite dalla seguenti": deve essere "sono sostituite dalle seguenti", nella lettera a).
+110	ok	
+166	errore_banca_dati	Al comma 1 dell'articolo 14 sono accodati una nota sull'articolo 9 e il messaggio "Questo sito utilizza cookies propri e di terze parti".
+34	ok	
+118	ok	Il testo è dichiarato abrogato ed è riportato tra parentesi quadre. Il rinvio all'articolo 17 della legge 153/1975 non presenta incongruenze nei dati forniti.
+95	errore_banca_dati	Colonne italiane e tedesche mescolate e numerosi errori di riconoscimento del testo: "1l'art.", "del.18", "fa Provincia", "rutti". Non sono refusi attribuibili alla legge sulla base del campione.
+139	ok	
+104	ok	
+99	errore_banca_dati	Il campione contiene soltanto la rubrica dell'articolo 1, "Modifica alla legge regionale...", senza una disposizione da leggere.
+100	errore_banca_dati	Dopo il comma è accodata l'intestazione "Capo VI Disposizioni finali", estranea al comma.
+138	ok	
+127	da_verificare	Il rinvio operativo all'articolo 2 della legge 283/1962 richiede controllo: tale articolo, relativo all'autorizzazione sanitaria, è stato abrogato dall'articolo 3 del d.lgs. 193/2007. Va verificata la disciplina applicabile alle sanzioni richiamate.
+153	ok	La nota descrive un'abrogazione espressa. Il rinvio alla l.r. 3/2008 abrogata non costituisce per questo un errore.
+63	refuso	"su conforme deliberazioni": discordanza di numero; la forma attesa è "su conforme deliberazione" oppure "su conformi deliberazioni".
+57	ok	
+64	errore_banca_dati	Al comma sono accodati la formula di promulgazione, le note e l'avvertenza sul valore legale. "Bolletino" compare nella nota editoriale, non nella disposizione.
+112	obsolescenza	"La sezione centrale del Comitato regionale di controllo" richiama il sistema dei controlli regionali sugli enti locali superato dalla riforma costituzionale del 2001. L'abrogazione della sola legge di conversione 111/1991 non dimostra che il rinvio al decreto-legge 35/1991 sia rotto.
+77	errore_banca_dati	"Si rinvia ... per il testo coordinato con le presenti modifiche" ha forma di nota editoriale, acquisita come comma 12. Il dato di abrogazione della l.r. 31/2008 richiede riscontro prima di attribuire un errore alla legge.
+105	ok	La disposizione appartiene a un atto dichiarato abrogato. La successiva abrogazione della legge richiamata non dimostra un rinvio errato nel testo storico.
+189	ok	
+26	errore_data	"L.R. 31 ottobre 1994, n. 32": i dati forniti indicano il 31 maggio 1994. Il mese della legge sull'agriturismo è errato.
+170	ok	Il richiamo identifica licenze già rilasciate secondo la disciplina precedente; non impone l'applicazione attuale di quella disciplina.
+61	ok	
+96	errore_banca_dati	"-7-" è un numero di pagina inserito nel titolo della legge citata. Il campione comprende inoltre note e l'intestazione del capo successivo.
+109	errore_banca_dati	Lo stato dichiarato "vigente" contrasta con la nota: l'intera legge è stata abrogata dall'articolo 54, comma 1, lettera c), della l.r. 13 marzo 2018, n. 8, dal 14 aprile 2018.
+40	errore_banca_dati	Il campione del comma 2 comprende anche i commi da 3 a 7 e le note. Il numero di pagina "- 16 -" interrompe la frase "modifiche sostanziali".
+195	superato_salvato	Il richiamo alla dichiarazione di inizio attività dell'articolo 19 della legge 241/1990 è superato dalla SCIA. L'articolo 49, comma 4-ter, del decreto-legge 78/2010, convertito dalla legge 122/2010, dispone la sostituzione dei riferimenti alla DIA nelle norme statali e regionali.
+5	refuso	"sulla base delle domande e gli aggiornamenti": manca la preposizione davanti a "gli aggiornamenti"; la forma attesa è "delle domande e degli aggiornamenti".
+123	errore_banca_dati	Dopo il comma 8 sono accodate note relative agli articoli 3, 5 e 6; l'ultima termina a metà parola con "pubblici re".
+43	refuso	"limpegno" e "lanno": mancano gli apostrofi in "l'impegno" e "l'anno"; anche "all articolo" manca dell'apostrofo. L'origine del difetto nella legge o nella trascrizione non è accertabile dal campione.
+82	ok

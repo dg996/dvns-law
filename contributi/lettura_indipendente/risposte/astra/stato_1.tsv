@@ -1,0 +1,51 @@
+n	esito	nota
+75	ok	
+148	ok	
+83	ok	
+168	ok	
+134	ok	
+61	ok	
+162	ok	
+193	ok	
+10	rinvio_abrogato	"articolo 22 della legge 31 dicembre 1996, n. 675" e "articolo 4 del decreto legislativo 11 maggio 1999, n. 135": atti abrogati dall'articolo 183 del decreto legislativo 30 giugno 2003, n. 196.
+124	da_verificare	"decreto del Presidente della Repubblica 18 marzo 1965, n. 342": possibile errore nel tipo di atto; le disposizioni sulle concessioni idroelettriche risultano nella legge 18 marzo 1965, n. 342. Occorre controllare l'articolo 9.
+51	ok	
+145	ok	
+14	ok	
+176	ok	
+81	ok	Annotazione di abrogazione; non costituisce un rinvio operativo a una norma abrogata.
+136	ok	
+48	ok	
+175	ok	
+135	refuso	"ai sensi di citati regolamenti": manca l'articolo; la forma corretta è "ai sensi dei citati regolamenti".
+103	superato_salvato	"articolo 34 del decreto legislativo 3 febbraio 1993, n. 29": decreto abrogato dall'articolo 72 del decreto legislativo 30 marzo 2001, n. 165; l'articolo 71, comma 3, riferisce i richiami alle disposizioni corrispondenti del nuovo decreto.
+99	ok	
+116	obsolescenza	"concessionario delle attivita' riservate allo Stato nel settore elettrico": figura legata al precedente assetto del settore, superato dalla liberalizzazione disposta dal decreto legislativo 16 marzo 1999, n. 79.
+172	ok	
+77	ok	
+28	ok	
+197	ok	
+174	ok	
+34	ok	
+200	ok	
+67	ok	
+7	ok	
+117	superato_salvato	"secondo comma, secondo periodo, dell'articolo 76" del DPR n. 917/1986: riferimento alla numerazione precedente alla riforma IRES; l'articolo 2, comma 4, del decreto legislativo 12 dicembre 2003, n. 344, riferisce i richiami alle disposizioni corrispondenti del testo riformato.
+70	rinvio_sbagliato	"libro V del titolo V": ordine invertito. Le disposizioni sulle società sono nel titolo V del libro V del codice civile.
+4	ok	
+46	ok	
+73	ok	
+188	ok	
+64	ok	
+183	ok	
+177	ok	
+151	ok	
+53	ok	
+21	ok	Delega legislativa con termine di sei mesi: il riferimento alla legge n. 675/1996 ha funzione storica, non disciplina un trattamento attuale dei dati.
+35	ok	
+38	obsolescenza	"EMEA": sigla precedente dell'Agenzia europea per i medicinali, oggi indicata come EMA.
+65	ok	
+182	ok	
+130	da_verificare	"articolo 53, comma 14, secondo periodo" del decreto legislativo n. 165/2001: il comma 14 è stato sostituito dall'articolo 22 del decreto legislativo n. 97/2016. Occorre controllare se il secondo periodo contenga ancora l'obbligo di comunicazione richiamato.
+31	ok	Annotazione di abrogazione; non costituisce un rinvio operativo a una norma abrogata.
+132	ok

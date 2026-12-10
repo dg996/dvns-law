@@ -1,0 +1,51 @@
+n	esito	nota
+92	refuso	"pre- state": sillabazione rimasta nel testo ("le garanzie pre- state direttamente o indirettamente")
+3	obsolescenza	"contumace in primo grado": figura della contumacia soppressa dalla legge 28 aprile 2014, n. 67 (sostituita dal processo in assenza); i rinvii agli artt. 604, 159, 161, comma 4, e 169 c.p.p. risultano vigenti
+60	ok	
+189	ok	
+84	da_verificare	rinvii agli artt. 182-bis e 67, terzo comma, lett. d), del R.D. 16 marzo 1942, n. 267 (legge fallimentare), sostituito dal Codice della crisi d'impresa e dell'insolvenza (D.lgs. 12 gennaio 2019, n. 14, art. 349 solo terminologia e art. 390 disciplina transitoria): da verificare se formalmente abrogati o superati senza clausola di corrispondenza degli articoli
+146	ok	
+185	ok	
+73	ok	
+38	obsolescenza	"EMEA": sigla superata dell'Agenzia europea per i medicinali (dal dicembre 2009 sostituita da EMA); la direttiva 2001/83/CE risulta vigente
+167	ok	
+191	ok	
+166	ok	
+85	da_verificare	il testo riportato si interrompe ai due punti prima delle lettere; tra i rinvii estratti figura il DPR 6 marzo 1978, n. 218 (Testo unico degli interventi nel Mezzogiorno), in larga parte abrogato o superato (D.lgs. 96/1993 e decreti taglia-leggi): da verificare la vigenza delle disposizioni richiamate
+188	ok	
+116	obsolescenza	"concessionario delle attivita' riservate allo Stato nel settore elettrico" (superato dalla liberalizzazione del D.lgs. 79/1999), "Ministero dell'industria, del commercio e dell'artigianato" e "ufficio tecnico di finanza": figure ed enti superati; l'art. 14 del D.L. 333/1992 resta formalmente vigente
+114	ok	
+190	ok	
+148	ok	
+45	errore_banca_dati	"COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 208.": nota redazionale di abrogazione estratta come comma vigente con rinvio, non testo normativo
+66	ok	
+161	ok	novella storica anteriore all'abrogazione dell'art. 9 della L. 14 dicembre 2000, n. 376 da parte dell'art. 7 del D.lgs. 1° marzo 2018, n. 21 (con clausola di corrispondenza all'art. 8 verso l'art. 586-bis c.p.)
+15	ok	
+56	ok	
+138	ok	
+182	ok	
+126	superato_salvato	"elenco speciale di cui all'articolo 107 del decreto legislativo 1 settembre 1993, n. 385": elenco speciale soppresso dal D.lgs. 13 agosto 2010, n. 141 e confluito nell'albo unico ex art. 106 TUB, con clausola di corrispondenza all'art. 10, comma 8, del D.lgs. 141/2010
+59	ok	novella storica di proroga al 2010; il D.lgs. 25 luglio 2005, n. 151 e' stato poi abrogato dal D.lgs. 14 marzo 2014, n. 49 (art. 42, con clausola di corrispondenza)
+19	ok	
+91	ok	
+195	ok	
+11	ok	
+142	ok	
+79	ok	
+179	ok	
+180	ok	
+67	ok	
+112	da_verificare	rinvio all'articolo 15, comma 1, della legge 15 marzo 1997, n. 59 (contratti-quadro AIPA per la Rete unitaria delle pubbliche amministrazioni - RUPA): sospetto di abrogazione o sostituzione con la disciplina del Sistema pubblico di connettivita' (D.lgs. 42/2005 e artt. 72 ss. del CAD, D.lgs. 82/2005); la RUPA e' comunque superata
+62	ok	
+119	ok	
+149	ok	disposizione abrogativa espressa del DPR 15 marzo 2010, n. 87 (rinvio voluto)
+108	ok	
+51	ok	
+65	rinvio_sbagliato	"degli articoli 128-quater, comma 2, e 128-sexies, comma 2": rinvio incompleto perché manca l'indicazione dell'atto di appartenenza (il D.lgs. 1° settembre 1993, n. 385 - TUB; il D.lgs. 141/2010 non contiene tali articoli)
+90	rinvio_abrogato	"articoli 5 e 6 del decreto del Presidente della Repubblica 24 maggio 1988, n. 223": il DPR 223/1988 e' stato abrogato dall'art. 19 del D.lgs. 14 marzo 2003, n. 65 (poi superato dal regolamento CE 1272/2008 CLP), senza clausola di corrispondenza vigente; presente anche obsolescenza ("Ministero della sanita'")
+83	ok	
+134	ok	
+8	ok	
+76	ok	
+55	errore_banca_dati	"COMMA SOPPRESSO DALLA L. 3 AGOSTO 2009, N. 102.": nota redazionale di soppressione estratta come comma vigente con rinvio, non testo normativo
+174	ok	

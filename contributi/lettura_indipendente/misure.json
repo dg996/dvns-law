@@ -1,0 +1,3228 @@
+{
+ "controlli_riproduzione": {
+  "stato_kappa_segnalato": {
+   "calcolato": [
+    0.8467824310520938,
+    0.97
+   ],
+   "pubblicato": 0.8467824310520938
+  },
+  "regioni_kappa_errore": {
+   "calcolato": [
+    0.7246696035242292,
+    0.975
+   ],
+   "pubblicato": 0.72
+  }
+ },
+ "blocchi": {
+  "stato": {
+   "mancanti_per_lettore": {
+    "astra": [],
+    "glm54": [
+     95
+    ],
+    "grok47": [],
+    "neon": []
+   },
+   "per_lettore": {
+    "lettura1": {
+     "errore": {
+      "commi": 14,
+      "quota": 0.07,
+      "wilson95": [
+       0.0422,
+       0.1141
+      ]
+     },
+     "segnalato": {
+      "commi": 22,
+      "quota": 0.11,
+      "wilson95": [
+       0.0738,
+       0.1609
+      ]
+     }
+    },
+    "lettura2": {
+     "errore": {
+      "commi": 10,
+      "quota": 0.05,
+      "wilson95": [
+       0.0274,
+       0.0896
+      ]
+     },
+     "segnalato": {
+      "commi": 22,
+      "quota": 0.11,
+      "wilson95": [
+       0.0738,
+       0.1609
+      ]
+     }
+    },
+    "astra": {
+     "errore": {
+      "commi": 16,
+      "quota": 0.08,
+      "wilson95": [
+       0.0498,
+       0.126
+      ]
+     },
+     "segnalato": {
+      "commi": 40,
+      "quota": 0.2,
+      "wilson95": [
+       0.1505,
+       0.2609
+      ]
+     }
+    },
+    "glm54": {
+     "errore": {
+      "commi": 13,
+      "quota": 0.065,
+      "wilson95": [
+       0.0384,
+       0.108
+      ]
+     },
+     "segnalato": {
+      "commi": 26,
+      "quota": 0.13,
+      "wilson95": [
+       0.0903,
+       0.1837
+      ]
+     }
+    },
+    "grok47": {
+     "errore": {
+      "commi": 23,
+      "quota": 0.115,
+      "wilson95": [
+       0.0779,
+       0.1666
+      ]
+     },
+     "segnalato": {
+      "commi": 38,
+      "quota": 0.19,
+      "wilson95": [
+       0.1417,
+       0.25
+      ]
+     }
+    },
+    "neon": {
+     "errore": {
+      "commi": 25,
+      "quota": 0.125,
+      "wilson95": [
+       0.0861,
+       0.178
+      ]
+     },
+     "segnalato": {
+      "commi": 43,
+      "quota": 0.215,
+      "wilson95": [
+       0.1637,
+       0.277
+      ]
+     }
+    },
+    "unione_modelli": {
+     "errore": {
+      "commi": 39,
+      "quota": 0.195,
+      "wilson95": [
+       0.1461,
+       0.2554
+      ]
+     },
+     "segnalato": {
+      "commi": 67,
+      "quota": 0.335,
+      "wilson95": [
+       0.2732,
+       0.403
+      ]
+     }
+    }
+   },
+   "kappa_coppie": {
+    "errore": {
+     "lettura1~lettura2": {
+      "kappa": 0.823,
+      "accordo": 0.98
+     },
+     "lettura1~astra": {
+      "kappa": 0.424,
+      "accordo": 0.92
+     },
+     "lettura1~glm54": {
+      "kappa": 0.325,
+      "accordo": 0.915
+     },
+     "lettura1~grok47": {
+      "kappa": 0.378,
+      "accordo": 0.895
+     },
+     "lettura1~neon": {
+      "kappa": 0.521,
+      "accordo": 0.915
+     },
+     "lettura2~astra": {
+      "kappa": 0.426,
+      "accordo": 0.93
+     },
+     "lettura2~glm54": {
+      "kappa": 0.401,
+      "accordo": 0.935
+     },
+     "lettura2~grok47": {
+      "kappa": 0.316,
+      "accordo": 0.895
+     },
+     "lettura2~neon": {
+      "kappa": 0.477,
+      "accordo": 0.915
+     },
+     "astra~glm54": {
+      "kappa": 0.591,
+      "accordo": 0.945
+     },
+     "astra~grok47": {
+      "kappa": 0.462,
+      "accordo": 0.905
+     },
+     "astra~neon": {
+      "kappa": 0.649,
+      "accordo": 0.935
+     },
+     "glm54~grok47": {
+      "kappa": 0.394,
+      "accordo": 0.899
+     },
+     "glm54~neon": {
+      "kappa": 0.482,
+      "accordo": 0.91
+     },
+     "grok47~neon": {
+      "kappa": 0.479,
+      "accordo": 0.89
+     }
+    },
+    "segnalato": {
+     "lettura1~lettura2": {
+      "kappa": 0.847,
+      "accordo": 0.97
+     },
+     "lettura1~astra": {
+      "kappa": 0.549,
+      "accordo": 0.88
+     },
+     "lettura1~glm54": {
+      "kappa": 0.337,
+      "accordo": 0.859
+     },
+     "lettura1~grok47": {
+      "kappa": 0.497,
+      "accordo": 0.87
+     },
+     "lettura1~neon": {
+      "kappa": 0.55,
+      "accordo": 0.875
+     },
+     "lettura2~astra": {
+      "kappa": 0.549,
+      "accordo": 0.88
+     },
+     "lettura2~glm54": {
+      "kappa": 0.337,
+      "accordo": 0.859
+     },
+     "lettura2~grok47": {
+      "kappa": 0.497,
+      "accordo": 0.87
+     },
+     "lettura2~neon": {
+      "kappa": 0.514,
+      "accordo": 0.865
+     },
+     "astra~glm54": {
+      "kappa": 0.46,
+      "accordo": 0.849
+     },
+     "astra~grok47": {
+      "kappa": 0.554,
+      "accordo": 0.86
+     },
+     "astra~neon": {
+      "kappa": 0.711,
+      "accordo": 0.905
+     },
+     "glm54~grok47": {
+      "kappa": 0.334,
+      "accordo": 0.819
+     },
+     "glm54~neon": {
+      "kappa": 0.394,
+      "accordo": 0.824
+     },
+     "grok47~neon": {
+      "kappa": 0.582,
+      "accordo": 0.865
+     }
+    }
+   },
+   "fleiss": {
+    "errore": {
+     "modelli": 0.506,
+     "modelli_e_originali": 0.474,
+     "lettori": [
+      "astra",
+      "glm54",
+      "grok47",
+      "neon"
+     ],
+     "commi": 199
+    },
+    "segnalato": {
+     "modelli": 0.513,
+     "modelli_e_originali": 0.515,
+     "lettori": [
+      "astra",
+      "glm54",
+      "grok47",
+      "neon"
+     ],
+     "commi": 199
+    }
+   },
+   "disaccordi_errore": [
+    {
+     "n": 2,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_atto_abrogato_transitorio",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "lettura1": "TUEL art.273 c.6 rinvia ad articoli del R.D. 148/1915 abrogato, ma come regola transitoria fino agli statuti: voluto",
+      "lettura2": "rinvio transitorio al R.D. 148/1915, voluto",
+      "astra": "\"della - legge comunale e provinciale\": trattino spurio tra \"della\" e \"legge\".",
+      "glm54": "\"della - legge comunale e provinciale\": trattino spurio, probabile residuo di sillabazione o di a capo nel testo della banca dati (il testo di legge reca \"del testo unico della legge comunale e provinciale\"); rinvio al regio decreto 4 febbraio 1915, n. 148 corretto",
+      "grok47": "«del testo unico della - legge comunale e provinciale»: trattino spurio. Il r.d. 4 febbraio 1915, n. 148, è l'atto giusto; l'applicazione residuale degli artt. 125, 127 e 289 è voluta dallo stesso comma.",
+      "neon": "\"del testo unico della - legge comunale e provinciale\": trattino spurio tra \"della\" e \"legge\""
+     }
+    },
+    {
+     "n": 4,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "errore_banca_dati",
+      "lettura2": "errore_banca_dati",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "da_verificare",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "lettura1": "rubrica bersaglio presa dalle note (artefatto estrazione)",
+      "lettura2": "rubrica presa dalle note",
+      "glm54": "comma introduttivo delle definizioni, senza rinvii nel testo",
+      "grok47": "Il regolamento attua l'articolo 6 della legge 7 marzo 1996, n. 108 (mediazione creditizia), ma quella disciplina è stata sostituita dal titolo VI-bis del TUB (d.lgs. n. 141/2010): sospetto che l'atto, o i rinvii all'articolo 16 della legge n. 108/1996, non siano più vigenti all'8 dicembre 2026.",
+      "neon": "\"articolo 16, comma 1, della legge 7 marzo 1996, n. 108\": abrogato dall'art. 28 del d.lgs. 13 agosto 2010, n. 141, che ha ricondotto la mediazione creditizia nel TUB (d.lgs. 385/1993) senza clausola di salvataggio per il d.P.R. 287/2000"
+     }
+    },
+    {
+     "n": 5,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": false,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "rinvio_abrogato",
+      "astra": "da_verificare",
+      "glm54": "rinvio_sbagliato",
+      "grok47": "rinvio_sbagliato",
+      "neon": "rinvio_sbagliato"
+     },
+     "note": {
+      "lettura1": "art.76 d.lgs 300/1999 (IRRE) abrogato; inoltre \"articolo 1, comma 5, del decreto legislativo.\" senza estremi: rinvio incompleto",
+      "lettura2": "IRRE soppressi, art.76 d.lgs 300/1999 abrogato; e \"del decreto legislativo.\" senza estremi",
+      "astra": "\"articolo 1, comma 5, del decreto legislativo\" non identifica l'atto nel comma fornito. Il titolo indica il d.lgs. 20 luglio 1999, n. 258: verificare se una disposizione precedente definisce questa forma abbreviata. Gli IRRE sono inoltre enti superati.",
+      "glm54": "\"a norma dell'articolo 1, comma 5, del decreto legislativo.\": rinvio incompleto, mancano data e numero del decreto (dovrebbe essere il d.lgs. 20 luglio 1999, n. 258, citato nel titolo del D.P.R. 313/2000); corretto il rinvio all'art. 76, comma 1, del d.lgs. 30 luglio 1999, n. 300",
+      "grok47": "Rinvio incompleto: «a norma dell'articolo 1, comma 5, del decreto legislativo.» senza numero e data. In più «Istituti regionali di ricerca educativa (IRRE)», soppressi dal d.l. 25 giugno 2008, n. 112 (obsolescenza), e rinvio all'art. 76, comma 1, del d.lgs. 30 luglio 1999, n. 300.",
+      "neon": "\"a norma dell'articolo 1, comma 5, del decreto legislativo.\": rinvio incompleto privo degli estremi dell'atto (manca riferimento al d.lgs. 258/1999, peraltro abrogato dal d.lgs. 286/2004); inoltre l'art. 76, comma 1, del d.lgs. 30 luglio 1999, n. 300 e gli IRRE sono stati abrogati/soppressi dalla l. 296/2006, art. 1, commi 610-611 (rinvio_abrogato)"
+     }
+    },
+    {
+     "n": 9,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "obsolescenza",
+      "neon": "refuso"
+     },
+     "note": {
+      "glm54": "rinvio all'art. 8, comma 10, della legge 537/1993 (classi dei medicinali) corretto",
+      "grok47": "«Ministero della sanita'»: denominazione superata (Ministero della salute); la comunicazione delle variazioni di prezzo dei farmaci di classe C non ha più quel circuito (competenze poi dell'AIFA). «CEPE» non è un organo vigente riconoscibile (possibile refuso per «CIPE», da confrontare con il testo ufficiale): categoria secondaria eventuale, refuso.",
+      "neon": "\"al CEPE\": refuso per \"al CIPE\" (Comitato interministeriale per la programmazione economica)"
+     }
+    },
+    {
+     "n": 10,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": true,
+      "glm54": true,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "rinvio_abrogato",
+      "astra": "rinvio_abrogato",
+      "glm54": "rinvio_abrogato",
+      "grok47": "superato_salvato",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "lettura1": "cita art.22 L.675/1996 e art.4 d.lgs 135/1999, atti abrogati dal d.lgs 196/2003",
+      "lettura2": "L.675/1996 e d.lgs 135/1999 sostituiti dal Codice privacy 2003",
+      "astra": "\"articolo 22 della legge 31 dicembre 1996, n. 675\" e \"articolo 4 del decreto legislativo 11 maggio 1999, n. 135\": atti abrogati dall'articolo 183 del decreto legislativo 30 giugno 2003, n. 196.",
+      "glm54": "rinvii all'art. 22 della legge 31 dicembre 1996, n. 675 e all'art. 4 del d.lgs. 11 maggio 1999, n. 135, abrogati dall'art. 185 del d.lgs. 196/2003 (codice privacy); verificare se esiste una clausola di corrispondenza, altrimenti rinvio rotto",
+      "grok47": "L'art. 22 della l. 31 dicembre 1996, n. 675, e l'art. 4 del d.lgs. 11 maggio 1999, n. 135 (dati sensibili), sono stati abrogati dal d.lgs. 30 giugno 2003, n. 196, che dispone che i richiami alle disposizioni abrogate si intendono riferiti alle corrispondenti norme del codice. Secondaria: «potesta' genitoria», termine superato dalla responsabilità genitoriale (d.lgs. 154/2013).",
+      "neon": "\"articolo 22 della legge 31 dicembre 1996, n. 675\" e \"articolo 4 del decreto legislativo 11 maggio 1999, n. 135\": abrogati dall'art. 183, comma 1, lett. a) e c), del d.lgs. 30 giugno 2003, n. 196; le norme corrispondenti cui rimandava l'art. 184, comma 2, del d.lgs. 196/2003 (artt. 20, 22 e 26) sono state a loro volta abrogate dal d.lgs. 10 agosto 2018, n. 101 senza nuova clausola di corrispondenza (si segnala anche la forma anomala \"potesta' genitoria\")"
+     }
+    },
+    {
+     "n": 12,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "ok",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "\"all'articolo 3, della legge\": virgola superflua tra il numero dell'articolo e l'indicazione della legge.",
+      "glm54": "virgola spuria in «articolo 3, della legge 24 marzo 2001, n. 89»; verificare nel testo ufficiale del d.P.R. 115/2002 (se assente, errore di banca dati)",
+      "grok47": "Nessun problema riscontrato.",
+      "neon": "Rinvio all'art. 3 della L. 24 marzo 2001, n. 89 corretto e vigente"
+     }
+    },
+    {
+     "n": 17,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "rinvio_abrogato",
+      "astra": "da_verificare",
+      "glm54": "da_verificare",
+      "grok47": "da_verificare",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "lettura1": "d.lgs 70/2003 art.6 c.2 cita DPR 318/1997 abrogato (d.lgs 259/2003)",
+      "lettura2": "DPR 318/1997 sulle telecomunicazioni sostituito dal Codice delle comunicazioni elettroniche 2003",
+      "astra": "Il DPR 19 settembre 1997, n. 318 è stato abrogato dal decreto legislativo 1 agosto 2003, n. 259, articolo 218. Occorre controllare se una clausola di corrispondenza conserva il rinvio ai regimi di autorizzazione.",
+      "glm54": "rinvio al DPR 19 settembre 1997, n. 318 (regolamento telecomunicazioni), abrogato dal d.lgs. 1 agosto 2003, n. 259 e in via residuale dal DPR 280/2005 (oggi codice delle comunicazioni elettroniche): verificare se l'atto abrogante contiene clausola di corrispondenza; in tal caso superato_salvato, altrimenti rinvio_abrogato",
+      "grok47": "\"decreto del Presidente della Repubblica 19 settembre 1997, n. 318\" (regimi di autorizzazione nelle telecomunicazioni): abrogato dal codice delle comunicazioni elettroniche (d.lgs. 1° agosto 2003, n. 259); da verificare se l'abrogante contenga una clausola di corrispondenza dei rinvii.",
+      "neon": "Il decreto del Presidente della Repubblica 19 settembre 1997, n. 318 e' stato abrogato dall'art. 218 del d.lgs. 1 agosto 2003, n. 259 (Codice delle comunicazioni elettroniche) senza clausola di corrispondenza"
+     }
+    },
+    {
+     "n": 18,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "astra": "\"tale unica finzione\" nell'articolo 71-ter: deve essere \"funzione\"; inoltre \"le associazione\" nell'articolo 68, comma 4, deve essere \"le associazioni\". Mancano gli accenti in \"e sostituito\" e \"non e soggetto\".",
+      "glm54": "\"e le associazione delle categorie interessate\" (art. 68, comma 4, del testo sostitutivo): manca la \"s\" (associazioni); verificare se il refuso è nel testo del d.lgs. 68/2003 o nella banca dati (in tal caso errore_banca_dati). Minori: \"non e soggetto\" (art. 69, apostrofo mancante) e \"Art.71-decies\" senza spazio",
+      "grok47": "Nel testo che sostituisce il capo V della l. 633/1941: «terminali aventi tale unica finzione» (art. 71-ter: per «funzione»); «le associazione delle categorie» (art. 68: per «associazioni»); «e sostituito» e «non e soggetto» senza apostrofo; «Art.71-decies» senza spazio.",
+      "neon": "Nell'art. 71-ter introdotto: \"su terminali aventi tale unica finzione\" per \"funzione\"; nell'art. 68, co. 4: \"le associazione delle categorie interessate\" per \"associazioni\"; inoltre \"e sostituito\", \"non e soggetto\" (senza accento/apostrofo), \"dall' handicap\" e \"Art.71-decies\""
+     }
+    },
+    {
+     "n": 25,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "\"attività amministrativa [...] non disciplinate\": manca l'accordo con il sostantivo singolare \"attività\". Se riferito all'attività amministrativa, deve essere \"non disciplinata\".",
+      "glm54": "rinvio all'art. 4 del d.lgs. 281/1997 (accordi Stato-regioni): corretto e in vigore",
+      "neon": "Rinvio all'art. 4 del D.Lgs. 28 agosto 1997, n. 281 e all'art. 118, primo comma, Cost. corretto e vigente"
+     }
+    },
+    {
+     "n": 33,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "rinvio_sbagliato",
+      "glm54": "ok",
+      "grok47": "da_verificare",
+      "neon": "rinvio_sbagliato"
+     },
+     "note": {
+      "astra": "Il rinvio all'articolo 172, comma 1, lettera e), del decreto legislativo n. 267 del 2000 non corrisponde alla numerazione successiva alla sostituzione operata dal decreto legislativo n. 118 del 2011: la disposizione sulle tariffe dei servizi è ora alla lettera c).",
+      "grok47": "Rinvio agli artt. 172, comma 1, lett. e), e 243, comma 2, lett. a), del d.lgs. 18 agosto 2000, n. 267, come sede dei «servizi a domanda individuale». Quelle lettere, nel testo del 2005, attengono ad allegati di bilancio e a vincoli degli enti deficitari; la riforma della contabilità (d.lgs. 118/2011 e d.lgs. 126/2014) e il riequilibrio (d.l. 174/2012) le hanno con ogni probabilità sostituite o abrogate. Non verificabile se le lettere citate esistano ancora e sulla stessa materia.",
+      "neon": "Il rinvio all'\"articolo 172, comma 1, lettera e)\" del d.lgs. 18 agosto 2000, n. 267 (TUEL) non corrisponde piu' ai servizi a domanda individuale dopo la sostituzione del comma 1 dell'art. 172 operata dall'art. 74, comma 1, n. 19), del d.lgs. 10 agosto 2014, n. 126, che ha spostato la materia alla lettera c)"
+     }
+    },
+    {
+     "n": 41,
+     "voti": {
+      "lettura1": true,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "ok",
+      "grok47": "refuso",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "lettura1": "d.lgs 30/2007 art.13 c.3 cita art.2 c.1 d.lgs 181/2000, abrogato",
+      "astra": "\"qualora;\": il punto e virgola introduce impropriamente l'elenco delle condizioni; occorrono i due punti.",
+      "glm54": "introduzione delle lettere del comma 3; nessun rinvio nel corpo del comma",
+      "grok47": "«o dei loro familiari, qualora;»: punto e virgola al posto dei due punti, prima dell'elenco delle condizioni in cui l'allontanamento è precluso.",
+      "neon": "\"articolo 2, comma 1, del decreto legislativo 21 aprile 2000, n. 181\" (come sostituito dall'art. 3 del d.lgs. 297/2002): abrogato dall'art. 34, comma 1, lett. g), del d.lgs. 14 settembre 2015, n. 150, senza clausola generale di corrispondenza applicabile al d.lgs. 30/2007; inoltre refuso di punteggiatura \"qualora;\" al posto di \"qualora:\""
+     }
+    },
+    {
+     "n": 44,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "refuso",
+      "grok47": "ok",
+      "neon": "refuso"
+     },
+     "note": {
+      "glm54": "virgola spuria tra soggetto e verbo: \"a norma dell'articolo 38 della direttiva 2014/30/UE, e' stata avviata\"; inoltre \"Ministero dello sviluppo economico\" è denominazione superata",
+      "neon": "\"quando la procedura a norma dell'articolo 38 della direttiva 2014/30/UE, e' stata avviata\": virgola spuria tra soggetto e verbo; inoltre \"a loro disposizione\" è concordato al plurale anziché al singolare (\"Il Ministero dello sviluppo economico\")"
+     }
+    },
+    {
+     "n": 47,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "refuso",
+      "neon": "ok"
+     },
+     "note": {
+      "grok47": "«a quello dalla stessa amministrato»: manca «personale» («a quello del personale dalla stessa amministrato»)."
+     }
+    },
+    {
+     "n": 49,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "rinvio_sbagliato",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "Nessun difetto nel testo fornito; i rinvii elencati dal programma non compaiono nel testo.",
+      "grok47": "Il comma 5, nel testo mostrato, non contiene i rinvii a «articolo 10 del decreto legislativo 4 dicembre 1997, n. 460» e «articolo 7 della legge 7 dicembre 2000, n. 383» indicati dal programma: il testo è incompleto o i rinvii sono fuori posto rispetto al comma.",
+      "neon": "Rinvio storico riferito al solo anno finanziario 2008 agli artt. 10 del D.Lgs. 460/1997 e 7 della L. 383/2000 (entrambi poi abrogati dal D.Lgs. 117/2017, art. 102)"
+     }
+    },
+    {
+     "n": 65,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "rinvio_sbagliato"
+     },
+     "note": {
+      "glm54": "rinvio al d.lgs. 7 marzo 2005, n. 82 (CAD) corretto; nessun problema",
+      "grok47": "nessun rilievo",
+      "neon": "\"degli articoli 128-quater, comma 2, e 128-sexies, comma 2\": rinvio incompleto perché manca l'indicazione dell'atto di appartenenza (il D.lgs. 1° settembre 1993, n. 385 - TUB; il D.lgs. 141/2010 non contiene tali articoli)"
+     }
+    },
+    {
+     "n": 70,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_sbagliato",
+      "lettura2": "rinvio_sbagliato",
+      "astra": "rinvio_sbagliato",
+      "glm54": "ok",
+      "grok47": "rinvio_sbagliato",
+      "neon": "rinvio_sbagliato"
+     },
+     "note": {
+      "lettura1": "DPR 207/2010 art.93 c.1: \"libro V del titolo V, capi 3 e seguenti del codice civile\": ordine invertito, e' il titolo V del libro V",
+      "lettura2": "libro V del titolo V: nel codice civile i titoli stanno dentro i libri, ordine invertito",
+      "astra": "\"libro V del titolo V\": ordine invertito. Le disposizioni sulle società sono nel titolo V del libro V del codice civile.",
+      "grok47": "«ai sensi del libro V del titolo V, capi 3 e seguenti del codice civile»: il libro V non è parte del titolo V. La sede delle società è il titolo V del libro V, capi III e seguenti.",
+      "neon": "\"ai sensi del libro V del titolo V, capi 3 e seguenti del codice civile\": inversione nella citazione delle partizioni del codice civile (e' il titolo V del libro V, o \"libro V, titolo V\"); si segnala inoltre che il D.P.R. 207/2010 e' stato abrogato dai D.Lgs. 50/2016 e 36/2023"
+     }
+    },
+    {
+     "n": 71,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "refuso",
+      "lettura2": "refuso",
+      "astra": "errore_banca_dati",
+      "glm54": "errore_banca_dati",
+      "grok47": "errore_banca_dati",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "lettura1": "PRESENTRE nella nota di Normattiva (non nella legge)",
+      "lettura2": "PRESENTRE nella nota",
+      "astra": "\"PRESENTRE\" invece di \"PRESENTE\": refuso nella dicitura redazionale che segnala l'abrogazione, non nel testo normativo del comma.",
+      "glm54": "refuso \"PRESENTRE\" (per \"PRESENTE\") nella nota di abrogazione, che è testo della banca dati e non della legge; il rinvio alla legge 27 dicembre 2019, n. 160 è corretto",
+      "grok47": "Il testo non è il comma ma una nota di banca dati, in maiuscolo: «LA L. 27 DICEMBRE 2019, N. 160 HA CONFERMATO L'ABROGAZIONE DEL PRESENTRE COMMA.» Refuso nella nota («PRESENTRE» per «PRESENTE»). La l. 160/2019 conferma un'abrogazione; il difetto è nel file, non nella legge.",
+      "neon": "Nota redazionale di Normattiva su comma abrogato dalla L. 27 dicembre 2019, n. 160 (non testo di legge), contenente il refuso redazionale \"PRESENTRE\" invece di \"PRESENTE\""
+     }
+    },
+    {
+     "n": 80,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "rinvio_abrogato",
+      "neon": "ok"
+     },
+     "note": {
+      "grok47": "L'articolo 13 della legge 31 dicembre 2009, n. 196, che istituiva la banca dati delle amministrazioni pubbliche, è stato abrogato dall'articolo 33 del d.lgs. 25 maggio 2016, n. 97, senza clausola di corrispondenza."
+     }
+    },
+    {
+     "n": 84,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "superato_salvato",
+      "lettura2": "superato_salvato",
+      "astra": "da_verificare",
+      "glm54": "da_verificare",
+      "grok47": "rinvio_abrogato",
+      "neon": "da_verificare"
+     },
+     "note": {
+      "lettura1": "TUIR art.101 c.5 cita artt.182-bis e 67 della legge fallimentare, sostituita dal Codice della crisi (clausola generale di rinvio): da aggiornare",
+      "lettura2": "legge fallimentare sostituita dal Codice della crisi",
+      "astra": "I rinvii agli articoli 182-bis e 67 del RD 16 marzo 1942, n. 267 richiedono un controllo rispetto al decreto legislativo 12 gennaio 2019, n. 14: verificare la disciplina transitoria dell'articolo 390 e la portata delle disposizioni di coordinamento dell'articolo 349.",
+      "glm54": "rinvii agli artt. 182-bis e 67, terzo comma, lettera d), del r.d. 16 marzo 1942, n. 267: dopo il codice della crisi d'impresa (d.lgs. 14/2019, art. 389) la legge fallimentare è in gran parte abrogata e resta applicabile solo alle procedure pregresse (art. 388); verificare se i rinvii del TUIR sono superati (artt. 57 e 373 del codice) o salvati",
+      "grok47": "Il rinvio all'«articolo 182-bis» e all'«articolo 67, terzo comma, lettera d), del regio decreto 16 marzo 1942, n. 267» punta alla legge fallimentare, abrogata dal d.lgs. 12 gennaio 2019, n. 14 (codice della crisi), senza che il testo aggiorni i rinvii agli articoli corrispondenti del nuovo codice.",
+      "neon": "rinvii agli artt. 182-bis e 67, terzo comma, lett. d), del R.D. 16 marzo 1942, n. 267 (legge fallimentare), sostituito dal Codice della crisi d'impresa e dell'insolvenza (D.lgs. 12 gennaio 2019, n. 14, art. 349 solo terminologia e art. 390 disciplina transitoria): da verificare se formalmente abrogati o superati senza clausola di corrispondenza degli articoli"
+     }
+    },
+    {
+     "n": 87,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "ok",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "astra": "\"autorizzata, per l'anno finanziario 1988\": manca \"è\" prima di \"autorizzata\". Il difetto è nel testo fornito; occorre confrontarlo con il testo ufficiale.",
+      "glm54": "DL 25 novembre 1985, n. 667, art. 10, commi 1, 2 e 5, convertito dalla legge 24 gennaio 1986, n. 7: estremi corretti",
+      "grok47": "Manca «è» prima di «autorizzata» («n. 7, autorizzata, per l'anno finanziario 1988, l'ulteriore spesa»); inoltre «convertito, con modificazioni dalla legge» senza la virgola dopo «modificazioni».",
+      "neon": "\"dalla legge 24 gennaio 1986, n. 7, autorizzata, per l'anno finanziario 1988, l'ulteriore spesa\": manca il verbo \"e'\" prima di \"autorizzata\"; inoltre virgola spuria in \"decreto-legge n. 667, del 1985\""
+     }
+    },
+    {
+     "n": 90,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "astra": "Il rinvio agli articoli 5 e 6 del DPR 24 maggio 1988, n. 223 richiede un controllo: la disciplina dei preparati pericolosi è stata sostituita, anche dal d.lgs. 14 marzo 2003, n. 65. Verificare abrogazione e disposizioni transitorie.",
+      "glm54": "rinvio agli artt. 5 e 6 del DPR 24 maggio 1988, n. 223 (antiparassitari): coerente con la materia",
+      "grok47": "Nessun problema riscontrato.",
+      "neon": "\"articoli 5 e 6 del decreto del Presidente della Repubblica 24 maggio 1988, n. 223\": il DPR 223/1988 e' stato abrogato dall'art. 19 del D.lgs. 14 marzo 2003, n. 65 (poi superato dal regolamento CE 1272/2008 CLP), senza clausola di corrispondenza vigente; presente anche obsolescenza (\"Ministero della sanita'\")"
+     }
+    },
+    {
+     "n": 92,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "astra": "\"garanzie pre- state\": sillabazione rimasta nel testo; la parola è \"prestate\".",
+      "glm54": "\"garanzie pre- state\": sillabazione rimasta nel testo (garanzie prestate)",
+      "grok47": "«garanzie pre- state»: sillabazione rimasta nel testo («prestate»).",
+      "neon": "\"pre- state\": sillabazione rimasta nel testo (\"le garanzie pre- state direttamente o indirettamente\")"
+     }
+    },
+    {
+     "n": 100,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "superato_salvato",
+      "lettura2": "superato_salvato",
+      "astra": "superato_salvato",
+      "glm54": "rinvio_sbagliato",
+      "grok47": "da_verificare",
+      "neon": "superato_salvato"
+     },
+     "note": {
+      "lettura1": "T.U. scuola art.563 cita art.71 d.lgs 29/1993, abrogato dal d.lgs 165/2001 (che ha una clausola di corrispondenza)",
+      "lettura2": "art.71 d.lgs 29/1993 (aspettativa per mandato parlamentare), oggi d.lgs 165/2001",
+      "astra": "Il d.lgs. 3 febbraio 1993, n. 29 è stato abrogato dal d.lgs. 30 marzo 2001, n. 165; l'articolo 72 conserva i richiami alle disposizioni corrispondenti. Per il mandato parlamentare, si veda l'articolo 68.",
+      "glm54": "\"dall'articolo 71 del decreto legislativo 3 febbraio 1993, n. 29\": il decreto non ha un articolo 71 (è un decreto di una dozzina di articoli; l'aspettativa per mandato parlamentare è verosimilmente nell'art. 7); verificare se l'errore è nel testo della legge o nella banca dati. Inoltre il DPR 10 gennaio 1957, n. 3 è abrogato dal d.lgs. 165/2001, che contiene clausola di corrispondenza (superato_salvato)",
+      "grok47": "Sospetto su due rinvii ancora operativi: «testo unico approvato con decreto del Presidente della Repubblica 10 gennaio 1957 n. 3» e «articolo 71 del decreto legislativo 3 febbraio 1993, n. 29», abrogati dal d.lgs. 30 marzo 2001, n. 165. Da controllare se l'art. 72 di quel decreto, o altra disposizione, contenga una clausola di corrispondenza (altrimenti rinvio_abrogato, non superato_salvato).",
+      "neon": "L'art. 71 del D.Lgs. 3 febbraio 1993, n. 29 e' stato abrogato dall'art. 72 del D.Lgs. 30 marzo 2001, n. 165, ma il rinvio e' salvato dalla clausola di corrispondenza dell'art. 73 del medesimo D.Lgs. 165/2001 (corrisponde all'art. 68)"
+     }
+    },
+    {
+     "n": 101,
+     "voti": {
+      "lettura1": true,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "da_verificare"
+     },
+     "note": {
+      "lettura1": "cita art.80 DPR 382/1980, abrogato",
+      "astra": "Nessun difetto nel testo fornito; i rinvii elencati dal programma non compaiono nel testo.",
+      "glm54": "formula introduttiva; nessun rinvio nel corpo del comma",
+      "grok47": "nessun rilievo",
+      "neon": "\"art. 80 del decreto del Presidente della Repubblica 11 luglio 1980, n. 382\" e \"art. 8 della legge 30 novembre 1989, n. 398\": il d.P.R. 382/1980 in materia di borse di studio è stato ampiamente abrogato dalla stessa l. 398/1989 e da riforme universitarie successive; il testo delle lettere del comma non è riportato, quindi non si può verificare se il richiamo abbia solo valore storico per titoli pregressi"
+     }
+    },
+    {
+     "n": 102,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": true,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "rinvio_abrogato",
+      "astra": "rinvio_abrogato",
+      "glm54": "ok",
+      "grok47": "da_verificare",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "lettura1": "cita art.25 L.468/1978, legge abrogata dalla L.196/2009",
+      "lettura2": "art.25 L.468/1978, legge abrogata dalla L.196/2009",
+      "astra": "Rinvio all'articolo 25 della legge 5 agosto 1978, n. 468; la legge è stata abrogata dall'articolo 51 della legge 31 dicembre 2009, n. 196.",
+      "grok47": "Rinvio all'art. 25 della legge 5 agosto 1978, n. 468, abrogata dalla legge 31 dicembre 2009, n. 196. Non risulta ricordabile una clausola di corrispondenza che rinvii alle norme nuove di contabilità; da controllare l'articolo di abrogazione della l. 196/2009.",
+      "neon": "L'art. 25 della L. 5 agosto 1978, n. 468 e' stato abrogato dall'art. 51 della L. 31 dicembre 2009, n. 196 senza clausola di corrispondenza"
+     }
+    },
+    {
+     "n": 107,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "lettura2": "limite di bilancio 1996, rinvio storico",
+      "astra": "Il rinvio alla legge n. 468 del 1978 riguarda la determinazione storica dei limiti per il 1996.",
+      "glm54": "rinvio all'art. 11 della legge 468/1978 come sostituito dall'art. 5 della legge 362/1988 corretto; norma di bilancio storica",
+      "neon": "Rinvio all'art. 11 della legge 5 agosto 1978, n. 468 (come sostituito dall'art. 5 della legge 23 agosto 1988, n. 362): la legge n. 468 del 1978 e' stata abrogata dall'art. 51, comma 1, lett. a), della legge 31 dicembre 2009, n. 196 senza clausola generale di corrispondenza (disposizione relativa all'anno finanziario 1996)"
+     }
+    },
+    {
+     "n": 112,
+     "voti": {
+      "lettura1": true,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "da_verificare",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "da_verificare"
+     },
+     "note": {
+      "lettura1": "art.15 c.1 L.59/1997 abrogato (gia' nell'elenco)",
+      "lettura2": "art.15 c.1 L.59/1997 (rete unitaria): disciplina assorbita dal CAD",
+      "glm54": "rinvio all'art. 15, comma 1, della legge 15 marzo 1997, n. 59 (reti unitarie e condizioni contrattuali): corretto",
+      "neon": "rinvio all'articolo 15, comma 1, della legge 15 marzo 1997, n. 59 (contratti-quadro AIPA per la Rete unitaria delle pubbliche amministrazioni - RUPA): sospetto di abrogazione o sostituzione con la disciplina del Sistema pubblico di connettivita' (D.lgs. 42/2005 e artt. 72 ss. del CAD, D.lgs. 82/2005); la RUPA e' comunque superata"
+     }
+    },
+    {
+     "n": 117,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_sbagliato",
+      "lettura2": "rinvio_sbagliato",
+      "astra": "superato_salvato",
+      "glm54": "ok",
+      "grok47": "rinvio_sbagliato",
+      "neon": "rinvio_sbagliato"
+     },
+     "note": {
+      "lettura1": "d.lgs 213/1998 art.18 c.10 rinvia al \"secondo comma, secondo periodo, dell'articolo 76\" TUIR per le stabili organizzazioni all'estero; dopo la rinumerazione del 2004 l'art.76 e' \"Periodo d'imposta\": il contenuto e' passato all'art.110. Rinvio che punta all'articolo sbagliato",
+      "lettura2": "la rubrica dell'art.76 TUIR (\"Periodo d'imposta\") non c'entra con stabili organizzazioni ed elementi monetari: rinumerazione",
+      "astra": "\"secondo comma, secondo periodo, dell'articolo 76\" del DPR n. 917/1986: riferimento alla numerazione precedente alla riforma IRES; l'articolo 2, comma 4, del decreto legislativo 12 dicembre 2003, n. 344, riferisce i richiami alle disposizioni corrispondenti del testo riformato.",
+      "glm54": "rinvio all'art. 76, comma 2, secondo periodo, del DPR 917/1986 (periodo d'imposta): corretto",
+      "grok47": "\"articolo 76\" del DPR 22 dicembre 1986, n. 917, secondo comma, secondo periodo, su stabili organizzazioni all'estero ed elementi monetari: dopo la riforma del TUIR (d.lgs. 12 dicembre 2003, n. 344) l'art. 76 è il \"Periodo d'imposta\" e non riguarda più quella materia.",
+      "neon": "\"articolo 76 del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917\": dopo la rinumerazione del TUIR operata dal d.lgs. 12 dicembre 2003, n. 344, l'art. 76 riguarda il \"Periodo d'imposta\" (IRES) e non più le norme generali sulle valutazioni e sulle stabili organizzazioni all'estero (trasferite all'art. 110 TUIR)"
+     }
+    },
+    {
+     "n": 118,
+     "voti": {
+      "lettura1": true,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "da_verificare",
+      "astra": "da_verificare",
+      "glm54": "ok",
+      "grok47": "rinvio_abrogato",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "lettura1": "art.19 d.lgs 398/1997 abrogato",
+      "lettura2": "articolo sul concorso per uditore giudiziario: disciplina sostituita dal d.lgs 160/2006, probabile rinvio a norma abrogata",
+      "astra": "Il rinvio all'articolo 19, secondo comma, del decreto legislativo n. 398 del 1997 riguarda la prova preliminare informatica, eliminata dalla successiva riforma del concorso. Verificare le abrogazioni disposte dalla legge n. 48 del 2001 e l'esistenza di disposizioni di salvezza.",
+      "glm54": "rinvio all'art. 19, comma 2, del d.lgs. 17 novembre 1997, n. 398: coerente (decreto ministeriale previo parere del CSM)",
+      "grok47": "Rinvio all'«articolo 19, secondo comma, del decreto legislativo 17 novembre 1997, n. 398» (decreto del Ministro della giustizia sull'archivio delle domande per il concorso a uditore giudiziario): il d.lgs. 398/1997 è stato abrogato dal d.lgs. 5 aprile 2006, n. 160, senza clausola di corrispondenza che renda il rinvio operante verso la disciplina nuova.",
+      "neon": "\"articolo 19, secondo comma, del decreto legislativo 17 novembre 1997, n. 398\": abrogato dal d.lgs. 5 aprile 2006, n. 160, che ha riformato il concorso in magistratura sopprimendo la prova preliminare informatica"
+     }
+    },
+    {
+     "n": 125,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "lacuna_corpus",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "rinvio_sbagliato",
+      "grok47": "da_verificare",
+      "neon": "ok"
+     },
+     "note": {
+      "lettura1": "L.155/1981 risulta fuori corpus",
+      "glm54": "rinvio all'articolo 8, comma 8, della legge 23 aprile 1981, n. 155: quella legge modifica la disciplina delle locazioni (equo canone, legge 392/1978) e non tratta contributi figurativi per il personale in distacco sindacale; sospetto rinvio errato (si intendeva probabilmente altra legge); la legge 155/1981 è peraltro abrogata dalla legge 431/1998",
+      "grok47": "Il rinvio all'«articolo 8, comma 8, della legge 23 aprile 1981, n. 155» è sospetto: l'articolo 8 di quella legge ha meno commi e i contributi figurativi per il distacco sindacale sono disciplinati da altra norma (articolo 8, comma 8, della legge 23 maggio 1997, n. 135, o analoga)."
+     }
+    },
+    {
+     "n": 126,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "ok",
+      "grok47": "rinvio_abrogato",
+      "neon": "superato_salvato"
+     },
+     "note": {
+      "astra": "\"elenco speciale di cui all'articolo 107\" del d.lgs. n. 385/1993: il d.lgs. n. 141/2010 ha riformato gli intermediari finanziari e sostituito il precedente sistema degli elenchi. Verificare la corrispondenza con l'albo dell'articolo 106 e le clausole che conservano i rinvii.",
+      "glm54": "rinvii all'art. 107 del d.lgs. 385/1993 (elenco speciale) e all'art. 2, comma 3, della legge 5 ottobre 1991, n. 317 (albo S.F.I.S.): nessun errore evidente",
+      "grok47": "L'«elenco speciale di cui all'articolo 107 del decreto legislativo 1 settembre 1993, n. 385» è stato abrogato dal d.lgs. 13 agosto 2010, n. 141, senza clausola di corrispondenza che faccia salvi i rinvii; sopravvive il riferimento all'albo delle S.F.I.S. di cui alla legge n. 317/1991, anch'esso superato.",
+      "neon": "\"elenco speciale di cui all'articolo 107 del decreto legislativo 1 settembre 1993, n. 385\": elenco speciale soppresso dal D.lgs. 13 agosto 2010, n. 141 e confluito nell'albo unico ex art. 106 TUB, con clausola di corrispondenza all'art. 10, comma 8, del D.lgs. 141/2010"
+     }
+    },
+    {
+     "n": 131,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "rinvio_sbagliato",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "rinvio_sbagliato"
+     },
+     "note": {
+      "astra": "\"modalita' di attuazione di cui al comma 128\": il comma 128 riguarda la riduzione dei premi e contributi INAIL, mentre questo comma disciplina l'aumento dell'indennizzo del danno biologico. Il rinvio atteso è al comma 129 stesso.",
+      "neon": "\"sono determinati i criteri e le modalita' di attuazione di cui al comma 128\": rinvio interno errato al comma 128 (che riguarda la riduzione dei premi INAIL) anziche' al presente comma 129 (aumento straordinario dell'indennizzo del danno biologico)"
+     }
+    },
+    {
+     "n": 135,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "lacuna_corpus",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "lettura1": "TUF fuori corpus",
+      "astra": "\"ai sensi di citati regolamenti\": manca l'articolo; la forma corretta è \"ai sensi dei citati regolamenti\".",
+      "glm54": "\"ai sensi di citati regolamenti\": manca \"i\" (\"dei citati regolamenti\"); da controllare anche il rinvio all'art. 4-quinquies del d.lgs. 58/1998, introdotto dallo stesso d.lgs. 44/2014 e poi abrogato dal d.lgs. 129/2017 (OICR): verificare se c'è clausola di corrispondenza",
+      "grok47": "«ai sensi di citati regolamenti»: manca «dei» («ai sensi dei citati regolamenti»). I regolamenti (UE) n. 345/2013 e n. 346/2013 e la data del 22 luglio 2013 sono coerenti con EuVECA/EuSEF.",
+      "neon": "\"ai sensi di citati regolamenti\": preposizione errata invece di \"dei citati regolamenti\""
+     }
+    },
+    {
+     "n": 147,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "errore_banca_dati",
+      "grok47": "ok",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "astra": "Il rinvio all'allegato I, parte II, punto 7, della direttiva (UE) 2015/652 richiede un controllo: l'articolo 4 della direttiva (UE) 2023/2413 ne dispone l'abrogazione. Verificare gli effetti sul rinvio e le eventuali disposizioni di corrispondenza.",
+      "glm54": "il testo del comma inizia con «Per la denominazione commerciale delle materie prime si applica la tabella...» e prosegue con «b)» e «c)» senza l'introduzione («... sono apportate le seguenti modifiche: a) ...») e con le lettere private delle formule introduttive: sembra un taglio errato del comma nella banca dati; verificare il testo ufficiale dell'articolo 11, comma 5, d.lgs. 51/2017",
+      "neon": "\"direttiva 2015/652/UE\": abrogata con effetto dal 1° gennaio 2025 dall'art. 5 della direttiva (UE) 2023/2413; si segnala inoltre lo spazio spurio in \"Allegato V-bis. 3\" e l'inizio troncato del testo del comma"
+     }
+    },
+    {
+     "n": 154,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "rinvio_sbagliato",
+      "neon": "ok"
+     },
+     "note": {
+      "glm54": "rinvio all'art. 613 del codice dell'ordinamento militare (d.lgs. 66/2010) corretto",
+      "grok47": "L'articolo 613 del d.lgs. 15 marzo 2010, n. 66 (codice dell'ordinamento militare) disciplina le norme transitorie sull'applicazione del codice, non i prelevamenti dai fondi a disposizione delle Forze armate; la materia è dell'articolo 616."
+     }
+    },
+    {
+     "n": 155,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "errore_data",
+      "neon": "ok"
+     },
+     "note": {
+      "grok47": "Il Commissario straordinario per il sisma del 24 agosto 2016 è nominato con D.P.R. 9 settembre 2016 (Vasco Errani), non con «decreto del Presidente della Repubblica 11 settembre 2017»; il comunicato in G.U. n. 233 del 5 ottobre 2017 non corrisponde a quella nomina.",
+      "neon": "Rinvio all'art. 4 del D.L. 17 ottobre 2016, n. 189 (conv. L. 229/2016) corretto e vigente"
+     }
+    },
+    {
+     "n": 165,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "superato_salvato",
+      "lettura2": "superato_salvato",
+      "astra": "superato_salvato",
+      "glm54": "ok",
+      "grok47": "rinvio_abrogato",
+      "neon": "superato_salvato"
+     },
+     "note": {
+      "lettura1": "L.145/2018 c.108 cita artt.21, 36 e 37 del vecchio codice appalti (d.lgs 50/2016), abrogato dal d.lgs 36/2023 (clausola di rinvio art.226)",
+      "lettura2": "vecchio codice appalti d.lgs 50/2016 sostituito dal d.lgs 36/2023",
+      "astra": "Il decreto legislativo n. 50 del 2016 è abrogato; l'articolo 226, comma 5, del decreto legislativo n. 36 del 2023 riferisce i richiami alle corrispondenti disposizioni del nuovo codice o, in mancanza, ai suoi principi.",
+      "grok47": "\"articolo 21\" e \"articoli 36, comma 2, lettera b), e 37, comma 1\" del d.lgs. 18 aprile 2016, n. 50: codice abrogato dall'art. 226 del d.lgs. 31 marzo 2023, n. 36 (efficacia dal 1° luglio 2023), senza clausola di corrispondenza per i rinvii esterni.",
+      "neon": "Il d.lgs. 18 aprile 2016, n. 50 (artt. 21, 36, comma 2, lett. b), e 37, comma 1) e' stato abrogato dall'art. 226, comma 1, del d.lgs. 31 marzo 2023, n. 36, ma il comma 5 dello stesso art. 226 contiene la clausola di corrispondenza verso le disposizioni del nuovo codice"
+     }
+    },
+    {
+     "n": 169,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "rinvio_sbagliato",
+      "neon": "ok"
+     },
+     "note": {
+      "grok47": "«legge n. 228 del 2012» senza data; il comma 219 dell'articolo 1 della legge 24 dicembre 2012, n. 228 non riguarda finalità antifrode sulla nautica da diporto (è norma di altra materia), quindi il rinvio non corrisponde alla materia del comma.",
+      "neon": "Rinvio all'art. 1, comma 219, della L. 24 dicembre 2012, n. 228 corretto e vigente"
+     }
+    },
+    {
+     "n": 175,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "errore_data",
+      "neon": "ok"
+     },
+     "note": {
+      "glm54": "d.l. 23 dicembre 2016, n. 237, art. 27, comma 3, convertito dalla legge 17 febbraio 2017, n. 15: estremi corretti",
+      "grok47": "La legge di conversione del decreto-legge 29 novembre 2004, n. 282 è la legge 27 dicembre 2004, n. 307, ma la rubrica associata («Proroga di termini in materia di definizione di illeciti edilizi») non è quella della legge n. 307/2004: il rinvio all'«articolo 10, comma 5, del decreto-legge 29 novembre 2004, n. 282» va verificato perché quel comma non riguarda gli interessi passivi sul debito pubblico di cui parla il testo.",
+      "neon": "Rinvii a D.L. 237/2016 (art. 27, comma 3), D.L. 282/2004 (art. 10, comma 5) e D.L. 154/2008 (art. 6, comma 2) corretti e vigenti"
+     }
+    }
+   ],
+   "aggiudicato": {
+    "aggiudicati": 57,
+    "stretto": {
+     "commi": 15,
+     "quota": 0.075,
+     "wilson95": [
+      0.046,
+      0.12
+     ],
+     "n": [
+      2,
+      6,
+      17,
+      18,
+      33,
+      41,
+      44,
+      65,
+      70,
+      87,
+      92,
+      97,
+      102,
+      118,
+      135
+     ]
+    },
+    "largo": {
+     "commi": 16,
+     "quota": 0.08,
+     "wilson95": [
+      0.0498,
+      0.126
+     ],
+     "n": [
+      2,
+      6,
+      17,
+      18,
+      33,
+      41,
+      44,
+      65,
+      70,
+      87,
+      92,
+      97,
+      102,
+      118,
+      135,
+      141
+     ]
+    },
+    "non_determinabile": [
+     9,
+     84,
+     112,
+     131,
+     147,
+     169
+    ],
+    "per_esito": {
+     "errore_banca_dati": 4,
+     "non_determinabile": 6,
+     "obsolescenza": 1,
+     "ok": 25,
+     "refuso": 10,
+     "rinvio_abrogato": 3,
+     "rinvio_sbagliato": 3,
+     "superato_salvato": 5
+    },
+    "per_lettore": {
+     "lettura1": {
+      "segnalati": 14,
+      "confermati": 8,
+      "trovati_su_largo": "8/16",
+      "trovati_su_stretto": "7/15"
+     },
+     "lettura2": {
+      "segnalati": 10,
+      "confermati": 6,
+      "trovati_su_largo": "6/16",
+      "trovati_su_stretto": "5/15"
+     },
+     "astra": {
+      "segnalati": 16,
+      "confermati": 12,
+      "trovati_su_largo": "12/16",
+      "trovati_su_stretto": "11/15"
+     },
+     "glm54": {
+      "segnalati": 13,
+      "confermati": 8,
+      "trovati_su_largo": "8/16",
+      "trovati_su_stretto": "7/15"
+     },
+     "grok47": {
+      "segnalati": 23,
+      "confermati": 11,
+      "trovati_su_largo": "11/16",
+      "trovati_su_stretto": "10/15"
+     },
+     "neon": {
+      "segnalati": 25,
+      "confermati": 16,
+      "trovati_su_largo": "16/16",
+      "trovati_su_stretto": "15/15"
+     }
+    }
+   }
+  },
+  "regioni": {
+   "mancanti_per_lettore": {
+    "astra": [],
+    "glm54": [],
+    "grok47": [],
+    "neon": []
+   },
+   "per_lettore": {
+    "lettura1": {
+     "errore": {
+      "commi": 7,
+      "quota": 0.035,
+      "wilson95": [
+       0.0171,
+       0.0705
+      ]
+     },
+     "segnalato": {
+      "commi": 7,
+      "quota": 0.035,
+      "wilson95": [
+       0.0171,
+       0.0705
+      ]
+     }
+    },
+    "lettura2": {
+     "errore": {
+      "commi": 12,
+      "quota": 0.06,
+      "wilson95": [
+       0.0347,
+       0.1019
+      ]
+     },
+     "segnalato": {
+      "commi": 12,
+      "quota": 0.06,
+      "wilson95": [
+       0.0347,
+       0.1019
+      ]
+     }
+    },
+    "astra": {
+     "errore": {
+      "commi": 23,
+      "quota": 0.115,
+      "wilson95": [
+       0.0779,
+       0.1666
+      ]
+     },
+     "segnalato": {
+      "commi": 37,
+      "quota": 0.185,
+      "wilson95": [
+       0.1373,
+       0.2446
+      ]
+     }
+    },
+    "glm54": {
+     "errore": {
+      "commi": 20,
+      "quota": 0.1,
+      "wilson95": [
+       0.0657,
+       0.1494
+      ]
+     },
+     "segnalato": {
+      "commi": 33,
+      "quota": 0.165,
+      "wilson95": [
+       0.12,
+       0.2227
+      ]
+     }
+    },
+    "grok47": {
+     "errore": {
+      "commi": 39,
+      "quota": 0.195,
+      "wilson95": [
+       0.1461,
+       0.2554
+      ]
+     },
+     "segnalato": {
+      "commi": 49,
+      "quota": 0.245,
+      "wilson95": [
+       0.1906,
+       0.309
+      ]
+     }
+    },
+    "neon": {
+     "errore": {
+      "commi": 22,
+      "quota": 0.11,
+      "wilson95": [
+       0.0738,
+       0.1609
+      ]
+     },
+     "segnalato": {
+      "commi": 32,
+      "quota": 0.16,
+      "wilson95": [
+       0.1157,
+       0.2171
+      ]
+     }
+    },
+    "unione_modelli": {
+     "errore": {
+      "commi": 57,
+      "quota": 0.285,
+      "wilson95": [
+       0.227,
+       0.3512
+      ]
+     },
+     "segnalato": {
+      "commi": 65,
+      "quota": 0.325,
+      "wilson95": [
+       0.2639,
+       0.3927
+      ]
+     }
+    }
+   },
+   "kappa_coppie": {
+    "errore": {
+     "lettura1~lettura2": {
+      "kappa": 0.725,
+      "accordo": 0.975
+     },
+     "lettura1~astra": {
+      "kappa": 0.225,
+      "accordo": 0.89
+     },
+     "lettura1~glm54": {
+      "kappa": 0.18,
+      "accordo": 0.895
+     },
+     "lettura1~grok47": {
+      "kappa": 0.168,
+      "accordo": 0.82
+     },
+     "lettura1~neon": {
+      "kappa": 0.381,
+      "accordo": 0.915
+     },
+     "lettura2~astra": {
+      "kappa": 0.473,
+      "accordo": 0.915
+     },
+     "lettura2~glm54": {
+      "kappa": 0.392,
+      "accordo": 0.91
+     },
+     "lettura2~grok47": {
+      "kappa": 0.288,
+      "accordo": 0.835
+     },
+     "lettura2~neon": {
+      "kappa": 0.617,
+      "accordo": 0.94
+     },
+     "astra~glm54": {
+      "kappa": 0.505,
+      "accordo": 0.905
+     },
+     "astra~grok47": {
+      "kappa": 0.472,
+      "accordo": 0.86
+     },
+     "astra~neon": {
+      "kappa": 0.474,
+      "accordo": 0.895
+     },
+     "glm54~grok47": {
+      "kappa": 0.355,
+      "accordo": 0.835
+     },
+     "glm54~neon": {
+      "kappa": 0.415,
+      "accordo": 0.89
+     },
+     "grok47~neon": {
+      "kappa": 0.37,
+      "accordo": 0.835
+     }
+    },
+    "segnalato": {
+     "lettura1~lettura2": {
+      "kappa": 0.725,
+      "accordo": 0.975
+     },
+     "lettura1~astra": {
+      "kappa": 0.227,
+      "accordo": 0.84
+     },
+     "lettura1~glm54": {
+      "kappa": 0.204,
+      "accordo": 0.85
+     },
+     "lettura1~grok47": {
+      "kappa": 0.163,
+      "accordo": 0.78
+     },
+     "lettura1~neon": {
+      "kappa": 0.266,
+      "accordo": 0.865
+     },
+     "lettura2~astra": {
+      "kappa": 0.394,
+      "accordo": 0.865
+     },
+     "lettura2~glm54": {
+      "kappa": 0.342,
+      "accordo": 0.865
+     },
+     "lettura2~grok47": {
+      "kappa": 0.256,
+      "accordo": 0.795
+     },
+     "lettura2~neon": {
+      "kappa": 0.452,
+      "accordo": 0.89
+     },
+     "astra~glm54": {
+      "kappa": 0.55,
+      "accordo": 0.87
+     },
+     "astra~grok47": {
+      "kappa": 0.587,
+      "accordo": 0.86
+     },
+     "astra~neon": {
+      "kappa": 0.528,
+      "accordo": 0.865
+     },
+     "glm54~grok47": {
+      "kappa": 0.575,
+      "accordo": 0.86
+     },
+     "glm54~neon": {
+      "kappa": 0.578,
+      "accordo": 0.885
+     },
+     "grok47~neon": {
+      "kappa": 0.495,
+      "accordo": 0.835
+     }
+    }
+   },
+   "fleiss": {
+    "errore": {
+     "modelli": 0.425,
+     "modelli_e_originali": 0.389,
+     "lettori": [
+      "astra",
+      "glm54",
+      "grok47",
+      "neon"
+     ],
+     "commi": 200
+    },
+    "segnalato": {
+     "modelli": 0.551,
+     "modelli_e_originali": 0.424,
+     "lettori": [
+      "astra",
+      "glm54",
+      "grok47",
+      "neon"
+     ],
+     "commi": 200
+    }
+   },
+   "disaccordi_errore": [
+    {
+     "n": 5,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "\"sulla base delle domande e gli aggiornamenti\": manca la preposizione davanti a \"gli aggiornamenti\"; la forma attesa è \"delle domande e degli aggiornamenti\".",
+      "glm54": "date della l.p. 21/1992 coerenti",
+      "neon": "Disposizioni transitorie di efficacia per modifiche alla l.p. 13 novembre 1992, n. 21 vigente; testo corretto."
+     }
+    },
+    {
+     "n": 6,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "ok",
+      "grok47": "refuso",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "I testi italiano e tedesco sono mescolati: \"1976, 3. Das Landesgesetz\". Le parole spezzate \"provin- ... ciale\" derivano dall'estrazione delle colonne.",
+      "glm54": "testo bilingue con righe italiane e tedesche alternate e sillabazione a fine riga: layout originale, non refuso",
+      "grok47": "Sillabazione rimasta (\"provin- ciale\", \"Lan- desgesetzes\", \"aufgeho-\") e \"geiindert\" per \"geändert\"",
+      "neon": "Testo bilingue italiano/tedesco su due colonne fuso riga per riga con errori OCR (\"geiindert\", \"provin-\", \"Lan-\", \"aufgeho-\") e troncamento finale nella banca dati."
+     }
+    },
+    {
+     "n": 8,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "astra": "\"Data di entrata i vigore\": manca la lettera \"n\" nella preposizione \"in\".",
+      "glm54": "«alla data di entrata i vigore»: manca la «n» («in vigore»); i rinvii alla l.r. 2/1982, alla l.r. 30/1977 art. 12-bis e alla l.r. 26/1988 sono coerenti con i dati",
+      "grok47": "\"entrata i vigore\" per \"entrata in vigore\".",
+      "neon": "\"anteriormente alla data di entrata i vigore della presente legge\": manca la lettera \"n\" in \"in vigore\""
+     }
+    },
+    {
+     "n": 11,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok_non_errore:errore_banca_dati",
+      "astra": "refuso",
+      "glm54": "errore_banca_dati",
+      "grok47": "refuso",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "lettura2": "II comma per \"Il comma\" (Sardegna)",
+      "astra": "\"II comma 11\": la parola iniziale contiene due lettere \"I\" maiuscole al posto di \"Il\".",
+      "glm54": "\"II comma 11\" (due maiuscole I per \"Il\"): errore di trascrizione della banca dati; rinvio all'art. 8, comma 11, della l.r. 26 gennaio 1995 n. 5 corretto",
+      "grok47": "«II comma 11» per «Il comma 11» dell'art. 8 della l.r. 26 gennaio 1995, n. 5.",
+      "neon": "\"II comma 11\" al posto di \"Il comma 11\": tipico errore OCR della banca dati regionale (in subordine refuso tipografico); norma abrogativa della l.r. Sardegna 5/1995 senza vizi di rinvio."
+     }
+    },
+    {
+     "n": 15,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "astra": "\"ISPELS\", presente nelle lettere b) e c), deve essere \"ISPESL\". Inoltre, \"art. 1- comma 1\" presenta un trattino improprio. L'ISPESL è stato successivamente soppresso dall'art. 7 del d.l. 78/2010, con trasferimento delle funzioni all'INAIL.",
+      "glm54": "\"dell'art. 1- comma 1\": trattino al posto della virgola; inoltre \"ISPELS\" (acronimo corretto ISPESL, ente soppresso dal d.lgs. 78/2010): obsolescenza",
+      "grok47": "«ISPELS» per «ISPESL» (tre volte). Inoltre obsolescenza: l'ISPESL è stato soppresso dal d.l. 31 maggio 2010, n. 78, convertito dalla legge 122/2010, e assorbito dall'INAIL.",
+      "neon": "\"ISPELS\" (ripetuto alle lett. b e c) anziché \"ISPESL\" e trattino spurio in \"art. 1- comma 1\"; inoltre obsolescenza (ISPESL soppresso e accorpato all'INAIL dal d.l. 78/2010, art. 7, comma 1)"
+     }
+    },
+    {
+     "n": 17,
+     "voti": {
+      "lettura1": false,
+      "lettura2": true,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "refuso",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "lettura2": "sono sostituite dalla seguenti (FVG 18/2005)",
+      "astra": "\"sono sostituite dalla seguenti\": deve essere \"sono sostituite dalle seguenti\", nella lettera a).",
+      "glm54": "\"sono sostituite dalla seguenti\" (per \"dalle seguenti\"); rinvii alle l.r. 7/2005, 20/2003 e 18/2005 corretti",
+      "grok47": "«sono sostituite dalla seguenti» per «dalle seguenti».",
+      "neon": "\"sono sostituite dalla seguenti\": refuso per \"dalle seguenti\" alla lettera a) del comma 1"
+     }
+    },
+    {
+     "n": 21,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok_non_errore:da_verificare",
+      "astra": "errore_banca_dati",
+      "glm54": "errore_banca_dati",
+      "grok47": "refuso",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "lettura2": "ricalcalo perimetrale in nota che cita l.r. Abruzzo 1/2010",
+      "astra": "Il testo dell'art. 19 è seguito dalle note dell'intera legge e da una citazione interrotta. \"sostitutito\" compare nella nota editoriale sull'abrogazione, non nel comma.",
+      "glm54": "refuso \"sostitutito\" (per \"sostituito\") nella nota di abrogazione redatta dalla banca dati regionale, non nel testo della legge; rinvii a l.r. 34/2007, l.r. 42/2011 e l.r. 14/2012 coerenti",
+      "grok47": "\"sostitutito\" per \"sostituito\" nella nota sull'art. 17, comma 1, L.R. 42/2011; anche \"ricalcalo perimetrale\" per \"ricalcolo perimetrale\" nella citazione della L.R. 1/2010",
+      "neon": "Atto già abrogato dalla l.r. 42/2011; il comma 1 sull'entrata in vigore è integro mentre il resto è composto da allegato e note redazionali (1)-(5) accorpate dalla banca dati (con \"sostitutito\" e \"ricalcalo\" nelle note)"
+     }
+    },
+    {
+     "n": 23,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "rinvio_abrogato",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "I richiami identificano i fondi soppressi e le relative disposizioni storiche; l'abrogazione indicata nei dati non dimostra un errore.",
+      "glm54": "rinvii alla l.r. 49/1978, l.r. 51/1982, l.r. 30/1978, l.r. 70/1983, L. 949/1952 art. 37 e L. 1068/1964 art. 1 coerenti con i dati; le leggi abrogate sono citate come origine dei fondi che si sopprimono (citazione voluta); «legge 11 novembre 1982 n. 828» non trovata su Normattiva ma compare nel titolo citato della l.r. 70/1983",
+      "grok47": "Fondo individuato con l'«articolo 2 della legge regionale 2 agosto 1982, n. 51», atto abrogato, senza clausola di corrispondenza. Inoltre «legge 11 novembre 1982, n. 828» non trovata su Normattiva (solo nel titolo della l.r. 70/1983).",
+      "neon": "Norma soppressiva di fondi istituiti da leggi precedenti; i riferimenti alle l.r. 51/1982 e 30/1978 abrogate identificano i fondi soppressi o figurano nel titolo dell'atto citato."
+     }
+    },
+    {
+     "n": 29,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "da_verificare",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "\"dellUnità\" e \"dellart.\": mancano gli apostrofi in \"dell'Unità\" e \"dell'art.\".",
+      "glm54": "«dellUnità sanitaria locale» e «comma 3 dellart. 3»: apostrofo mancante; rinvio al D.lgs. 30 dicembre 1992 n. 502 corretto (comma 3 dell'art. 3 non verificabile qui)",
+      "grok47": "\"comma 3 dellart. 3 del decreto legislativo 30 dicembre 1992, n. 502\" sul coordinatore dei servizi sociali: l'art. 3 è stato sostituito dal d.lgs. 229/1999 e il comma non riguarda più quella figura; anche \"dellUnità\" e \"dellart.\"",
+      "neon": "apostrofi omessi nella trascrizione della banca dati regionale (\"dellUnità\", \"dellart.\"); l'art. 3, comma 3, del d.lgs. 502/1992 è vigente"
+     }
+    },
+    {
+     "n": 34,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "refuso",
+      "grok47": "obsolescenza",
+      "neon": "obsolescenza"
+     },
+     "note": {
+      "glm54": "«in caso di vendita, tempo 60 giorni, diritto di prelazione»: parola errata o mancante (forse «entro 60 giorni»); inoltre «I.A.C.P.» è un ente soppresso (obsolescenza, secondaria); rinvio alla l.r. 42/1991 (29 agosto 1991) coerente",
+      "grok47": "\"I.A.C.P.\": gli istituti autonomi case popolari del Lazio sono stati trasformati in ATER; ente superato, non è un errore di rinvio. L'art. 9 della l.r. 29 agosto 1991, n. 42 risulta vigente.",
+      "neon": "Cita gli \"I.A.C.P.\", trasformati nel Lazio in ATER dalla l.r. 3 settembre 2002, n. 30"
+     }
+    },
+    {
+     "n": 36,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "rinvio_abrogato",
+      "grok47": "rinvio_abrogato",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "Il richiamo identifica incarichi già conferiti secondo la l.r. 59/1986. L'abrogazione dell'atto richiamato non rende da sola errato questo riferimento storico.",
+      "glm54": "Rinvio alla \"L.R. 31 ottobre 1986, n. 59\", dichiarata abrogata dalla fonte; da controllare se l'atto abrogante prevede una clausola di corrispondenza (anche la legge citante, l.r. 97/1987, risulta abrogata)",
+      "grok47": "\"L.R. 31 ottobre 1986, n. 59\" risulta abrogata (dato del file); la data citata coincide, ma non risulta una clausola di corrispondenza. Anche l'atto che contiene il comma è dichiarato abrogato.",
+      "neon": "Legge già dichiarata abrogata dalla fonte; il riferimento alla l.r. 59/1986 (anch'essa abrogata) non incide su una norma vigente."
+     }
+    },
+    {
+     "n": 38,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "da_verificare",
+      "grok47": "rinvio_abrogato",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "astra": "Il rinvio alla l.r. Veneto 27 gennaio 1999, n. 5 riguarda un atto indicato come abrogato nei dati forniti. Occorre controllare l'atto abrogante e l'eventuale clausola di corrispondenza.",
+      "glm54": "la l.r. 27 gennaio 1999 n. 5 (voga veneta) risulta abrogata nel consolidato: verificare l'atto abrogante e l'eventuale clausola di corrispondenza per la delega alla provincia di Venezia",
+      "grok47": "Delega le funzioni \"di cui alla legge regionale 27 gennaio 1999, n. 5\", che i fatti indicano abrogata, senza clausola di corrispondenza. In più \"provincia di Venezia\" è ente superato dalla città metropolitana (l. 56/2014): obsolescenza secondaria.",
+      "neon": "Delega funzioni di cui alla l.r. Veneto 27 gennaio 1999, n. 5, risultante abrogata nel testo consolidato, mentre l'art. 149, comma 2, della l.r. 11/2001 è vigente (secondariamente obsolescenza del riferimento alla \"provincia di Venezia\")."
+     }
+    },
+    {
+     "n": 39,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_data",
+      "glm54": "errore_banca_dati",
+      "grok47": "refuso",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "\"Legge 30.7.1967, n. 657\": la legge sulle modifiche alla disciplina dei territori montani è la legge 30 luglio 1957, n. 657. Presenti anche anomalie nelle virgolette di \"Montani.\" e \"N>>\", da confrontare con l'originale.",
+      "glm54": "Virgolette trascritte male: 'classificati \"Montani.' e 'zona montana omogenea \"N>>,' (dovrebbero essere «montani» e «N»); i rinvii (legge 25 luglio 1952 n. 991, art. unico della legge 30 luglio 1967 n. 657, l.r. 27 maggio 1974 n. 16, artt. 3 e 4 della legge 3 dicembre 1971 n. 1102) sono coerenti",
+      "grok47": "«classificati \"Montani.» (punto spurio e virgolette non chiuse) e «\"N>>» al posto della zona «N»; «Piomba e fino Ente» per «Piomba e Fino, Ente».",
+      "neon": "Atto già abrogato secondo la fonte; nel testo evidenti errori di trascrizione OCR (\"Montani., \"N>>, \"Piomba e fino\")"
+     }
+    },
+    {
+     "n": 43,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "errore_banca_dati",
+      "grok47": "errore_banca_dati",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "\"limpegno\" e \"lanno\": mancano gli apostrofi in \"l'impegno\" e \"l'anno\"; anche \"all articolo\" manca dell'apostrofo. L'origine del difetto nella legge o nella trascrizione non è accertabile dal campione.",
+      "glm54": "\"limpegno\", \"lanno\", \"all articolo\": apostrofi mancanti, difetto ricorrente della banca dati Puglia; rinvio alla l.r. 28/2001 coerente",
+      "grok47": "Apostrofi elise in trascrizione: «limpegno», «lanno», «all articolo» per «l'impegno», «l'anno», «all'articolo». Il rinvio alla L.R. n. 28/2001 risulta vigente (16 novembre 2001).",
+      "neon": "apostrofi omessi nella trascrizione della banca dati regionale (\"limpegno\", \"lanno\", \"all articolo\"); l.r. 28/2001 vigente"
+     }
+    },
+    {
+     "n": 45,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "rinvio_sbagliato",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "\"Titolo X del D.Lgs. n. 114/1998\": il decreto legislativo 31 marzo 1998, n. 114, non contiene un titolo X.",
+      "glm54": "rinvio al titolo X del D.Lgs. 114/1998, poi abrogato dal D.Lgs. 114/2018: comma di legge abrogata, rinvio storico",
+      "neon": "Atto già abrogato dalla fonte; il titolo X del d.lgs. 31 marzo 1998, n. 114 è comunque in vigore."
+     }
+    },
+    {
+     "n": 46,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok_non_errore:ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "errore_data",
+      "grok47": "da_verificare",
+      "neon": "da_verificare"
+     },
+     "note": {
+      "lettura1": "termine 31/12/1976 in legge 1982: disciplina retroattiva voluta",
+      "astra": "La scadenza del 1976 in una legge del 1982 non dimostra da sola un errore: può trattarsi di disciplina retroattiva; la nota segnala inoltre la sospensione degli effetti.",
+      "glm54": "\"Fino al 31 dicembre 1976\" in una legge del 19 maggio 1982: data già trascorsa all'entrata in vigore, probabile refuso (1986?); l'articolo è stato sospeso dalla l.r. 37/1982 lo stesso giorno",
+      "grok47": "\"Fino al 31 dicembre 1976\" in legge regionale del 19 maggio 1982: termine anteriore all'entrata in vigore, possibile data errata",
+      "neon": "l'art. 9 di una legge del 19 maggio 1982 fissa il termine \"Fino al 31 dicembre 1976\" in apparente contraddizione con \"alla data di entrata in vigore della presente legge\" (sospeso dalla l.r. 37/1982); inoltre va verificata la vigenza dell'art. 107, quarto comma, della l.r. 5 agosto 1975, n. 48 (vecchio ordinamento del personale regionale) e dello stesso art. 9"
+     }
+    },
+    {
+     "n": 52,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "da_verificare",
+      "grok47": "rinvio_abrogato",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "La l.r. Lombardia 5 dicembre 2008, n. 31, indicata come sede del testo coordinato, risulta abrogata in uno dei record forniti. Occorre verificare questo stato e la natura editoriale del rinvio.",
+      "glm54": "Rinvio alla l.r. 5 dicembre 2008 n. 31 \"per il testo coordinato\": la fonte la dà abrogata in un record (in un altro record stato ignoto); da verificare quale atto l'ha abrogata (forse l.r. 14/2021) e se c'è clausola di corrispondenza",
+      "grok47": "\"Si rinvia alla l.r. 5 dicembre 2008, n. 31\" per il testo coordinato: i fatti indicano quell'atto abrogato (data 2008-12-05, stato abrogato). Non risulta una clausola di corrispondenza.",
+      "neon": "Nota redazionale della banca dati Normelombardia (\"Si rinvia alla l.r. ... per il testo coordinato\") al posto del testo del comma novellistico"
+     }
+    },
+    {
+     "n": 58,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "da_verificare",
+      "grok47": "rinvio_abrogato",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "astra": "Il rinvio all'art. 5, comma 2, l.r. n. 55/1990 determina le indennità, ma i dati indicano la legge come abrogata. Occorre controllare l'atto abrogante per eventuali disposizioni di corrispondenza o salvezza.",
+      "glm54": "rinvio all'art. 5, comma 2, della l.r. 17 dicembre 1990 n. 55 (indennità di organi di ente regionale): la fonte la dichiara abrogata; verificare se l'atto abrogante contiene clausola di corrispondenza (superato_salvato) o meno (rinvio_abrogato); l.r. 45/1988 e 16/1996 vigenti con date coerenti",
+      "grok47": "\"articolo 5, comma 2, della legge regionale 17 dicembre 1990, n. 55\": la l.r. 55/1990 risulta abrogata (dato del file); il comma vi rinvia per le indennità, senza clausola di corrispondenza. Gli altri rinvii (l.r. 45/1988 e l.r. 16/1996) risultano vigenti.",
+      "neon": "\"articolo 5, comma 2, della legge regionale 17 dicembre 1990, n. 55\": legge regionale risultante abrogata nella banca dati, richiamata in legge regionale vigente senza clausola di corrispondenza"
+     }
+    },
+    {
+     "n": 62,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "refuso",
+      "grok47": "ok",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "Il comma modifica una legge successivamente abrogata; questo dato non dimostra un rinvio errato nella disposizione modificativa. La parentesi finale appare un segno editoriale.",
+      "glm54": "«All'articolo 15, della legge regionale n. 31/2006»: virgola spuria tra il numero dell'articolo e la legge; la l.r. 31/2006 risulta abrogata ma anche l'atto contenente (2007_12) è abrogato, quindi riferimento storico; la «]» finale è un residuo di banca dati",
+      "neon": "Atto già abrogato; novella all'art. 15 della l.r. Molise 31/2006 (anch'essa abrogata), con parentesi quadra editoriale di testo abrogato."
+     }
+    },
+    {
+     "n": 63,
+     "voti": {
+      "lettura1": false,
+      "lettura2": true,
+      "astra": true,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "refuso",
+      "astra": "refuso",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "refuso"
+     },
+     "note": {
+      "lettura2": "su conforme deliberazioni della Giunta (Campania 27/1977)",
+      "astra": "\"su conforme deliberazioni\": discordanza di numero; la forma attesa è \"su conforme deliberazione\" oppure \"su conformi deliberazioni\".",
+      "glm54": "rinvio all'art. 40 del R.D. 18 novembre 1923 n. 2440 (spese obbligatorie) corretto",
+      "neon": "\"su conforme deliberazioni\": refuso per \"su conforme deliberazione\" (mancato accordo/vocale finale errata); il rinvio all'art. 40 del r.d. 2440/1923 è comunque storico in legge di bilancio 1977."
+     }
+    },
+    {
+     "n": 64,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "ok",
+      "grok47": "refuso",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "Al comma sono accodati la formula di promulgazione, le note e l'avvertenza sul valore legale. \"Bolletino\" compare nella nota editoriale, non nella disposizione.",
+      "glm54": "rinvio alla l.r. 12/1999 e note alla l.r. 2/2003 e l.r. 27/2006 coerenti con i dati; «Bolletino» nella nota redazionale è un refuso della banca dati, non della legge",
+      "grok47": "Nella nota (1): \"Bolletino ufficiale\" per \"Bollettino\".",
+      "neon": "Comma integro e rinvio alla l.r. 12/1999 vigente; il refuso \"Bolletino\" è nella nota redazionale accorpata in coda, non nel testo di legge"
+     }
+    },
+    {
+     "n": 67,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "rinvio_abrogato",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "L'articolo 25 del r.d. 1775/1933 disciplina le opere che passano in proprietà pubblica alla fine della concessione; l'indicazione \"NON PRESENTE\" non dimostra l'inesistenza dell'articolo.",
+      "grok47": "\"articolo 25, comma primo, del regio decreto 11 dicembre 1933, n. 1775\": dato del file \"NON PRESENTE\". Lo stesso rinvio è nell'art. 12 del d.lgs. 79/1999, quindi l'articolo esisteva; nel testo vigente non risulta, senza clausola di corrispondenza indicata.",
+      "neon": "rinvii all'art. 12 del d.lgs. 79/1999 e all'art. 25, primo comma, del r.d. 11 dicembre 1933, n. 1775 corretti e vigenti (la mancata rilevazione nei dati deriva dalla struttura del t.u. allegato al r.d.)"
+     }
+    },
+    {
+     "n": 68,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "da_verificare",
+      "grok47": "rinvio_abrogato",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "astra": "Il campione indicato come comma 3 comprende anche i commi 4, 5 e 6 e termina con \"Commissione competent\". Da controllare separatamente il dato di abrogazione della l.r. 43/2001 fornito nei metadati.",
+      "glm54": "nel comma 5 accorpato rinvio all'art. 19, comma 9, della l.r. 26 novembre 2001 n. 43 (T.U. organizzazione e rapporti di lavoro ER), dichiarata abrogata dalla fonte: verificare clausola di corrispondenza dell'atto abrogante (superato_salvato o rinvio_abrogato); commi 4 e 5 con omissioni \"...\" e testo troncato",
+      "grok47": "Collocamento in aspettativa \"ai sensi dell'articolo 19, comma 9, della legge regionale 26 novembre 2001, n. 43\": i fatti indicano la l.r. 43/2001 abrogata. Non risulta una clausola di corrispondenza.",
+      "neon": "Nel comma 5 (compreso nel testo mostrato per l'art. 21, comma 3, di legge consolidata vigente) rinvio attivo \"ai sensi dell'articolo 19, comma 9, della legge regionale 26 novembre 2001, n. 43\", atto che risulta abrogato nella banca dati consolidata regionale (da verificare l'eventuale esistenza di una clausola di corrispondenza nell'atto abrogante)."
+     }
+    },
+    {
+     "n": 73,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "da_verificare",
+      "grok47": "rinvio_abrogato",
+      "neon": "da_verificare"
+     },
+     "note": {
+      "astra": "Il campione contiene l'intero articolo e note, con una nota interrotta a \"nei limiti pr\". La nota 2 segnala un'abrogazione disposta dall'articolo 36, comma 1, della l.r. 20/1997, ma non ne conserva i limiti.",
+      "glm54": "legge 10 aprile 1981 n. 151 (Titolo II, Fondo nazionale per i trasporti) non trovata su Normattiva secondo il file: verificare estremi e vigenza; l'art. 49 risulta in parte abrogato dalla l.r. 20/1997 art. 36 comma 1 (nota troncata)",
+      "grok47": "\"Titolo II della legge 10 aprile 1981, n. 151\" (Fondo nazionale trasporti): legge abrogata dal d.lgs. 19 novembre 1997, n. 422, e non trovata su Normattiva (dato del file), senza clausola di corrispondenza. L'art. 49 è inoltre indicato come abrogato dall'art. 36, comma 1, l.r. 20/1997.",
+      "neon": "rinvio al \"Titolo II della legge 10 aprile 1981, n. 151\" (Fondo nazionale trasporti, non trovato su Normattiva nei dati e soppresso/superato da l. 549/1995 e d.lgs. 422/1997); inoltre la nota 2 troncata indica che lo stesso art. 49 è stato abrogato dall'art. 36, comma 1, l.r. 20/1997 (\"nei limiti pr...\"), per cui va verificata la vigenza residua dell'articolo e della l. 151/1981"
+     }
+    },
+    {
+     "n": 74,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "superato_salvato",
+      "glm54": "superato_salvato",
+      "grok47": "rinvio_abrogato",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "La legge n. 36/1994 e il d.lgs. n. 22/1997 sono stati abrogati dal d.lgs. n. 152/2006, rispettivamente agli artt. 175 e 264; i commi 2 dei due articoli conservano i rinvii alle disposizioni corrispondenti. Anche la legge regionale risulta abrogata.",
+      "glm54": "Rinvio al d.lgs. 5 febbraio 1997 n. 22, abrogato il 3 aprile 2006 dal d.lgs. 152/2006, il cui art. 260, comma 2, dispone che i riferimenti alle disposizioni abrogate valgono per le corrispondenti del nuovo decreto (tabella di corrispondenza, allegato VII); d.lgs. 267/2000 art. 4 e legge 36/1994 in vigore",
+      "grok47": "«decreto legislativo 5 febbraio 1997, n. 22», citato come fonte dei compiti di coordinamento sui rifiuti, abrogato il 3 aprile 2006; nei fatti non risulta clausola di corrispondenza.",
+      "neon": "Atto già abrogato (l.r. Emilia-Romagna 25/1999 abrogata dalla l.r. 23/2011); i rinvii alla l. 36/1994 e al d.lgs. 22/1997 (abrogati dal d.lgs. 152/2006) appartengono a testo non più vigente."
+     }
+    },
+    {
+     "n": 76,
+     "voti": {
+      "lettura1": false,
+      "lettura2": true,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "refuso",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "lettura2": "restano sospesi fini a quando (Calabria 6/1996)",
+      "astra": "\"restano sospesi fini a quando\": \"fini\" deve essere \"fino\".",
+      "glm54": "\"fini a quando\" al posto di \"fino a quando\"; il rinvio alla legge regionale approvata con deliberazione del C.R. n. 84 del 14 marzo 1996 (non ancora pubblicata) è identificabile",
+      "grok47": "«restano sospesi fini a quando» per «fino a quando».",
+      "neon": "\"restano sospesi fini a quando\": refuso per \"fino a quando\" (si segnala inoltre che la l.r. Calabria 6/1996 risulta già abrogata nella fonte)"
+     }
+    },
+    {
+     "n": 77,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "da_verificare",
+      "grok47": "rinvio_abrogato",
+      "neon": "da_verificare"
+     },
+     "note": {
+      "astra": "\"Si rinvia ... per il testo coordinato con le presenti modifiche\" ha forma di nota editoriale, acquisita come comma 12. Il dato di abrogazione della l.r. 31/2008 richiede riscontro prima di attribuire un errore alla legge.",
+      "glm54": "\"l.r. 5 dicembre 2008, n. 31\" risulta abrogata nella tabella: verificare se l'atto abrogante prevede clausola di corrispondenza per il rinvio al testo coordinato",
+      "grok47": "\"Si rinvia alla l.r. 5 dicembre 2008, n. 31\" per il testo coordinato: i fatti indicano quell'atto abrogato (data 2008-12-05). Non risulta una clausola di corrispondenza.",
+      "neon": "il testo è sostituito dall'avviso redazionale \"Si rinvia alla l.r. 5 dicembre 2008, n. 31 , per il testo coordinato con le presenti modifiche\", ma nei dati la l.r. 31/2008 presenta stato contrastante (abrogato e unknown); va verificata la vigenza della l.r. 31/2008"
+     }
+    },
+    {
+     "n": 78,
+     "voti": {
+      "lettura1": false,
+      "lettura2": true,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "refuso",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "refuso",
+      "neon": "refuso"
+     },
+     "note": {
+      "lettura2": "Il termine di cui di cui all'articolo 8",
+      "astra": "\"di cui di cui\": ripetizione nel primo periodo dell'articolo 7, comma 1.",
+      "glm54": "\"Il termine di cui di cui all'articolo 8, comma 9\": \"di cui\" ripetuto; i rinvii (l.r. 1/2018, l.r. 6 dicembre 2019 n. 20, l.r. 5/2017) sono coerenti con i dati",
+      "grok47": "\"Il termine di cui di cui all'articolo 8\": parole ripetute",
+      "neon": "\"di cui di cui\": parole ripetute nel testo"
+     }
+    },
+    {
+     "n": 80,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "numerazione",
+      "glm54": "refuso",
+      "grok47": "numerazione",
+      "neon": "refuso"
+     },
+     "note": {
+      "astra": "Il testo presenta due commi consecutivi numerati \"3.\"; occorre confrontare l'originale per attribuire il difetto alla legge o all'estrazione. È presente anche \"indi- cate\", con sillabazione residua.",
+      "glm54": "\"indi- cate\": sillabazione rimasta nel testo; inoltre nell'art. 2 compaiono due commi numerati \"3.\": possibile numerazione irregolare (o accorpamento della banca dati), da controllare nel testo originale; rinvii agli artt. 21, 22 e 27 della legge 317/1991 e alla l.r. 33/1981 plausibili",
+      "grok47": "Due commi entrambi numerati \"3.\" nello stesso articolo; anche sillabazione rimasta \"indi- cate\"",
+      "neon": "\"indi- cate\": sillabazione rimasta nel testo; inoltre numerazione duplicata del comma (\"3. Le procedure... 3. La giunta regionale...\") e obsolescenza di \"ministero dell'industria, commercio e artigianato\"."
+     }
+    },
+    {
+     "n": 96,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "ok",
+      "grok47": "refuso",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "\"-7-\" è un numero di pagina inserito nel titolo della legge citata. Il campione comprende inoltre note e l'intestazione del capo successivo.",
+      "glm54": "rinvio all'art. 12, secondo comma, della l.p. 12 dicembre 1978 n. 60 \"come modificato dal comma 1 del presente articolo\": coerente, legge vigente",
+      "grok47": "\"Norme per l'esercizio della -7- pesca\": segno o numero di pagina spurio nel titolo della l.p. 60/1978",
+      "neon": "Numero di pagina \"-7-\" inserito nel testo (\"esercizio della -7- pesca\") per estrazione da PDF; rinvio alla l.p. 12 dicembre 1978, n. 60 vigente."
+     }
+    },
+    {
+     "n": 105,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "rinvio_abrogato",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "La disposizione appartiene a un atto dichiarato abrogato. La successiva abrogazione della legge richiamata non dimostra un rinvio errato nel testo storico.",
+      "glm54": "rinvio alla l.r. 9/1975 (28 marzo 1975) abrogata, ma anche l'atto che contiene il comma (1981_9) è abrogato: riferimento storico; il « 1» finale è un richiamo di nota",
+      "grok47": "«legge regionale 28 marzo 1975, n. 9»: atto citato abrogato; il comma ne dichiara la vigenza residua ma non c'è clausola di corrispondenza dell'atto abrogante.",
+      "neon": "Legge già dichiarata abrogata dalla fonte; il riferimento alla l.r. 9/1975 (anch'essa abrogata) non incide su una norma vigente."
+     }
+    },
+    {
+     "n": 106,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "refuso",
+      "lettura2": "refuso",
+      "astra": "ok",
+      "glm54": "errore_banca_dati",
+      "grok47": "refuso",
+      "neon": "ok"
+     },
+     "note": {
+      "lettura1": "Ferma restante l'osservanza invece di \"Fermo restando\" (l.r. Basilicata 43/2015, testo vigente)",
+      "lettura2": "Ferma restante, \"o invece\", \"lett . c\"",
+      "glm54": "\"D. Lgs .\" e \"lett . c,\" con spazio prima del punto e parentesi chiusa mancante dopo \"c\": probabili artefatti di trascrizione, da controllare nel testo originale; \"o invece il bilancio\" formulazione anomala; estremi del D.Lgs. 118/2011 corretti",
+      "grok47": "\"Ferma restante\" per \"Ferma restando\"; spazi spuri prima del punto in \"D. Lgs .\" e \"lett .\".",
+      "neon": "Rinvii corretti al Titolo II e all'art. 19, comma 2, lett. c), del d.lgs. 23 giugno 2011, n. 118, in vigore."
+     }
+    },
+    {
+     "n": 108,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "refuso",
+      "grok47": "ok",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "\"La trasparenza e l'imparzialità [...] è garantita\": il verbo e il participio devono concordare con il soggetto plurale, \"sono garantite\".",
+      "glm54": "\"La trasparenza e l'imparzialità ... è garantita\": errore di concordanza (dovrebbe essere \"sono garantite\"); rinvii a d.lgs. 33/2013 e legge 241/1990 corretti",
+      "neon": "rinvii al d.lgs. 14 marzo 2013, n. 33 e alla l. 241/1990 corretti e vigenti"
+     }
+    },
+    {
+     "n": 110,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "glm54": "rinvio all'art. 13, comma 1, lett. a) della legge 392/1978 corretto (superficie)",
+      "neon": "\"articolo 13, comma 1, lettera a) della legge 27.7.1978, n. 392\": articolo abrogato dall'art. 14, comma 4, della legge 9 dicembre 1998, n. 431 senza clausola di corrispondenza (nel testo anche \"-calcolati\" senza spazio)"
+     }
+    },
+    {
+     "n": 112,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "obsolescenza",
+      "glm54": "obsolescenza",
+      "grok47": "ok",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "astra": "\"La sezione centrale del Comitato regionale di controllo\" richiama il sistema dei controlli regionali sugli enti locali superato dalla riforma costituzionale del 2001. L'abrogazione della sola legge di conversione 111/1991 non dimostra che il rinvio al decreto-legge 35/1991 sia rotto.",
+      "glm54": "\"Comitato regionale di controllo\" (Co.Re.Co.) ente soppresso dal d.lgs. 267/2000; i rinvii al d.l. 35/1991 e alla legge di conversione 111/1991 sono storici (legge 111/1991 abrogata)",
+      "neon": "\"convertito nella legge 4 aprile 1991, n. 111\": legge di conversione abrogata il 6 agosto 2008 (d.l. 112/2008, allegato A) senza clausola di corrispondenza (il d.l. 35/1991 art. 1 risulta in vigore nei dati); inoltre CoReCo e amministratore straordinario USL sono istituti obsoleti e lo stato della l.r. FVG 42/1992 non è noto"
+     }
+    },
+    {
+     "n": 122,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok_non_errore:errore_banca_dati",
+      "lettura2": "ok",
+      "astra": "errore_data",
+      "glm54": "da_verificare",
+      "grok47": "errore_data",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "lettura1": "nota redazionale Lombardia \"l.r. 31 dicembre 2009, n. 33\": la legge e' del 30 dicembre (nota della banca dati, non testo di legge)",
+      "astra": "\"31 dicembre 2009, n. 33\": i dati forniti indicano per la l.r. Lombardia n. 33/2009 la data del 30 dicembre 2009.",
+      "glm54": "Rinvio alla \"l.r. 31 dicembre 2009, n. 33\" mentre la fonte data la stessa legge al 30 dicembre 2009 (2009-12-30): possibile errore di data, da controllare sul BURL",
+      "grok47": "\"l.r. 31 dicembre 2009, n. 33\": la data non coincide con l'atto, che risulta del 30 dicembre 2009 (dato del file).",
+      "neon": "Nota redazionale della banca dati Normelombardia (\"Si rinvia alla l.r. ... per il testo coordinato\") al posto del testo di legge, con data errata \"31 dicembre 2009\" anziché 30 dicembre 2009 per la l.r. 33/2009"
+     }
+    },
+    {
+     "n": 126,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "ok",
+      "grok47": "refuso",
+      "neon": "da_verificare"
+     },
+     "note": {
+      "astra": "Il presunto art. 13, comma 1, incorpora anche gli articoli modificativi 8 e 9 e termina con una citazione aperta: confini dell'estrazione errati.",
+      "glm54": "rinvio al D.lgs. 29 dicembre 2003 n. 387, art. 12 (autorizzazione unica), corretto; rinvii alla l.r. 39/2005 coerenti con i dati; «l.r.39/2005» senza spazio e accento in «nell`elettricità» di scarso rilievo",
+      "grok47": "Nel titolo citato del d.lgs. 387/2003: \"dell`elettricità\" (apice rovescio al posto dell'apostrofo). L'art. 12 del d.lgs. 29 dicembre 2003, n. 387 risulta in vigore.",
+      "neon": "Rinvio all'art. 12 e all'art. 8, comma 2, del d.lgs. 29 dicembre 2003, n. 387: l'art. 12 è stato inciso/abrogato dal d.lgs. 25 novembre 2024, n. 190 (TU FER), da verificare l'eventuale sopravvivenza parziale o clausola di corrispondenza e il testo consolidato dell'art. 13 della l.r. 39/2005; presente inoltre errore_banca_dati nella segmentazione del comma (testo novellato dall'art. 7 unito agli artt. 8 e 9) e carattere spurio \"dell`elettricità\"."
+     }
+    },
+    {
+     "n": 127,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "astra": "Il rinvio operativo all'articolo 2 della legge 283/1962 richiede controllo: tale articolo, relativo all'autorizzazione sanitaria, è stato abrogato dall'articolo 3 del d.lgs. 193/2007. Va verificata la disciplina applicabile alle sanzioni richiamate.",
+      "glm54": "rinvii al D.lgs. 30 dicembre 1999 n. 507, alla L. 25 giugno 1999 n. 205, alla L. 30 aprile 1962 n. 283 e alla L. 24 novembre 1981 n. 689 con date e titoli corretti; testo troncato",
+      "neon": "\"art. 2 della L. 30 aprile 1962, n. 283\": articolo abrogato dall'art. 3, comma 1, lettera a), del d.lgs. 6 novembre 2007, n. 193 senza clausola di corrispondenza (con conseguente superamento del riferimento alle relative sanzioni di cui al d.lgs. 507/1999)"
+     }
+    },
+    {
+     "n": 129,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_sbagliato",
+      "lettura2": "rinvio_sbagliato",
+      "astra": "rinvio_sbagliato",
+      "glm54": "da_verificare",
+      "grok47": "rinvio_sbagliato",
+      "neon": "rinvio_sbagliato"
+     },
+     "note": {
+      "lettura1": "art. 7 della legge 26 marzo 1999, n. 10: e' la l.r. Veneto 10/1999, manca \"regionale\"",
+      "lettura2": "legge 26 marzo 1999, n. 10 senza \"regionale\"",
+      "astra": "\"legge 26 marzo 1999, n. 10\": manca \"regionale\"; il rinvio riguarda la legge regionale veneta n. 10/1999, non una legge statale.",
+      "glm54": "\"legge 26 marzo 1999, n. 10\" senza \"regionale\": atto non trovato tra le leggi statali; verificare se si tratta di una legge regionale veneta e se l'art. 7, comma 1, esiste",
+      "grok47": "\"legge 26 marzo 1999, n. 10\" non trovata su Normattiva. Il rinvio alla l.r. 21 gennaio 2000, n. 3, che ne sostituisce l'art. 7, indica una legge regionale veneta: manca \"regionale\" e, come legge statale, l'atto non esiste.",
+      "neon": "\"della legge 26 marzo 1999, n. 10\": omesso \"regionale\" (si tratta della l.r. Veneto 26 marzo 1999, n. 10 e non di una legge statale; su Normattiva l'atto statale non esiste)"
+     }
+    },
+    {
+     "n": 135,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "ok",
+      "grok47": "obsolescenza",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "astra": "Il DPR 43/1988 è interessato dall'abrogazione disposta dall'articolo 68 del d.lgs. 112/1999, mentre i dati indicano l'articolo 84 come vigente. Occorre verificare eccezioni e disciplina transitoria. Anche \"intendente di finanza\" indica un ufficio superato.",
+      "grok47": "\"intendente di finanza\": ufficio soppresso dal riordino del Ministero delle finanze (d.lgs. 300/1999; funzioni alle agenzie fiscali dal 2001). Il rinvio all'art. 84 del d.P.R. 28 gennaio 1988, n. 43 risulta in vigore.",
+      "neon": "Rinvio all'art. 84 del d.P.R. 28 gennaio 1988, n. 43, abrogato dall'art. 68, comma 1, del d.lgs. 13 aprile 1999, n. 112 (salve le sole norme transitorie degli artt. 57-60) senza clausola di corrispondenza; inoltre obsolescenza di \"intendente di finanza\" e \"concessionario\" (da verificare anche l'eventuale abrogazione della l.r. Sicilia 35/1990)."
+     }
+    },
+    {
+     "n": 141,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "refuso",
+      "glm54": "ok",
+      "grok47": "refuso",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "\"2 bis.Il\": manca lo spazio dopo il punto nel testo sostitutivo.",
+      "glm54": "rinvio al D.M. 8 maggio 2003 n. 203 corretto (titolo e quota del 30 per cento); «l.r. 38/2007» senza data ma identificabile; spazio mancante in «2 bis.Il programma», di scarso rilievo",
+      "grok47": "\"2 bis.Il programma\": manca lo spazio dopo il punto",
+      "neon": "rinvii alla l.r. Toscana 38/2007 e all'art. 3 del d.m. 8 maggio 2003, n. 203 corretti e vigenti"
+     }
+    },
+    {
+     "n": 146,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "rinvio_abrogato",
+      "glm54": "errore_banca_dati",
+      "grok47": "rinvio_abrogato",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "Il rinvio all'articolo 4 della legge 390/1991 riguarda una disposizione abrogata dall'articolo 23 del d.lgs. 68/2012. Anche la legge regionale esaminata è dichiarata abrogata: il rilievo riguarda il testo storico. Presente inoltre \"allart.\" senza apostrofo.",
+      "glm54": "\"allart. 4\": apostrofo mancante, difetto ricorrente della banca dati Puglia (vedi n. 43 e 194); legge 390/1991: estremi corretti, contenuto dell'art. 4 non verificabile",
+      "grok47": "\"allart. 4 della legge n. 390 del 1991\": l'art. 4 della legge 2 dicembre 1991, n. 390 è stato abrogato dal d.lgs. 29 marzo 2012, n. 68, senza clausola di corrispondenza indicata; anche refuso \"allart.\" per \"all'art.\"",
+      "neon": "Atto già abrogato secondo la fonte (la l. 390/1991 è stata abrogata successivamente dal d.lgs. 68/2012); \"allart.\" senza apostrofo è un errore sistematico di trascrizione della banca dati Puglia"
+     }
+    },
+    {
+     "n": 156,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "errore_banca_dati",
+      "grok47": "refuso",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "Dopo il comma 6 compaiono una nota, un periodo iniziato con \"l'inizio dei lavori\" e un altro comma 2; il testo termina con \"autorizzazion\". Estrazione mescolata e incompleta; anche \"sene inamovibili\" richiede confronto con l'originale.",
+      "glm54": "Testo del comma 6 mescolato con frammenti di altri commi (note 7 e 8 e comma 2 dello stesso articolo) e chiusura '.”.' spuria; la nota 7 cita la l.r. 1 dicembre 2025 n. 47 (Calabria) da controllare",
+      "grok47": "«capannoni e sene inamovibili» per «serre inamovibili». Il comma è inoltre mescolato con la nota sulla l.r. 1° dicembre 2025, n. 47 e con commi successivi (errore_banca_dati).",
+      "neon": "Testo estratto dal PDF della banca dati corrotto: chiude il comma 6 con '.”.' da nota a piè di pagina, inserisce la nota 7 e un frammento del comma 1 (\"l'inizio dei lavori... 8 disposizione...\"), seguito dal comma 2 con errore OCR \"sene\" per \"serre\"."
+     }
+    },
+    {
+     "n": 161,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "rinvio_abrogato",
+      "astra": "superato_salvato",
+      "glm54": "ok",
+      "grok47": "ok",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "lettura1": "l.r. Lazio 39/1996 (vigente) attua \"art. 17, comma 6 ter, legge 183/1989\": legge abrogata (d.lgs. 152/2006); Normattiva la da' abrogata senza nota datata",
+      "lettura2": "art. 17 L. 183/1989, legge abrogata",
+      "astra": "La legge n. 183/1989 è stata abrogata dall'art. 175, comma 1, del d.lgs. n. 152/2006; il comma 2 conserva i rinvii riferendoli alle corrispondenti disposizioni della parte terza.",
+      "glm54": "rinvii alla L. 183/1989 art. 17 comma 6-ter, al D.L. 5 ottobre 1993 n. 398 e alla L. 4 dicembre 1993 n. 493 corretti",
+      "neon": "\"articolo 17, comma 6 ter, della legge n. 183 del 1989\": legge abrogata dall'art. 175, comma 1, lett. l), del d.lgs. 3 aprile 2006, n. 152 senza clausola di corrispondenza per i rinvii normativi"
+     }
+    },
+    {
+     "n": 163,
+     "voti": {
+      "lettura1": false,
+      "lettura2": true,
+      "astra": true,
+      "glm54": true,
+      "grok47": true,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "numerazione",
+      "astra": "numerazione",
+      "glm54": "numerazione",
+      "grok47": "numerazione",
+      "neon": "numerazione"
+     },
+     "note": {
+      "lettura2": "nota ufficiale Sardegna: \"tale comma e' erroneamente indicato come 1-bis\" nella l.r. 5/1997",
+      "astra": "La nota dichiara che il comma aggiunto dall'art. 1 della l.r. Sardegna 2 gennaio 1997, n. 5 è \"erroneamente indicato come 1-bis\", mentre il testo lo presenta come 1-ter.",
+      "glm54": "Nota ufficiale: comma aggiunto dall'art. 1 della l.r. 2 gennaio 1997 n. 5, nel cui testo \"tale comma è erroneamente indicato come 1-bis\" (numerazione irregolare ammessa da nota; l.r. 5/1997 non presente nella tabella)",
+      "grok47": "Nota ufficiale nel testo: \"Nel testo della suddetta legge, tale comma è erroneamente indicato come 1-bis\" (comma aggiunto dalla l.r. 2 gennaio 1997, n. 5).",
+      "neon": "Nota ufficiale segnala errore di numerazione: \"Nel testo della suddetta legge [l.r. 5/1997], tale comma è erroneamente indicato come 1-bis\" anziché 1-ter"
+     }
+    },
+    {
+     "n": 175,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "rinvio_abrogato",
+      "grok47": "rinvio_abrogato",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "È riportata espressamente l'abrogazione dell'articolo modificativo; il titolo non costituisce un rinvio operativo a una norma abrogata.",
+      "glm54": "Rubrica con rinvio all'\"articolo 10 della legge regionale n. 12 del 2005\" (Emilia-Romagna), che la fonte dà abrogata; anche la legge citante (2014_8) è abrogata; la parola \"abrogato\" in fondo alla rubrica è un'etichetta di stato della banca dati",
+      "grok47": "Rinvio all'«articolo 10 della legge regionale n. 12 del 2005», atto abrogato; nel testo compare «abrogato», senza clausola di corrispondenza.",
+      "neon": "Articolo e legge entrambi dichiarati abrogati dalla fonte."
+     }
+    },
+    {
+     "n": 177,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok_non_errore:da_verificare",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "rinvio_abrogato",
+      "grok47": "rinvio_abrogato",
+      "neon": "ok"
+     },
+     "note": {
+      "lettura1": "l.r. Marche 16/2023 finanzia l.r. 4/2022 che la banca dati marca abrogata (data ignota)",
+      "astra": "La l.r. Marche 17 marzo 2022, n. 4, richiamata per l'articolo 2, risulta abrogata nei dati forniti. Occorre accertare la decorrenza dell'abrogazione e gli effetti sul finanziamento riferito al 2023.",
+      "glm54": "Rinvio alla l.r. 17 marzo 2022 n. 4 (Marche), dichiarata abrogata dalla fonte; da controllare quale atto l'ha abrogata e se prevede una clausola di corrispondenza",
+      "grok47": "Rinvio alla legge regionale 17 marzo 2022, n. 4, e al suo articolo 2: la fonte indica la l.r. 4/2022 abrogata, senza clausola di corrispondenza",
+      "neon": "Autorizzazione di spesa storica limitata all'anno 2023 (la l.r. 4/2022 risulta successivamente abrogata)"
+     }
+    },
+    {
+     "n": 180,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "ok",
+      "grok47": "refuso",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "Le colonne italiana e tedesca sono intercalate, con parole spezzate come \"pro- ... vinciale\"; il testo termina con \"quest’ult\".",
+      "glm54": "testo bilingue a due colonne: \"pro- vinciale\", \"costru- zione\", \"cubatu- ra\" sono artefatti di sillabazione della banca dati; rinvio alla l.p. 11 agosto 1997 n. 13 corretto",
+      "grok47": "Sillabazione rimasta nel testo bilingue interfogliato: \"pro- vinciale\", \"be- standen\", \"mo- mento\", \"conces- sione\", \"cubatu- ra\"; testo troncato a \"quest'ult\"",
+      "neon": "Testo bilingue estratto da PDF a due colonne mescolate riga per riga con sillabazioni di fine riga; si tratta di una novella del 2003 all'art. 107 della l.p. 13/1997."
+     }
+    },
+    {
+     "n": 183,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "ok",
+      "glm54": "refuso",
+      "grok47": "ok",
+      "neon": "ok"
+     },
+     "note": {
+      "glm54": "\"a' termini di legge\": apostrofo al posto della i (\"ai\"), refuso se non grafia arcaizzante voluta, da controllare nel testo originale; legge 26 giugno 1974 n. 268: estremi corretti",
+      "neon": "Rinvio regolare alla legge 24 giugno 1974, n. 268, in vigore."
+     }
+    },
+    {
+     "n": 184,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": true,
+      "grok47": false,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "errore_banca_dati",
+      "glm54": "refuso",
+      "grok47": "ok",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "È fornita soltanto la rubrica dell'articolo 15, senza la disposizione che modifica l'articolo 4 della l.r. Liguria 40/2009.",
+      "glm54": "rubrica con parentesi non chiusa: \"(Modifica all'articolo 4 della legge regionale 7 ottobre 2009, n. 40 (Testo unico della normativa in materia di sport)\" manca una \")\" finale; verificare sul testo originale; rinvio alla l.r. 40/2009 corretto"
+     }
+    },
+    {
+     "n": 188,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": true,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "rinvio_sbagliato",
+      "glm54": "ok",
+      "grok47": "rinvio_abrogato",
+      "neon": "errore_banca_dati"
+     },
+     "note": {
+      "astra": "\"così come modificata dall'art. 5 della presente legge\": l'articolo mostrato è proprio l'art. 5 e non modifica l'art. 29 della l.r. n. 55/1986; il rinvio interno non corrisponde al contenuto riportato.",
+      "glm54": "rinvii alla l.r. 11 settembre 1986 n. 55 (artt. 29 e 30): legge abrogata con l.r. 96/1996 art. 38 secondo la nota, rinvio storico",
+      "grok47": "Rinvio all'art. 29 e all'art. 30 della L.R. 11 settembre 1986, n. 55, indicata abrogata dalla fonte; inoltre \"modificata dall'art. 5 della presente legge\" mentre l'art. 5 non contiene quella modifica",
+      "neon": "atto regionale già dichiarato abrogato dalla fonte (dalla l.r. 96/1996, nota 2 inclusa nel testo con parentesi quadra); la l.r. 55/1986 citata è anch'essa abrogata ma il comma non è più vigente (si nota comunque il probabile auto-rinvio improprio \"modificata dall'art. 5 della presente legge\" dentro l'art. 5)"
+     }
+    },
+    {
+     "n": 192,
+     "voti": {
+      "lettura1": true,
+      "lettura2": true,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "rinvio_abrogato",
+      "lettura2": "rinvio_abrogato",
+      "astra": "superato_salvato",
+      "glm54": "superato_salvato",
+      "grok47": "da_verificare",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "lettura1": "l.r. Sardegna 2011: \"ai sensi dell'articolo 69 del d.lgs. 163/2006\" ancora nel testo, codice abrogato 2016",
+      "lettura2": "art. 69 d.lgs. 163/2006 nel testo 2011",
+      "astra": "Il d.lgs. 163/2006, incluso l'art. 69, è abrogato dall'art. 217 del d.lgs. 50/2016; il comma 2 conserva i richiami per le disposizioni corrispondenti. L'art. 226, comma 5, del d.lgs. 36/2023 dispone la successiva corrispondenza dei richiami al d.lgs. 50/2016.",
+      "glm54": "Rinvio all'art. 69 del d.lgs. 12 aprile 2006 n. 163 (clausole sociali), abrogato il 18 aprile 2016 dal d.lgs. 50/2016, che all'art. 216 rinvia alla tabella di corrispondenza dell'allegato I (art. 69 -> art. 68 d.lgs. 50/2016); art. 5 della legge 381/1991 in vigore",
+      "grok47": "\"articolo 69 del decreto legislativo 12 aprile 2006, n. 163\": atto e articolo abrogati il 18 aprile 2016 (dato del file). Va verificato se la clausola di corrispondenza del d.lgs. 50/2016, e poi del d.lgs. 36/2023, salvi ancora al 8 dicembre 2026 il rinvio diretto al codice del 2006. In coda, avviso di rettifica che riguarda il comma 8, non il comma 9.",
+      "neon": "\"articolo 69 del decreto legislativo 12 aprile 2006, n. 163\": atto e articolo abrogati dal 18 aprile 2016 (d.lgs. 50/2016, art. 217) senza clausola di corrispondenza"
+     }
+    },
+    {
+     "n": 194,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": false,
+      "neon": true
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "da_verificare",
+      "glm54": "errore_banca_dati",
+      "grok47": "da_verificare",
+      "neon": "rinvio_abrogato"
+     },
+     "note": {
+      "astra": "Il rinvio all'art. 296 del testo unico approvato con r.d. 14 settembre 1931, n. 1175 riguarda la precedente disciplina dei tributi locali, interessata dalle abrogazioni del d.lgs. 507/1993. Occorre verificare la disposizione specifica e il regime transitorio. Il testo perde inoltre sistematicamente gli apostrofi.",
+      "glm54": "apostrofi mancanti sistematici (\"dellammenda\", \"dellarticolo\", \"questultimo\", \"dellammontare\", \"lazione\", \"loccupazione\", \"delloblazione\"): banca dati Puglia; rinvio all'art. 296 del T.U. 14.9.1931 n. 1175 corretto",
+      "grok47": "\"art. 296 del T.U. 14.9.1931, n. 1175\": il testo unico della finanza locale è abrogato dal d.lgs. 267/2000; da accertare se operi una clausola di corrispondenza. Apostrofi cadute in modo sistematico (\"dellammenda\", \"allart.\", \"nellart.\", \"loccupazione\")",
+      "neon": "\"art. 296 del T.U. 14.9.1931, n. 1175\": disposizione abrogata (taglia-leggi d.lgs. 212/2010 / l. 246/2005 e riforma sanzioni d.lgs. 472-473/1997) senza clausola di corrispondenza; inoltre apostrofi omessi (\"dellammenda\", \"allart.\", ecc.) per errore sistematico della banca dati Puglia"
+     }
+    },
+    {
+     "n": 195,
+     "voti": {
+      "lettura1": false,
+      "lettura2": false,
+      "astra": false,
+      "glm54": false,
+      "grok47": true,
+      "neon": false
+     },
+     "esiti": {
+      "lettura1": "ok",
+      "lettura2": "ok",
+      "astra": "superato_salvato",
+      "glm54": "ok",
+      "grok47": "rinvio_abrogato",
+      "neon": "ok"
+     },
+     "note": {
+      "astra": "Il richiamo alla dichiarazione di inizio attività dell'articolo 19 della legge 241/1990 è superato dalla SCIA. L'articolo 49, comma 4-ter, del decreto-legge 78/2010, convertito dalla legge 122/2010, dispone la sostituzione dei riferimenti alla DIA nelle norme statali e regionali.",
+      "glm54": "comma modificativo dell'art. 1, comma 76, della l.r. 11/2008 (Nuove norme in materia di commercio), oggi abrogata: rinvio storico corretto; rinvii all'art. 19 legge 241/1990 e all'art. 9 legge 69/2009 corretti",
+      "grok47": "\"L.R. 16 luglio 2008, n. 11\" risulta abrogata (dato del file): la novella sostituisce il comma 76 dell'art. 1 senza clausola di corrispondenza. I rinvii alla l. 241/1990, art. 19, e alla l. 69/2009, art. 9, risultano in vigore.",
+      "neon": "Novella sostitutiva di comma della l.r. Abruzzo 16 luglio 2008, n. 11 (successivamente abrogata): disposizione modificativa esaurita (ok storico), senza difetti nel testo."
+     }
+    }
+   ],
+   "aggiudicato": {
+    "aggiudicati": 65,
+    "stretto": {
+     "commi": 12,
+     "quota": 0.06,
+     "wilson95": [
+      0.0347,
+      0.1019
+     ],
+     "n": [
+      8,
+      11,
+      17,
+      26,
+      58,
+      76,
+      78,
+      127,
+      161,
+      163,
+      188,
+      194
+     ]
+    },
+    "largo": {
+     "commi": 19,
+     "quota": 0.095,
+     "wilson95": [
+      0.0617,
+      0.1436
+     ],
+     "n": [
+      8,
+      11,
+      15,
+      17,
+      26,
+      58,
+      63,
+      76,
+      78,
+      80,
+      88,
+      106,
+      121,
+      127,
+      129,
+      161,
+      163,
+      188,
+      194
+     ]
+    },
+    "non_determinabile": [
+     38,
+     39,
+     46,
+     177,
+     192
+    ],
+    "per_esito": {
+     "errore_banca_dati": 16,
+     "errore_data": 1,
+     "non_determinabile": 5,
+     "numerazione": 1,
+     "obsolescenza": 1,
+     "ok": 24,
+     "refuso": 11,
+     "rinvio_abrogato": 4,
+     "rinvio_sbagliato": 2
+    },
+    "per_lettore": {
+     "lettura1": {
+      "segnalati": 7,
+      "confermati": 6,
+      "trovati_su_largo": "6/19",
+      "trovati_su_stretto": "2/12"
+     },
+     "lettura2": {
+      "segnalati": 12,
+      "confermati": 11,
+      "trovati_su_largo": "11/19",
+      "trovati_su_stretto": "6/12"
+     },
+     "astra": {
+      "segnalati": 23,
+      "confermati": 14,
+      "trovati_su_largo": "14/19",
+      "trovati_su_stretto": "8/12"
+     },
+     "glm54": {
+      "segnalati": 20,
+      "confermati": 10,
+      "trovati_su_largo": "10/19",
+      "trovati_su_stretto": "6/12"
+     },
+     "grok47": {
+      "segnalati": 39,
+      "confermati": 15,
+      "trovati_su_largo": "15/19",
+      "trovati_su_stretto": "9/12"
+     },
+     "neon": {
+      "segnalati": 22,
+      "confermati": 16,
+      "trovati_su_largo": "16/19",
+      "trovati_su_stretto": "10/12"
+     }
+    }
+   }
+  }
+ },
+ "stima": {
+  "metodo": "scripts/copertura.py (Stato: 52.541 commi con testo consolidato + 64.207 solo originale, fattore 0,5-1,5 sui secondi) e scripts/scrivi_risultati.py (Regioni: 232.629 x 128/200, poi x 24.869/20.271)",
+  "riproduzione": {
+   "statale": {
+    "calcolato": [
+     2623,
+     6421,
+     14258
+    ],
+    "pubblicato": [
+     2623,
+     6421,
+     14258
+    ]
+   },
+   "regionale_letti": {
+    "calcolato": [
+     5166,
+     8933,
+     15171
+    ],
+    "pubblicato": [
+     5166,
+     8933,
+     15171
+    ]
+   },
+   "regionale_tutti": {
+    "calcolato": [
+     6338,
+     10959,
+     18612
+    ],
+    "pubblicato": [
+     6338,
+     10959,
+     18612
+    ]
+   }
+  },
+  "pubblicata": [
+   8961,
+   17380,
+   32870
+  ],
+  "stretto": {
+   "k_stato": 15,
+   "k_regioni": 12,
+   "stato": [
+    3892,
+    8757,
+    17869
+   ],
+   "regioni": [
+    6338,
+    10959,
+    18612
+   ],
+   "totale": [
+    10230,
+    19716,
+    36481
+   ]
+  },
+  "largo": {
+   "k_stato": 16,
+   "k_regioni": 19,
+   "stato": [
+    4219,
+    9340,
+    18754
+   ],
+   "regioni": [
+    11270,
+    17352,
+    26230
+   ],
+   "totale": [
+    15489,
+    26692,
+    44984
+   ]
+  }
+ }
+}
