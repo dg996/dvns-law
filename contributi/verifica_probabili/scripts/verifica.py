@@ -62,6 +62,12 @@ def copertura(frase, testo):
     return m.size / len(a)
 
 
+def senza_note(testo):
+    """Il testo dell'articolo senza le note redazionali in fondo alla pagina («Note all'art. …»)."""
+    fine = re.search(r"(?im)^\s*Note? all'art", testo)
+    return testo[:fine.start()] if fine else testo
+
+
 def main():
     radice, uscita = sys.argv[1], sys.argv[2]
     cache = sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/.cache/dvns-law/normattiva")
@@ -89,6 +95,7 @@ def main():
             righe.append(r)
             continue
         testo, dal = estrai(open(f, encoding="utf-8", errors="replace").read())
+        testo = senza_note(testo)
         r["in_vigore_dal"] = dal
         if not testo:
             r.update(esito="non_conclusivo", ragione="testo dell'articolo non trovato nella pagina", verifica="lettura_manuale")
@@ -101,7 +108,9 @@ def main():
         r["copertura_frase"] = f"{cop:.2f}"
         r["estratto"] = norm(testo)[max(0, i - 120): i + len(norm(e["rinvio"])) + 120] if i >= 0 else norm(testo)[:240]
         atto_intero = "~art" not in url
-        if re.search(r"\(\(\s*(?:articolo|art\.)\s+(?:abrogato|soppresso)", testo, re.I) or norm(testo).startswith("art") and re.search(r"\b(?:articolo|art) (?:abrogato|soppresso)\b", norm(testo)[:200]):
+        # La nota di un articolo abrogato sta subito dopo l'intestazione: non si cerca nel resto del testo,
+        # dove un articolo di modifica può riportare note di altri articoli.
+        if re.search(r"\(\(\s*(?:articolo|art\.)\s+(?:abrogato|soppresso)", testo[:300], re.I):
             r.update(esito="non_confermato", ragione="la pagina dà l'articolo citante come abrogato")
         elif pres and cop >= 0.8:
             r.update(esito="confermato", ragione="rinvio e frase nel testo vigente")

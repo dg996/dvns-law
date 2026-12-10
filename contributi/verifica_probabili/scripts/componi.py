@@ -13,8 +13,8 @@ proposta:
 - superato: esito non_confermato, l'errore registrato non è più nel testo vigente;
 - probabile: tutto il resto; la colonna motivo_proposta dice perché.
 
-Lo script si ferma se una riga confermata da verifica.py non passa il controllo per comma e non ha una
-lettura a mano: una riga così non deve finire in «certo» per caso.
+Lo script si ferma se una riga non confermata da verifica.py, o confermata ma senza passare il controllo per
+comma, non ha una lettura a mano: una riga così non deve finire in «certo» o «superato» per caso.
 
 Uso: python3 componi.py <radice repository>
 """
@@ -52,7 +52,7 @@ def proposta_per(e, esito, norma, comma, mano):
             return "probabile", f"norma citata: {norma.get('esito_bersaglio', 'non controllata')}"
         if (mano or comma).get("clausola_modifica") == "si":
             return "probabile", "il rinvio sta in una clausola che modifica la norma citata (domanda 1 del report)"
-        if comma.get("esito_comma") in ("altrove", "comma_abrogato"):
+        if comma.get("esito_comma") in ("altrove", "comma_abrogato", "comma_non_trovato"):
             return "probabile", "frase e rinvio in un comma diverso da quello indicato in dove (domanda 2 del report)"
         return "certo", "frase e rinvio nel testo vigente; nota di abrogazione sulla pagina della norma citata"
     if cat == "parola_ripetuta":
@@ -74,6 +74,8 @@ def main():
         t, m, c = testo[e["id"]], mano.get(e["id"]), comma.get(e["id"], {})
         if t["esito"] == "confermato" and not m and c.get("esito_comma") not in COMMA_OK:
             sys.exit(f"{e['id']}: controllo per comma {c.get('esito_comma')!r} senza lettura a mano")
+        if t["esito"] != "confermato" and not m:
+            sys.exit(f"{e['id']}: esito automatico {t['esito']!r} senza lettura a mano")
         esito = m["esito_manuale"] if m else t["esito"]
         proposta, motivo_proposta = proposta_per(e, esito, norma.get(e["id"], {}), c, m)
         righe.append({

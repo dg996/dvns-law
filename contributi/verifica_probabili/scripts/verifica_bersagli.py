@@ -158,8 +158,10 @@ def main():
             else:
                 # La nota di un articolo abrogato sta subito dopo l'intestazione: non si cerca nel resto del
                 # testo, dove un articolo di modifica può riportare note di altri articoli.
-                art = re.search(r"~art(\d+)", url).group(1)
-                testa = re.search(rf"(?im)^\s*art(?:icolo)?\.?\s*{art}\b", testo)
+                m = re.search(rf"~art(\d+)({SUFFISSI})?!", url)
+                art, suff = m.group(1), m.group(2)
+                coda = rf"\s*-?\s*{suff}\b" if suff else rf"\b(?!\s*-?\s*{SUFFISSI}\b)"
+                testa = re.search(rf"(?im)^\s*art(?:icolo)?\.?\s*{art}{coda}", testo)
                 inizio = testa.start() if testa else 0
                 note = [m.group(0) for m in NOTA.finditer(testo[inizio:inizio + 400])
                         if not m.group(1).upper().startswith("COMMA")]

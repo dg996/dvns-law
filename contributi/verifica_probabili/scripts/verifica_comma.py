@@ -28,7 +28,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from verifica import copertura, estrai, norm, posizione  # noqa: E402
+from verifica import copertura, estrai, norm, posizione, senza_note  # noqa: E402
 
 SUFFISSI = r"(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)"
 MODIFICA = re.compile(r"\b(?:e|sono) (?:sostituit|aggiunt|inserit|soppress|abrogat)\w*\b|\ble (?:seguenti )?parole\b"
@@ -79,8 +79,7 @@ def main():
         if m:
             chiave = m.group(1) + (m.group(2) or "").lower()
             # Le note redazionali in fondo alla pagina («Note all'art. …») non sono testo di legge.
-            fine = re.search(r"(?im)^\s*Note all'art", testo)
-            blocchi = commi_tutti(testo[:fine.start()] if fine else testo).get(chiave) or []
+            blocchi = commi_tutti(senza_note(testo)).get(chiave) or []
             if not blocchi:
                 out["esito_comma"] = "comma_non_trovato"
             else:
