@@ -5,6 +5,7 @@ Ingressi, nella cartella contributi/verifica_probabili/:
 - controlli/norma_citata.csv    (verifica_bersagli.py: la norma citata è abrogata, o la disposizione citata manca)
 - controlli/comma.csv           (verifica_comma.py: lo stesso confronto sul solo comma indicato)
 - lettura_manuale.tsv           (letture a mano; la colonna clausola_modifica è decisa da chi legge)
+- lettura_parole.tsv            (lettura caso per caso delle parole ripetute confermate)
 
 esito: la lettura a mano, se c'è; altrimenti verifica.py.
 
@@ -32,7 +33,7 @@ def leggi(percorso, sep=","):
         return {r["id"]: r for r in csv.DictReader(f, delimiter=sep)}
 
 
-def proposta_per(e, esito, norma, comma, mano):
+def proposta_per(e, esito, norma, comma, mano, parole=None):
     """(proposta, motivo_proposta) per un errore."""
     cat = e["categoria"]
     if esito == "non_confermato":
@@ -57,8 +58,14 @@ def proposta_per(e, esito, norma, comma, mano):
         return "certo", "frase e rinvio nel testo vigente; nota di abrogazione sulla pagina della norma citata"
     if cat == "parola_ripetuta":
         # CONTRIBUTING.md: le classi a precisione bassa passano a «certo» solo caso per caso. Un confronto di
-        # stringhe non distingue un refuso da un'intestazione di tabella appiattita (E00864, E00870, E00880).
-        return "probabile", "parola ripetuta nel testo vigente; classe da passare a «certo» solo caso per caso (CONTRIBUTING.md)"
+        # stringhe non distingue un refuso da un'intestazione di tabella appiattita (E00864, E00870, E00880):
+        # decide la lettura caso per caso in lettura_parole.tsv.
+        caso = (parole or {}).get("esito_caso")
+        if caso == "refuso_nel_testo":
+            return "certo", "parola ripetuta nel testo normativo vigente, letta caso per caso (lettura_parole.tsv)"
+        if caso:
+            return "probabile", f"lettura caso per caso: {caso} (lettura_parole.tsv)"
+        return "probabile", "parola ripetuta nel testo vigente; manca la lettura caso per caso (CONTRIBUTING.md)"
     return "probabile", "categoria senza regola"
 
 
@@ -71,6 +78,20 @@ def main():
     norma = leggi(os.path.join(base, "controlli/norma_citata.csv"))
     comma = leggi(os.path.join(base, "controlli/comma.csv"))
     mano = leggi(os.path.join(base, "lettura_manuale.tsv"), sep="\t")
+    percorso_parole = os.path.join(base, "lettura_parole.tsv")
+    with open(percorso_parole, encoding="utf-8") as f:
+        ids_parole = [r["id"] for r in csv.DictReader(f, delimiter="\t")]
+    doppi = sorted({i for i in ids_parole if ids_parole.count(i) > 1})
+    if doppi:
+        sys.exit(f"id ripetuti in lettura_parole.tsv: {', '.join(doppi)}")
+    parole = leggi(percorso_parole, sep="\t")
+    ammessi = {"refuso_nel_testo", "tabella", "testo_guasto", "preambolo", "ocr"}
+    per_id = {e["id"]: e for e in errori}
+    for k, p in parole.items():
+        if p["esito_caso"] not in ammessi:
+            sys.exit(f"{k}: esito_caso {p['esito_caso']!r} non ammesso in lettura_parole.tsv")
+        if per_id.get(k, {}).get("categoria") != "parola_ripetuta":
+            sys.exit(f"{k}: in lettura_parole.tsv ma non è una parola ripetuta «probabile»")
     righe = []
     for e in errori:
         t, m, c = testo[e["id"]], mano.get(e["id"]), comma.get(e["id"], {})
@@ -79,7 +100,9 @@ def main():
         if t["esito"] != "confermato" and not m:
             sys.exit(f"{e['id']}: esito automatico {t['esito']!r} senza lettura a mano")
         esito = m["esito_manuale"] if m else t["esito"]
-        proposta, motivo_proposta = proposta_per(e, esito, norma.get(e["id"], {}), c, m)
+        if e["categoria"] == "parola_ripetuta" and esito == "confermato" and e["id"] not in parole:
+            sys.exit(f"{e['id']}: parola ripetuta confermata senza riga in lettura_parole.tsv")
+        proposta, motivo_proposta = proposta_per(e, esito, norma.get(e["id"], {}), c, m, parole.get(e["id"]))
         righe.append({
             "id": e["id"], "categoria": e["categoria"], "testo_citante": t["testo_citante"],
             "link_controllato": re.sub(r"\s+", " | ", m["link_controllato"].strip()) if m else t["link_citante"],
