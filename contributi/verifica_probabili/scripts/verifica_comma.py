@@ -8,8 +8,9 @@ testo vigente in cache e ripete il confronto lì.
 Esiti:
 - confermato_comma: il rinvio e almeno l'80% della frase sono nel primo comma con il numero indicato
   (le note redazionali «Note all'art.» in fondo alla pagina sono tolte prima);
-- comma_ripetuto: rinvio e frase stanno in un comma con lo stesso numero che viene dopo il primo (succede
-  negli articoli di modifica, che riportano testo con commi numerati): serve una lettura a mano;
+- comma_ripetuto: rinvio e frase stanno in un comma con lo stesso numero che viene dopo il primo, o il numero
+  è ripetuto e il primo comma sta tra virgolette (succede negli articoli di modifica, che riportano testo con
+  commi numerati): serve una lettura a mano;
 - comma_abrogato: il comma indicato è sostituito da una nota di abrogazione o soppressione;
 - altrove: il comma esiste ma il rinvio o la frase non ci sono (possono essere in un altro comma);
 - comma_non_trovato: il comma indicato non si trova nel testo della pagina;
@@ -47,6 +48,12 @@ def clausola_di_modifica(testo, rinvio):
     return bool(APERTURA.match(t)) and 0 <= i < 250 and bool(MODIFICA.search(t))
 
 
+def tra_virgolette(testo, pos):
+    """Vero se la posizione pos sta dentro un testo tra virgolette («…» o "…"), contando quelle prima di pos."""
+    prima = testo[:pos]
+    return prima.count("«") > prima.count("»") or (prima.count('"') + prima.count("“") + prima.count("”")) % 2 == 1
+
+
 def commi_tutti(testo):
     """Dizionario numero del comma -> lista dei testi con quel numero, nell'ordine della pagina.
 
@@ -79,7 +86,8 @@ def main():
         if m:
             chiave = m.group(1) + (m.group(2) or "").lower()
             # Le note redazionali in fondo alla pagina («Note all'art. …») non sono testo di legge.
-            blocchi = commi_tutti(senza_note(testo)).get(chiave) or []
+            base = senza_note(testo)
+            blocchi = commi_tutti(base).get(chiave) or []
             if not blocchi:
                 out["esito_comma"] = "comma_non_trovato"
             else:
@@ -97,7 +105,10 @@ def main():
                 out["estratto_comma"] = piatto[max(0, pos - 120): pos + 200] if pos >= 0 else piatto[:300]
                 out["copertura_comma"] = f"{cop:.2f}"
                 intorno = corpo
-                if buoni and scelto == 0:
+                # Con un numero ripetuto, anche il primo blocco può essere testo riportato: se sta tra virgolette
+                # non si conferma da solo.
+                riportato = len(blocchi) > 1 and tra_virgolette(base, base.find(blocchi[0]))
+                if buoni and scelto == 0 and not riportato:
                     out["esito_comma"] = "confermato_comma"
                 elif buoni:
                     out["esito_comma"] = "comma_ripetuto"
