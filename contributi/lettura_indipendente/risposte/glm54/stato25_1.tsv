@@ -1,0 +1,26 @@
+n	esito	nota
+153	ok	rinvio all'art. 52 del d.lgs. 159/2011 (Diritti dei terzi) corretto
+171	ok	comma abrogato; il rinvio alla legge 30 dicembre 2021, n. 234 (bilancio 2022) è corretto
+152	ok	rinvio all'art. 35 del d.lgs. 159/2011 (Nomina e revoca dell'amministratore giudiziario) corretto
+48	ok	rinvio all'art. 4, comma 4, del d.lgs. 165/2001 corretto
+58	ok	rinvio all'art. 74 del d.l. 112/2008 (Riduzione degli assetti organizzativi), convertito dalla legge 133/2008, corretto
+181	ok	rinvio ai commi 4 e 5 dell'art. 8 del d.l. 144/2022 (enti del terzo settore), convertito dalla legge 175/2022, corretto
+71	errore_banca_dati	refuso "PRESENTRE" (per "PRESENTE") nella nota di abrogazione, che è testo della banca dati e non della legge; il rinvio alla legge 27 dicembre 2019, n. 160 è corretto
+88	obsolescenza	cita il "Dipartimento delle dogane e delle imposte indirette", ente soppresso (dal 2012 Agenzia delle dogane e dei monopoli, oggi Agenzia delle accise, dogane e monopoli)
+188	ok	rinvii al codice delle assicurazioni private (d.lgs. 209/2005), capo VI-bis e art. 274-sexies introdotti dal comma 113, coerenti
+106	ok	rinvio all'art. 12, paragrafo 4, della direttiva (UE) 2020/262 (ridisegno dell'imposta sui prodotti energetici), direttiva esistente
+96	ok	rinvio alla direttiva 91/368/CEE del Consiglio del 20 giugno 1991 corretta
+172	ok	rinvio all'art. 1, comma 6, della legge 147/2013 (Fondo per lo sviluppo e la coesione) corretto
+38	obsolescenza	cita "l'EMEA", denominazione superata (dal 2004 Agenzia europea dei medicinali, EMA)
+9	ok	rinvio all'art. 8, comma 10, della legge 537/1993 (classi dei medicinali) corretto
+107	ok	rinvio all'art. 11 della legge 468/1978 come sostituito dall'art. 5 della legge 362/1988 corretto; norma di bilancio storica
+59	ok	rinvio all'art. 20, comma 4, del d.lgs. 151/2005 (disposizioni transitorie) corretto
+111	ok	rinvio all'art. 3-ter del d.l. 384/1992, convertito dalla legge 438/1992, corretto
+44	refuso	virgola spuria tra soggetto e verbo: "a norma dell'articolo 38 della direttiva 2014/30/UE, e' stata avviata"; inoltre "Ministero dello sviluppo economico" è denominazione superata
+82	ok	rinvio all'art. 25 del d.P.R. 670/1972 (statuto speciale Trentino-Alto Adige, requisiti di residenza degli elettori) corretto
+20	ok	rinvii al d.lgs. 502/1992 e al d.lgs. 165/2001 corretti
+34	ok	rinvio all'art. 4 del d.lgs. 281/1997 (accordi in Conferenza permanente) corretto
+130	ok	rinvio all'art. 53, comma 14, secondo periodo, del d.lgs. 165/2001 (comunicazione degli incarichi al Dipartimento della funzione pubblica) corretto
+74	obsolescenza	"disegno di legge di stabilita'": termine superato, oggi legge di bilancio (riforma del 2012); il rinvio alla legge n. 42 del 2009 e all'art. 117 Cost. è corretto
+154	ok	rinvio all'art. 613 del codice dell'ordinamento militare (d.lgs. 66/2010) corretto
+158	ok	rinvio all'art. 7 del d.lgs. 322/1989 (Obbligo di fornire dati statistici) corretto

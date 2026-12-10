@@ -1,0 +1,51 @@
+n	esito	nota
+103	ok	
+177	da_verificare	La l.r. Marche 17 marzo 2022, n. 4, richiamata per l'articolo 2, risulta abrogata nei dati forniti. Occorre accertare la decorrenza dell'abrogazione e gli effetti sul finanziamento riferito al 2023.
+91	errore_banca_dati	Il testo mescola le colonne italiana e tedesca, include un'intestazione del Bollettino ed è troncato. Forme come "deUa" e "D.P~G.P." indicano difetti di estrazione.
+102	ok	
+20	errore_banca_dati	Al comma è accodata la nota 15 sulla sostituzione delle parole "dalle Commissioni provinciali e regionali per l'artigianato", assenti nel comma mostrato.
+144	errore_banca_dati	"I1", "30giornidalla" e la chiusura tronca "prima qualifica dir" indicano difetti di trascrizione o estrazione; non consentono di attribuire questi difetti alla legge.
+72	errore_banca_dati	La nota sulla modifica disposta dall'articolo 58 della l.r. 9/2023 è riportata due volte, la seconda preceduta dal numero "2".
+84	errore_banca_dati	Il presunto comma 6 comprende anche successive lettere modificative e un comma 2; termina con "Tassa annu". L'estrazione non rispetta i confini del comma.
+148	ok	
+183	ok	
+93	errore_banca_dati	Lo stato dichiarato "vigente" contrasta con la nota: legge abrogata dall'articolo 68, comma 1, lettera h), della l.r. Sardegna 11/2006, dalla data della convenzione prevista dall'articolo 54. La nota è inoltre duplicata.
+22	errore_banca_dati	Il testo termina a metà della disposizione modificativa, con "sono inserite le seguenti" seguito, più avanti, da "so". Il comma fornito è incompleto.
+31	ok	
+187	ok	
+39	errore_data	"Legge 30.7.1967, n. 657": la legge sulle modifiche alla disciplina dei territori montani è la legge 30 luglio 1957, n. 657. Presenti anche anomalie nelle virgolette di "Montani." e "N>>", da confrontare con l'originale.
+200	ok	
+122	errore_data	"31 dicembre 2009, n. 33": i dati forniti indicano per la l.r. Lombardia n. 33/2009 la data del 30 dicembre 2009.
+186	ok	
+198	ok	
+178	ok	
+185	errore_banca_dati	Le colonne tedesca e italiana sono intercalate; un'intestazione del Bollettino interrompe la disposizione. "provin- ciale", "segreta- rio" e "spor- tive" sono sillabazioni dell'impaginazione.
+8	refuso	"Data di entrata i vigore": manca la lettera "n" nella preposizione "in".
+90	ok	
+18	errore_banca_dati	Il testo termina con "Qua" e include nel corpo una nota sulla sostituzione della lettera b). Il comma fornito è troncato.
+97	ok	
+52	da_verificare	La l.r. Lombardia 5 dicembre 2008, n. 31, indicata come sede del testo coordinato, risulta abrogata in uno dei record forniti. Occorre verificare questo stato e la natura editoriale del rinvio.
+146	rinvio_abrogato	Il rinvio all'articolo 4 della legge 390/1991 riguarda una disposizione abrogata dall'articolo 23 del d.lgs. 68/2012. Anche la legge regionale esaminata è dichiarata abrogata: il rilievo riguarda il testo storico. Presente inoltre "allart." senza apostrofo.
+24	ok	
+147	ok	Il richiamo alla l.r. 29/2003 compare nella nota che descrive la disciplina transitoria della l.r. 4/2013; non dimostra un rinvio operativo errato.
+11	refuso	"II comma 11": la parola iniziale contiene due lettere "I" maiuscole al posto di "Il".
+132	ok	
+29	refuso	"dellUnità" e "dellart.": mancano gli apostrofi in "dell'Unità" e "dell'art.".
+135	da_verificare	Il DPR 43/1988 è interessato dall'abrogazione disposta dall'articolo 68 del d.lgs. 112/1999, mentre i dati indicano l'articolo 84 come vigente. Occorre verificare eccezioni e disciplina transitoria. Anche "intendente di finanza" indica un ufficio superato.
+124	superato_salvato	La legge 142/1990 è stata abrogata dall'articolo 274 del d.lgs. 267/2000; l'articolo 275 riconduce i rinvii alle disposizioni corrispondenti del testo unico. All'articolo 27 corrisponde l'articolo 34 sugli accordi di programma. Presenti anche "loccupazione", "dellart." e "lautorizzazione" senza apostrofo.
+33	errore_banca_dati	"â€œ" e "â€•" sono sequenze prodotte da un errore di codifica delle virgolette.
+191	ok	
+86	ok	
+184	errore_banca_dati	È fornita soltanto la rubrica dell'articolo 15, senza la disposizione che modifica l'articolo 4 della l.r. Liguria 40/2009.
+136	ok	
+27	ok	Il richiamo alla l.r. 50/1997 documenta un'abrogazione storica; la successiva abrogazione di tale legge non rende errata la nota.
+59	ok	L'omissione è dichiarata nella nota, che rinvia all'articolo modificato per il testo.
+131	ok	
+133	ok	
+49	da_verificare	Il richiamo all'articolo 25 della legge 93/1983 richiede un controllo rispetto alle abrogazioni della riforma del pubblico impiego, in particolare al d.lgs. 29/1993. Il dato fornito lo indica vigente; occorre risolvere questa possibile discordanza.
+174	ok	
+36	ok	Il richiamo identifica incarichi già conferiti secondo la l.r. 59/1986. L'abrogazione dell'atto richiamato non rende da sola errato questo riferimento storico.
+115	ok	
+151	errore_banca_dati	Le colonne tedesca e italiana sono intercalate; "inse- rito", "indivi- duati" e "consolida- to" conservano la sillabazione dell'impaginazione.
+45	rinvio_sbagliato	"Titolo X del D.Lgs. n. 114/1998": il decreto legislativo 31 marzo 1998, n. 114, non contiene un titolo X.
+41	ok

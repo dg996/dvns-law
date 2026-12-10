@@ -1,0 +1,51 @@
+n	esito	nota
+182	ok	
+168	ok	
+21	errore_banca_dati	refuso "sostitutito" (per "sostituito") nella nota di abrogazione redatta dalla banca dati regionale, non nel testo della legge; rinvii a l.r. 34/2007, l.r. 42/2011 e l.r. 14/2012 coerenti
+148	ok	
+93	errore_banca_dati	stato dichiarato "vigente" ma il testo reca la nota di abrogazione ad opera dell'art. 68, comma 1, lett. h), l.r. 2 agosto 2006 n. 11 (nota ripetuta due volte); rinvio al r.d. 23 maggio 1924 n. 827 corretto
+140	ok	
+79	ok	
+134	ok	rinvio storico alla l.r. 42/1990 (abrogata) in formula di abrogazione: corretto all'epoca
+65	ok	
+173	errore_banca_dati	stato dichiarato "vigente" ma la legge risulta abrogata dall'art. 4, comma 4, l.r. 20 ottobre 2016 n. 24 (nota nel testo, ripetuta due volte)
+46	errore_data	"Fino al 31 dicembre 1976" in una legge del 19 maggio 1982: data già trascorsa all'entrata in vigore, probabile refuso (1986?); l'articolo è stato sospeso dalla l.r. 37/1982 lo stesso giorno
+179	ok	
+90	ok	
+71	ok	
+132	ok	
+136	ok	
+195	ok	comma modificativo dell'art. 1, comma 76, della l.r. 11/2008 (Nuove norme in materia di commercio), oggi abrogata: rinvio storico corretto; rinvii all'art. 19 legge 241/1990 e all'art. 9 legge 69/2009 corretti
+108	refuso	"La trasparenza e l'imparzialità ... è garantita": errore di concordanza (dovrebbe essere "sono garantite"); rinvii a d.lgs. 33/2013 e legge 241/1990 corretti
+97	ok	
+98	ok	
+170	ok	
+15	refuso	"dell'art. 1- comma 1": trattino al posto della virgola; inoltre "ISPELS" (acronimo corretto ISPESL, ente soppresso dal d.lgs. 78/2010): obsolescenza
+180	ok	testo bilingue a due colonne: "pro- vinciale", "costru- zione", "cubatu- ra" sono artefatti di sillabazione della banca dati; rinvio alla l.p. 11 agosto 1997 n. 13 corretto
+178	ok	
+196	ok	
+144	errore_banca_dati	"I1 personale" e "I1 concorso" (per "Il"), "30giornidalla" senza spazi: errori di trascrizione della banca dati, non della legge
+19	ok	
+118	ok	
+11	errore_banca_dati	"II comma 11" (due maiuscole I per "Il"): errore di trascrizione della banca dati; rinvio all'art. 8, comma 11, della l.r. 26 gennaio 1995 n. 5 corretto
+72	ok	
+129	da_verificare	"legge 26 marzo 1999, n. 10" senza "regionale": atto non trovato tra le leggi statali; verificare se si tratta di una legge regionale veneta e se l'art. 7, comma 1, esiste
+18	ok	
+38	da_verificare	la l.r. 27 gennaio 1999 n. 5 (voga veneta) risulta abrogata nel consolidato: verificare l'atto abrogante e l'eventuale clausola di corrispondenza per la delega alla provincia di Venezia
+155	ok	
+181	errore_banca_dati	apostrofi e accenti assenti ("dall articolo", "all 8%", "quantita", "dello art. 50", "nn . 16 e 17"): artefatti di trascrizione della banca dati; rinvio all'art. 50, comma 4, legge 312/1980 corretto
+17	refuso	"sono sostituite dalla seguenti" (per "dalle seguenti"); rinvii alle l.r. 7/2005, 20/2003 e 18/2005 corretti
+157	errore_banca_dati	il testo del comma non è presente: solo la cronologia ("Sostituzione ... da l.r. 14 aprile 1986 n. 16", "Abrogazione da:" incompleta); data dell'atto mancante
+128	ok	comma abrogato nel 1989 (note della banca dati); nessun rinvio esterno nel comma
+60	ok	testo bilingue a due colonne: "del- la", "aggiun- to" artefatti di sillabazione; rinvio alla l.p. 22 ottobre 1993 n. 17 corretto
+16	ok	
+124	errore_banca_dati	apostrofi assenti ("loccupazione", "dellart. 27", "lautorizzazione"): artefatti di trascrizione; rinvio all'art. 27 legge 142/1990 corretto
+143	ok	
+77	da_verificare	"l.r. 5 dicembre 2008, n. 31" risulta abrogata nella tabella: verificare se l'atto abrogante prevede clausola di corrispondenza per il rinvio al testo coordinato
+112	obsolescenza	"Comitato regionale di controllo" (Co.Re.Co.) ente soppresso dal d.lgs. 267/2000; i rinvii al d.l. 35/1991 e alla legge di conversione 111/1991 sono storici (legge 111/1991 abrogata)
+184	refuso	rubrica con parentesi non chiusa: "(Modifica all'articolo 4 della legge regionale 7 ottobre 2009, n. 40 (Testo unico della normativa in materia di sport)" manca una ")" finale; verificare sul testo originale; rinvio alla l.r. 40/2009 corretto
+109	errore_banca_dati	stato dichiarato "vigente" ma la legge risulta abrogata dall'art. 54, comma 1, lett. c), l.r. 13 marzo 2018 n. 8 (nota nel testo); rinvio al d.p.r. 445/2000 corretto
+2	ok	
+30	ok	
+42	ok	rinvio storico alla legge 1° marzo 1986 n. 64 (piani annuali di attuazione 1998) e alla l.r. 30 maggio 1989 n. 18
+135	ok	

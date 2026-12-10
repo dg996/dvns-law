@@ -1,0 +1,26 @@
+n	esito	nota
+164	ok	
+138	ok	
+147	errore_banca_dati	il testo del comma inizia con «Per la denominazione commerciale delle materie prime si applica la tabella...» e prosegue con «b)» e «c)» senza l'introduzione («... sono apportate le seguenti modifiche: a) ...») e con le lettere private delle formule introduttive: sembra un taglio errato del comma nella banca dati; verificare il testo ufficiale dell'articolo 11, comma 5, d.lgs. 51/2017
+16	ok	comma di modifica del 2003 (conversione in euro delle sanzioni dell'art. 21 d.lgs. 261/1999); il bersaglio è stato poi abrogato dal d.lgs. 113/2014, codice del settore postale, ma il comma è esaurito (storico)
+151	ok	
+28	ok	
+49	ok	
+180	ok	
+35	ok	
+108	ok	
+155	ok	
+62	ok	
+30	ok	
+53	ok	
+27	ok	
+129	ok	
+156	ok	
+83	ok	
+47	ok	
+1	da_verificare	rinvio all'articolo 21 del d.lgs. 261/1999 (sanzioni), abrogato dal d.lgs. 113/2014 (codice del settore postale); da verificare se il regolamento 4 febbraio 2000, n. 75 sia stato abrogato a sua volta (in tal caso comma storico, ok) o se il rinvio dell'art. 7, comma 4, risulti abrogato senza clausola di corrispondenza
+125	rinvio_sbagliato	rinvio all'articolo 8, comma 8, della legge 23 aprile 1981, n. 155: quella legge modifica la disciplina delle locazioni (equo canone, legge 392/1978) e non tratta contributi figurativi per il personale in distacco sindacale; sospetto rinvio errato (si intendeva probabilmente altra legge); la legge 155/1981 è peraltro abrogata dalla legge 431/1998
+80	ok	
+161	ok	
+8	ok	
+131	ok	

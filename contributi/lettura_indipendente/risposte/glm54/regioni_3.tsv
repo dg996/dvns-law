@@ -1,0 +1,51 @@
+n	esito	nota
+198	ok	
+131	ok	
+113	ok	"n.7/2026" senza spazio nella nota redazionale: grafia della banca dati, non del comma; date degli atti modificatori coerenti con la tabella
+146	errore_banca_dati	"allart. 4": apostrofo mancante, difetto ricorrente della banca dati Puglia (vedi n. 43 e 194); legge 390/1991: estremi corretti, contenuto dell'art. 4 non verificabile
+139	ok	rinvio alla l.r. 23/2004 e all'art. 26 comma 2 della stessa legge coerenti
+100	ok	
+76	refuso	"fini a quando" al posto di "fino a quando"; il rinvio alla legge regionale approvata con deliberazione del C.R. n. 84 del 14 marzo 1996 (non ancora pubblicata) è identificabile
+58	da_verificare	rinvio all'art. 5, comma 2, della l.r. 17 dicembre 1990 n. 55 (indennità di organi di ente regionale): la fonte la dichiara abrogata; verificare se l'atto abrogante contiene clausola di corrispondenza (superato_salvato) o meno (rinvio_abrogato); l.r. 45/1988 e 16/1996 vigenti con date coerenti
+164	errore_banca_dati	"lanno" senza apostrofo e ".]" residuo di nota chiusa: difetti della banca dati Puglia; nell'intestazione accorpata "Sezioni 1 Disposizioni generali" possibile refuso (o artefatto), da controllare nel BURP; rinvio in nota alla l.r. 20/1995 coerente
+183	refuso	"a' termini di legge": apostrofo al posto della i ("ai"), refuso se non grafia arcaizzante voluta, da controllare nel testo originale; legge 26 giugno 1974 n. 268: estremi corretti
+165	ok	rinvio all'art. 54, comma 1, lett. b) del D.Lgs. 285/1992 corretto (definizione di autobus)
+80	refuso	"indi- cate": sillabazione rimasta nel testo; inoltre nell'art. 2 compaiono due commi numerati "3.": possibile numerazione irregolare (o accorpamento della banca dati), da controllare nel testo originale; rinvii agli artt. 21, 22 e 27 della legge 317/1991 e alla l.r. 33/1981 plausibili
+47	ok	
+26	errore_data	"L.R. 31 ottobre 1994, n. 32 (Nuove norme in materia di agriturismo)": la tabella regionale dà 31 maggio 1994 per la l.r. 32/1994; mese errato
+40	errore_banca_dati	"- 16 -" residuo di impaginazione dentro il comma; rinvii alle l.p. 6/2019, 12/2019, 6/2022, 9/2023 e 5/2025 con date di approvazione coerenti con la tabella
+43	errore_banca_dati	"limpegno", "lanno", "all articolo": apostrofi mancanti, difetto ricorrente della banca dati Puglia; rinvio alla l.r. 28/2001 coerente
+31	ok	
+187	ok	
+115	ok	l.r. 22 giugno 1992 n. 12 non presente nella tabella regionale: estremi non verificabili, nessun dubbio concreto; l.r. 7/2002 con data coerente
+92	ok	rinvio all'art. 33, comma 4, del D.Lgs. 267/2000 corretto
+86	ok	
+194	errore_banca_dati	apostrofi mancanti sistematici ("dellammenda", "dellarticolo", "questultimo", "dellammontare", "lazione", "loccupazione", "delloblazione"): banca dati Puglia; rinvio all'art. 296 del T.U. 14.9.1931 n. 1175 corretto
+9	ok	rinvio alla legge 25 luglio 1956 n. 860, poi abrogata dalla l. 443/1985: comma di legge abrogata, rinvio storico
+119	ok	le note sulle lettere si riferiscono ad altri commi dell'art. 7 accorpati dalla banca dati; date degli atti modificatori coerenti
+28	ok	data della l.r. 58/1976 coerente
+95	errore_banca_dati	testo bilingue mal trascritto (OCR): colonne intrecciate, "1l'art. 1 del.18", "1'9·62", "bnn", "fa Provincia", "ila", "per rutti i resi-", "Korperbehinderte": errore della banca dati; rinvio alla l.p. 27 agosto 1962 n. 9 plausibile
+44	ok	
+138	ok	numero e date del D.L. 4/2022 e della legge di conversione 25/2022 corretti; titolo del decreto riassunto in modo approssimativo ma non fuorviante
+5	ok	date della l.p. 21/1992 coerenti
+53	ok	
+185	errore_banca_dati	intestazione di pagina "Supplemento n. 4 al B.U. del 17 luglio 2025, n. 29 - Sez. gen." inserita nel comma e colonne bilingue intrecciate: artefatto della banca dati; rinvio alla l.p. 16 ottobre 1990 n. 19 plausibile
+137	ok	formula di stile; date della l.r. 5/2016 coerenti
+162	ok	data della l.r. 10/2007 coerente
+167	ok	date delle l.p. 10/2016 e 9/2017 (approvazione) coerenti con la tabella
+169	ok	rinvii al D.Lgs. 267/2000 artt. 252 e 265 e alla l.r. 9/2023 con data coerente
+188	ok	rinvii alla l.r. 11 settembre 1986 n. 55 (artt. 29 e 30): legge abrogata con l.r. 96/1996 art. 38 secondo la nota, rinvio storico
+151	ok	testo bilingue a colonne intrecciate ma leggibile; rinvio al D.Lgs. 118/2011 artt. 11-bis e 68 plausibile
+89	ok	data della l.r. 1/1975 coerente
+106	errore_banca_dati	"D. Lgs ." e "lett . c," con spazio prima del punto e parentesi chiusa mancante dopo "c": probabili artefatti di trascrizione, da controllare nel testo originale; "o invece il bilancio" formulazione anomala; estremi del D.Lgs. 118/2011 corretti
+55	ok	testo troncato nel file alla lettera h); nessun rinvio nella parte visibile
+67	ok	
+49	da_verificare	DPR 23 agosto 1988 n. 395 (norme dall'accordo intercompartimentale relativo al triennio 1988/90, art. 11): verificare esistenza e vigenza, le norme di contrattazione del triennio 1988-90 sono state sostituite; legge 93/1983 artt. 12 e 25 in vigore secondo la fonte
+45	ok	rinvio al titolo X del D.Lgs. 114/1998, poi abrogato dal D.Lgs. 114/2018: comma di legge abrogata, rinvio storico
+84	ok	rinvio all'art. 3 della legge 104/1992 corretto; testo accorpato con altri commi e troncato
+110	ok	rinvio all'art. 13, comma 1, lett. a) della legge 392/1978 corretto (superficie)
+193	ok	
+68	da_verificare	nel comma 5 accorpato rinvio all'art. 19, comma 9, della l.r. 26 novembre 2001 n. 43 (T.U. organizzazione e rapporti di lavoro ER), dichiarata abrogata dalla fonte: verificare clausola di corrispondenza dell'atto abrogante (superato_salvato o rinvio_abrogato); commi 4 e 5 con omissioni "..." e testo troncato
+73	da_verificare	legge 10 aprile 1981 n. 151 (Titolo II, Fondo nazionale per i trasporti) non trovata su Normattiva secondo il file: verificare estremi e vigenza; l'art. 49 risulta in parte abrogato dalla l.r. 20/1997 art. 36 comma 1 (nota troncata)
+33	errore_banca_dati	virgolette mal codificate ("â€œ", "â€•"): errore di encoding della banca dati; rinvio "legge regionale n. 7/03" con solo numero e anno breve, identificabile
+94	ok	data della l.r. 2/2005 coerente

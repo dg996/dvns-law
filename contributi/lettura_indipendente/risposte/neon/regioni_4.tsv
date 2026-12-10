@@ -1,0 +1,51 @@
+n	esito	nota
+142	errore_banca_dati	Numero di pagina "-9-" inserito nel testo per estrazione da PDF; rinvio all'art. 5 della l.p. 16 giugno 1983, n. 19 vigente e corretto.
+103	ok	Novella all'art. 37 della l.r. 56/1977 che sopprime il riferimento alla l. 457/1978.
+57	ok	Rinvio alla l.r. 10 dicembre 1973, n. 39 vigente; testo privo di errori.
+24	ok	Novella all'art. 20 della l.r. 4 agosto 2015, n. 15; gli apostrofi al posto degli accenti dipendono dalla codifica del testo.
+153	ok	Disposizione abrogatrice della l.r. 26 febbraio 2008, n. 3, correttamente risultante abrogata.
+162	ok	Abrogazione diretta del comma 1 dell'art. 1 della l.r. 21 agosto 2007, n. 10.
+23	ok	Norma soppressiva di fondi istituiti da leggi precedenti; i riferimenti alle l.r. 51/1982 e 30/1978 abrogate identificano i fondi soppressi o figurano nel titolo dell'atto citato.
+71	da_verificare	Rinvio all'art. 32-bis della l.r. Veneto 9 dicembre 1977, n. 72 (modificata dalla l.r. 7 settembre 1982, n. 43): la l.r. 72/1977 di contabilità regionale è stata abrogata dalla l.r. 29 novembre 2001, n. 39; da verificare se la l.r. 16/1993 sia tuttora vigente e se esista una clausola di corrispondenza.
+159	ok	Novella alla l.r. 1/2009 con rinvii al d.m. 18 aprile 2005, alla l. 244/2007 (art. 1 in vigore) e alla l.r. 3/2008 (vigente).
+151	errore_banca_dati	Testo bilingue estratto da PDF a due colonne mescolate riga per riga con sillabazioni di fine riga; rinvii alla l.p. 1/2002 e agli artt. 11-bis e 68 del d.lgs. 118/2011 corretti.
+198	ok	Abrogazione diretta del terzo e quarto comma dell'art. 12 della l.r. 54/1979.
+126	da_verificare	Rinvio all'art. 12 e all'art. 8, comma 2, del d.lgs. 29 dicembre 2003, n. 387: l'art. 12 è stato inciso/abrogato dal d.lgs. 25 novembre 2024, n. 190 (TU FER), da verificare l'eventuale sopravvivenza parziale o clausola di corrispondenza e il testo consolidato dell'art. 13 della l.r. 39/2005; presente inoltre errore_banca_dati nella segmentazione del comma (testo novellato dall'art. 7 unito agli artt. 8 e 9) e carattere spurio "dell`elettricità".
+42	ok	Riferimenti storici a capitoli di spesa del 1998 per l'esercizio 2006 (l.r. 18/1989 e l. 64/1986); "Bilancio pluriennale" in coda è la rubrica dell'articolo successivo.
+120	errore_banca_dati	Non è un comma della legge ma la nota redazionale n. 20 ("L'articolo è stato aggiunto dall'art. 1, comma 1, lett. m) della l.r. 4 luglio 2018, n. 9") estratta erroneamente come comma 20.
+152	ok	Rinvio all'art. 14, comma 1, del d.lgs. 150/2015 (Fascicolo elettronico del lavoratore) esatto e in vigore.
+176	errore_banca_dati	Apostrofi omessi nella trascrizione della banca dati regionale ("dellesercizio", "loccupazione", "dellallegato", "lacquisto"); la legge è comunque già dichiarata abrogata dalla l.r. 28/1998.
+41	ok	Rinvio all'art. 8 della l. 29 dicembre 1993, n. 580 (registro delle imprese) esatto e in vigore.
+82	ok	Rinvio alla l.r. 31 gennaio 1979, n. 10 vigente; nessun errore.
+189	ok	Rinvii alle l.r. 8/2006, 22/2006 e 19/2008 tutte vigenti per anticipazione finanziaria riferita al 2009.
+179	da_verificare	Rinvio agli artt. 5 e 6 della l.p. Bolzano 30 giugno 1983, n. 20 (consulta per i soggetti portatori di handicap): probabile abrogazione o sostituzione ad opera della l.p. 14 luglio 2015, n. 7; stato di vigenza di entrambi gli atti non indicato dalla fonte.
+160	errore_banca_dati	Testo corrotto nella banca dati regionale: "tributi erTimes New Romani" al posto di "erariali" (sostituzione automatica del nome font Arial), oltre ad apostrofi e accenti mancanti ("nell esercizio", "all art.", "contabilita").
+47	ok	Novella ai commi 1, 2 e 3 dell'art. 4 della l.r. 3/1994 (vigente) con rinvio all'art. 13 della l. 6/1989 in vigore.
+173	errore_banca_dati	La banca dati dichiara l'atto "vigente", ma il testo stesso indica che la legge è stata abrogata dall'art. 4, comma 4, della l.r. 20 ottobre 2016, n. 24 (nota inoltre duplicata).
+115	ok	Rinvii all'art. 25, comma 19, della l.r. 7/2002 (vigente) e alla l.r. 22 giugno 1992, n. 12; nessun errore rilevato.
+36	ok	Legge già dichiarata abrogata dalla fonte; il riferimento alla l.r. 59/1986 (anch'essa abrogata) non incide su una norma vigente.
+178	ok	Rinvii alla direttiva 2001/42/CE e all'art. 11 della l.p. 15 dicembre 2004, n. 10 (vigente) corretti.
+10	ok	Rinvio all'art. 75 della l.r. 23 dicembre 1977, n. 63 vigente; note redazionali coerenti.
+105	ok	Legge già dichiarata abrogata dalla fonte; il riferimento alla l.r. 9/1975 (anch'essa abrogata) non incide su una norma vigente.
+92	ok	Rinvio all'art. 33, comma 4, del d.lgs. 18 agosto 2000, n. 267 (TUEL) esatto e in vigore.
+131	ok	Disposizione di spesa del 1980 con rinvio all'art. 4 della l.r. 30 agosto 1977, n. 47; testo privo di errori.
+111	ok	Rinvio all'art. 7, commi da 21 a 30, della l.r. 6 agosto 2019, n. 13 vigente; testo corretto.
+174	ok	Novella soppressiva all'art. 10 della l.r. 20 giugno 1977, n. 30 vigente.
+123	ok	Testo del comma 8 e note redazionali in calce (l.r. 7/2024 e l.r. 19/2007 vigenti) corretti.
+109	errore_banca_dati	La banca dati dichiara l'atto "vigente", ma il testo stesso indica che la legge è stata abrogata dall'art. 54, comma 1, lett. c), della l.r. 13 marzo 2018, n. 8 (nota inoltre duplicata).
+96	errore_banca_dati	Numero di pagina "-7-" inserito nel testo ("esercizio della -7- pesca") per estrazione da PDF; rinvio alla l.p. 12 dicembre 1978, n. 60 vigente.
+90	ok	Clausola di salvezza di disposizioni transitorie del d.p.p. n. 9-99/Leg del 2002; testo corretto.
+148	ok	Legge già dichiarata abrogata dalla fonte; rinvio all'art. 22 della l.r. 4 febbraio 2002, n. 8 vigente e testo corretto.
+138	ok	Rinvii all'art. 13, commi 3 e 4, del d.l. 27 gennaio 2022, n. 4, conv. l. 25/2022, esatti e in vigore.
+113	ok	Rinvio interno corretto e note redazionali coerenti con atti tutti vigenti (fino alla l.r. 7/2026).
+175	ok	Articolo e legge entrambi dichiarati abrogati dalla fonte.
+22	ok	Novella alla l.r. 8 aprile 2011, n. 5 (vigente) con rinvio al paragrafo 2.4 della raccomandazione 2010/C200/01 della Commissione del 13 luglio 2010.
+199	errore_banca_dati	Grave corruzione OCR ed estrazione da PDF bilingue a due colonne mescolate ("Bolz~no", "iiber", "Der Obergang", "·Congregazione") con inizio comma tagliato erroneamente su "1. Janner 1976"; rinvio alla l. 698/1975 in vigore.
+180	errore_banca_dati	Testo bilingue estratto da PDF a due colonne mescolate riga per riga con sillabazioni di fine riga; si tratta di una novella del 2003 all'art. 107 della l.p. 13/1997.
+196	ok	Norma di prima applicazione con rinvii storici alle l.p. 12/1983, 15/1992, 2/1988 e 3/1998, tutte risultanti vigenti con data corrispondente.
+124	errore_banca_dati	Apostrofi omessi nella trascrizione della banca dati regionale ("loccupazione", "dellart.", "lautorizzazione"); la legge è comunque già dichiarata abrogata dalla fonte.
+185	errore_banca_dati	Testo bilingue estratto da PDF a due colonne mescolate con sillabazioni di fine riga e intestazione del B.U. ("Supplemento n. 4 al B.U. del 17 luglio 2025...") inserita nel testo.
+144	errore_banca_dati	Errori di trascrizione OCR nella banca dati regionale ("I1 personale", "I1 concorso", "30giornidalla"); la legge è inoltre dichiarata abrogata dalla fonte.
+37	ok	Novella all'art. 13, comma 3, della l.r. 30 dicembre 2020, n. 26 vigente.
+68	rinvio_abrogato	Nel comma 5 (compreso nel testo mostrato per l'art. 21, comma 3, di legge consolidata vigente) rinvio attivo "ai sensi dell'articolo 19, comma 9, della legge regionale 26 novembre 2001, n. 43", atto che risulta abrogato nella banca dati consolidata regionale (da verificare l'eventuale esistenza di una clausola di corrispondenza nell'atto abrogante).
+5	ok	Disposizioni transitorie di efficacia per modifiche alla l.p. 13 novembre 1992, n. 21 vigente; testo corretto.

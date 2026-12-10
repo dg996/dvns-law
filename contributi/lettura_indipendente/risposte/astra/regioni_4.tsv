@@ -1,0 +1,51 @@
+n	esito	nota
+50	ok	
+60	errore_banca_dati	Le versioni italiana e tedesca sono mescolate: "Im Artikel 21-bis ... Alla fine del comma 2". Il testo presenta un errore di estrazione delle colonne.
+25	ok	
+137	errore_banca_dati	Il testo del comma comprende anche "NOTE" e annotazioni sulle modifiche del 2016; queste annotazioni non fanno parte del comma.
+56	ok	
+92	ok	
+62	ok	Il comma modifica una legge successivamente abrogata; questo dato non dimostra un rinvio errato nella disposizione modificativa. La parentesi finale appare un segno editoriale.
+2	ok	
+68	errore_banca_dati	Il campione indicato come comma 3 comprende anche i commi 4, 5 e 6 e termina con "Commissione competent". Da controllare separatamente il dato di abrogazione della l.r. 43/2001 fornito nei metadati.
+28	ok	La citazione identifica la Consulta da sopprimere.
+107	ok	
+121	refuso	"Conferimento di funzioni e compiti e amministrativi": la seconda "e" è superflua.
+38	da_verificare	Il rinvio alla l.r. Veneto 27 gennaio 1999, n. 5 riguarda un atto indicato come abrogato nei dati forniti. Occorre controllare l'atto abrogante e l'eventuale clausola di corrispondenza.
+19	ok	
+134	ok	Il richiamo alla l.r. 42/1990 identifica la modifica storica della disposizione che viene abrogata.
+87	errore_banca_dati	"Capo X Fiere e mercati, e commercio" è un'intestazione aggiunta al testo del comma durante l'estrazione.
+197	ok	La disposizione mantiene espressamente applicabili le disposizioni precedenti fino all'adozione della deliberazione.
+160	errore_banca_dati	"tributi erTimes New Romani": il nome del carattere tipografico è inserito nella parola "erariali", con evidente alterazione del testo.
+23	ok	I richiami identificano i fondi soppressi e le relative disposizioni storiche; l'abrogazione indicata nei dati non dimostra un errore.
+32	ok	
+164	errore_banca_dati	Il testo comprende note di abrogazione e intestazioni successive, fino a "CAPO 2 Regime di aiuti Sezioni 1 Disposizioni generali". Compare inoltre "lanno" senza apostrofo.
+155	ok	
+192	superato_salvato	Il d.lgs. 163/2006, incluso l'art. 69, è abrogato dall'art. 217 del d.lgs. 50/2016; il comma 2 conserva i richiami per le disposizioni corrispondenti. L'art. 226, comma 5, del d.lgs. 36/2023 dispone la successiva corrispondenza dei richiami al d.lgs. 50/2016.
+10	ok	Le note sono riconoscibili come apparato editoriale; la loro numerazione non dimostra un errore nella numerazione della legge.
+16	ok	La nota dichiara l'abrogazione dell'articolo. Lo stato vigente dell'atto non implica che tutti i suoi articoli siano vigenti.
+163	numerazione	La nota dichiara che il comma aggiunto dall'art. 1 della l.r. Sardegna 2 gennaio 1997, n. 5 è "erroneamente indicato come 1-bis", mentre il testo lo presenta come 1-ter.
+125	ok	Il rinvio al Bollettino e il segno finale appartengono all'apparato editoriale; non emerge un errore nel testo normativo.
+37	ok	
+158	errore_banca_dati	Il campione dell'art. 10 comprende anche "Titolo III CONTRIBUTI Art. 11" e una parte del successivo articolo, interrotta a "fam". Il risultato "non trovato su Normattiva" riguarda una stringa estratta male.
+71	ok	
+194	da_verificare	Il rinvio all'art. 296 del testo unico approvato con r.d. 14 settembre 1931, n. 1175 riguarda la precedente disciplina dei tributi locali, interessata dalle abrogazioni del d.lgs. 507/1993. Occorre verificare la disposizione specifica e il regime transitorio. Il testo perde inoltre sistematicamente gli apostrofi.
+116	ok	Il richiamo allo Statuto riguarda l'approvazione del rendiconto del 2003; la successiva sostituzione dello Statuto non dimostra un errore in questa disposizione storica.
+106	ok	
+4	ok	
+15	refuso	"ISPELS", presente nelle lettere b) e c), deve essere "ISPESL". Inoltre, "art. 1- comma 1" presenta un trattino improprio. L'ISPESL è stato successivamente soppresso dall'art. 7 del d.l. 78/2010, con trasferimento delle funzioni all'INAIL.
+159	ok	Il testo mostrato è interrotto nella lettera e); nella parte leggibile non emerge un errore.
+120	errore_banca_dati	"L'articolo è stato aggiunto dall'art. 1..." è una nota sulle modifiche, presentata come comma 20 dell'art. 36.
+9	ok	La legge 860/1956 è stata abrogata dall'art. 12 della legge 443/1985; il campione appartiene però a una legge del 1976 dichiarata abrogata. Non emerge un rinvio attualmente operativo.
+53	ok	
+182	ok	
+142	errore_banca_dati	"-9-" tra le lettere c) e d) è un numero di pagina inserito nel testo. Il campione termina inoltre con "riunion".
+69	ok	
+14	ok	
+171	errore_banca_dati	"Capo V Salvaguardia dei territori rurali e disposizioni relative all'estensione del vincolo paesaggistico" è un'intestazione successiva incorporata nel comma.
+196	ok	I richiami identificano incarichi e concorsi del precedente ordinamento. Le date discordanti nei dati non dimostrano un errore: sono presenti anche le date provinciali corrette.
+113	ok	Le modifiche elencate sono riconoscibili come note editoriali; non emerge un errore nei richiami.
+190	ok	
+88	refuso	"agggiunto" deve essere "aggiunto"; "massofiosioterapisti" deve essere "massofisioterapisti".
+149	ok	
+13	ok	I trasferimenti riguardano espressamente gli anni 1994 e 1995; la citazione delle Comunità montane è storica.

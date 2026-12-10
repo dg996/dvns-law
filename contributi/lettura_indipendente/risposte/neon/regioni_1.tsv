@@ -1,0 +1,51 @@
+n	esito	nota
+112	rinvio_abrogato	"convertito nella legge 4 aprile 1991, n. 111": legge di conversione abrogata il 6 agosto 2008 (d.l. 112/2008, allegato A) senza clausola di corrispondenza (il d.l. 35/1991 art. 1 risulta in vigore nei dati); inoltre CoReCo e amministratore straordinario USL sono istituti obsoleti e lo stato della l.r. FVG 42/1992 non è noto
+139	ok	rinvio alla l.r. 23/2004 vigente e rinvio interno regolari
+75	ok	riferimento storico-transitorio agli impianti già autorizzati ai sensi dell'art. 9 della l. 319/1976 alla data di entrata in vigore della l.r. 15/1995
+188	errore_banca_dati	atto regionale già dichiarato abrogato dalla fonte (dalla l.r. 96/1996, nota 2 inclusa nel testo con parentesi quadra); la l.r. 55/1986 citata è anch'essa abrogata ma il comma non è più vigente (si nota comunque il probabile auto-rinvio improprio "modificata dall'art. 5 della presente legge" dentro l'art. 5)
+17	refuso	"sono sostituite dalla seguenti": refuso per "dalle seguenti" alla lettera a) del comma 1
+67	ok	rinvii all'art. 12 del d.lgs. 79/1999 e all'art. 25, primo comma, del r.d. 11 dicembre 1933, n. 1775 corretti e vigenti (la mancata rilevazione nei dati deriva dalla struttura del t.u. allegato al r.d.)
+102	ok	testo corretto; l.r. 27 novembre 2026, n. 25 citata nella nota redazionale vigente
+155	ok	nessun refuso; rinvio all'art. 7, comma 7, della l.r. Sicilia 16 aprile 2003, n. 4 regolare
+56	da_verificare	rinvio all'art. 4-ter della l.r. Sicilia 12 agosto 1980, n. 87 e all'art. 27 della l.r. 6 gennaio 1981, n. 6, non presenti nella tabella regionale: riguardano gli uffici elettorali delle soppresse unità sanitarie locali (USL) ed è probabile che siano state abrogate (insieme o prima della stessa l.r. 18/1989)
+192	rinvio_abrogato	"articolo 69 del decreto legislativo 12 aprile 2006, n. 163": atto e articolo abrogati dal 18 aprile 2016 (d.lgs. 50/2016, art. 217) senza clausola di corrispondenza
+118	ok	l.r. già dichiarata abrogata dalla fonte (testo tra parentesi quadre); rinvio all'art. 17 della l. 153/1975 vigente e testo privo di refusi
+169	ok	rinvii agli artt. 252 e 265 del d.lgs. 267/2000 e all'art. 38 della l.r. Sicilia 9/2023 corretti
+58	rinvio_abrogato	"articolo 5, comma 2, della legge regionale 17 dicembre 1990, n. 55": legge regionale risultante abrogata nella banca dati, richiamata in legge regionale vigente senza clausola di corrispondenza
+53	ok	rinvio all'art. 8 della l.r. FVG 9/2005 vigente
+86	ok	l.r. già dichiarata abrogata dalla fonte (l.r. 2/2020); rinvio alla l. 14 agosto 1991, n. 281 vigente
+76	refuso	"restano sospesi fini a quando": refuso per "fino a quando" (si segnala inoltre che la l.r. Calabria 6/1996 risulta già abrogata nella fonte)
+119	ok	testo del comma 3-bis regolare; in coda sono allegate note redazionali della banca dati riferite a lettere di altro comma (l.r. 14/2008 e l.r. 12/2020 vigenti)
+172	ok	avviso redazionale della banca dati Lombardia per comma modificativo; l.r. 4 maggio 2020, n. 9 vigente
+165	ok	rinvio all'art. 54, comma 1, lettera b), del d.lgs. 30 aprile 1992, n. 285 corretto e vigente
+73	da_verificare	rinvio al "Titolo II della legge 10 aprile 1981, n. 151" (Fondo nazionale trasporti, non trovato su Normattiva nei dati e soppresso/superato da l. 549/1995 e d.lgs. 422/1997); inoltre la nota 2 troncata indica che lo stesso art. 49 è stato abrogato dall'art. 36, comma 1, l.r. 20/1997 ("nei limiti pr..."), per cui va verificata la vigenza residua dell'articolo e della l. 151/1981
+98	ok	articolo modificativo omesso dalla banca dati Trento con rinvio alla l.p. 3 febbraio 1997, n. 2 vigente
+181	errore_banca_dati	perdita sistematica di apostrofi e accenti nella trascrizione della banca dati regionale ("dall articolo", "e suscettibile", "all 8%", "l ottava", "quantita", "anzianita", "l accordo", "e concessa", "l attribuzione", "all atto"); art. 50 l. 312/1980 vigente
+77	da_verificare	il testo è sostituito dall'avviso redazionale "Si rinvia alla l.r. 5 dicembre 2008, n. 31 , per il testo coordinato con le presenti modifiche", ma nei dati la l.r. 31/2008 presenta stato contrastante (abrogato e unknown); va verificata la vigenza della l.r. 31/2008
+70	errore_banca_dati	nei metadati della banca dati la l.r. Emilia-Romagna 14/2005 riporta la data errata 2001-11-15 (data della l.r. 40/2001 citata nel testo); inoltre l'atto risulta già abrogato dalla fonte
+46	da_verificare	l'art. 9 di una legge del 19 maggio 1982 fissa il termine "Fino al 31 dicembre 1976" in apparente contraddizione con "alla data di entrata in vigore della presente legge" (sospeso dalla l.r. 37/1982); inoltre va verificata la vigenza dell'art. 107, quarto comma, della l.r. 5 agosto 1975, n. 48 (vecchio ordinamento del personale regionale) e dello stesso art. 9
+127	rinvio_abrogato	"art. 2 della L. 30 aprile 1962, n. 283": articolo abrogato dall'art. 3, comma 1, lettera a), del d.lgs. 6 novembre 2007, n. 193 senza clausola di corrispondenza (con conseguente superamento del riferimento alle relative sanzioni di cui al d.lgs. 507/1999)
+149	ok	rinvio all'art. 7, comma 1, della l.r. Basilicata 27 gennaio 2015, n. 6 regolare
+182	ok	rinvii al d.lgs. 16 gennaio 2013, n. 13 e all'art. 4 della l. 28 giugno 2012, n. 92 corretti e vigenti
+65	ok	rinvio all'art. 4, commi 3 e 4, della l.r. Calabria 2 marzo 2005, n. 8 vigente
+114	ok	articolo modificativo omesso con puntini dalla banca dati Marche; l.r. 10 agosto 1988, n. 34 vigente
+59	ok	articolo modificativo omesso dalla banca dati Trento con rinvio alla l.p. 2 agosto 2005, n. 14 vigente
+32	ok	rinvio all'art. 3 della l.p. Bolzano 20 dicembre 2017, n. 24 regolare
+93	errore_banca_dati	la banca dati dichiara lo stato vigente, ma il testo stesso (tra parentesi quadre) e la nota redazionale indicano che la l.r. Sardegna 27/1975 è stata abrogata dall'art. 68, comma 1, lettera h), della l.r. 2 agosto 2006, n. 11
+94	ok	novella all'art. 6, comma 11, lettera b), della l.r. Veneto 3 gennaio 2005, n. 2 vigente
+95	errore_banca_dati	testo gravemente corrotto da OCR e fusione riga per riga delle due colonne italiano/tedesco ("1l'art. 1 del.18 legge provinciale", "fa Provincia", "rutti i resi-", "1.a Provincia", "sionaJ.e", "me'Zzi")
+18	ok	testo regolare (troncato solo a fine campo); l.r. 14 maggio 2009, n. 1 citata nella nota redazionale vigente
+8	refuso	"anteriormente alla data di entrata i vigore della presente legge": manca la lettera "n" in "in vigore"
+87	ok	rinvii agli artt. 37 e 38 del d.lgs. 31 marzo 1998, n. 112 vigenti (in coda è presente l'intestazione del Capo X estratta dalla banca dati)
+1	ok	disposizione abrogativa espressa dell'art. 9 della l.r. Sicilia 17 marzo 1979, n. 37 che ha esaurito il proprio effetto
+79	errore_banca_dati	testo del comma troncato nella banca dati subito dopo le virgolette di apertura ("è sostituito dal seguente: \""); manca il testo sostitutivo
+154	ok	novella al titolo della l.r. Molise 26 marzo 2015, n. 4 vigente
+108	ok	rinvii al d.lgs. 14 marzo 2013, n. 33 e alla l. 241/1990 corretti e vigenti
+9	errore_banca_dati	atto regionale già dichiarato abrogato dalla fonte (testo chiuso da parentesi quadra); la citata l. 25 luglio 1956, n. 860 è stata abrogata dalla l. 443/1985 ma il rinvio non riguarda una norma regionale vigente
+141	ok	rinvii alla l.r. Toscana 38/2007 e all'art. 3 del d.m. 8 maggio 2003, n. 203 corretti e vigenti
+29	errore_banca_dati	apostrofi omessi nella trascrizione della banca dati regionale ("dellUnità", "dellart."); l'art. 3, comma 3, del d.lgs. 502/1992 è vigente
+190	errore_banca_dati	nel testo estratto dalla banca dati è riportata solo la rubrica dell'articolo ("Art. 25 - Modifica dell'articolo 18...") e manca il testo del dispositivo
+12	ok	rinvio alla l.r. Abruzzo 15 ottobre 2008, n. 13 vigente
+60	errore_banca_dati	testo bilingue tedesco/italiano estratto da documento a due colonne con righe intrecciate, sillabazioni di colonna rimaste ("del-", "aggiun-", "se-") e chiusura delle virgolette mancante
+43	errore_banca_dati	apostrofi omessi nella trascrizione della banca dati regionale ("limpegno", "lanno", "all articolo"); l.r. 28/2001 vigente
+85	ok	rinvio alla l.r. FVG 26 luglio 1976, n. 34 vigente (testo troncato solo a fine campo)

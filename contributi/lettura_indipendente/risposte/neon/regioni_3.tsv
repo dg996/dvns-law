@@ -1,0 +1,51 @@
+n	esito	nota
+101	ok	Novella regolare all'art. 12, comma 1, della l.r. Molise 8/2015, vigente.
+19	ok	Rinvii corretti agli artt. 7 e 10 del d.lgs. 3 aprile 2018, n. 34, in vigore.
+11	errore_banca_dati	"II comma 11" al posto di "Il comma 11": tipico errore OCR della banca dati regionale (in subordine refuso tipografico); norma abrogativa della l.r. Sardegna 5/1995 senza vizi di rinvio.
+35	ok	Rinvio regolare all'art. 6 della l.r. Sicilia 5/2014; gli apostrofi per le vocali accentate ("e'") sono convenzione tipografica della GURS.
+158	ok	Testo dell'art. 10 regolare nei rinvii interni; l'art. 11 è accorpato e troncato a fine estratto nella banca dati.
+128	errore_banca_dati	Comma già abrogato dall'art. 1, comma 1, della l.r. Sardegna 7 giugno 1989, n. 27, come indicato nella stessa nota redazionale mescolata al testo con parentesi quadra residua e citazione troncata.
+50	ok	Rinvio regolare agli artt. 2 e 4 della legge 5 luglio 1982, n. 441, in vigore.
+38	rinvio_abrogato	Delega funzioni di cui alla l.r. Veneto 27 gennaio 1999, n. 5, risultante abrogata nel testo consolidato, mentre l'art. 149, comma 2, della l.r. 11/2001 è vigente (secondariamente obsolescenza del riferimento alla "provincia di Venezia").
+145	ok	Rubrica di articolo novellatore della l.r. Veneto 23 febbraio 2016, n. 7, vigente.
+167	ok	Rinvio interno regolare; le leggi provinciali nelle note redazionali (l.p. 10/2016 e l.p. 9/2017) sono vigenti e con date corrette.
+84	ok	Rinvii regolari all'art. 3 della legge 5 febbraio 1992, n. 104 (in vigore) e alla l.r. Lombardia 14 luglio 2003, n. 10 (vigente); estrazione del comma avviata dentro una novella.
+191	ok	Testo regolare; la nota redazionale rinvia alla l.r. Lombardia 12 dicembre 2003, n. 26, vigente.
+106	ok	Rinvii corretti al Titolo II e all'art. 19, comma 2, lett. c), del d.lgs. 23 giugno 2011, n. 118, in vigore.
+55	ok	Nessun rinvio esterno e nessun refuso (estratto troncato a fine testo).
+72	ok	Testo normativo del comma 3 regolare; la ripetizione della nota redazionale è rumore della banca dati.
+88	refuso	"agggiunto" (tre "g" per "aggiunto") e "massofiosioterapisti" (lettera "o" in più per "massofisioterapisti").
+136	ok	Novella soppressiva regolare alla l.r. Toscana 9 gennaio 2009, n. 3, vigente.
+44	ok	Disposizione transitoria storica sull'esercizio finanziario 1972 (ok storico) con richiamo alla legge 30 marzo 1973, n. 93.
+170	ok	Richiamo transitorio storico alle licenze "già rilasciate" ai sensi della legge 17 febbraio 1982, n. 41.
+16	ok	Articolo abrogato dall'art. 43 della l.p. Trento 13 ottobre 2017, n. 13 (vigente), correttamente indicato come "omissis".
+183	ok	Rinvio regolare alla legge 24 giugno 1974, n. 268, in vigore.
+134	ok	Norma abrogativa regolare relativa alla l.r. FVG 63/1976 (vigente) con richiamo storico alla l.r. 7 settembre 1990, n. 42 che aveva introdotto il comma abrogato.
+156	errore_banca_dati	Testo estratto dal PDF della banca dati corrotto: chiude il comma 6 con '.”.' da nota a piè di pagina, inserisce la nota 7 e un frammento del comma 1 ("l'inizio dei lavori... 8 disposizione..."), seguito dal comma 2 con errore OCR "sene" per "serre".
+132	ok	Novella soppressiva regolare all'art. 6 della l.r. Umbria 25 agosto 1978, n. 49.
+135	rinvio_abrogato	Rinvio all'art. 84 del d.P.R. 28 gennaio 1988, n. 43, abrogato dall'art. 68, comma 1, del d.lgs. 13 aprile 1999, n. 112 (salve le sole norme transitorie degli artt. 57-60) senza clausola di corrispondenza; inoltre obsolescenza di "intendente di finanza" e "concessionario" (da verificare anche l'eventuale abrogazione della l.r. Sicilia 35/1990).
+193	ok	Rinvio regolare all'art. 4, comma 52, della l.r. FVG 13/2019, vigente.
+89	ok	Rinvio regolare agli artt. 4 e 9 della l.r. Sardegna 7 gennaio 1975, n. 1, vigente.
+54	ok	Novella regolare alla l.r. Toscana 4 novembre 2011, n. 55 (vigente); la l.r. 1/2005 abrogata compare solo nel titolo della l.r. 55/2011.
+166	errore_banca_dati	Testo del comma 1 regolare (l.r. Valle d'Aosta 25/2023 vigente), ma la banca dati accoda la nota dell'art. 9 e il banner sui cookie del sito ("Questo sito utilizza cookies...").
+171	ok	Novella regolare all'art. 7 della l.r. Sardegna 4/2009, vigente.
+150	ok	Novella regolare all'art. 17 della l.r. Umbria 28 gennaio 1974, n. 10 (anomalia solo nei metadati della fonte: data 1973-02-23 per la l.r. 8/1975).
+104	ok	Rinvio regolare agli artt. 2 e 10 della l.r. FVG 6/2003, vigente.
+45	ok	Atto già abrogato dalla fonte; il titolo X del d.lgs. 31 marzo 1998, n. 114 è comunque in vigore.
+27	ok	Formula di promulgazione di atto già abrogato (l.r. Basilicata 68/1995 abrogata dalla l.r. 50/1997).
+143	ok	Norma abrogativa regolare relativa all'art. 11, comma 8, della l.r. FVG 28 dicembre 2018, n. 28, vigente.
+63	refuso	"su conforme deliberazioni": refuso per "su conforme deliberazione" (mancato accordo/vocale finale errata); il rinvio all'art. 40 del r.d. 2440/1923 è comunque storico in legge di bilancio 1977.
+80	refuso	"indi- cate": sillabazione rimasta nel testo; inoltre numerazione duplicata del comma ("3. Le procedure... 3. La giunta regionale...") e obsolescenza di "ministero dell'industria, commercio e artigianato".
+130	ok	Norma abrogativa regolare relativa all'art. 69, comma 5, della l.r. Veneto 30 gennaio 1997, n. 6.
+33	errore_banca_dati	Caratteri corrotti di codifica UTF-8 ("â€œ" e "â€•" al posto delle virgolette tipografiche) nella banca dati; nessun difetto nella norma.
+125	ok	Clausola di entrata in vigore e promulgazione di atto già abrogato.
+62	ok	Atto già abrogato; novella all'art. 15 della l.r. Molise 31/2006 (anch'essa abrogata), con parentesi quadra editoriale di testo abrogato.
+4	ok	Rinvio corretto all'art. 14 del d.lgs. 13 gennaio 2003, n. 36 (garanzie finanziarie per discariche), in vigore.
+197	ok	Norma transitoria regolare con rinvio alla l.p. Trento 27 novembre 1990, n. 32, vigente.
+187	ok	Novella regolare all'art. 19, comma 5, della l.r. Emilia-Romagna 13/2015, vigente.
+74	ok	Atto già abrogato (l.r. Emilia-Romagna 25/1999 abrogata dalla l.r. 23/2011); i rinvii alla l. 36/1994 e al d.lgs. 22/1997 (abrogati dal d.lgs. 152/2006) appartengono a testo non più vigente.
+51	errore_banca_dati	Numero di pagina PDF "- 17 -" inserito a metà frase ("come da ultimo - 17 - modificato") nella banca dati; i rinvii alle leggi provinciali vigenti e al d.p.g.p. 1-41/1987 sono regolari.
+195	ok	Novella sostitutiva di comma della l.r. Abruzzo 16 luglio 2008, n. 11 (successivamente abrogata): disposizione modificativa esaurita (ok storico), senza difetti nel testo.
+40	ok	Testo del comma 2 regolare (il numero di pagina "- 16 -" compare solo nel comma 6 accodato all'estratto); leggi provinciali citate vigenti.
+6	errore_banca_dati	Testo bilingue italiano/tedesco su due colonne fuso riga per riga con errori OCR ("geiindert", "provin-", "Lan-", "aufgeho-") e troncamento finale nella banca dati.
+69	ok	Rubrica di articolo novellatore della l.r. Veneto 20 luglio 1989, n. 22 (data corretta).
