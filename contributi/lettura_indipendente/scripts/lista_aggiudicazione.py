@@ -34,7 +34,7 @@ def main():
             es = {n: (misura.canonico(v), nt) for n, (v, nt) in L[blocco][nome].items()}
             if blocco == "regioni":
                 ins = e1 if nome == "lettura1" else e2
-                es = {n: (v if n in ins else "ok_non_errore:" + v, nt) for n, (v, nt) in es.items()}
+                es = {n: (v if n in ins or v == "da_verificare" else "ok_non_errore:" + v, nt) for n, (v, nt) in es.items()}
             lettori[nome] = es
         for l in misura.LETTORI:
             lettori[l] = misura.risposte(base, l, blocco)

@@ -1410,11 +1410,11 @@
       ]
      },
      "segnalato": {
-      "commi": 7,
-      "quota": 0.035,
+      "commi": 8,
+      "quota": 0.04,
       "wilson95": [
-       0.0171,
-       0.0705
+       0.0204,
+       0.0769
       ]
      }
     },
@@ -1428,11 +1428,11 @@
       ]
      },
      "segnalato": {
-      "commi": 12,
-      "quota": 0.06,
+      "commi": 13,
+      "quota": 0.065,
       "wilson95": [
-       0.0347,
-       0.1019
+       0.0384,
+       0.108
       ]
      }
     },
@@ -1592,40 +1592,40 @@
     },
     "segnalato": {
      "lettura1~lettura2": {
-      "kappa": 0.725,
-      "accordo": 0.975
+      "kappa": 0.649,
+      "accordo": 0.965
      },
      "lettura1~astra": {
-      "kappa": 0.227,
-      "accordo": 0.84
+      "kappa": 0.263,
+      "accordo": 0.845
      },
      "lettura1~glm54": {
-      "kappa": 0.204,
-      "accordo": 0.85
+      "kappa": 0.244,
+      "accordo": 0.855
      },
      "lettura1~grok47": {
-      "kappa": 0.163,
-      "accordo": 0.78
+      "kappa": 0.19,
+      "accordo": 0.785
      },
      "lettura1~neon": {
-      "kappa": 0.266,
-      "accordo": 0.865
+      "kappa": 0.252,
+      "accordo": 0.86
      },
      "lettura2~astra": {
-      "kappa": 0.394,
-      "accordo": 0.865
+      "kappa": 0.38,
+      "accordo": 0.86
      },
      "lettura2~glm54": {
-      "kappa": 0.342,
-      "accordo": 0.865
+      "kappa": 0.329,
+      "accordo": 0.86
      },
      "lettura2~grok47": {
-      "kappa": 0.256,
-      "accordo": 0.795
+      "kappa": 0.281,
+      "accordo": 0.8
      },
      "lettura2~neon": {
-      "kappa": 0.452,
-      "accordo": 0.89
+      "kappa": 0.437,
+      "accordo": 0.885
      },
      "astra~glm54": {
       "kappa": 0.55,
@@ -1667,7 +1667,7 @@
     },
     "segnalato": {
      "modelli": 0.551,
-     "modelli_e_originali": 0.424,
+     "modelli_e_originali": 0.427,
      "lettori": [
       "astra",
       "glm54",
@@ -1841,7 +1841,7 @@
      },
      "esiti": {
       "lettura1": "ok",
-      "lettura2": "ok_non_errore:da_verificare",
+      "lettura2": "da_verificare",
       "astra": "errore_banca_dati",
       "glm54": "errore_banca_dati",
       "grok47": "refuso",
@@ -2840,7 +2840,7 @@
       "neon": false
      },
      "esiti": {
-      "lettura1": "ok_non_errore:da_verificare",
+      "lettura1": "da_verificare",
       "lettura2": "ok",
       "astra": "da_verificare",
       "glm54": "rinvio_abrogato",

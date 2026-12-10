@@ -193,9 +193,11 @@ def main():
                 orig[nome] = {n: (canonico(v), nt) for n, (v, nt) in L["stato"][nome].items()}
         else:
             # Per le Regioni i file originali elencano come errori solo i numeri in confronto.lettura1/2;
-            # le altre righe dei TSV (errore_banca_dati, da_verificare, ok_*) non contano come errore.
+            # le altre righe dei TSV (errore_banca_dati, ok_*) non contano come errore. da_verificare resta tale:
+            # non è un errore, ma conta come segnalazione, come per i modelli e per le letture statali.
             for nome, insieme in (("lettura1", e1), ("lettura2", e2)):
-                orig[nome] = {n: (canonico(v), nt) if n in insieme else ("ok_non_errore:" + canonico(v), nt)
+                orig[nome] = {n: (canonico(v), nt) if n in insieme or canonico(v) == "da_verificare"
+                              else ("ok_non_errore:" + canonico(v), nt)
                               for n, (v, nt) in L["regioni"][nome].items()}
         tutti = {**orig, **lettori}
 
