@@ -66,6 +66,10 @@ def fam(v):
     return v
 
 
+# Esiti ammessi nelle risposte dei modelli (istruzioni_lettore.md), dopo canonico().
+NOTI = ERRORE | {"ok", "errore_banca_dati", "da_verificare", "obsolescenza", "superato_salvato"}
+
+
 def canonico(v):
     v = (v or "").strip().strip("`").lower()
     return CANONICO.get(v, v)
@@ -131,7 +135,15 @@ def risposte(base, lettore, blocco):
     if os.path.isdir(cart):
         for f in sorted(os.listdir(cart)):
             if re.fullmatch(re.escape(blocco) + r"(25)?_\d+(a\d?(n\d+)?|b)?\.tsv", f):
-                esiti.update(leggi_tsv(open(os.path.join(cart, f), encoding="utf-8").read()))
+                nuovi = leggi_tsv(open(os.path.join(cart, f), encoding="utf-8").read())
+                doppi = sorted(set(nuovi) & set(esiti))
+                if doppi:
+                    # Un comma in due file (per esempio un blocco rifatto) va risolto a mano, non dall'ordine dei nomi.
+                    sys.exit(f"{lettore}/{f}: commi già letti in un altro file: {doppi[:10]}")
+                strani = sorted({canonico(v[0] if isinstance(v, tuple) else v) for v in nuovi.values()} - NOTI)
+                if strani:
+                    sys.exit(f"{lettore}/{f}: esiti sconosciuti {strani} (aggiungili a CANONICO o a NOTI)")
+                esiti.update(nuovi)
     return esiti
 
 
