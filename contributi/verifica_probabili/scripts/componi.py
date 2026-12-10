@@ -78,11 +78,20 @@ def main():
     norma = leggi(os.path.join(base, "controlli/norma_citata.csv"))
     comma = leggi(os.path.join(base, "controlli/comma.csv"))
     mano = leggi(os.path.join(base, "lettura_manuale.tsv"), sep="\t")
-    parole = leggi(os.path.join(base, "lettura_parole.tsv"), sep="\t")
+    percorso_parole = os.path.join(base, "lettura_parole.tsv")
+    with open(percorso_parole, encoding="utf-8") as f:
+        ids_parole = [r["id"] for r in csv.DictReader(f, delimiter="\t")]
+    doppi = sorted({i for i in ids_parole if ids_parole.count(i) > 1})
+    if doppi:
+        sys.exit(f"id ripetuti in lettura_parole.tsv: {', '.join(doppi)}")
+    parole = leggi(percorso_parole, sep="\t")
     ammessi = {"refuso_nel_testo", "tabella", "testo_guasto", "preambolo", "ocr"}
+    per_id = {e["id"]: e for e in errori}
     for k, p in parole.items():
         if p["esito_caso"] not in ammessi:
             sys.exit(f"{k}: esito_caso {p['esito_caso']!r} non ammesso in lettura_parole.tsv")
+        if per_id.get(k, {}).get("categoria") != "parola_ripetuta":
+            sys.exit(f"{k}: in lettura_parole.tsv ma non è una parola ripetuta «probabile»")
     righe = []
     for e in errori:
         t, m, c = testo[e["id"]], mano.get(e["id"]), comma.get(e["id"], {})
@@ -91,6 +100,8 @@ def main():
         if t["esito"] != "confermato" and not m:
             sys.exit(f"{e['id']}: esito automatico {t['esito']!r} senza lettura a mano")
         esito = m["esito_manuale"] if m else t["esito"]
+        if e["categoria"] == "parola_ripetuta" and esito == "confermato" and e["id"] not in parole:
+            sys.exit(f"{e['id']}: parola ripetuta confermata senza riga in lettura_parole.tsv")
         proposta, motivo_proposta = proposta_per(e, esito, norma.get(e["id"], {}), c, m, parole.get(e["id"]))
         righe.append({
             "id": e["id"], "categoria": e["categoria"], "testo_citante": t["testo_citante"],

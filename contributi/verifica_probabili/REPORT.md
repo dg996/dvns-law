@@ -6,17 +6,18 @@ Un esperimento, non un parere legale. È una proposta: `risultati/` e i teoremi 
 
 - 604 errori controllati sul testo vigente all'8 dicembre 2026, il 9 dicembre 2026, da pagine Normattiva `/uri-res/`.
 - Esiti: 586 `confermato`, 11 `non_confermato`, 7 `non_conclusivo`.
-- Proposta: 540 a «certo», 11 «superati» (l'errore registrato non è più nel testo vigente), 53 restano «probabili». La colonna `motivo_proposta` di `verifica.csv` dice perché per ogni riga.
+- Proposta: 541 a «certo», 11 «superati» (l'errore registrato non è più nel testo vigente), 52 restano «probabili». La colonna `motivo_proposta` di `verifica.csv` dice perché per ogni riga.
 - Per 513 dei 515 rinvii a norma abrogata la pagina della norma citata porta la nota di abrogazione con lo stesso atto della `nota_ufficiale`; per i 77 casi in cui la nota è di un comma, la nota sta sul comma citato dal rinvio. Negli altri 2 il rinvio cita tutto l'articolo, ma è soppresso un solo comma.
 
 ## Come è stata fatta la verifica
 
-Quattro controlli, con gli script in `scripts/`:
+Quattro controlli, con gli script in `scripts/`, e una lettura caso per caso:
 
 1. **Testo che cita** (`verifica.py`). Per ogni errore la pagina di `link_citante`. Il rinvio deve esserci, a parole intere. Poi testo e `citazione` sono normalizzati (minuscolo, senza punteggiatura) e il blocco più lungo di caratteri in comune deve coprire almeno l'80% della citazione. Uscita: `controlli/testo_citante.csv`.
 2. **Norma citata** (`verifica_bersagli.py`). Per i 515 rinvii a norma abrogata, la pagina dell'articolo citato: deve avere, entro 400 caratteri dall'intestazione dell'articolo, una nota «ARTICOLO ABROGATO» o «SOPPRESSO» con lo stesso atto della `nota_ufficiale`. Se la `nota_ufficiale` è di un comma, una nota «COMMA ABROGATO» o «COMMA SOPPRESSO» deve stare nei primi 200 caratteri di un comma con il numero che il rinvio cita. Per ogni rinvio si guarda un solo articolo e un solo comma. Una pagina che mostra un articolo diverso da quello chiesto non conta (Normattiva mostra l'art. 1 quando l'articolo chiesto non esiste). Per i 3 rinvii a disposizione inesistente, il comma citato non deve essere tra i commi della pagina dell'articolo citato. Uscita: `controlli/norma_citata.csv`.
 3. **Comma** (`verifica_comma.py`). Il controllo 1 cerca in tutto l'articolo, quindi un rinvio rimasto in un altro comma conterebbe come presente. Per le 565 righe confermate dal controllo 1, quando `dove` indica un comma (340 righe), lo stesso confronto è ripetuto sul primo comma con quel numero, senza le note redazionali «Note all'art.» in fondo alla pagina. Un articolo di modifica riporta testo con i suoi commi numerati: se il confronto riesce solo su un comma con lo stesso numero più avanti, o se il primo comma con quel numero sta tra virgolette, la riga va letta a mano. Lo stesso script segna le clausole che modificano la norma citata (colonna `clausola_modifica`). Uscita: `controlli/comma.csv`.
 4. **Lettura a mano** (`lettura_manuale.tsv`, 46 righe). Le 39 righe che il controllo 1 non conferma e le 7 che il controllo 3 non conferma da solo. Ogni riga ha il link letto, un estratto copiato dalla pagina, il motivo, chi l'ha letta e, per le righe confermate, se il rinvio sta in una clausola di modifica (colonna `clausola_modifica`, decisa da chi legge).
+5. **Parole ripetute** (`lettura_parole.tsv`, 56 righe). Ogni parola ripetuta confermata nel testo vigente, letta nella sua frase: è un refuso nel testo normativo o no (vedi sotto). `componi.py` si ferma se una parola ripetuta confermata non ha una riga, se una riga non è una parola ripetuta «probabile» o se un id compare due volte.
 
 `componi.py` unisce tutto in `verifica.csv`, una riga per errore. La lettura a mano, se c'è, decide l'esito. La proposta «certo» richiede che passino tutti i controlli che valgono per la categoria; lo script si ferma se una riga non passa il controllo per comma e non ha una lettura a mano.
 
@@ -24,21 +25,21 @@ Quattro controlli, con gli script in `scripts/`:
 
 **Richieste.** 846 pagine: 567 dei testi che citano, 236 delle norme citate, 40 per le letture a mano e 3 per i rinvii a disposizione inesistente. Tutte il 9 dicembre 2026, ognuna una sola volta, poi lette dalla cache. Nel registro della cache locale (`indice.tsv`, non incluso: è fuori dal repository) l'intervallo più breve tra due di queste richieste è di 8 secondi (una volta); tutti gli altri sono di 10 secondi o più. Solo `/uri-res/`, che `robots.txt` permette; nessuna pagina di ricerca.
 
-**Chi.** I controlli 1-3 sono script. Le letture a mano, compresa quella caso per caso delle parole ripetute, sono di Claude: 39 di un'istanza separata (una, E00343, con esito rivisto da me), 7 mie; la colonna `lettore` lo dice per ogni riga. Anche questo è un modello: per questo ogni riga a mano ha estratto e link.
+**Chi.** I controlli 1-3 sono script. Le 46 letture a mano di `lettura_manuale.tsv` sono di Claude: 39 di un'istanza separata (una, E00343, con esito rivisto da me), 7 mie. Le 56 letture caso per caso di `lettura_parole.tsv` sono mie. La colonna `lettore` lo dice per ogni riga. Anche questo è un modello: per questo ogni riga a mano ha estratto e link.
 
 ## Risultati
 
 | Categoria | Errori | `confermato` | `non_confermato` | `non_conclusivo` | «certo» | «probabile» | «superato» |
 |---|---|---|---|---|---|---|---|
 | `rinvio_a_norma_abrogata` | 515 | 501 | 11 | 3 | 493 | 11 | 11 |
-| `parola_ripetuta` | 60 | 56 | 0 | 4 | 45 | 15 | 0 |
+| `parola_ripetuta` | 60 | 56 | 0 | 4 | 46 | 14 | 0 |
 | `termine_scaduto_alla_pubblicazione` | 17 | 17 | 0 | 0 | 0 | 17 | 0 |
 | `rinvio_che_si_rompera_il_2027` | 9 | 9 | 0 | 0 | 0 | 9 | 0 |
 | `rinvio_a_disposizione_inesistente` | 3 | 3 | 0 | 0 | 2 | 1 | 0 |
-| Totale | 604 | 586 | 11 | 7 | 540 | 53 | 11 |
+| Totale | 604 | 586 | 11 | 7 | 541 | 52 | 11 |
 
-**Perché 53 restano «probabili».**
-- 11 parole ripetute che la lettura caso per caso non conferma come refuso nel testo normativo (sotto).
+**Perché 52 restano «probabili».**
+- 10 parole ripetute che la lettura caso per caso non conferma come refuso nel testo normativo (sotto).
 - 17 termini scaduti: la frase è nel testo vigente, ma le date non sono ricontrollate. `METODO.md` dà a questa classe una precisione di 16/22, e in #1 passa a «certo» solo caso per caso.
 - 9 rinvii che si romperanno nel 2027: restano «probabili» come detto in #3; qui è controllata solo la frase.
 - 7 non conclusivi (sotto).
@@ -48,11 +49,13 @@ Quattro controlli, con gli script in `scripts/`:
 - 1 rinvio a disposizione inesistente non dimostrato: per l'art. 352 del r.d. 1592/1933 (E00327) Normattiva mostra l'art. 1.
 
 **Parole ripetute, lettura caso per caso (56).** `CONTRIBUTING.md` vuole questa classe a «certo» solo caso per caso. Per ognuna delle 56 parole ripetute confermate nel testo vigente, `lettura_parole.tsv` riporta la frase della pagina, l'esito e il motivo:
-- 45 `refuso_nel_testo`: la ripetizione sta in una frase di prosa del testo normativo. Passano a «certo».
-- 7 `tabella`: intestazioni o colonne di tabella fuse dal testo della pagina (E00849, E00864, E00870, E00880, E00882, E00887, E00888).
+- 46 `refuso_nel_testo`: la ripetizione sta in una frase del testo normativo, o dentro una sola cella di tabella (E00849, E00887, E00888). Passano a «certo».
+- 4 `tabella`: intestazioni o colonne di tabella fuse dal testo della pagina, con la ripetizione a cavallo di due celle (E00864, E00870, E00880, E00882).
 - 2 `preambolo`: la ripetizione sta nel preambolo («Visto…», «Considerato che…»), non nella parte normativa (E00821, E00889).
 - 1 `testo_guasto`: mancano parole intorno alla ripetizione (E00805).
-- 1 `ocr`: «la la parte» è con ogni probabilità «la Ia parte», cioè la prima parte (E00855).
+- 3 `ocr`: la correzione cambia una lettera, non toglie una parola. «la la parte» è con ogni probabilità «la Ia parte», cioè la prima parte (E00855); «in in contributo» e «un un elenco» sono con ogni probabilità «in un contributo» (E00829) e «in un elenco» (E00903).
+
+Le righe non `refuso_nel_testo` restano «probabili» e non diventano «superate»: la parola ripetuta è nel testo vigente, ma non è (o non è di sicuro) l'errore che la classe descrive. Toglierle dai risultati è una scelta di chi tiene il repository.
 
 **Superati (11).**
 - In 9 casi il comma che citava è abrogato: E00183, E00246, E00352, E00438, E00465, E00524, E00736; in E00756 e E00757 tutto l'articolo che citava.
