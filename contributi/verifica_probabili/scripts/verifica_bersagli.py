@@ -25,7 +25,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from verifica import estrai, norm  # noqa: E402
+from verifica import estrai, norm, senza_note  # noqa: E402
 from verifica_comma import commi_tutti  # noqa: E402
 
 DATA = "2026-12-08"
@@ -88,10 +88,17 @@ def controlla_inesistente(e, url, cache):
         riga["ragione"] = "pagina non in cache"
         return riga
     testo, _ = estrai(open(file, encoding="utf-8", errors="replace").read())
+    testo = senza_note(testo)
+    if not testo:
+        riga["ragione"] = "pagina senza testo dell'articolo"
+        return riga
     if not articolo_giusto(testo, url):
         riga["ragione"] = f"la pagina mostra un altro articolo ({norm(testo)[:20]!r})"
         return riga
     numeri = sorted(commi_tutti(testo))
+    if riga["comma_citato"] and not numeri:
+        riga["ragione"] = "la pagina non ha commi numerati"
+        return riga
     if riga["comma_citato"]:
         presente = riga["comma_citato"] in numeri
         riga["esito_bersaglio"] = "esiste" if presente else "inesistente"
@@ -125,6 +132,7 @@ def main():
             riga["ragione"] = "pagina non in cache"
         else:
             testo, _ = estrai(open(file, encoding="utf-8", errors="replace").read())
+            testo = senza_note(testo)
             if not articolo_giusto(testo, url):
                 riga["ragione"] = f"la pagina mostra un altro articolo ({norm(testo)[:20]!r})"
                 righe.append(riga)

@@ -6,7 +6,7 @@ Un esperimento, non un parere legale. È una proposta: `risultati/` e i teoremi 
 
 - 604 errori controllati sul testo vigente all'8 dicembre 2026, il 9 dicembre 2026, da pagine Normattiva `/uri-res/`.
 - Esiti: 586 `confermato`, 11 `non_confermato`, 7 `non_conclusivo`.
-- Proposta: 551 a «certo», 11 «superati» (l'errore registrato non è più nel testo vigente), 42 restano «probabili». La colonna `motivo_proposta` di `verifica.csv` dice perché per ogni riga.
+- Proposta: 495 a «certo», 11 «superati» (l'errore registrato non è più nel testo vigente), 98 restano «probabili». La colonna `motivo_proposta` di `verifica.csv` dice perché per ogni riga.
 - Per 513 dei 515 rinvii a norma abrogata la pagina della norma citata porta la nota di abrogazione con lo stesso atto della `nota_ufficiale`; per i 77 casi in cui la nota è di un comma, la nota sta sul comma citato dal rinvio. Negli altri 2 il rinvio cita tutto l'articolo, ma è soppresso un solo comma.
 
 ## Come è stata fatta la verifica
@@ -31,13 +31,14 @@ Quattro controlli, con gli script in `scripts/`:
 | Categoria | Errori | `confermato` | `non_confermato` | `non_conclusivo` | «certo» | «probabile» | «superato» |
 |---|---|---|---|---|---|---|---|
 | `rinvio_a_norma_abrogata` | 515 | 501 | 11 | 3 | 493 | 11 | 11 |
-| `parola_ripetuta` | 60 | 56 | 0 | 4 | 56 | 4 | 0 |
+| `parola_ripetuta` | 60 | 56 | 0 | 4 | 0 | 60 | 0 |
 | `termine_scaduto_alla_pubblicazione` | 17 | 17 | 0 | 0 | 0 | 17 | 0 |
 | `rinvio_che_si_rompera_il_2027` | 9 | 9 | 0 | 0 | 0 | 9 | 0 |
 | `rinvio_a_disposizione_inesistente` | 3 | 3 | 0 | 0 | 2 | 1 | 0 |
-| Totale | 604 | 586 | 11 | 7 | 551 | 42 | 11 |
+| Totale | 604 | 586 | 11 | 7 | 495 | 98 | 11 |
 
-**Perché 42 restano «probabili».**
+**Perché 98 restano «probabili».**
+- 56 parole ripetute confermate nel testo vigente: `CONTRIBUTING.md` vuole questa classe a «certo» solo caso per caso, e un confronto di stringhe non distingue un refuso da un'intestazione di tabella appiattita (per esempio E00864, E00870, E00880). Vedi la domanda 3.
 - 17 termini scaduti: la frase è nel testo vigente, ma le date non sono ricontrollate. `METODO.md` dà a questa classe una precisione di 16/22, e in #1 passa a «certo» solo caso per caso.
 - 9 rinvii che si romperanno nel 2027: restano «probabili» come detto in #3; qui è controllata solo la frase.
 - 7 non conclusivi (sotto).
@@ -71,14 +72,15 @@ Le altre 225 righe confermate hanno solo il controllo sull'articolo: 199 hanno s
 - **La nota di abrogazione viene da Normattiva**, come la `nota_ufficiale` del dataset. Il controllo 2 mostra che la nota è sulla pagina vigente all'8 dicembre 2026, non è una prova indipendente dell'abrogazione.
 - **Un solo articolo e un solo comma per rinvio.** Se un rinvio cita più articoli o più commi, il controllo 2 guarda solo il primo.
 - **Note senza parentesi.** I controlli 2 e 3 riconoscono le note scritte «((COMMA ABROGATO …))». Una nota scritta senza parentesi non viene vista.
-- **Parole ripetute.** Per i 56 confermati la parola ripetuta è nel testo vigente; non ho distinto un refuso della legge da uno della trascrizione di Normattiva.
+- **Parole ripetute.** Per i 56 confermati la parola ripetuta è nel testo vigente; non ho distinto un refuso della legge da uno della trascrizione di Normattiva o da una tabella appiattita. Per questo restano «probabili».
 - **Clausole di modifica.** Lo script le cerca solo nelle righe con un comma in `dove`, e le riconosce solo quando il comma si apre con «All'articolo…» o simili e il rinvio sta nei primi 250 caratteri; altre possono sfuggire. Nelle letture a mano lo decide chi legge. In tutto sono 9 righe: le 5 della domanda 1 e E00773, E00781, E00911, E00914, che restano «probabili» per la loro categoria.
 - **Estratti.** Nelle righe `online` l'estratto è il testo normalizzato (minuscolo, senza punteggiatura); nelle righe `lettura_manuale` è copiato com'è.
 
 ## Domande per il progetto
 
-1. **Rinvii dentro clausole di modifica.** In 5 casi il rinvio sta in una norma che modifica la norma citata («All'articolo 9 … le parole … sono sostituite», E00584). La modifica ha già avuto effetto quando la norma citata viene abrogata. Va contato come errore? Per ora li lascio «probabili».
+1. **Rinvii dentro clausole di modifica.** In 5 casi il rinvio sta in una norma che modifica la norma citata (nel testo vigente di E00584: «All'articolo 9 … le parole … sono sostituite»). La modifica ha già avuto effetto quando la norma citata viene abrogata. Va contato come errore? Per ora li lascio «probabili».
 2. **Campo `dove`.** E00593 indica il comma 3, ma la frase citata è nel comma 8; per ora resta «probabile». 36 record hanno `dove` vuoto (33 `parola_ripetuta`, 3 `termine_scaduto_alla_pubblicazione`). Va segnalato a parte?
+3. **Parole ripetute.** I 56 casi confermati nel testo vigente possono passare a «certo» con una lettura a mano caso per caso, come chiede `CONTRIBUTING.md`. Se serve, la faccio in una PR a parte.
 
 ## File
 

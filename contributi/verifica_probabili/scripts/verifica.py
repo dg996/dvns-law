@@ -97,6 +97,11 @@ def main():
         testo, dal = estrai(open(f, encoding="utf-8", errors="replace").read())
         testo = senza_note(testo)
         r["in_vigore_dal"] = dal
+        from verifica_bersagli import articolo_giusto  # import qui: verifica_bersagli importa questo modulo
+        if testo and "~art" in url and not articolo_giusto(testo, url):
+            r.update(esito="non_conclusivo", ragione="la pagina mostra un altro articolo", verifica="lettura_manuale")
+            righe.append(r)
+            continue
         if not testo:
             r.update(esito="non_conclusivo", ragione="testo dell'articolo non trovato nella pagina", verifica="lettura_manuale")
             righe.append(r)

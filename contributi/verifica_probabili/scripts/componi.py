@@ -56,7 +56,9 @@ def proposta_per(e, esito, norma, comma, mano):
             return "probabile", "frase e rinvio in un comma diverso da quello indicato in dove (domanda 2 del report)"
         return "certo", "frase e rinvio nel testo vigente; nota di abrogazione sulla pagina della norma citata"
     if cat == "parola_ripetuta":
-        return "certo", "parola ripetuta nel testo vigente"
+        # CONTRIBUTING.md: le classi a precisione bassa passano a «certo» solo caso per caso. Un confronto di
+        # stringhe non distingue un refuso da un'intestazione di tabella appiattita (E00864, E00870, E00880).
+        return "probabile", "parola ripetuta nel testo vigente; classe da passare a «certo» solo caso per caso (CONTRIBUTING.md)"
     return "probabile", "categoria senza regola"
 
 
