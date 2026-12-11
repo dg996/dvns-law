@@ -69,8 +69,8 @@ def casi(radice, cache):
         p = pagina(cache, v["link_controllato"])
         testa, gu = intestazione(p)
         testo = articolo(p)
-        if not testa or not gu or not testo:
-            sys.exit(f"{v['id']}: pagina senza intestazione, Gazzetta o testo ({v['link_controllato']})")
+        if not testa or not data_gu(gu) or not testo:
+            sys.exit(f"{v['id']}: pagina senza intestazione, data della Gazzetta o testo ({v['link_controllato']})")
         out.append({"id": v["id"], "link": v["link_controllato"], "atto": testa, "gu": gu,
                     "data_gu": data_gu(gu), "dove": e["dove"], "frase": e["citazione"],
                     "termine_segnalato": e["data_rottura"], "testo": testo})

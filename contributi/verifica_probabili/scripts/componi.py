@@ -46,9 +46,10 @@ def proposta_per(e, esito, norma, comma, mano, parole=None, termini=None):
     if cat == "termine_scaduto_alla_pubblicazione":
         # Classe a precisione bassa (CONTRIBUTING.md): «certo» solo caso per caso. Decide la lettura dei quattro
         # modelli in contributi/termini_scaduti/lettura_termini.tsv; aggiudica.py scrive «errore» solo se i
-        # quattro sono d'accordo e la data del termine precede quella della Gazzetta.
+        # quattro sono d'accordo e la data del termine precede quella della Gazzetta, oppure per un caso
+        # discorde deciso con il testo precedente (controlli/testo_precedente.tsv). leggi_termini lo ricontrolla.
         caso = (termini or {}).get("esito_caso")
-        if caso == "errore" and (termini or {}).get("controllo"):
+        if caso == "errore" and ((termini or {}).get("controllo") or "").strip():
             return "certo", ("termine già scaduto alla pubblicazione: letture discordi, deciso con il testo precedente "
                              "su Normattiva (lettura_termini.tsv, colonna controllo)")
         if caso == "errore":
@@ -94,6 +95,16 @@ def leggi_termini(percorso, per_id):
             sys.exit(f"{r['id']}: esito_caso {r['esito_caso']!r} non ammesso in lettura_termini.tsv")
         if per_id.get(r["id"], {}).get("categoria") != "termine_scaduto_alla_pubblicazione":
             sys.exit(f"{r['id']}: in lettura_termini.tsv ma non è un termine scaduto «probabile»")
+        # «certo» solo con le prove: quattro letture «errore» o il controllo sul testo precedente, e il termine
+        # (AAAA-MM-GG) prima della Gazzetta. Una riga scritta a mano senza queste colonne si ferma qui.
+        if r["esito_caso"] == "errore":
+            quattro = all(r.get(f"verdetto_{x}") == "errore" for x in ("astra", "glm54", "grok47", "neon"))
+            controllo = (r.get("controllo") or "").strip()
+            date = [r.get("termine") or "", r.get("pubblicazione") or ""]
+            if not (quattro or controllo) or not all(re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) for d in date) \
+                    or not date[0] < date[1]:
+                sys.exit(f"{r['id']}: esito_caso errore senza quattro letture «errore» o controllo, o con date "
+                         "non valide, in lettura_termini.tsv")
     return {r["id"]: r for r in righe}
 
 

@@ -1,8 +1,8 @@
 """Mette insieme le quattro letture dei termini scaduti e scrive lettura_termini.tsv (issue #3).
 
 Per ogni caso:
-- errore: i quattro lettori dicono `errore` e la data del termine segnalata precede la data della Gazzetta
-  letta sulla pagina Normattiva;
+- errore: i quattro lettori dicono `errore` con `obbligo_futuro` = `si` e nessuno indica come origine un
+  decreto convertito, e la data del termine segnalata precede la data della Gazzetta letta sulla pagina;
 - non_errore: i quattro lettori dicono `non_errore`;
 - discorde: tutti gli altri casi (verdetti diversi, o almeno un `non_decidibile`);
 - reiterazione_possibile: un caso «errore» di un decreto-legge che riprende un decreto-legge decaduto,
@@ -11,7 +11,10 @@ Per ogni caso:
 
 Un caso «discorde» per il testo precedente mancante si decide con quel testo, letto su Normattiva (file
 controlli/testo_precedente.tsv, colonne esito e nota): la nota va nella colonna controllo. Il file non può
-cambiare un caso su cui i quattro lettori sono d'accordo.
+cambiare un caso su cui i quattro lettori sono d'accordo, e un id non può stare in tutti e due i file.
+
+I due file di controllo sono obbligatori (anche vuoti, con la sola intestazione): senza, i casi che
+servono a escludere tornerebbero «errore» senza avviso. Le date si confrontano solo in formato AAAA-MM-GG.
 
 Due colonne di fatto, che non cambiano l'esito: data_atto (la prima data nel titolo dell'atto) e gruppo:
 - termine_prima_dell_atto: il termine precede anche la data dell'atto;
@@ -20,9 +23,10 @@ Due colonne di fatto, che non cambiano l'esito: data_atto (la prima data nel tit
 Una risposta mancante, una riga con un numero sconosciuto o ripetuto, un valore fuori elenco: lo script si
 ferma e dice dove. Nessun caso si decide con meno di quattro letture valide.
 
-Uso: python3 aggiudica.py <cartella di lavoro> <cartella risposte> <uscita.tsv> [reiterazione.tsv [testo_precedente.tsv]]
+Uso: python3 aggiudica.py <cartella di lavoro> <cartella risposte> <uscita.tsv> <reiterazione.tsv> <testo_precedente.tsv>
 """
 import csv
+import datetime
 import glob
 import json
 import os
@@ -73,44 +77,77 @@ def leggi_risposta(percorso):
     return out
 
 
+def iso(s, dove):
+    """La data AAAA-MM-GG, controllata; si ferma su una data vuota o in un altro formato."""
+    try:
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s or ""):
+            raise ValueError
+        datetime.date.fromisoformat(s)
+    except ValueError:
+        sys.exit(f"{dove}: data {s!r} non in formato AAAA-MM-GG")
+    return s
+
+
+def righe_tsv(percorso, colonne):
+    with open(percorso, encoding="utf-8") as f:
+        r = csv.DictReader(f, delimiter="\t")
+        mancano = [c for c in colonne if c not in (r.fieldnames or [])]
+        if mancano:
+            sys.exit(f"{percorso}: mancano le colonne {', '.join(mancano)}")
+        return list(r)
+
+
 def leggi_reiterazione(percorso, casi):
     """{id: riga} dei decreti-legge reiterati; si ferma se un id non è un caso o se il decreto precedente non
     è anteriore al termine (allora la reiterazione non cambierebbe nulla)."""
     out = {}
-    with open(percorso, encoding="utf-8") as f:
-        for r in csv.DictReader(f, delimiter="\t"):
-            i = r["id"]
-            if i not in casi or i in out:
-                sys.exit(f"{percorso}: {i} sconosciuto o ripetuto")
-            if not r["gu_precedente"] < casi[i]["termine_segnalato"]:
-                sys.exit(f"{percorso}: {i}: il decreto precedente ({r['gu_precedente']}) non precede il termine")
-            out[i] = r
+    for r in righe_tsv(percorso, ["id", "decreto_precedente", "gu_precedente", "fatto_salvo_da", "pagina_precedente"]):
+        i = r["id"]
+        if i not in casi or i in out:
+            sys.exit(f"{percorso}: {i} sconosciuto o ripetuto")
+        if "DECRETO-LEGGE" not in casi[i]["atto"].upper():
+            sys.exit(f"{percorso}: {i}: l'atto non è un decreto-legge")
+        if not all(r[k].strip() for k in ("decreto_precedente", "fatto_salvo_da", "pagina_precedente")):
+            sys.exit(f"{percorso}: {i}: manca il decreto precedente, la legge che ne fa salvi gli effetti o la pagina")
+        if not iso(r["gu_precedente"], f"{percorso}: {i}") < casi[i]["termine_segnalato"]:
+            sys.exit(f"{percorso}: {i}: il decreto precedente ({r['gu_precedente']}) non precede il termine")
+        out[i] = r
     return out
 
 
 def leggi_precedente(percorso, casi):
     """{id: riga} dei casi decisi con il testo precedente; esito solo errore o non_errore."""
     out = {}
-    with open(percorso, encoding="utf-8") as f:
-        for r in csv.DictReader(f, delimiter="\t"):
-            i = r["id"]
-            if i not in casi or i in out:
-                sys.exit(f"{percorso}: {i} sconosciuto o ripetuto")
-            if r["esito"] not in {"errore", "non_errore"} or not r["nota"].strip():
-                sys.exit(f"{percorso}: {i}: esito {r['esito']!r} non ammesso o nota vuota")
-            if r["esito"] == "errore" and not casi[i]["termine_segnalato"] < casi[i]["data_gu"]:
-                sys.exit(f"{percorso}: {i}: errore, ma il termine non precede la Gazzetta")
-            out[i] = r
+    for r in righe_tsv(percorso, ["id", "pagina_precedente", "in_vigore_dal", "esito", "nota"]):
+        i = r["id"]
+        if i not in casi or i in out:
+            sys.exit(f"{percorso}: {i} sconosciuto o ripetuto")
+        if r["esito"] not in {"errore", "non_errore"} or not r["nota"].strip():
+            sys.exit(f"{percorso}: {i}: esito {r['esito']!r} non ammesso o nota vuota")
+        if not r["pagina_precedente"].startswith("https://www.normattiva.it/uri-res/"):
+            sys.exit(f"{percorso}: {i}: manca la pagina Normattiva del testo precedente")
+        iso(r["in_vigore_dal"], f"{percorso}: {i}")
+        if r["esito"] == "errore" and not casi[i]["termine_segnalato"] < casi[i]["data_gu"]:
+            sys.exit(f"{percorso}: {i}: errore, ma il termine non precede la Gazzetta")
+        out[i] = r
     return out
 
 
 def main():
-    lavoro, risposte, uscita = sys.argv[1:4]
+    if len(sys.argv) != 6:
+        sys.exit(__doc__.strip().splitlines()[-1])
+    lavoro, risposte, uscita, p_reit, p_prec = sys.argv[1:6]
     with open(os.path.join(lavoro, "ordine.json"), encoding="utf-8") as f:
         dati = json.load(f)
     casi, ordine = dati["casi"], dati["ordine"]
-    reiterati = leggi_reiterazione(sys.argv[4], casi) if len(sys.argv) > 4 else {}
-    precedente = leggi_precedente(sys.argv[5], casi) if len(sys.argv) > 5 else {}
+    for i, c in casi.items():
+        iso(c["termine_segnalato"], f"{i}: termine")
+        iso(c["data_gu"], f"{i}: Gazzetta")
+    reiterati = leggi_reiterazione(p_reit, casi)
+    precedente = leggi_precedente(p_prec, casi)
+    doppi = sorted(set(reiterati) & set(precedente))
+    if doppi:
+        sys.exit(f"{', '.join(doppi)}: in reiterazione.tsv e in testo_precedente.tsv")
     letture = {i: {} for i in casi}
     for lettore in LETTORI:
         file = sorted(glob.glob(os.path.join(risposte, lettore, "*.tsv")))
@@ -135,7 +172,8 @@ def main():
     for i in sorted(casi):
         c, l = casi[i], letture[i]
         verdetti = [l[x]["verdetto"] for x in LETTORI]
-        if set(verdetti) == {"errore"} and c["termine_segnalato"] < c["data_gu"]:
+        coerenti = all(l[x]["obbligo_futuro"] == "si" and l[x]["origine"] != "decreto_convertito" for x in LETTORI)
+        if set(verdetti) == {"errore"} and coerenti and c["termine_segnalato"] < c["data_gu"]:
             esito = "reiterazione_possibile" if i in reiterati else "errore"
         elif set(verdetti) == {"non_errore"}:
             esito = "non_errore"

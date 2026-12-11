@@ -7,3 +7,4 @@ https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1994-06-10;35
 https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1995-08-04;326~art4!vig=2026-12-08
 https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1988-05-30;173~art8!vig=1988-06-01
 https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-30;502~art11!vig=1993-06-01
+https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1994-12-09;675~art10!vig=2026-12-08

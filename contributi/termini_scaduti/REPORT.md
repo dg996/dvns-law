@@ -4,7 +4,7 @@ Un esperimento, non un parere legale. È una proposta per `contributi/verifica_p
 
 ## In breve
 
-- I 17 errori `termine_scaduto_alla_pubblicazione` confermati nel testo vigente sono stati letti uno per uno da quattro modelli, senza strumenti e senza accesso alla rete.
+- I 17 errori `termine_scaduto_alla_pubblicazione` confermati nel testo vigente sono stati letti uno per uno da quattro modelli, con il solo testo del prompt.
 - 8 passano a «certo»: la frase chiede di fare qualcosa entro una data già passata quando è stata pubblicata per la prima volta.
 - 5 sono `non_errore`: la data non fissa un adempimento, oppure la frase era già in un testo pubblicato prima del termine.
 - 4 sono decreti-legge che riprendono un decreto-legge decaduto, pubblicato prima del termine (`reiterazione_possibile`). Normattiva non mostra il testo dei decreti decaduti, quindi restano «probabili».
@@ -15,11 +15,11 @@ Un esperimento, non un parere legale. È una proposta per `contributi/verifica_p
 1. `scripts/prepara.py` prende le 17 righe da `verifica_probabili/verifica.csv` e le pagine Normattiva già in cache (`scarica.py`): nessuna richiesta nuova per la lettura. Per ogni caso il prompt ha l'intestazione della pagina (titolo, Gazzetta, note di conversione), il testo vigente dell'articolo con le note redazionali, la frase segnalata e la data trovata dal programma.
 2. Le istruzioni sono in [`istruzioni_lettore.md`](istruzioni_lettore.md), uguali per tutti. La regola: `errore` se la frase chiede di fare qualcosa entro il termine e il termine era già passato quando la frase è stata pubblicata per la prima volta.
 3. Ogni lettore riceve i 17 casi in un ordine casuale suo (semi fissi in `prepara.py`), in due messaggi, perché `agy` accetta un prompt di al massimo 122.880 byte.
-4. I lettori: Astra (`gpt-6-astra` con Codex, sforzo medio), GLM 5.4 (`zai/glm-5.4` con pi), Grok 4.7 (`xai/grok-4.7` con pi, ragionamento medio), Gemini Neon (`gemini-4-neon-high` con agy). `scripts/esegui.sh` è lo stesso esecutore di `contributi/lettura_indipendente/`.
-5. `scripts/aggiudica.py` mette insieme le risposte e scrive [`lettura_termini.tsv`](lettura_termini.tsv). Un caso è `errore` solo se i quattro dicono `errore` e la data del termine precede la data della Gazzetta letta sulla pagina; `non_errore` solo se i quattro dicono `non_errore`; gli altri sono `discorde`. Una risposta mancante o un valore fuori elenco fermano lo script.
-6. Due controlli dopo la lettura, con 9 pagine `/uri-res/` in più (una ogni 10 secondi, elenco in [`controlli/url_reiterazione.txt`](controlli/url_reiterazione.txt)):
-   - **Reiterazione.** I 4 casi `errore` che vengono da un decreto-legge hanno una legge di conversione che, all'art. 1, comma 2, fa salvi gli effetti di decreti-legge precedenti non convertiti, con lo stesso titolo e pubblicati prima del termine. La pagina dell'articolo corrispondente del decreto precedente dice solo «DECRETO DECADUTO; I SUOI EFFETTI SONO STATI FATTI SALVI DALLA L. …»: il testo non c'è. La frase poteva essere già lì prima del termine, quindi questi casi diventano `reiterazione_possibile` ([`controlli/reiterazione.tsv`](controlli/reiterazione.tsv)). Gli altri casi `errore` sono decreti ministeriali, D.P.C.M., un decreto legislativo e una legge: atti che non si reiterano.
-   - **Testo precedente.** I 2 casi `discorde` mancavano del testo precedente: la pagina con `!vig=` a una data anteriore lo mostra. Le note sono in [`controlli/testo_precedente.tsv`](controlli/testo_precedente.tsv) e nella colonna `controllo` di `lettura_termini.tsv`. Lo script non accetta questo file per un caso su cui i quattro lettori sono d'accordo.
+4. I lettori: Astra (`gpt-6-astra` con Codex, sforzo medio), GLM 5.4 (`zai/glm-5.4` con pi), Grok 4.7 (`xai/grok-4.7` con pi, ragionamento medio), Gemini Neon (`gemini-4-neon-high` con agy). `scripts/esegui.sh` è una copia dell'esecutore di `contributi/lettura_indipendente/`, senza `--ephemeral` e `--no-session`, perché i log locali servono per contare i token. GLM 5.4 e Grok 4.7 girano con `--no-tools` e `--offline`; per Astra e Gemini Neon il divieto di usare strumenti e rete sta nella sandbox e nel prompt, come in `lettura_indipendente`.
+5. `scripts/aggiudica.py` mette insieme le risposte e scrive [`lettura_termini.tsv`](lettura_termini.tsv). Un caso è `errore` solo se i quattro dicono `errore`, con `obbligo_futuro` = `si` e senza indicare come origine un decreto convertito, e se la data del termine precede la data della Gazzetta letta sulla pagina; `non_errore` solo se i quattro dicono `non_errore`; gli altri sono `discorde`. Una risposta mancante, un valore fuori elenco, una data non in formato AAAA-MM-GG o un file di controllo mancante fermano lo script. `componi.py` rifiuta una riga «errore» senza le quattro letture «errore» o il controllo sul testo precedente.
+6. Due controlli dopo la lettura, con 10 pagine `/uri-res/` in più (una ogni 10 secondi, elenco in [`controlli/url_reiterazione.txt`](controlli/url_reiterazione.txt)):
+   - **Reiterazione.** I 4 casi `errore` che vengono da un decreto-legge hanno una legge di conversione che, all'art. 1, comma 2, fa salvi gli effetti di decreti-legge precedenti non convertiti, sulla stessa materia e pubblicati prima del termine. Per ogni caso si è letto il decreto della catena più vicino al termine e pubblicato prima: la pagina dell'articolo con lo stesso numero dice solo «DECRETO DECADUTO; I SUOI EFFETTI SONO STATI FATTI SALVI DALLA L. …»: il testo non c'è. La frase poteva essere già lì prima del termine, quindi questi casi diventano `reiterazione_possibile` ([`controlli/reiterazione.tsv`](controlli/reiterazione.tsv)). Gli altri casi `errore` sono decreti ministeriali, D.P.C.M., un decreto legislativo e una legge: atti che non si reiterano.
+   - **Testo precedente.** I 2 casi `discorde` mancavano del testo precedente: la pagina con `!vig=` a una data anteriore lo mostra. Le note sono in [`controlli/testo_precedente.tsv`](controlli/testo_precedente.tsv) e nella colonna `controllo` di `lettura_termini.tsv`. Lo script non accetta questo file per un caso su cui i quattro lettori sono d'accordo, né un id che è anche in `reiterazione.tsv`.
 
 ## Risultati
 
@@ -62,7 +62,7 @@ Il titolo completo di ogni atto e il link alla pagina letta sono in `lettura_ter
 ## Limiti
 
 - La lettura è di modelli, non di persone. Il controllo sulle date di `aggiudica.py` e i due controlli su Normattiva riducono gli errori, ma non li tolgono.
-- Per la reiterazione si è controllato solo il decreto precedente più vicino al termine, all'articolo con lo stesso numero; il titolo dell'atto coincide, il testo no (non c'è).
+- Per la reiterazione si è controllato solo il decreto della catena più vicino al termine, all'articolo con lo stesso numero. Il titolo coincide per E00776, E00781 e E00782; per E00794 la materia è la stessa, il titolo no. Il testo del decreto decaduto non c'è.
 
 ## Consumo
 
@@ -83,7 +83,7 @@ I tempi di ogni blocco sono in `risposte/tempi.tsv`.
 - `lettura_termini.tsv`: una riga per caso, con i quattro verdetti, le origini, le note dei lettori e il controllo.
 - `lavoro/ordine.json`: l'ordine dei casi per ogni lettore e i dati di ogni caso. I prompt (`lavoro/*.prompt.txt`) non sono nel repository: `prepara.py` li rifà uguali.
 - `risposte/<lettore>/*.tsv`: le risposte, così come sono arrivate.
-- `controlli/`: le pagine scaricate in più, `reiterazione.tsv` e `testo_precedente.tsv`.
+- `controlli/`: `url_reiterazione.txt` (l'elenco delle pagine scaricate in più, che restano nella cache locale), `reiterazione.tsv` e `testo_precedente.tsv`.
 - `scripts/`: `prepara.py`, `esegui.sh`, `esegui_tutti.sh`, `aggiudica.py`, `test_termini.py`.
 
 ## Come rifarlo
