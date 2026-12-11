@@ -1,0 +1,886 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "superato_salvato",
+"citazione": "regio decreto 26 settembre 1939, n. 1663",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 2,
+"esito": "superato_salvato",
+"citazione": "regio decreto 28 giugno 1943, n. 710",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 3,
+"esito": "superato_salvato",
+"citazione": "regio decreto 29 dicembre 1941, n. 1546",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 4,
+"esito": "superato_salvato",
+"citazione": "regio decreto 12 aprile 1939, n. 692",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "superato_salvato",
+"citazione": "secondo la tabella allegato n. 6 alla legge 7 ottobre 1969, n. 747",
+"nota": "Legge 747/1969 abrogata; rinvio in una disciplina transitoria di inquadramento del 1974."
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "errore_banca_dati",
+"citazione": "il pretore puo' disporre l'accesso agli impianti dei funzionari indicati all'articolo",
+"nota": "Il testo si interrompe a meta' frase senza indicazione di troncamento (inoltre rinvia agli artt. 14 e 15 del DPR 1228/1969, abrogato)."
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "superato_salvato",
+"citazione": "regio decreto 12 dicembre 1938, n. 2098",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "refuso",
+"citazione": "Decreto di Presidente della Repubblica",
+"nota": "'di' al posto di 'del'."
+},
+{
+"i": 28,
+"esito": "superato_salvato",
+"citazione": "decreto luogotenenziale 12 gennaio 1919, n. 71",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "superato_salvato",
+"citazione": "regio decreto 1 aprile 1943, n. 369",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "superato_salvato",
+"citazione": "regio decreto 31 marzo 1938, n. 575",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "refuso",
+"citazione": "l'autorizzazione all'ente autonomo",
+"nota": "Concordanza: 'l'autorizzazione ... s'intende concesso' anziche' 'concessa'."
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "superato_salvato",
+"citazione": "regio decreto 17 febbraio 1938, n. 179",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 50,
+"esito": "rinvio_sbagliato",
+"citazione": "art. 4, del regio decreto 18 novembre 1923, n. 2440",
+"nota": "Il prelevamento dal fondo di riserva e' disciplinato dall'art. 42 del R.D. 2440/1923, citato correttamente nelle premesse; 'art. 4,' e' un rinvio errato."
+},
+{
+"i": 51,
+"esito": "superato_salvato",
+"citazione": "regio decreto 15 aprile 1937, n. 788",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "ok"
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "refuso",
+"citazione": "Registrato ala Corte dei conti",
+"nota": "'ala' per 'alla'."
+},
+{
+"i": 65,
+"esito": "refuso",
+"citazione": "fra il 50 per cento, ed il 75 per cento",
+"nota": "Virgola spuria tra i due estremi dell'intervallo."
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "superato_salvato",
+"citazione": "regio decreto 12 maggio 1938, n. 974",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 71,
+"esito": "refuso",
+"citazione": "egli effetti civili",
+"nota": "'egli' per 'agli'."
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "refuso",
+"citazione": "dello statuto con decreto del Presidente della Repubblica 5 settembre 1967, n. 921)",
+"nota": "Manca '(approvato': parentesi chiusa senza apertura."
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "refuso",
+"citazione": "l'esercizio della facolta' riservate",
+"nota": "Concordanza: 'della facolta' riservate' per 'delle facolta' riservate'."
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "refuso",
+"citazione": "Decreto dei Presidente della Repubblica",
+"nota": "'dei' per 'del'."
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "refuso",
+"citazione": "Opera diocesana della prevenzione della fede",
+"nota": "L'ente e' l'Opera diocesana per la preservazione della fede: 'prevenzione' e' parola sbagliata."
+},
+{
+"i": 114,
+"esito": "refuso",
+"citazione": "approvato con decreto dei Presidente della Repubblica",
+"nota": "'dei' per 'del'."
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "superato_salvato",
+"citazione": "regio decreto 15 dicembre 1927, n. 2857",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "superato_salvato",
+"citazione": "regio decreto 26 novembre 1912, n. 1299",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "superato_salvato",
+"citazione": "regio decreto 24 giugno 1923, n. 1371",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "refuso",
+"citazione": "la modificazione sugli articoli 4 e 5",
+"nota": "'sugli' per 'agli'."
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "superato_salvato",
+"citazione": "regio decreto 27 aprile 1936, n. 940",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "superato_salvato",
+"citazione": "legge 24 marzo 1942, n. 419",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "refuso",
+"citazione": "\"chiesa con cattedrale\"",
+"nota": "'con cattedrale' per 'concattedrale'."
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "superato_salvato",
+"citazione": "regio decreto 11 agosto 1921, n. 1201",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "refuso",
+"citazione": "Ministro dell'industria, del commercio, e dell'artigianato",
+"nota": "Virgola spuria prima di 'e dell'artigianato'."
+},
+{
+"i": 150,
+"esito": "refuso",
+"citazione": "Registrato alla Corte, dei conti",
+"nota": "Virgola spuria che spezza 'Corte dei conti'."
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "superato_salvato",
+"citazione": "regio decreto 15 maggio 1930, n. 1170",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "superato_salvato",
+"citazione": "regio decreto 15 maggio 1930, n. 1170",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "superato_salvato",
+"citazione": "regio decreto 14 gennaio 1926, n. 293",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 160,
+"esito": "superato_salvato",
+"citazione": "regio decreto 1 ottobre 1931, n. 1312",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "superato_salvato",
+"citazione": "regio decreto 8 giugno 1936, n. 1275",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "superato_salvato",
+"citazione": "regio decreto 15 maggio 1930, n. 1170",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "superato_salvato",
+"citazione": "regio decreto 15 maggio 1930, n. 1170",
+"nota": "Atto citato oggi abrogato, ma il rinvio e' storico: individua l'atto che approvo' lo statuto/eresse l'ente o il regime vigente all'epoca del decreto."
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

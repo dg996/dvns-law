@@ -1,0 +1,870 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 7, comma 2, punto 2), della legge 5 agosto 1978, n. 468",
+"nota": "Rinvio operativo alla legge 468/1978, abrogata."
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "superato_salvato",
+"citazione": "sono abrogati",
+"nota": "Gli atti segnalati come abrogati sono abrogati da questo stesso comma."
+},
+{
+"i": 8,
+"esito": "rinvio_sbagliato",
+"citazione": "L'esercizio provvisorio di cui al comma 2 e' consentito per un anno",
+"nota": "Il nuovo comma 2 rinvia a se stesso; il rinvio atteso e' al comma 1."
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "refuso",
+"citazione": "Le imprese di cui all'articolo 1, commi 2 e 3, che sono state autorizzate",
+"nota": "Costruzione sintattica errata: manca 'Alle' (alle imprese ... e' riconosciuto)."
+},
+{
+"i": 16,
+"esito": "refuso",
+"citazione": "com-ma 2",
+"nota": "Sillabazione residua che spezza la parola 'comma'."
+},
+{
+"i": 17,
+"esito": "refuso",
+"citazione": "com-ma 1",
+"nota": "Sillabazione residua che spezza la parola 'comma'."
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "refuso",
+"citazione": "sono esonerati dal possesso",
+"nota": "Concordanza errata con 'le imprese' (esonerate)."
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "superato_salvato",
+"citazione": "le parole \"per il delitto di cui all'articolo 52, comma 3 del decreto legislativo 5 febbraio 1997, n. 22;\" sono soppresse",
+"nota": "Il comma sopprime il rinvio alla norma abrogata."
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "ok"
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "da_verificare",
+"citazione": "decisione 227/2000/CE",
+"nota": "Numerazione della decisione in formato anomalo (atteso 2000/227/CE)."
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "superato_salvato",
+"citazione": "Al decreto legislativo 5 febbraio 1997, n. 22, sono apportate le seguenti modifiche",
+"nota": "Il comma modifica l'atto poi abrogato."
+},
+{
+"i": 87,
+"esito": "superato_salvato",
+"citazione": "Il comma 3 dell'articolo 9 della legge 23 dicembre 1999, n. 488, e' sostituito dal seguente",
+"nota": "Modifica della norma poi abrogata."
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "superato_salvato",
+"citazione": "Al comma 4 dell'articolo 9 della legge 23 dicembre 1999, n. 488, sono aggiunte",
+"nota": "Modifica della norma poi abrogata."
+},
+{
+"i": 91,
+"esito": "superato_salvato",
+"citazione": "Al comma 5 dell'articolo 9 della legge 23 dicembre 1999, n. 488, sono soppresse",
+"nota": "Modifica della norma poi abrogata."
+},
+{
+"i": 92,
+"esito": "superato_salvato",
+"citazione": "Dopo il comma 5 dell'articolo 9 della legge 23 dicembre 1999, n. 488, e' inserito il seguente",
+"nota": "Modifica della norma poi abrogata."
+},
+{
+"i": 93,
+"esito": "superato_salvato",
+"citazione": "Il comma 8 dell'articolo 9 della legge 23 dicembre 1999, n. 488, e' sostituito dal seguente",
+"nota": "Modifica della norma poi abrogata."
+},
+{
+"i": 94,
+"esito": "superato_salvato",
+"citazione": "Il comma 11 dell'articolo 9 della legge 23 dicembre 1999, n. 488, e' sostituito dal seguente",
+"nota": "Modifica della norma poi abrogata."
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "refuso",
+"citazione": "non essere vaccinato contro la malattia Newcastle",
+"nota": "Manca 'di' (malattia di Newcastle), come nel resto del comma."
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "refuso",
+"citazione": "degli import residui",
+"nota": "Parola troncata: 'importi'."
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "refuso",
+"citazione": "dall'articolo 29 della Costituzione stessa",
+"nota": "Parola sbagliata: il rinvio e' all'articolo 29 della Convenzione stessa."
+},
+{
+"i": 111,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 70 del decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Rinvio operativo al d.lgs. 230/1995, abrogato."
+},
+{
+"i": 112,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 83, comma 5 del decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Rinvio operativo al d.lgs. 230/1995, abrogato."
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 23 gennaio 1973, n. 43",
+"nota": "Rinvio operativo al TU doganale, abrogato."
+},
+{
+"i": 115,
+"esito": "superato_salvato",
+"citazione": "Ai commi 3 e 5 dell'articolo 301-bis del testo unico",
+"nota": "Il comma modifica la norma poi abrogata."
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 1, comma 4, della legge del 20 gennaio 1999, n. 9",
+"nota": "Rinvio operativo alla legge 9/1999, abrogata."
+},
+{
+"i": 121,
+"esito": "rinvio_abrogato",
+"citazione": "legge 31 dicembre 1996, n. 675",
+"nota": "Rinvio operativo ad atti sulla privacy abrogati."
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 17 marzo 1995, n. 103",
+"nota": "Rinvio operativo ad atti abrogati."
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "superato_salvato",
+"citazione": "Sono abrogati:",
+"nota": "Gli articoli segnalati sono abrogati da questo comma."
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "refuso",
+"citazione": "la pena e' dalla reclusione da uno a tre anni",
+"nota": "'dalla' al posto di 'della'."
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "numerazione",
+"citazione": "quote; 3. Se, in seguito",
+"nota": "Dopo il comma 1 si passa al comma 3: manca il comma 2."
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "superato_salvato",
+"citazione": "per l'anno 2002",
+"nota": "Regola temporanea per il 2002 con rinvio al d.lgs. 541/1992, poi abrogato."
+},
+{
+"i": 161,
+"esito": "refuso",
+"citazione": "bre-vettuale",
+"nota": "Sillabazione residua che spezza la parola 'brevettuale'."
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "refuso",
+"citazione": "di cui all'articoli 5",
+"nota": "'articoli' al posto di 'articolo'."
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 2 del decreto del Presidente della Repubblica 1 giugno 1990, n. 132",
+"nota": "Continua ad applicarsi una norma abrogata."
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

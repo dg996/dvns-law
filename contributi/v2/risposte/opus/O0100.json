@@ -1,0 +1,856 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "superato_salvato",
+"citazione": "Conservano efficacia gli atti ed i provvedimenti adottati in applicazione delle disposizioni del decreto-legge 18 settembre 1984, n. 582",
+"nota": "Clausola di salvezza di effetti di decreti-legge decaduti/abrogati: regola transitoria voluta."
+},
+{
+"i": 7,
+"esito": "superato_salvato",
+"citazione": "Il termine del 31 dicembre 1984 previsto dall'articolo 2, comma 15, del decreto-legge 29 dicembre 1983, n. 747",
+"nota": "Il comma differisce il termine della norma poi abrogata: modifica della norma citata."
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "superato_salvato",
+"citazione": "previsto dal comma 1 dell'articolo 3 del decreto-legge 29 dicembre 1983, n. 747",
+"nota": "Il comma proroga il trattamento della norma citata (poi abrogata): modifica voluta."
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "rinvio_abrogato",
+"citazione": "il comitato di cui all'articolo 6 della legge 10 ottobre 1975, n. 517",
+"nota": "Rinvio operativo a un articolo di legge abrogata senza clausola di salvezza."
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "refuso",
+"citazione": "dello stato di previsione del Ministro dell'industria",
+"nota": "'Ministro' al posto di 'Ministero' nello stato di previsione."
+},
+{
+"i": 18,
+"esito": "refuso",
+"citazione": "di cui agli articoli 58 a 74 dello stesso decreto",
+"nota": "Manca 'da' nell'intervallo di articoli ('articoli da 58 a 74')."
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi del numero 4) dell'articolo 7 del decreto-legge 23 dicembre 1976, n. 857",
+"nota": "Rinvio a norma abrogata per la copertura delle riserve, senza clausola di salvezza."
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "rinvio_abrogato",
+"citazione": "autorizzata ai sensi dell'articolo 8 del decreto del Presidente della Repubblica 31 marzo 1975, n. 136",
+"nota": "Rinvio a DPR abrogato per la certificazione dei bilanci."
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "rinvio_abrogato",
+"citazione": "secondo i criteri di applicazione della legge 2 maggio 1976, n. 183",
+"nota": "Rinvio a legge abrogata come criterio applicativo."
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "superato_salvato",
+"citazione": "Gli atti e i provvedimenti adottati in applicazione delle disposizioni recate dal decreto-legge 22 dicembre 1984, n. 902, restano validi",
+"nota": "Clausola di salvezza di effetti: regola transitoria voluta."
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "ok"
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "superato_salvato",
+"citazione": "Il termine del 30 novembre 1984, indicato nel comma 3 dell'articolo 12 del decreto-legge 26 maggio 1984, n. 159",
+"nota": "Proroga di termine della norma citata: modifica voluta."
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "superato_salvato",
+"citazione": "Il termine del 31 marzo 1985, indicato negli articoli 9 e 11 del decreto-legge 26 maggio 1984, n. 159",
+"nota": "Proroga di termine della norma citata: modifica voluta."
+},
+{
+"i": 68,
+"esito": "superato_salvato",
+"citazione": "Restano validi gli atti posti in essere ed i rapporti giuridici sorti in attuazione dei decreti-legge 29 giugno 1984, n. 271",
+"nota": "Clausola di salvezza di effetti di decreti decaduti."
+},
+{
+"i": 69,
+"esito": "superato_salvato",
+"citazione": "Conservano efficacia gli atti ed i provvedimenti adottati in applicazione delle disposizioni del decreto-legge 18 settembre 1984, n. 582",
+"nota": "Clausola di salvezza di effetti di decreti decaduti."
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "rinvio_abrogato",
+"citazione": "si applicano le disposizioni di cui all'articolo 26 della legge 4 gennaio 1968, n. 15",
+"nota": "Rinvio a legge abrogata (dichiarazioni sostitutive) senza clausola di salvezza nel testo."
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "rinvio_abrogato",
+"citazione": "Alla dichiarazione si applicano le disposizioni di cui all'articolo 26 della legge 4 gennaio 1968, n. 15",
+"nota": "Rinvio a legge abrogata (dichiarazioni sostitutive) senza clausola di salvezza nel testo."
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "refuso",
+"citazione": "secondo le norme della legge, 1 aprile 1981, n. 121",
+"nota": "Virgola spuria tra 'legge' e la data."
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "errore_banca_dati",
+"citazione": "2.i posti disponibili alla data del 31 dicembre 1984",
+"nota": "Commi successivi fusi nel comma 1 con numerazione inglobata e nota redazionale residua: difetto di trascrizione."
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "ok"
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "refuso",
+"citazione": "che gravano sui fondi stanziati della presente legge",
+"nota": "'della' al posto di 'dalla' (cfr. stessa formula piu' avanti nel comma)."
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "refuso",
+"citazione": "il posto di tecnico laureato dove intendersi assegnato",
+"nota": "'dove' al posto di 'deve'."
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "rinvio_abrogato",
+"citazione": "si applicano le norme stabilite dalla legge 25 giugno 1865, numero 2359",
+"nota": "Rinvio a legge sull'espropriazione abrogata, senza clausola di salvezza."
+},
+{
+"i": 150,
+"esito": "rinvio_abrogato",
+"citazione": "Competente per l'opposizione prevista dall'articolo 51 della legge 25 giugno 1865, n. 2359",
+"nota": "Rinvio a legge abrogata."
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "superato_salvato",
+"citazione": "disposto in favore dell'Istituto nazionale della nutrizione con la legge 22 maggio 1980, n. 238, e' elevato",
+"nota": "Il comma modifica l'importo previsto dalla legge citata."
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "superato_salvato",
+"citazione": "La disposizione di cui all'articolo 3, secondo comma, della legge 19 dicembre 1983, n. 700, e' sostituita dalla seguente",
+"nota": "Il comma sostituisce la norma citata."
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "superato_salvato",
+"citazione": "previste dalle tabelle I e II del decreto del Presidente della Repubblica 24 aprile 1982, n. 340, sono modificate",
+"nota": "Il comma modifica le tabelle del DPR citato."
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "refuso",
+"citazione": "decreto del Presidente della. Repubblica 28 dicembre 1970, n. 1077",
+"nota": "Punto spurio dentro 'Presidente della Repubblica'."
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

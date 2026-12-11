@@ -1,0 +1,864 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "superato_salvato",
+"citazione": "e' abrogato il decreto del Presidente della Repubblica 1 giugno 1990, n. 132",
+"nota": "Il comma stesso abroga l'atto citato."
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi della legge 16 marzo 1988, n. 88",
+"nota": "Rinvio operativo a legge abrogata."
+},
+{
+"i": 10,
+"esito": "rinvio_abrogato",
+"citazione": "si applica il disposto dell'articolo 11, comma 3, lettera f), della legge 5 agosto 1978, n. 468",
+"nota": "Rinvio a regime futuro di legge abrogata."
+},
+{
+"i": 11,
+"esito": "refuso",
+"citazione": "28 dicem-bre 2001",
+"nota": "Sillabazione residua che spezza la parola 'dicembre'."
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "rinvio_abrogato",
+"citazione": "dall'articolo 112 del decreto legislativo 29 ottobre 1999, n. 490",
+"nota": "Rinvio a testo unico abrogato."
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "errore_data",
+"citazione": "decreto del Ministro delle finanze 28 settembre n. 301",
+"nota": "Manca l'anno nella data del decreto citato."
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "errore_data",
+"citazione": "dell'articolo 13 della legge n. 342 del 2001",
+"nota": "La legge n. 342 e' del 2000 (citata cosi' nei commi vicini)."
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "superato_salvato",
+"citazione": "i termini di cui al comma 1, secondo periodo, dell'articolo 5 del decreto legislativo 31 marzo 1998, n. 123, sono ridotti a quindici giorni",
+"nota": "Il comma modifica direttamente la norma citata."
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "obsolescenza",
+"citazione": "sono incrementate di 20 miliardi",
+"nota": "Importo espresso in lire (valuta non piu' in corso)."
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "refuso",
+"citazione": "Comitato parlamentare di contrullo",
+"nota": "'contrullo' per 'controllo'."
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "refuso",
+"citazione": "all'articolo 67 dei decreto del Presidente della Repubblica",
+"nota": "'dei' per 'del'."
+},
+{
+"i": 82,
+"esito": "rinvio_abrogato",
+"citazione": "di cui all'articolo 67 del decreto del Presidente della Repubblica 5 gennaio 1967, n. 200",
+"nota": "Rinvio a DPR abrogato."
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "rinvio_abrogato",
+"citazione": "si applicano le disposizioni di cui alla legge 24 ottobre 1977, n. 801",
+"nota": "Rinvio a legge abrogata."
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "rinvio_abrogato",
+"citazione": "autorizzate ai sensi della legge 30 ottobre 1940, n. 1636",
+"nota": "Rinvio a legge abrogata."
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi dell'articolo 7 del decreto legislativo 1 dicembre 1997, n. 468",
+"nota": "Rinvio a decreto abrogato."
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "rinvio_abrogato",
+"citazione": "si applica l'articolo 10, comma 3, del decreto legislativo 1 dicembre 1997, n. 468",
+"nota": "Rinvio a decreto abrogato."
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "contraddizione",
+"citazione": "17,3 milioni per il 2003 e 26,1 milioni a decorrere dal 2003",
+"nota": "L'anno 2003 e' coperto due volte: la decorrenza dovrebbe essere dal 2004."
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "superato_salvato",
+"citazione": "Fino al riordino della professione di dottore commercialista, di ragioniere e perito commerciale",
+"nota": "Regola transitoria sui DPR 1067 e 1068 del 1953 poi abrogati."
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "superato_salvato",
+"citazione": "previsto dall'articolo 31, comma 1, lettera f), del decreto del Presidente della Repubblica 27 ottobre 1953, n. 1068",
+"nota": "Regola transitoria collegata al comma 1 su norma poi abrogata."
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi del decreto legislativo 5 febbraio 1997, n. 22",
+"nota": "Rinvio a decreto Ronchi abrogato."
+},
+{
+"i": 114,
+"esito": "ok"
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "superato_salvato",
+"citazione": "sulla base del decreto-legge 25 gennaio 2002, n. 4",
+"nota": "Clausola di salvezza degli effetti del decreto-legge decaduto."
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "superato_salvato",
+"citazione": "previsti dagli articoli 1 e 2 del decreto del Presidente della Repubblica 8 luglio 1986, n. 429",
+"nota": "Il decreto stesso sopprime e abroga quelle disposizioni."
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "superato_salvato",
+"citazione": "di cui all'articolo 1, comma 2, del decreto del Presidente della Repubblica n. 429 del 1986",
+"nota": "Disciplina transitoria della chiusura di conti previsti da norma abrogata dallo stesso decreto."
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "superato_salvato",
+"citazione": "ai sensi dell'articolo 28, comma 2, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio storico a concorsi banditi in base a norma abrogata."
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "refuso",
+"citazione": "limitamente agli incarichi pubblici",
+"nota": "'limitamente' per 'limitatamente'."
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "superato_salvato",
+"citazione": "ai sensi delle norme vigenti fino alla data di entrata in vigore del presente regolamento",
+"nota": "Rinvio transitorio alla legge n. 1415 del 1942."
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "superato_salvato",
+"citazione": "Il comma 3 dell'articolo 84 del decreto del Presidente della Repubblica del 15 febbraio 1999, n. 82, e' abrogato.",
+"nota": "Il comma stesso abroga la norma citata."
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "rinvio_abrogato",
+"citazione": "si provvede ai sensi dell'articolo 11, comma 3, lettera f), della legge 5 agosto 1978, n. 468",
+"nota": "Rinvio a legge abrogata."
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "superato_salvato",
+"citazione": "di cui all'articolo 6, comma 1, lettera a), del decreto legislativo 5 febbraio 1997, n. 22",
+"nota": "Norma di interpretazione autentica dello stesso decreto citato."
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "rinvio_abrogato",
+"citazione": "di cui all'articolo 46, comma 1, del decreto legislativo 5 febbraio 1997, n. 22",
+"nota": "Rinvio a decreto abrogato."
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

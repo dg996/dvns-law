@@ -1,0 +1,944 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 12 novembre 1996, n. 615",
+"nota": "Il comma sostituisce il riferimento all'atto abrogato con quelli vigenti."
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "errore_banca_dati",
+"citazione": "aggiornamento programmato [1]",
+"nota": "Residuo di richiamo di nota [1] nel testo."
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "refuso",
+"citazione": "si applica. a) nel caso di numeri geografici, in un luogo specifico; e. b)",
+"nota": "Punti spuri al posto dei due punti/del punto e virgola che spezzano l'elencazione."
+},
+{
+"i": 23,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 28 dicembre 2001, n. 467",
+"nota": "Il comma sostituisce il riferimento all'atto abrogato con il d.lgs. 196/2003."
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "refuso",
+"citazione": "\"Ministro dello sviluppo economico; i)",
+"nota": "Virgolette di chiusura mancanti nella lettera h)."
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "superato_salvato",
+"citazione": "articolo 357, commi 12, 14, 15, 16, 17, 22, 24 e 25",
+"nota": "Proroga transitoria di termini del DPR 207/2010, articolo poi abrogato: norma storica."
+},
+{
+"i": 48,
+"esito": "superato_salvato",
+"citazione": "articolo 357, comma 5",
+"nota": "Proroga transitoria di termini del DPR 207/2010, articolo poi abrogato: norma storica."
+},
+{
+"i": 49,
+"esito": "superato_salvato",
+"citazione": "decreto del Presidente della Repubblica 25 gennaio 2000, n. 34",
+"nota": "Rinvio storico ai certificati rilasciati secondo il DPR 34/2000 abrogato."
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "errore_banca_dati",
+"citazione": "secondo le modalita' del punto",
+"nota": "Testo interrotto: manca il numero del punto richiamato."
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "superato_salvato",
+"citazione": "188-ter del D.Lgs 152/2006",
+"nota": "Deroga emergenziale del 2012 a un articolo abrogato nel 2020: norma storica."
+},
+{
+"i": 60,
+"esito": "ok"
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "rinvio_sbagliato",
+"citazione": "indicate nell'elenco allegato alla legge 24 febbraio 1992, n. 225",
+"nota": "La legge 225/1992 non ha un elenco di voci di spesa: l'elenco e' quello allegato al presente decreto."
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "rinvio_sbagliato",
+"citazione": "decreto-legge 1° settembre 2008, n. 169, convertito dalla legge 30 ottobre 2008,",
+"nota": "Il DL 1 settembre 2008 e' il n. 137; n. 169 e' il numero della legge di conversione, qui mancante."
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "refuso",
+"citazione": "ai sensi del persistente articolo 9 della legge 2000, n. 212",
+"nota": "Parola spuria 'persistente' e data della legge incompleta (27 luglio 2000)."
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "superato_salvato",
+"citazione": "D. Lgs. 193/2006",
+"nota": "Differimento di termini del 2012 riferito a un atto poi abrogato: norma storica."
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "refuso",
+"citazione": "84/526/ o 84/527/CEE",
+"nota": "Manca 'CEE' dopo 84/526/."
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 2 febbraio 2002, n. 23",
+"nota": "Atto abrogato dallo stesso decreto; richiamo descrittivo dei marchi di conformita'."
+},
+{
+"i": 103,
+"esito": "superato_salvato",
+"citazione": "articolo 15 del decreto legislativo 2 febbraio 2002, n. 23",
+"nota": "Atto abrogato dallo stesso decreto; richiamo per delimitare l'ambito temporale."
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "rinvio_sbagliato",
+"citazione": "l'articolo 3, lettere f) e b)",
+"nota": "La direttiva 2008/68/CE richiama l'articolo 3, lettere f) e h), dell'ADN."
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "refuso",
+"citazione": "a secondo dei casi",
+"nota": "Va 'a seconda dei casi'."
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 2 febbraio 2002, n. 23",
+"nota": "Il comma abroga l'atto citato."
+},
+{
+"i": 117,
+"esito": "superato_salvato",
+"citazione": "rilasciati a norma del decreto legislativo 2 febbraio 2002, n. 23",
+"nota": "Norma transitoria sui certificati rilasciati in base all'atto abrogato."
+},
+{
+"i": 118,
+"esito": "superato_salvato",
+"citazione": "articolo 3, comma 3, del decreto legislativo 2 febbraio 2002, n. 23",
+"nota": "Norma transitoria sugli accessori marcati in base all'atto abrogato."
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "refuso",
+"citazione": "non siamo conformi",
+"nota": "Va 'non siano conformi'."
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "refuso",
+"citazione": "di tale attrezzature",
+"nota": "Concordanza: 'di tali attrezzature'."
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "refuso",
+"citazione": "siano accompagnati dal certificato di conformita'",
+"nota": "Concordanza: le attrezzature 'siano accompagnate'."
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 155,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 156,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 157,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 158,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 159,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 160,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 161,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 162,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 163,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 164,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 165,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 166,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 167,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 168,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 169,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 170,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 171,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 172,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 173,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 174,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 175,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 176,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 177,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 178,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 179,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 180,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 181,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 182,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 183,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 184,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 185,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 186,
+"esito": "refuso",
+"citazione": "messa a diposizione",
+"nota": "Lettera mancante: 'disposizione'."
+},
+{
+"i": 187,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 188,
+"esito": "refuso",
+"citazione": "di cui all'allegato XX.». b) dopo il comma 8",
+"nota": "Punto al posto del punto e virgola tra le lettere a) e b)."
+},
+{
+"i": 189,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 190,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 191,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 192,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 193,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 194,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 195,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 196,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 197,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Il comma modifica il d.lgs. 214/2005, poi abrogato dal d.lgs. 19/2021."
+},
+{
+"i": 198,
+"esito": "refuso",
+"citazione": "di seguito: denominato: \"ISS\"",
+"nota": "Due punti spuri dopo 'di seguito'."
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

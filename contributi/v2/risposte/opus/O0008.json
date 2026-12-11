@@ -1,0 +1,918 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "refuso",
+"citazione": "n. 509; secondo i criteri generali",
+"nota": "punto e virgola spurio prima di \"secondo i criteri\" che spezza la frase (cfr. comma successivo senza punteggiatura)"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "refuso",
+"citazione": "Comitato nazionale previsto dell'articolo 69",
+"nota": "\"previsto dell'articolo\" invece di \"previsto dall'articolo\""
+},
+{
+"i": 8,
+"esito": "superato_salvato",
+"citazione": "legge 10 ottobre 1975, n. 517",
+"nota": "la legge 517/1975 e' abrogata dallo stesso decreto (art. 2, c. 2); disciplina transitoria voluta"
+},
+{
+"i": 9,
+"esito": "superato_salvato",
+"citazione": "legge 10 ottobre 1975, n. 517",
+"nota": "la legge 517/1975 e' abrogata dallo stesso decreto (art. 2, c. 2); disciplina transitoria voluta"
+},
+{
+"i": 10,
+"esito": "superato_salvato",
+"citazione": "E' abrogata la legge 10 ottobre 1975, n. 517",
+"nota": "il comma abroga la norma citata"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "superato_salvato",
+"citazione": "sono abrogati gli articoli 2, 3, 4 e 9",
+"nota": "comma abrogativo; il rinvio all'art. 20 L. 59/1997 e' la base storica del regolamento"
+},
+{
+"i": 13,
+"esito": "superato_salvato",
+"citazione": "sono apportate le seguenti modificazioni",
+"nota": "il comma modifica il DPR 447/1998, poi abrogato: modifica della norma citata"
+},
+{
+"i": 14,
+"esito": "obsolescenza",
+"citazione": "lire 130 miliardi",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "refuso",
+"citazione": "motivi di eccezionale gravita', non abbiano consentito",
+"nota": "virgola spuria tra soggetto e verbo"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "obsolescenza",
+"citazione": "lire 12,8 miliardi",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "refuso",
+"citazione": "tarifficazione dell'energia elettrica",
+"nota": "\"tarifficazione\" invece di \"tariffazione\""
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "obsolescenza",
+"citazione": "lire 1.500 milioni",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "refuso",
+"citazione": "questo deve essere allegato, all'atto che lo richiama",
+"nota": "virgola spuria dopo \"allegato\" (assente nelle formule identiche degli altri commi)"
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "superato_salvato",
+"citazione": "Al decreto del Presidente della Repubblica 29 settembre 1973, n. 602",
+"nota": "il comma modifica l'atto indicato come abrogato"
+},
+{
+"i": 59,
+"esito": "superato_salvato",
+"citazione": "Nel decreto legislativo 26 febbraio 1999, n. 46",
+"nota": "il comma modifica l'atto indicato come abrogato"
+},
+{
+"i": 60,
+"esito": "refuso",
+"citazione": "lo hannodeterminato",
+"nota": "parole unite: \"hanno determinato\""
+},
+{
+"i": 61,
+"esito": "superato_salvato",
+"citazione": "Al decreto del Presidente della Repubblica 24 maggio 1988, n. 224",
+"nota": "il comma modifica l'atto indicato come abrogato"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "obsolescenza",
+"citazione": "lire 27.000 milioni",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "obsolescenza",
+"citazione": "lire 32.500 milioni",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "superato_salvato",
+"citazione": "Sono abrogati il comma 4 dell'articolo 2",
+"nota": "comma abrogativo degli atti citati"
+},
+{
+"i": 69,
+"esito": "obsolescenza",
+"citazione": "lire 5.000 milioni",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "obsolescenza",
+"citazione": "lire 4.000 milioni",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 73,
+"esito": "rinvio_abrogato",
+"citazione": "pubbliche amministrazioni di cui al decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "rinvio al d.lgs. 29/1993, abrogato, senza clausola di salvezza nel testo"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "obsolescenza",
+"citazione": "lire 2.000 milioni",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "rinvio_abrogato",
+"citazione": "23, comma 4, del decreto legislativo 19 settembre 1994, n. 626",
+"nota": "rinvio al d.lgs. 626/1994, abrogato"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "rinvio_abrogato",
+"citazione": "ferme restando le disposizioni previste dal decreto legislativo 19 settembre 1994, n. 626",
+"nota": "rinvio al d.lgs. 626/1994, abrogato"
+},
+{
+"i": 85,
+"esito": "errore_data",
+"citazione": "decreto legislativo 31 marzo 1999, n. 112",
+"nota": "il d.lgs. n. 112 e' del 31 marzo 1998; nel comma anche un punto al posto della virgola in \"per la progettazione. la costruzione\""
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "refuso",
+"citazione": "l'individuatone degli strumenti",
+"nota": "\"individuatone\" invece di \"individuazione\""
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 3 della legge 24 dicembre 1976, n. 898",
+"nota": "rinvio alla L. 898/1976, abrogata"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi della legge 31 maggio 1965, n. 575",
+"nota": "rinvio alla L. 575/1965, abrogata, senza clausola di salvezza nel testo"
+},
+{
+"i": 96,
+"esito": "obsolescenza",
+"citazione": "lire 6.000 milioni",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 29 aprile 1976, n. 431",
+"nota": "rinvio al regolamento DPR 431/1976, abrogato"
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "refuso",
+"citazione": "prezzo del riscatto\", b) articolo 2",
+"nota": "virgola al posto del punto e virgola tra le lettere a) e b)"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "refuso",
+"citazione": "sono aggiunte le seguenti. \", nonche'",
+"nota": "punto al posto dei due punti (anche in \"dopo le parole. \\\"n. 801,\\\"\")"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "rinvio_abrogato",
+"citazione": "previste dalla legge 31 maggio 1965, n. 575",
+"nota": "rinvio alla L. 575/1965, abrogata"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "rinvio_abrogato",
+"citazione": "dell'articolo 36 del regio decreto 17 agosto 1907, n. 642",
+"nota": "rinvio al R.D. 642/1907, abrogato"
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "refuso",
+"citazione": "o per il tramite, di esso",
+"nota": "virgola spuria in \"per il tramite di esso\""
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "refuso",
+"citazione": "e' inserito il seguente. \"ART. 13-quater.",
+"nota": "punto al posto dei due punti prima del testo inserito"
+},
+{
+"i": 120,
+"esito": "refuso",
+"citazione": "decreto-legge 15. gennaio 1991",
+"nota": "punto spurio nella data"
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "superato_salvato",
+"citazione": "e' abrogato: a) il decreto del Ministro del lavoro",
+"nota": "comma abrogativo della norma citata"
+},
+{
+"i": 125,
+"esito": "superato_salvato",
+"citazione": "sono abrogati: a) il decreto del Presidente della Repubblica 18 aprile 1994, n. 344",
+"nota": "comma abrogativo della norma citata"
+},
+{
+"i": 126,
+"esito": "superato_salvato",
+"citazione": "Restano abrogati gli articoli 25 e 27",
+"nota": "comma abrogativo della norma citata"
+},
+{
+"i": 127,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 30 del decreto legislativo 29 ottobre 1999, n. 490",
+"nota": "rinvio al d.lgs. 490/1999, abrogato"
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 19, comma 1, del decreto del Presidente della Repubblica 20 ottobre 1998, n. 428",
+"nota": "rinvio al DPR 428/1998, abrogato"
+},
+{
+"i": 130,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 19, comma 1, del decreto del Presidente della Repubblica 20 ottobre 1998, n. 428",
+"nota": "rinvio al DPR 428/1998, abrogato"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "obsolescenza",
+"citazione": "lire 250 milioni",
+"nota": "importi espressi in lire, valuta non piu' in corso"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 11, comma 3, lettera d), della legge 5 agosto 1978, n. 468",
+"nota": "rinvio alla L. 468/1978, abrogata (importi anche in lire)"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "superato_salvato",
+"citazione": "anteriormente alla data di entrata in vigore della legge 31 ottobre 1966, n. 935",
+"nota": "riferimento storico a una data, non applicazione della legge abrogata"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "superato_salvato",
+"citazione": "e' abrogato",
+"nota": "comma abrogativo della norma citata"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "refuso",
+"citazione": "comma 1, -della legge 24 marzo 1958",
+"nota": "trattino spurio"
+},
+{
+"i": 175,
+"esito": "refuso",
+"citazione": "regio decreto, 30 gennaio 1941",
+"nota": "virgola spuria tra \"regio decreto\" e la data"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "errore_banca_dati",
+"citazione": "La presente legge munita del sigillo dello Stato",
+"nota": "formula di promulgazione e firme incorporate nel testo del comma"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "superato_salvato",
+"citazione": "Sono abrogate le leggi 21 maggio 1956, n. 489",
+"nota": "comma abrogativo della norma citata"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "refuso",
+"citazione": "il numero dei posti scoperto",
+"nota": "concordanza: \"posti scoperti\""
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "refuso",
+"citazione": "sono sostituite dalle seguenti, \"Salvo quanto previsto dal comma 3-bis\"",
+"nota": "virgola al posto dei due punti"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "refuso",
+"citazione": "di cui al comma, 3-bis",
+"nota": "virgola spuria tra \"comma\" e \"3-bis\""
+},
+{
+"i": 200,
+"esito": "refuso",
+"citazione": "difformi' fra loro",
+"nota": "apostrofo spurio in \"difformi\""
+}
+]
+}
