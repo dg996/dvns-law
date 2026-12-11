@@ -1,9 +1,10 @@
 """Genera DvnsLean/RepertiV2/*.lean: un teorema verificato dal kernel per ogni errore v2 che una regola formale
 può certificare (v2, stadio 4).
 
-Uso: python3 -I gen_lean_v2.py <commi.jsonl.gz> <cartella giudizio> <radice repository dvns-law>
+Uso: python3 -I gen_lean_v2.py <commi.jsonl.gz> <cartella giudizio> <radice repository dvns-law> [altre cartelle]
 
-Legge <cartella giudizio>/esiti.jsonl (esiti_v2.py) e prende gli errori confermati. Per ognuno cerca una regola
+Legge <cartella giudizio>/esiti.jsonl (esiti_v2.py) e gli esiti.jsonl delle altre cartelle (esiti_completa.py,
+lettura completa) e prende gli errori confermati, una sola volta per comma e categoria. Per ognuno cerca una regola
 dei moduli Storico e Testo che si applichi ai fatti ufficiali registrati nel file dei commi:
 - rinvio a norma abrogata: per ogni rinvio che la banca dati dà come abrogato, la data dell'atto abrogante
   letta dalla nota ufficiale o, se manca, dalla pagina Normattiva della norma citata; il teorema dice che al 8 dicembre 2026 il rinvio punta a un atto, articolo o
@@ -11,8 +12,12 @@ dei moduli Storico e Testo che si applichi ai fatti ufficiali registrati nel fil
   cui l'abrogazione ha effetto, quindi l'affermazione vale per il testo in vigore alla data del corpus;
 - errore di data: se la data citata non esiste nel calendario, dataValida; se il rinvio collegato dalla banca
   dati porta a un atto con lo stesso numero e una data diversa, il teorema dice che le due date differiscono;
-- parola ripetuta ("di di", "di cui di cui"): ripetute e coppieRipetute.
-Gli altri errori (refusi di lingua, numerazione, contraddizioni, rinvi sbagliati) dipendono da un giudizio sul
+- parola ripetuta ("di di", "di cui di cui"): ripetute e coppieRipetute;
+- rinvio ad articolo o comma inesistente (verifica_inesistenti.py e filtro_inesistenti.py): esito della v1 sugli
+  articoli dell'atto citato letti da Normattiva (.articoloInesistente) o sui commi di tutte le versioni
+  dell'articolo (.commaInesistente);
+- numerazione (salti e doppioni): salti e duplicati della v1, solo per esiti con i dati della verifica.
+Gli altri errori (refusi di lingua, contraddizioni, rinvi sbagliati e la numerazione segnalata solo dal lettore) dipendono da un giudizio sul
 senso del testo che una regola formale non contiene: non hanno teorema e sono contati a parte.
 Scrive anche <cartella giudizio>/lean_v2.json con i conteggi.
 """
@@ -42,8 +47,73 @@ def desig(n, suf):
     return int(n) * 100 + (LAT.index(suf) if suf else 0)
 
 
-def nome(i):
-    return "v2_" + re.sub(r"[^A-Za-z0-9]", "_", i)
+SUFFISSO = {"Rinvii": "rinvio", "Date": "data", "Testo": "ripetuta", "Inesistenti": "inesistente",
+            "Numerazione": "numerazione"}
+
+
+def dtree(ds):
+    """Albero di ricerca bilanciato (`DTree`) da designazioni ordinate e senza ripetizioni."""
+    if not ds:
+        return ".leaf"
+    m = len(ds) // 2
+    return f"(.node {dtree(ds[:m])} {ds[m]} {dtree(ds[m + 1:])})"
+
+
+def atree(ds):
+    """Albero bilanciato (`ATree`) di articoli: conta solo che esistano, non commi e abrogazioni."""
+    if not ds:
+        return ".leaf"
+    m = len(ds) // 2
+    return f"(.node {atree(ds[:m])} ⟨{ds[m]}, false, false, .leaf, .leaf⟩ {atree(ds[m + 1:])})"
+
+
+def teorema_inesistente(d, defs):
+    """Rinvio a disposizione che non esiste, con la regola `esito` della v1 (Model.lean).
+
+    Articolo: l'atto ha come articoli tutti quelli dell'indice Normattiva (ogni versione).
+    Comma: l'articolo ha come commi l'unione dei commi numerati di tutte le sue versioni."""
+    a = desig(*re.match(r"(\d+)\W*([a-z]*)", d["articolo"].lower()).groups())
+    if d["regola"] == "art":
+        arts = sorted(set(d["articoli"] or []))
+        if not arts or a is None or a in arts:
+            return None
+        nome_def = "atto_" + re.sub(r"[^A-Za-z0-9]", "_", d["codice"])
+        defs.setdefault(nome_def, f"/-- Articoli di {d['atto']} nell'indice Normattiva ({d['codice']}). -/\n"
+                                  f"def {nome_def} : ATree :=\n  {atree(arts)}\n")
+        return f"esito ⟨false, {nome_def}, .leaf, .leaf, true, false⟩ ⟨0, {a}, 0⟩ = .articoloInesistente"
+    c = desig(*re.match(r"(\d+)\W*([a-z]*)", d["comma"].lower()).groups())
+    cs = sorted(set(d["commi_versioni"] or []))
+    if a is None or c is None or len(cs) < 2 or c in cs:
+        return None
+    return (f"esito ⟨false, .node .leaf ⟨{a}, false, true, {dtree(cs)}, .leaf⟩ .leaf, .leaf, .leaf, true, false⟩ "
+            f"⟨0, {a}, {c}⟩ = .commaInesistente")
+
+
+def teorema_numerazione(d):
+    if d["regola"] == "articoli":
+        ds = sorted(set(d["designazioni"]))
+        parti = []
+        if d.get("salti"):
+            parti.append(f"salti {lnum(ds)} = {lcoppie(d['salti'])}")
+        if d.get("duplicati"):
+            parti.append(f"duplicati {lnum(d['designazioni'])} = {lnum(d['duplicati'])}")
+        return " ∧ ".join(parti) or None
+    if d.get("salti_originale"):
+        return f"salti {lnum(d['commi_originale'])} = {lcoppie(d['salti_originale'])}"
+    return None
+
+
+def lnum(xs):
+    return "[" + ", ".join(str(x) for x in xs) + "]"
+
+
+def lcoppie(xs):
+    return "[" + ", ".join(f"({a}, {b})" for a, b in xs) + "]"
+
+
+def nome(i, f):
+    # Un comma può avere più tipi di errore: il suffisso evita teoremi con lo stesso nome.
+    return "v2_" + re.sub(r"[^A-Za-z0-9]", "_", i) + "_" + SUFFISSO[f]
 
 
 def gg(d):
@@ -129,17 +199,22 @@ def teorema_ripetuta(cit):
 
 
 def main():
+    # uso: gen_lean_v2.py commi.jsonl.gz cartella_principale repo [altre cartelle con esiti.jsonl]
     commi, cart, repo = sys.argv[1:4]
-    esiti = {x["id"]: x for x in map(json.loads, open(os.path.join(cart, "esiti.jsonl"), encoding="utf-8"))
-             if x["stato"] in ("confermato", "confermato_originale")}
+    esiti = {}
+    for c in [cart] + sys.argv[4:]:
+        for x in map(json.loads, open(os.path.join(c, "esiti.jsonl"), encoding="utf-8")):
+            if x["stato"] in ("confermato", "confermato_originale"):
+                esiti.setdefault((x["id"], x["categoria"]), x)
+    ids = {i for i, _ in esiti}
     righe = {}
     for riga in gzip.open(commi, "rt", encoding="utf-8"):
         r = json.loads(riga)
-        if r["id"] in esiti:
+        if r["id"] in ids:
             righe[r["id"]] = r
-    files, conta, senza = {}, {}, {}
-    for i, e in sorted(esiti.items()):
-        r, cat, cit = righe[i], e["categoria"], e.get("citazione") or ""
+    files, conta, senza, fatti, defs = {}, {}, {}, set(), {}
+    for (i, cat), e in sorted(esiti.items()):
+        r, cit = righe.get(i, {}), e.get("citazione") or ""
         doc = doc_sicuro(f"{i}: {cat}, \"{cit[:90]}\"")
         t, f = None, None
         if cat == "rinvio_abrogato":
@@ -149,20 +224,27 @@ def main():
             if x:
                 t, f = x[0], "Date"
                 doc = doc_sicuro(f"{i}: {x[1]}, \"{cit[:90]}\"")
-        elif cat.startswith("refuso"):
+        elif cat.startswith("refuso") or cat == "parola_ripetuta":
             t, f = teorema_ripetuta(cit), "Testo"
-        if t:
-            files.setdefault(f, []).append(f"/-- {doc} -/\ntheorem {nome(i)} : {t} := by decide +kernel\n")
+        elif cat == "rinvio_inesistente" and e.get("dati"):
+            t, f = teorema_inesistente(e["dati"], defs), "Inesistenti"
+        elif cat == "numerazione" and e.get("dati"):
+            t, f = teorema_numerazione(e["dati"]), "Numerazione"
+            doc = doc_sicuro(f"{i}: {e['dati']['atto']}, numerazione {'degli articoli' if e['dati']['regola'] == 'articoli' else 'dei commi nel testo originale'}")
+        if t and (i, f) not in fatti:
+            fatti.add((i, f))
+            files.setdefault(f, []).append(f"/-- {doc} -/\ntheorem {nome(i, f)} : {t} := by decide +kernel\n")
             conta[f] = conta.get(f, 0) + 1
-        else:
+        elif not t:
             senza[cat] = senza.get(cat, 0) + 1
     out = os.path.join(repo, "DvnsLean", "RepertiV2")
     os.makedirs(out, exist_ok=True)
     for f, th in files.items():
-        open(os.path.join(out, f"{f}.lean"), "w", encoding="utf-8").write(HDR + "\n".join(th) + "\nend Dvns.RepertiV2\n")
+        pre = "\n".join(defs.values()) + "\n" if f == "Inesistenti" else ""
+        open(os.path.join(out, f"{f}.lean"), "w", encoding="utf-8").write(HDR + pre + "\n".join(th) + "\nend Dvns.RepertiV2\n")
     open(os.path.join(repo, "DvnsLean", "RepertiV2.lean"), "w", encoding="utf-8").write(
         "".join(f"import DvnsLean.RepertiV2.{f}\n" for f in sorted(files)))
-    stat = {"teoremi": conta, "totale": sum(conta.values()), "errori_confermati": len(esiti), "senza_teorema": senza}
+    stat = {"teoremi": conta, "totale": sum(conta.values()), "errori_confermati": len(esiti), "commi_con_teorema": len({i for i, _ in fatti}), "senza_teorema": senza}
     json.dump(stat, open(os.path.join(cart, "lean_v2.json"), "w"), indent=1, ensure_ascii=False)
     print(stat)
 
