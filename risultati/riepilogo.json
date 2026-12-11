@@ -2,14 +2,14 @@
  "nome_studio": "DVNS Law",
  "metodo": "DVNS Lean v1",
  "data_riferimento": "2026-12-08",
- "pubblicati": 1658,
+ "pubblicati": 1647,
  "per_blocco": {
-  "statale_vigente": 781,
+  "statale_vigente": 770,
   "statale_abrogati": 302,
   "regionale": 575
  },
  "per_blocco_categoria": {
-  "statale_vigente|rinvio_a_norma_abrogata": 681,
+  "statale_vigente|rinvio_a_norma_abrogata": 670,
   "statale_vigente|rinvio_a_disposizione_inesistente": 3,
   "statale_vigente|numerazione_doppia": 1,
   "statale_vigente|termine_scaduto_alla_pubblicazione": 17,
@@ -23,7 +23,7 @@
   "regionale|parola_ripetuta": 120
  },
  "verifica": {
-  "statale_vigente|online": 776,
+  "statale_vigente|online": 765,
   "statale_vigente|copia_ufficiale": 5,
   "statale_abrogati|online": 302,
   "regionale|copia_ufficiale": 535,
@@ -42,16 +42,17 @@
   "date_regionali_copia_archiviata_solo_conteggio": 10,
   "ripetizioni_regionali_probabili_solo_conteggio": 41,
   "statale_vigente_rinvio_nel_preambolo": 5,
-  "statale_abrogati_rinvio_nel_preambolo": 9
+  "statale_abrogati_rinvio_nel_preambolo": 9,
+  "statale_vigente_superato_sul_testo_vigente": 11
  },
  "lean": {
   "teoremi": {
-   "StatoVigente": 694,
+   "StatoVigente": 683,
    "Testo": 221,
    "Abrogati": 297,
    "Regioni": 446
   },
-  "totale": 1658,
+  "totale": 1647,
   "saltati": []
  },
  "blocco1": {
@@ -137,10 +138,10 @@
    ]
   ],
   "classe": {
-   "rotto_mai_corretto": 345,
+   "rotto_mai_corretto": 336,
    "taglia_leggi": 37,
-   "abrogante_fuori_corpus": 30,
-   "salvato_da_clausola": 34
+   "abrogante_fuori_corpus": 4,
+   "salvato_da_clausola": 69
   },
   "ripetizioni_ente": [
    [
@@ -218,5 +219,36 @@
   "reperti_letti_in_questo_giro": 238,
   "commi_letti_due_volte": 200,
   "link_aperti_campione": "18/22 (4 pagine regionali non leggibili da qui: risposta vuota o pagina dinamica)"
- }
+ },
+ "gradi": {
+  "certo": 1588,
+  "probabile": 59
+ },
+ "statale_vigente_clausole": {
+  "salvato_da_clausola": 68,
+  "senza_clausola_verificata": 602
+ },
+ "aggiornamenti": [
+  {
+   "data": "2026-12-11",
+   "cosa": "verifica sul testo vigente dei 604 probabili (issue #3) e clausole di corrispondenza (issue #9, punto 1)",
+   "ingressi": [
+    "contributi/verifica_probabili/verifica.csv",
+    "contributi/clausole/clausole.tsv"
+   ],
+   "superati_esclusi": [
+    "E00183",
+    "E00246",
+    "E00352",
+    "E00438",
+    "E00465",
+    "E00524",
+    "E00597",
+    "E00736",
+    "E00744",
+    "E00756",
+    "E00757"
+   ]
+  }
+ ]
 }

@@ -13,7 +13,7 @@ def abrogante(mark):
         c=bykey.get((d,m.group(5).lstrip('0')))
         if c and (best is None or d>best[0]): best=(d,c[0])
     return best[1] if best else None
-CLAUS=re.compile(r"(riferiment|rinvi)[^.;]{0,250}?(si intend[eo]no|s'intend[eo]no|si intende|deve intendersi|devono intendersi)[^.;]{0,250}?(corrispondent|present[ei] (decreto|codice|testo unico|legge))",re.I)
+CLAUS=re.compile(r"(riferiment|rinvi|richiam)[^.;]{0,250}?(si intend[eo]no|s'intend[eo]no|si intende|deve intendersi|devono intendersi)[^.;]{0,250}?(corrispondent|present[ei] (decreto|codice|testo unico|legge))",re.I)
 TAGLIA={'008G0223','008G0135','010G0236','009G0187'}
 def taglia(c):
     if c in TAGLIA: return True

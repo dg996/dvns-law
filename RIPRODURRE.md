@@ -6,7 +6,7 @@
 lake build
 ```
 
-Serve [elan](https://github.com/leanprover/elan). La versione di Lean è in `lean-toolchain`. `lake build` compila `DvnsLean` (modello, regole storiche e sul testo), `DvnsLeanEsempi` e `DvnsLeanReperti` (un teorema per ognuno dei 1.658 errori). Se un teorema fosse falso, la compilazione fallirebbe. Per compilare solo gli errori si usa `lake build DvnsLeanReperti`.
+Serve [elan](https://github.com/leanprover/elan). La versione di Lean è in `lean-toolchain`. `lake build` compila `DvnsLean` (modello, regole storiche e sul testo), `DvnsLeanEsempi` e `DvnsLeanReperti` (un teorema per ognuno dei 1.647 errori). Se un teorema fosse falso, la compilazione fallirebbe. Per compilare solo gli errori si usa `lake build DvnsLeanReperti`.
 
 Il corpus completo generato (un valore Lean per ogni atto statale in vigore) non è nel repository. Si genera con `python3 scripts/gen_lean.py` e si compila con `lake build DvnsLeanGen`. È molto più pesante della verifica dei reperti.
 
@@ -39,6 +39,8 @@ python3 scripts/campione_reg200.py && python3 scripts/lettura_reg_file.py
 python3 scripts/catene.py && python3 scripts/scaduti.py
 python3 scripts/build_risultati.py && python3 scripts/gen_lean_reperti.py && lake build DvnsLeanReperti
 python3 scripts/statistiche_pubblicati.py && python3 scripts/scrivi_risultati.py
+# verifiche successive alla v1 (issue #3 e #9): non richiede il corpus
+python3 scripts/applica_verifiche.py
 ```
 
 `build_risultati.py` parte dall'elenco del primo giro statale (`errori_v1.json`, la versione precedente di `risultati/errori.json`) e dagli esiti delle verifiche sul testo ufficiale. Alcuni script sono stati scritti per una singola sessione di lavoro e non sono stati ripuliti. Per i risultati il riferimento è la cartella `risultati/`.
