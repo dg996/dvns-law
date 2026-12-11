@@ -1,0 +1,3 @@
+id	pagina_precedente	in_vigore_dal	esito	nota
+E00773	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1988-05-30;173~art8!vig=1988-06-01	1988-05-31	non_errore	Il testo originario dell'art. 8 del D.L. 30 maggio 1988, n. 173, in vigore dal 31 maggio 1988, ha già la stessa frase con il termine del 30 giugno 1988: la frase è stata pubblicata prima del termine.
+E00793	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-30;502~art11!vig=1993-06-01	1993-01-01	errore	Il comma 10 dell'art. 11 del d.lgs. 502/1992 prima della modifica diceva «entro il 30 giugno 1993» per i contributi del «primo trimestre 1993»: il termine del 30 agosto 1993 compare solo con il d.lgs. 517/1993, pubblicato il 15 dicembre 1993.

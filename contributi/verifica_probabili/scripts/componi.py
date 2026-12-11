@@ -6,6 +6,7 @@ Ingressi, nella cartella contributi/verifica_probabili/:
 - controlli/comma.csv           (verifica_comma.py: lo stesso confronto sul solo comma indicato)
 - lettura_manuale.tsv           (letture a mano; la colonna clausola_modifica è decisa da chi legge)
 - lettura_parole.tsv            (lettura caso per caso delle parole ripetute confermate)
+e contributi/termini_scaduti/lettura_termini.tsv (i termini scaduti letti da quattro modelli, aggiudica.py).
 
 esito: la lettura a mano, se c'è; altrimenti verifica.py.
 
@@ -33,7 +34,7 @@ def leggi(percorso, sep=","):
         return {r["id"]: r for r in csv.DictReader(f, delimiter=sep)}
 
 
-def proposta_per(e, esito, norma, comma, mano, parole=None):
+def proposta_per(e, esito, norma, comma, mano, parole=None, termini=None):
     """(proposta, motivo_proposta) per un errore."""
     cat = e["categoria"]
     if esito == "non_confermato":
@@ -43,6 +44,17 @@ def proposta_per(e, esito, norma, comma, mano, parole=None):
     if cat == "rinvio_che_si_rompera_il_2027":
         return "probabile", "classe da tenere «probabile», come detto in #3; questa verifica controlla solo la frase"
     if cat == "termine_scaduto_alla_pubblicazione":
+        # Classe a precisione bassa (CONTRIBUTING.md): «certo» solo caso per caso. Decide la lettura dei quattro
+        # modelli in contributi/termini_scaduti/lettura_termini.tsv; aggiudica.py scrive «errore» solo se i
+        # quattro sono d'accordo e la data del termine precede quella della Gazzetta.
+        caso = (termini or {}).get("esito_caso")
+        if caso == "errore" and (termini or {}).get("controllo"):
+            return "certo", ("termine già scaduto alla pubblicazione: letture discordi, deciso con il testo precedente "
+                             "su Normattiva (lettura_termini.tsv, colonna controllo)")
+        if caso == "errore":
+            return "certo", "termine già scaduto alla pubblicazione, letto caso per caso da quattro modelli (lettura_termini.tsv)"
+        if caso:
+            return "probabile", f"lettura caso per caso: {caso} (lettura_termini.tsv)"
         return "probabile", "frase confermata; le date non sono ricontrollate (classe da decidere caso per caso)"
     if cat == "rinvio_a_disposizione_inesistente":
         if norma.get("esito_bersaglio") == "inesistente":
@@ -69,6 +81,22 @@ def proposta_per(e, esito, norma, comma, mano, parole=None):
     return "probabile", "categoria senza regola"
 
 
+def leggi_termini(percorso, per_id):
+    """lettura_termini.tsv, controllata: id unici, esito_caso ammesso, solo termini scaduti «probabili»."""
+    with open(percorso, encoding="utf-8") as f:
+        righe = list(csv.DictReader(f, delimiter="\t"))
+    ids = [r["id"] for r in righe]
+    doppi = sorted({i for i in ids if ids.count(i) > 1})
+    if doppi:
+        sys.exit(f"id ripetuti in lettura_termini.tsv: {', '.join(doppi)}")
+    for r in righe:
+        if r["esito_caso"] not in {"errore", "non_errore", "discorde", "reiterazione_possibile"}:
+            sys.exit(f"{r['id']}: esito_caso {r['esito_caso']!r} non ammesso in lettura_termini.tsv")
+        if per_id.get(r["id"], {}).get("categoria") != "termine_scaduto_alla_pubblicazione":
+            sys.exit(f"{r['id']}: in lettura_termini.tsv ma non è un termine scaduto «probabile»")
+    return {r["id"]: r for r in righe}
+
+
 def main():
     radice = sys.argv[1]
     base = os.path.join(radice, "contributi/verifica_probabili")
@@ -87,6 +115,7 @@ def main():
     parole = leggi(percorso_parole, sep="\t")
     ammessi = {"refuso_nel_testo", "tabella", "testo_guasto", "preambolo", "ocr"}
     per_id = {e["id"]: e for e in errori}
+    termini = leggi_termini(os.path.join(radice, "contributi/termini_scaduti/lettura_termini.tsv"), per_id)
     for k, p in parole.items():
         if p["esito_caso"] not in ammessi:
             sys.exit(f"{k}: esito_caso {p['esito_caso']!r} non ammesso in lettura_parole.tsv")
@@ -102,7 +131,10 @@ def main():
         esito = m["esito_manuale"] if m else t["esito"]
         if e["categoria"] == "parola_ripetuta" and esito == "confermato" and e["id"] not in parole:
             sys.exit(f"{e['id']}: parola ripetuta confermata senza riga in lettura_parole.tsv")
-        proposta, motivo_proposta = proposta_per(e, esito, norma.get(e["id"], {}), c, m, parole.get(e["id"]))
+        if e["categoria"] == "termine_scaduto_alla_pubblicazione" and esito == "confermato" and e["id"] not in termini:
+            sys.exit(f"{e['id']}: termine scaduto confermato senza riga in lettura_termini.tsv")
+        proposta, motivo_proposta = proposta_per(e, esito, norma.get(e["id"], {}), c, m, parole.get(e["id"]),
+                                                 termini.get(e["id"]))
         righe.append({
             "id": e["id"], "categoria": e["categoria"], "testo_citante": t["testo_citante"],
             "link_controllato": re.sub(r"\s+", " | ", m["link_controllato"].strip()) if m else t["link_citante"],
