@@ -1,8 +1,8 @@
 # Fonti e licenze
 
-I testi di legge analizzati vengono solo da fonti pubbliche ufficiali: Normattiva per le leggi statali, le banche dati dei Consigli e delle Giunte regionali e delle Province autonome per le leggi regionali, la Gazzetta Ufficiale (3a serie speciale) per alcuni atti regionali. Questo repository **non contiene i testi interi**: contiene le frasi citate (brevi estratti, ciascuno con il link alla fonte), i conteggi e i teoremi.
+I testi di legge analizzati vengono da fonti pubbliche ufficiali. Sono Normattiva per le leggi statali, le banche dati dei Consigli e delle Giunte regionali e delle Province autonome per le leggi regionali, la Gazzetta Ufficiale (3a serie speciale) per alcuni atti regionali. Il repository non contiene i testi interi. Contiene le frasi citate (brevi estratti, ciascuno con il link alla fonte), i conteggi e i teoremi.
 
-Gli atti normativi sono atti ufficiali, esclusi dalla tutela del diritto d'autore (art. 5, legge 633/1941); alcune banche dati sono invece tutelate come raccolte (art. 102-bis). Per questo riportiamo per ogni fonte la licenza dichiarata nelle note legali del sito, verificate il 9 dicembre 2026. Dove la licenza non è aperta, nel repository ci sono solo brevi citazioni con link alla fonte e dati derivati (conteggi, classificazioni, date), mai la banca dati.
+Gli atti normativi sono atti ufficiali, esclusi dalla tutela del diritto d'autore (art. 5, legge 633/1941); alcune banche dati sono invece tutelate come raccolte (art. 102-bis). Per questo riportiamo per ogni fonte la licenza dichiarata nelle note legali del sito, verificate il 9 dicembre 2026. Dove la licenza non è aperta, nel repository ci sono solo brevi citazioni con link alla fonte e dati derivati (conteggi, classificazioni, date). La banca dati non è mai copiata.
 
 | Fonte | Sito | Licenza dichiarata | Note legali |
 |---|---|---|---|
@@ -33,8 +33,8 @@ Gli atti normativi sono atti ufficiali, esclusi dalla tutela del diritto d'autor
 | Consiglio Valle d'Aosta | https://www.consiglio.vda.it | Nessuna licenza aperta; contenuti protetti, solo citazioni | https://www.regione.vda.it/informazioni_utili/note_legali_i.asp |
 | Consiglio regionale Veneto (copia archiviata del sito ufficiale) | https://www.consiglioveneto.it | Uso non commerciale (note legali) | https://www.regione.veneto.it/note-legali |
 
-Altre fonti citate: Camera dei deputati, Rapporto sulla legislazione 2026 (https://www.camera.it/temiap/2026/11/05/OCD177-9387.pdf), per i totali delle leggi regionali; Dipartimento della funzione pubblica, Presidenza del Consiglio e CGIA per le misure ufficiali di oneri amministrativi (link in [risultati/peso_burocratico.json](risultati/peso_burocratico.json)).
+Altre fonti citate sono la Camera dei deputati, Rapporto sulla legislazione 2026 (https://www.camera.it/temiap/2026/11/05/OCD177-9387.pdf), per i totali delle leggi regionali; Dipartimento della funzione pubblica, Presidenza del Consiglio e CGIA per le misure ufficiali di oneri amministrativi (link in [risultati/peso_burocratico.json](risultati/peso_burocratico.json)).
 
-Normattiva: i dati sono rilasciati con licenza CC BY 4.0 dal 1° gennaio 2026 ([dati.normattiva.it](https://dati.normattiva.it/Dati-disponibili)). I testi su Normattiva non sono ufficiali: fa fede la Gazzetta Ufficiale.
+Normattiva rilascia i dati con licenza CC BY 4.0 dal 1° gennaio 2026 ([dati.normattiva.it](https://dati.normattiva.it/Dati-disponibili)). I testi su Normattiva non sono ufficiali e fa fede la Gazzetta Ufficiale.
 
 Se sei titolare di una di queste fonti e vuoi che una citazione sia tolta o corretta, apri una issue.
