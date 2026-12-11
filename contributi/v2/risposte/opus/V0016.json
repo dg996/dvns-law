@@ -1,0 +1,904 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "errore_banca_dati",
+"citazione": "ove esistenti; (27) e.6)",
+"nota": "Residuo di nota '(27)' nel testo; anche 'destinazione d' uso' con spazio spurio."
+},
+{
+"i": 8,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 34 del decreto legislativo 29 ottobre 1999, n. 490",
+"nota": "D.Lgs. 490/1999 abrogato dal Codice dei beni culturali (d.lgs. 42/2004)."
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "rinvio_abrogato",
+"citazione": "articoli 36, 38 e 46 del decreto legislativo 29 ottobre 1999, n. 490",
+"nota": "Rinvio al d.lgs. 490/1999, abrogato."
+},
+{
+"i": 18,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 19 del decreto legislativo 8 novembre 1990, n. 374",
+"nota": "Rinvio a d.lgs. 374/1990 indicato come abrogato; presente anche residuo di nota (29)."
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "errore_banca_dati",
+"citazione": "N. 134. (29)",
+"nota": "Residuo di nota '(29)'."
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "rinvio_sbagliato",
+"citazione": "decreto del Presidente della Repubblica 21 dicembre 1999, n. 544",
+"nota": "Il regolamento LL.PP. del 21 dicembre 1999 e' il n. 554 (cosi' citato in art. 7); n. 544 errato."
+},
+{
+"i": 25,
+"esito": "refuso",
+"citazione": "igienicosanitarie",
+"nota": "Manca il trattino: 'igienico-sanitarie'."
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "refuso",
+"citazione": "segnalazione certificata di inzio attivita'",
+"nota": "'inzio' per 'inizio'."
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 29 ottobre 1999, n. 490",
+"nota": "D.Lgs. 490/1999 abrogato."
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "errore_banca_dati",
+"citazione": "--------------- Nota redazionale Il testo del presente articolo",
+"nota": "Nota redazionale inglobata nel testo del comma."
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 47 del decreto del Presidente della Repubblica 21 dicembre 1999, n. 554",
+"nota": "DPR 554/1999 abrogato (DPR 207/2010)."
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 7 del decreto del Presidente della Repubblica 7 gennaio 1956, n. 164",
+"nota": "DPR 164/1956 e d.lgs. 490/1999 abrogati."
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica n. 384 del 1978",
+"nota": "DPR 384/1978 abrogato dal DPR 503/1996."
+},
+{
+"i": 45,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 29 ottobre 1999, n. 490",
+"nota": "D.Lgs. 490/1999 abrogato."
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 29 ottobre 1999, n. 490",
+"nota": "D.Lgs. 490/1999 abrogato."
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "refuso",
+"citazione": "settori economici diversi da quelli indicanti",
+"nota": "'indicanti' per 'indicati'."
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "obsolescenza",
+"citazione": "contributo massimo di lire 15 miliardi",
+"nota": "Importi in lire."
+},
+{
+"i": 54,
+"esito": "obsolescenza",
+"citazione": "nel limite di lire tre miliardi",
+"nota": "Importo in lire."
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "refuso",
+"citazione": "e' presentata dal Ministro dell'industria",
+"nota": "La domanda e' presentata 'al' Ministro, non 'dal' Ministro."
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "refuso",
+"citazione": "n. 322 del 1998; il decreto",
+"nota": "Punto e virgola al posto dei due punti (cfr. lettera b)."
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 11 del decreto legislativo 27 gennaio 1992, n. 88",
+"nota": "D.Lgs. 88/1992 abrogato (d.lgs. 39/2010)."
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "superato_salvato",
+"citazione": "articolo 1 del decreto legislativo 27 giugno 1946, n. 122",
+"nota": "Comma abrogativo: i rinvii a norme abrogate sono l'oggetto dell'abrogazione."
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "ok"
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "superato_salvato",
+"citazione": "articolo 28 del decreto legislativo 5 febbraio 1997, n. 22",
+"nota": "D.Lgs. 22/1997 abrogato, ma norma transitoria del 2001."
+},
+{
+"i": 120,
+"esito": "superato_salvato",
+"citazione": "articolo 19 del decreto legislativo n. 22 del 1997",
+"nota": "D.Lgs. 22/1997 abrogato; adempimento regionale a termine (sei mesi)."
+},
+{
+"i": 121,
+"esito": "errore_banca_dati",
+"citazione": "dell'ARPA , sempreche'",
+"nota": "Spazi spuri prima delle virgole ('in cui , anche', 'ARPA ,') e residuo di nota '(5a)'."
+},
+{
+"i": 122,
+"esito": "errore_banca_dati",
+"citazione": "non richieda un limite inferiore.(5a)",
+"nota": "Residuo di nota '(5a)'."
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 29 ottobre 1999, n. 490",
+"nota": "D.Lgs. 490/1999 abrogato."
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 9 luglio 1997, n. 237",
+"nota": "D.Lgs. 237/1997 abrogato; regola transitoria per acconto 2001."
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "refuso",
+"citazione": "dello 0.40 per cento",
+"nota": "Punto al posto della virgola decimale ('0,40'); importi anche in lire."
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "errore_banca_dati",
+"citazione": "termine stesso. (2) (4)",
+"nota": "Residui di note '(2) (4)'."
+},
+{
+"i": 143,
+"esito": "errore_banca_dati",
+"citazione": "periodo d'imposta. ((7)) (5)",
+"nota": "Residui di note."
+},
+{
+"i": 144,
+"esito": "superato_salvato",
+"citazione": "articolo 7-bis, comma 2, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600",
+"nota": "Il comma modifica la norma poi abrogata."
+},
+{
+"i": 145,
+"esito": "superato_salvato",
+"citazione": "si intende abrogato l'articolo 11 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600",
+"nota": "Il comma stesso abroga la norma citata."
+},
+{
+"i": 146,
+"esito": "superato_salvato",
+"citazione": "si intendono fatti alle disposizioni dell'articolo 5-bis",
+"nota": "Clausola di rinvio dinamico che salva i riferimenti all'art. 11 abrogato."
+},
+{
+"i": 147,
+"esito": "superato_salvato",
+"citazione": "il primo comma dell'articolo 2 della legge 23 marzo 1977, n. 97",
+"nota": "Comma abrogativo della norma citata."
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "obsolescenza",
+"citazione": "inferiore o uguale a lire 50 milioni",
+"nota": "Importo in lire."
+},
+{
+"i": 152,
+"esito": "refuso",
+"citazione": "e' inserito seguente",
+"nota": "Manca l'articolo: 'e' inserito il seguente'."
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "superato_salvato",
+"citazione": "Gli articoli 6 e 7 del decreto del Presidente della Repubblica n. 322 del 1998 sono abrogati.",
+"nota": "Comma abrogativo."
+},
+{
+"i": 156,
+"esito": "refuso",
+"citazione": "acquisire direttamente.\". b)",
+"nota": "Punto spurio prima della lettera b) al posto del punto e virgola (cfr. '; c)')."
+},
+{
+"i": 157,
+"esito": "obsolescenza",
+"citazione": "inferiore o uguale a lire 50 milioni",
+"nota": "Importo in lire."
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "errore_banca_dati",
+"citazione": "commissione nazionale di cui all'articolo",
+"nota": "Testo troncato senza indicazione dell'articolo."
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "errore_banca_dati",
+"citazione": "N. 97. (42)",
+"nota": "Residuo di nota '(42)'."
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "refuso",
+"citazione": "attivita' sportiva prevenzione e recupero delle tossicodipendenze",
+"nota": "Manca il punto e virgola tra 'attivita' sportiva' e 'prevenzione'; anche residuo '((14))'."
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "errore_banca_dati",
+"citazione": "delle fondazioni;\". ((14))",
+"nota": "Residuo di nota '((14))'."
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "errore_banca_dati",
+"citazione": "sede municipale. ((16))",
+"nota": "Residuo di nota '((16))'."
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "refuso",
+"citazione": "articolo 19-bis 1",
+"nota": "Spazio spurio: 'articolo 19-bis1'."
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "errore_banca_dati",
+"citazione": "del nuovo ordinamento del personale. ((9))",
+"nota": "Residuo di nota '((9))'."
+},
+{
+"i": 187,
+"esito": "errore_banca_dati",
+"citazione": "e successive modificazioni. ((9))",
+"nota": "Residuo di nota '((9))'."
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "refuso",
+"citazione": "ai fini' previdenziali",
+"nota": "Apostrofo spurio in 'fini''."
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "superato_salvato",
+"citazione": "legge 14 novembre 2000, n. 331",
+"nota": "L. 331/2000 abrogata, ma regola temporanea per il triennio 2002-2004."
+}
+]
+}

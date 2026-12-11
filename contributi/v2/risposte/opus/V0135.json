@@ -1,0 +1,958 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica del 18 aprile 1994, n. 526",
+"nota": "Rinvio operativo a DPR 526/1994 abrogato."
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "errore_banca_dati",
+"citazione": "in materia. 2 Le attivita'",
+"nota": "Comma 2 fuso nel testo del comma 1 con il solo numero."
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "refuso",
+"citazione": "decreto presidenziale n. 526 de) 1994",
+"nota": "'de)' al posto di 'del'."
+},
+{
+"i": 7,
+"esito": "errore_data",
+"citazione": "legge 26 settembre 1974, n.170",
+"nota": "La legge n. 170 del 1974 e' del 26 aprile (cosi' citata altrove nello stesso decreto)."
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "refuso",
+"citazione": "disciplinare- tipo",
+"nota": "Trattino con spazio spurio in 'disciplinare-tipo'."
+},
+{
+"i": 15,
+"esito": "numerazione",
+"citazione": "i) il direttore del Servizio geologico d'Italia",
+"nota": "Dopo la lettera e) compare i) invece di f); la lettera i) e' poi ripetuta."
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "errore_banca_dati",
+"citazione": "AVVERTENZA: Il testo delle note qui pubblicato e' stata redatto",
+"nota": "Residuo dell'avvertenza alle note inglobato nel comma (con concordanza errata)."
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "refuso",
+"citazione": "del commerio e dell'artigianato",
+"nota": "'commerio' per 'commercio'."
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "refuso",
+"citazione": "denom- inate",
+"nota": "Sillabazione residua 'denom- inate'."
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "superato_salvato",
+"citazione": "decreto-legge 7 maggio 1996, n. 247",
+"nota": "Clausola di salvezza degli effetti di un decreto-legge decaduto."
+},
+{
+"i": 34,
+"esito": "superato_salvato",
+"citazione": "decreti-legge 15 marzo 1996, n. 124, e 16 maggio 1996, n. 260",
+"nota": "Clausola di salvezza di decreti-legge decaduti."
+},
+{
+"i": 35,
+"esito": "superato_salvato",
+"citazione": "decreti-legge 4 dicembre 1995, n. 518",
+"nota": "Clausola di salvezza di decreti-legge decaduti."
+},
+{
+"i": 36,
+"esito": "superato_salvato",
+"citazione": "decreti-legge 8 luglio 1996, n. 353, e 6 settembre 1996, n. 463",
+"nota": "Clausola di salvezza di decreti-legge decaduti."
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "refuso",
+"citazione": "articoli 648- bis",
+"nota": "Spazio spurio in '648-bis'."
+},
+{
+"i": 39,
+"esito": "refuso",
+"citazione": "e inserita la seguente sezione",
+"nota": "Manca l'accento: 'e'' inserita'."
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "rinvio_abrogato",
+"citazione": "regolamento approvato con regio decreto 17 marzo 1932, n. 365",
+"nota": "Continuano ad applicarsi norme di un regio decreto abrogato."
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "errore_banca_dati",
+"citazione": "N. 186. (25)",
+"nota": "Rimando di nota '(25)' residuo."
+},
+{
+"i": 53,
+"esito": "errore_banca_dati",
+"citazione": "N. 186. (25)",
+"nota": "Rimando di nota '(25)' residuo."
+},
+{
+"i": 54,
+"esito": "errore_banca_dati",
+"citazione": "N. 186. (25)",
+"nota": "Rimando di nota '(25)' residuo."
+},
+{
+"i": 55,
+"esito": "errore_banca_dati",
+"citazione": "N. 186. (25)",
+"nota": "Rimando di nota '(25)' residuo."
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 3, comma 1, del decreto-legge 25 luglio 1992, n. 349",
+"nota": "Indennita' prevista da decreto-legge abrogato."
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "ok"
+},
+{
+"i": 61,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 50, commi 4 e 5, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 62,
+"esito": "superato_salvato",
+"citazione": "continuano a trovare applicazione, per la determinazione dell'equo indennizzo, le disposizioni previgenti",
+"nota": "Regola transitoria voluta per i procedimenti in corso."
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 71, comma 1, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 65,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 1, comma 2, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato (importi anche in lire)."
+},
+{
+"i": 66,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 1, comma 2, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato (importi anche in lire)."
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "refuso",
+"citazione": "succes- sive modificazioni",
+"nota": "Sillabazione residua 'succes- sive'."
+},
+{
+"i": 70,
+"esito": "rinvio_abrogato",
+"citazione": "commi 6, 7 e 8 dell'articolo 58 del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 71,
+"esito": "errore_banca_dati",
+"citazione": "alle normative locali. (12)",
+"nota": "Rimando di nota '(12)' residuo."
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "errore_banca_dati",
+"citazione": "(12) (27) (39)",
+"nota": "Rimandi di nota residui."
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "errore_banca_dati",
+"citazione": "Paesi dell'Unione europea. (12)",
+"nota": "Rimando di nota '(12)' residuo."
+},
+{
+"i": 78,
+"esito": "errore_banca_dati",
+"citazione": "dell'articolo 1. (4)",
+"nota": "Rimando di nota '(4)' residuo."
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "obsolescenza",
+"citazione": "l'anticipazione di lire 150 miliardi",
+"nota": "Importo in lire."
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "obsolescenza",
+"citazione": "determinata in lire 60 al metro cubo",
+"nota": "Importo in lire."
+},
+{
+"i": 87,
+"esito": "errore_banca_dati",
+"citazione": "N. 178. (92)",
+"nota": "Rimando di nota '(92)' residuo."
+},
+{
+"i": 88,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 50 del decreto legislativo 25 febbraio 1995, n. 77",
+"nota": "Rinvio a disposizione del d.lgs. 77/1995 abrogata."
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 31 del decreto legislativo 25 febbraio 1995, n. 77",
+"nota": "Rinvio a disposizione del d.lgs. 77/1995 abrogata."
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "obsolescenza",
+"citazione": "ridotti di lire 560.000 milioni e di lire 40.000 milioni",
+"nota": "Importi in lire."
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "errore_banca_dati",
+"citazione": "dalle lettere a), b), c) e d). (12)",
+"nota": "Rimando di nota '(12)' residuo."
+},
+{
+"i": 97,
+"esito": "obsolescenza",
+"citazione": "fondo di lire 175.000 milioni",
+"nota": "Importo in lire."
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "refuso",
+"citazione": "gli effetti prodottosi",
+"nota": "'prodottosi' per 'prodottisi'."
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "superato_salvato",
+"citazione": "decreti-legge 15 giugno 1994, n. 376",
+"nota": "Clausola di salvezza di decreti-legge decaduti."
+},
+{
+"i": 102,
+"esito": "superato_salvato",
+"citazione": "decreti-legge 30 agosto 1996, n. 452 e 23 ottobre 1996, n. 550",
+"nota": "Clausola di salvezza di decreti-legge decaduti."
+},
+{
+"i": 103,
+"esito": "superato_salvato",
+"citazione": "decreti-legge 3 maggio 1995, n. 155",
+"nota": "Clausola di salvezza di decreti-legge decaduti."
+},
+{
+"i": 104,
+"esito": "rinvio_abrogato",
+"citazione": "legge 27 dicembre 1985, n. 816",
+"nota": "Rinvio alla legge 816/1985 abrogata."
+},
+{
+"i": 105,
+"esito": "rinvio_abrogato",
+"citazione": "legge 27 dicembre 1985, n. 816",
+"nota": "Rinvio alla legge 816/1985 abrogata."
+},
+{
+"i": 106,
+"esito": "obsolescenza",
+"citazione": "entro un massimo di lire un milione",
+"nota": "Importo in lire."
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "superato_salvato",
+"citazione": "articolo 1, comma 2, del decreto-legge 28 settembre 1996, n. 505",
+"nota": "Rinvio a decreto-legge decaduto per domande gia' presentate: regola transitoria."
+},
+{
+"i": 109,
+"esito": "superato_salvato",
+"citazione": "decreto-legge 28 settembre 1996, n. 505",
+"nota": "Clausola di salvezza di decreti-legge decaduti."
+},
+{
+"i": 110,
+"esito": "errore_banca_dati",
+"citazione": "delle emissioni versato agli enti previdenziali. (21)",
+"nota": "Rimando di nota '(21)' residuo."
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 1, comma 2, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 114,
+"esito": "errore_banca_dati",
+"citazione": "legge 18 aprile 1986, n. 120. (28)",
+"nota": "Rimando di nota '(28)' residuo."
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "obsolescenza",
+"citazione": "valutato in lire 13 miliardi",
+"nota": "Importo in lire."
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 5 della legge 2 gennaio 1991, n. 1",
+"nota": "Rinvio a legge abrogata."
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 44 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602",
+"nota": "Rinvio a disposizione abrogata."
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "superato_salvato",
+"citazione": "decreto-legge 30 settembre 1996, n. 508",
+"nota": "Clausola di salvezza di decreto-legge decaduto."
+},
+{
+"i": 141,
+"esito": "refuso",
+"citazione": "ad una massimo del 100 per cento",
+"nota": "'una massimo' per 'un massimo'."
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "refuso",
+"citazione": "progetto- obiettivo",
+"nota": "Spazio spurio in 'progetto-obiettivo'."
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "errore_banca_dati",
+"citazione": "che presentino il periodo compreso tra il 1 gennaio ed il 31 dicembre dell'anno presituazione occupazionale locale",
+"nota": "Frammento di altro testo inserito che rende il periodo incomprensibile."
+},
+{
+"i": 147,
+"esito": "refuso",
+"citazione": "del decreto- legge 30 dicembre 1987, n. 536",
+"nota": "Spazio spurio in 'decreto-legge'."
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "superato_salvato",
+"citazione": "articolo 3 del decreto-legge 24 settembre 1996, n. 499",
+"nota": "Regolarizzazione transitoria di rate versate in base a decreto-legge decaduto."
+},
+{
+"i": 150,
+"esito": "superato_salvato",
+"citazione": "articolo 5 del decreto-legge 1 ottobre 1996, n. 511",
+"nota": "Regolarizzazione transitoria di rate versate in base a decreto-legge decaduto."
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "refuso",
+"citazione": "antro il 16 dicembre 1996",
+"nota": "'antro' per 'entro'."
+},
+{
+"i": 154,
+"esito": "superato_salvato",
+"citazione": "decreto-legge 23 ottobre 1996, n. 538",
+"nota": "Clausola di salvezza di decreto-legge decaduto."
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "obsolescenza",
+"citazione": "valutato in lire 50 miliardi per l'anno 1994",
+"nota": "Importi in lire."
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "obsolescenza",
+"citazione": "Istituto postelegrafonici",
+"nota": "Ente soppresso (Ente poste italiane, IPOST)."
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "rinvio_abrogato",
+"citazione": "legge 19 ottobre 1956, n. 1224",
+"nota": "Prestazioni stabilite da legge abrogata."
+},
+{
+"i": 165,
+"esito": "rinvio_abrogato",
+"citazione": "legge 4 gennaio 1968, n. 15",
+"nota": "Rinvio alla legge 15/1968 abrogata."
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "rinvio_abrogato",
+"citazione": "legge 2 aprile 1968, n. 482",
+"nota": "Rinvio a leggi 482/1968 e 15/1968 abrogate."
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "refuso",
+"citazione": "antihaemophulius influenzae",
+"nota": "'haemophulius' per 'haemophilus'."
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "errore_banca_dati",
+"citazione": "oneri di cui al comma 42. (1)",
+"nota": "Rimando di nota '(1)' residuo."
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "errore_banca_dati",
+"citazione": "(61) (63)(82) ((96))",
+"nota": "Rimandi di nota residui."
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 1, comma 2, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 190,
+"esito": "refuso",
+"citazione": "200 unitacomplessive",
+"nota": "Parole unite: 'unita' complessive'."
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 6, comma 3, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 194,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 1, comma 2, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 58, comma 1, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

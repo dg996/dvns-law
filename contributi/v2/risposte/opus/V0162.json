@@ -1,0 +1,872 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi dell'articolo 9, commi 2 e 2-bis, della legge 4 febbraio 2005, n. 11",
+"nota": "La legge 11/2005 e' abrogata; il rinvio per la riassegnazione e' usato come norma vigente."
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "refuso",
+"citazione": "rilasciata dalla Stato membro",
+"nota": "'dalla Stato' invece di 'dallo Stato' (ripetuto nelle lettere f e g)."
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "rinvio_sbagliato",
+"citazione": "come modificato dall'articolo 5, comma 1, lettera b-bis), del presente decreto",
+"nota": "L'art. 5, comma 1, del decreto ha lettere a)-d); la modifica al comma 11 dell'art. 126 e' alla lettera c), non esiste una lettera b-bis)."
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "superato_salvato",
+"citazione": "le parole: «alla legge 19 maggio 1986, n. 224» sono sostituite dalle seguenti",
+"nota": "Il comma sostituisce il rinvio alla legge abrogata."
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "superato_salvato",
+"citazione": "quale risulta integrato dall'articolo 10 del decreto del Presidente della Repubblica 11 gennaio 1956, n. 19» sono soppresse",
+"nota": "Il comma sopprime il rinvio alla norma abrogata."
+},
+{
+"i": 31,
+"esito": "superato_salvato",
+"citazione": "le parole: «art. 3 della legge 28 febbraio 2000, n. 42» sono sostituite dalle seguenti",
+"nota": "Il comma sostituisce il rinvio alla legge abrogata."
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "refuso",
+"citazione": "sono sostituite dalla seguenti",
+"nota": "'dalla seguenti' invece di 'dalle seguenti'."
+},
+{
+"i": 38,
+"esito": "numerazione",
+"citazione": "f) dopo l'articolo 537, e' inserito il seguente",
+"nota": "Dopo la lettera d) segue direttamente la lettera f): manca la lettera e)."
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "superato_salvato",
+"citazione": "o anche gia' destinatari delle disposizioni di cui al decreto del Presidente della Repubblica 18 novembre 1965, n. 1484, e alla legge 15 dicembre 1969, n. 1023",
+"nota": "Riferimento storico a soggetti gia' destinatari di norme abrogate."
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "refuso",
+"citazione": "L'articolo 57 del decreto legge 9 febbraio 2012, n. 5, convertito con modificazione dalla legge 4 aprile 2012, n. 35, al comma 1 lettera d) sono sostituite",
+"nota": "Costruzione sintattica errata: 'L'articolo 57 ... al comma 1' invece di 'All'articolo 57 ...'."
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "superato_salvato",
+"citazione": "L'articolo 18, comma 13 del decreto legislativo 22 febbraio 2006, n. 128, e' sostituito dal seguente",
+"nota": "Il comma modifica direttamente la norma segnalata come abrogata."
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "superato_salvato",
+"citazione": "in sede di prima applicazione del presente decreto, non si applica quanto previsto dal paragrafo precedente e rimangono fermi gli obblighi di cui agli articoli 9 e 14 del decreto legislativo 22 febbraio 2006, n. 128",
+"nota": "Rinvio a decreto segnalato come abrogato, ma in regola transitoria di prima applicazione."
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "refuso",
+"citazione": "Fatto salvi i limiti",
+"nota": "Concordanza errata: 'Fatto salvi' invece di 'Fatti salvi'."
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "rinvio_abrogato",
+"citazione": "di cui all'articolo 6, comma 3, del testo unico dell'apprendistato, di cui al decreto legislativo 14 settembre 2011, n. 167",
+"nota": "Il testo unico dell'apprendistato (d.lgs. 167/2011) e' abrogato; rinvio usato come vigente."
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "rinvio_abrogato",
+"citazione": "decreti del Presidente della Repubblica 15 marzo 2010, numeri 87, 88 e 89",
+"nota": "Il d.P.R. 87/2010 (istituti professionali) e' abrogato; rinvio usato come vigente."
+},
+{
+"i": 80,
+"esito": "refuso",
+"citazione": "decreto Presidente della Repubblica 20 marzo 2009, n. 81",
+"nota": "Manca la preposizione 'del' ('decreto del Presidente della Repubblica')."
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "rinvio_abrogato",
+"citazione": "al decreto del Presidente della Repubblica 15 marzo 2010, n. 87",
+"nota": "Il d.P.R. 87/2010 e' abrogato; rinvio usato come vigente."
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "rinvio_sbagliato",
+"citazione": "per gli istituti professionali, per gli istituti tecnici e per i licei artistici, come definiti dai regolamenti adottati rispettivamente con decreto del Presidente della Repubblica del 20 marzo 2009, n. 89, decreto del Presidente della Repubblica del 15 marzo 2010, n. 88",
+"nota": "Con 'rispettivamente' gli istituti professionali risultano associati al d.P.R. 88/2010 (tecnici) e i tecnici al d.P.R. 87/2010 (professionali, peraltro abrogato): ordine invertito."
+},
+{
+"i": 91,
+"esito": "rinvio_abrogato",
+"citazione": "di cui all'articolo 11, comma 4-ter, del decreto legislativo 19 febbraio 2004, n. 59",
+"nota": "Il comma 4-ter dell'art. 11 del d.lgs. 59/2004 e' abrogato; la prova nazionale vi e' ancora riferita."
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "refuso",
+"citazione": "A partire dell'anno scolastico 2013-2014",
+"nota": "'A partire dell'anno' invece di 'A partire dall'anno'."
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "errore_banca_dati",
+"citazione": "e successive modificazioni. ((1)) Il presente decreto",
+"nota": "Residuo di nota '((1))' e formula finale di pubblicazione fusa nel comma."
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "refuso",
+"citazione": "la navigazione e di sistemi informativi e statistici",
+"nota": "'e di sistemi' invece di 'ed i sistemi' nella denominazione del Dipartimento."
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "ok"
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "refuso",
+"citazione": "controllate o partecipate da amministrazioni pubbliche. c) alle associazioni",
+"nota": "Punto al posto del punto e virgola prima della lettera c) dell'elenco."
+},
+{
+"i": 127,
+"esito": "errore_banca_dati",
+"citazione": "o di gestione di servizi pubblici. (5)",
+"nota": "Residuo di nota '(5)' in coda al comma."
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "rinvio_abrogato",
+"citazione": "di cui al decreto legislativo ((18 aprile 2016, n. 50, fermo restando quanto previsto dall'articolo 9-bis))",
+"nota": "Il codice dei contratti d.lgs. 50/2016 e' abrogato; rinvio usato come vigente."
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "errore_banca_dati",
+"citazione": "vengono altresi' pubblicati i dati consolidati di gruppo.((10))",
+"nota": "Residuo di nota '((10))' in coda al comma."
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "superato_salvato",
+"citazione": "qualsiasi rinvio al Programma triennale per la trasparenza e l'integrita' di cui all'articolo 11 del decreto legislativo 27 ottobre 2009, n. 150, si intende riferito all'articolo 10",
+"nota": "Clausola generale che ridirige i rinvii all'art. 11 abrogato."
+},
+{
+"i": 159,
+"esito": "errore_data",
+"citazione": "articolo 9 del decreto legislativo 29 novembre 2011, n. 228",
+"nota": "Il d.lgs. n. 228/2011 e' del 29 dicembre 2011 (cosi' citato all'art. 38, c. 2-bis); inoltre 'legge 15 luglio 2011, n. 11' invece di n. 111 e nell'elenco si passa da l) a o)."
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "rinvio_abrogato",
+"citazione": "di cui all'articolo 4, comma 1, lettere d) ed e), del decreto legislativo 30 giugno 2003, n. 196",
+"nota": "Le definizioni dell'art. 4 del d.lgs. 196/2003 sono abrogate; rinvio usato come vigente."
+},
+{
+"i": 165,
+"esito": "rinvio_abrogato",
+"citazione": "di cui all'articolo 4, comma 1, lettera d), del decreto legislativo n. 196 del 2003",
+"nota": "Le definizioni dell'art. 4 del d.lgs. 196/2003 sono abrogate; rinvio usato come vigente."
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "errore_banca_dati",
+"citazione": "di rispettarne l'integrita'. ((5))",
+"nota": "Residuo di nota '((5))' in coda al comma."
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "rinvio_abrogato",
+"citazione": "dall'articolo 80, comma 4, del decreto legislativo 18 aprile 2016, n. 50",
+"nota": "Il d.lgs. 50/2016 e' abrogato; soglia rinviata come vigente."
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "errore_data",
+"citazione": "decreto direttoriale 22 febbraio 2010 del Ministero dell'economia e delle finanze-Amministrazione autonoma dei monopoli di Stato, pubblicato nella Gazzetta Ufficiale della Repubblica Italiana 9 febbraio 2010, n. 32",
+"nota": "Il decreto del 22 febbraio 2010 risulta pubblicato il 9 febbraio 2010, prima della sua adozione."
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "errore_banca_dati",
+"citazione": "nazionali, regionali e locali; ((4)) g) per «inconferibilita'»",
+"nota": "Residuo di nota '((4))' nel testo."
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

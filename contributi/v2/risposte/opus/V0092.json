@@ -1,0 +1,900 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 20 aprile 1994, n. 367",
+"nota": "Rinvio a DPR 367/1994, risultante abrogato."
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "refuso",
+"citazione": "stato della procedura.La destinazione",
+"nota": "Manca lo spazio dopo il punto."
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 15, commi 1 e 2, della legge 19 marzo 1990, n. 55",
+"nota": "Art. 15 commi 1 e 2 L. 55/1990 abrogati (disciplina trasferita nel TUEL e poi nel d.lgs. 235/2012)."
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "refuso",
+"citazione": "aumentate nella misura in cui al terzo comma",
+"nota": "Parola sbagliata: 'nella misura di cui'."
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 176 del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Rinvio al codice appalti 2006, abrogato."
+},
+{
+"i": 56,
+"esito": "rinvio_abrogato",
+"citazione": "lettera b) dell'articolo 38 del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Rinvio al codice appalti 2006, abrogato."
+},
+{
+"i": 57,
+"esito": "refuso",
+"citazione": "per le societa' semplice e in nome collettivo",
+"nota": "Concordanza errata: societa' semplici."
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "ok"
+},
+{
+"i": 61,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 79, comma 5-bis, del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Rinvio al codice appalti 2006, abrogato."
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 7, comma 10, del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Rinvio al codice appalti 2006, abrogato."
+},
+{
+"i": 69,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 76, comma 6, del decreto legislativo 18 aprile 2016, n. 50",
+"nota": "Rinvio al codice appalti 2016, abrogato dal d.lgs. 36/2023."
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 6-bis del codice di cui al decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Rinvio al codice appalti 2006, abrogato."
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 4 aprile 2006, n. 216",
+"nota": "D.lgs. 216/2006 (ETS) abrogato."
+},
+{
+"i": 94,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 13 del decreto legislativo 4 aprile 2006, n. 216",
+"nota": "D.lgs. 216/2006 abrogato."
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 4 aprile 2006, n. 216",
+"nota": "D.lgs. 216/2006 abrogato."
+},
+{
+"i": 99,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo n. 216 del 2006",
+"nota": "D.lgs. 216/2006 abrogato."
+},
+{
+"i": 100,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo n. 216 del 2006",
+"nota": "D.lgs. 216/2006 abrogato."
+},
+{
+"i": 101,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo n. 216 del 2006",
+"nota": "D.lgs. 216/2006 abrogato."
+},
+{
+"i": 102,
+"esito": "refuso",
+"citazione": "La garanzia finanziaria, deve operare",
+"nota": "Virgola spuria tra soggetto e verbo."
+},
+{
+"i": 103,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo n. 216 del 2006",
+"nota": "D.lgs. 216/2006 abrogato."
+},
+{
+"i": 104,
+"esito": "da_verificare",
+"citazione": "articolo 4 della legge n. 96 del 2010",
+"nota": "Il controllo segnala la L. 96/2010 come abrogata; serve verifica sul testo ufficiale."
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "refuso",
+"citazione": "prodotti chimici, e; per il trasporto",
+"nota": "Punteggiatura spuria 'e;'."
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "ok"
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 3 del decreto legislativo 4 aprile 2006, n. 216",
+"nota": "D.lgs. 216/2006 abrogato."
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "da_verificare",
+"citazione": "le aree nelle quali lo stoccaggio e' permesso",
+"nota": "Probabile 'non' mancante (cfr. art. 7 c. 1: aree nelle quali lo stoccaggio non e' permesso)."
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 13, comma 6, lettera a), del decreto legislativo 27 gennaio 1992, n. 109",
+"nota": "D.lgs. 109/1992 abrogato."
+},
+{
+"i": 132,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 19 novembre 2008, n. 194",
+"nota": "D.lgs. 194/2008 abrogato (d.lgs. 32/2021)."
+},
+{
+"i": 133,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 2 febbraio 2001, n. 31",
+"nota": "D.lgs. 31/2001 abrogato (d.lgs. 18/2023)."
+},
+{
+"i": 134,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 13, comma 6, lettera a), del decreto legislativo 27 gennaio 1992, n. 109",
+"nota": "D.lgs. 109/1992 abrogato."
+},
+{
+"i": 135,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 19 novembre 2008, n. 194",
+"nota": "D.lgs. 194/2008 abrogato."
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "superato_salvato",
+"citazione": "sono abrogati il decreto legislativo 25 gennaio 1992, n. 105",
+"nota": "Il comma stesso abroga gli atti citati."
+},
+{
+"i": 139,
+"esito": "refuso",
+"citazione": "sono abrogati il decreto del Ministro della sanita' 12 novembre 1992, n. 542",
+"nota": "Concordanza errata: verbo plurale con soggetto singolare."
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "superato_salvato",
+"citazione": "Il titolo del decreto legislativo 17 marzo 1995, n. 230, e' sostituito",
+"nota": "Novella a d.lgs. 230/1995, poi abrogato."
+},
+{
+"i": 142,
+"esito": "superato_salvato",
+"citazione": "All'articolo 3 del decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Novella a d.lgs. 230/1995, poi abrogato."
+},
+{
+"i": 143,
+"esito": "superato_salvato",
+"citazione": "All'articolo 4 del decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Novella a d.lgs. 230/1995, poi abrogato."
+},
+{
+"i": 144,
+"esito": "superato_salvato",
+"citazione": "Dopo il Capo VII del decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Novella a d.lgs. 230/1995, poi abrogato."
+},
+{
+"i": 145,
+"esito": "superato_salvato",
+"citazione": "nel decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Clausola di riferimento su atto poi abrogato."
+},
+{
+"i": 146,
+"esito": "rinvio_abrogato",
+"citazione": "comma 3 dell'articolo 58-bis del decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Rinvio operativo a d.lgs. 230/1995, abrogato (d.lgs. 101/2020)."
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "superato_salvato",
+"citazione": "La legge 23 novembre 1939, n. 1815, e successive modificazioni, e' abrogata.",
+"nota": "Il comma stesso abroga la norma."
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "refuso",
+"citazione": "di cui al comma 4- ter",
+"nota": "Sillabazione/spazio spurio in '4- ter'."
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "refuso",
+"citazione": "dopo il comma 5- bis",
+"nota": "Spazio spurio in '5- bis'."
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "errore_data",
+"citazione": "decreto legislativo 31 marzo 2001, n. 165",
+"nota": "Il d.lgs. 165/2001 e' del 30 marzo 2001 (come nel comma precedente)."
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 3, comma 15-ter, del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Rinvio al codice appalti 2006, abrogato."
+},
+{
+"i": 182,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 3, comma 15-ter, del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Rinvio al codice appalti 2006, abrogato."
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "refuso",
+"citazione": "«2-undecies. l. Per il solo anno 2012",
+"nota": "Numerazione '2-undecies.1' scritta con la lettera l."
+},
+{
+"i": 190,
+"esito": "superato_salvato",
+"citazione": "All'articolo 7, comma 4, del testo unico di cui al decreto legislativo 14 settembre 2011, n. 167",
+"nota": "Novella a d.lgs. 167/2011, poi abrogato."
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "refuso",
+"citazione": "all'articolo 54, comma l, del decreto legislativo",
+"nota": "Lettera l al posto della cifra 1."
+},
+{
+"i": 193,
+"esito": "superato_salvato",
+"citazione": "All'articolo 5, comma 1, secondo periodo, del decreto legislativo 25 febbraio 2000, n. 61",
+"nota": "Novella/reviviscenza su d.lgs. 61/2000, poi abrogato."
+},
+{
+"i": 194,
+"esito": "rinvio_sbagliato",
+"citazione": "ai medesimi fini di cui alla lettera h)",
+"nota": "Il comma ha solo lettere a)-d): il rinvio corretto e' alla lettera b)."
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 12, comma 1, del decreto legislativo 22 gennaio 2004, n. 28",
+"nota": "D.lgs. 28/2004 abrogato (L. 220/2016)."
+}
+]
+}
