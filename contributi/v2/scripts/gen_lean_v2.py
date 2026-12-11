@@ -6,7 +6,7 @@ Uso: python3 -I gen_lean_v2.py <commi.jsonl.gz> <cartella giudizio> <radice repo
 Legge <cartella giudizio>/esiti.jsonl (esiti_v2.py) e prende gli errori confermati. Per ognuno cerca una regola
 dei moduli Storico e Testo che si applichi ai fatti ufficiali registrati nel file dei commi:
 - rinvio a norma abrogata: per ogni rinvio che la banca dati dà come abrogato, la data dell'atto abrogante
-  letta dalla nota ufficiale; il teorema dice che al 8 dicembre 2026 il rinvio punta a un atto, articolo o
+  letta dalla nota ufficiale o, se manca, dalla pagina Normattiva della norma citata; il teorema dice che al 8 dicembre 2026 il rinvio punta a un atto, articolo o
   comma già abrogato (regola esitoAl della v1). La data dell'atto abrogante precede o coincide con quella in
   cui l'abrogazione ha effetto, quindi l'affermazione vale per il testo in vigore alla data del corpus;
 - errore di data: se la data citata non esiste nel calendario, dataValida; se il rinvio collegato dalla banca
@@ -23,7 +23,8 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from verifica_rinvii import MESI, abrogante  # noqa: E402
+from verifica_normattiva import scarica  # noqa: E402
+from verifica_rinvii import MESI, abrogante, testo  # noqa: E402
 
 GIORNO = 20261208
 LAT = ['', '', 'bis', 'ter', 'quater', 'quinquies', 'sexies', 'septies', 'octies', 'novies', 'decies']
@@ -57,13 +58,19 @@ def doc_sicuro(s):
     return s.replace("-/", "- /").replace("/-", "/ -")
 
 
-def teorema_rinvii(r):
+def teorema_rinvii(r, cart=None):
     """Congiunzione di esitoAl per ogni rinvio abrogato con atto abrogante leggibile e posizione nota."""
     parti = []
     for x in r.get("rinvii") or []:
         if x.get("esito") not in ("atto_abrogato", "art_abrogato", "comma_abrogato"):
             continue
         ab = abrogante(x.get("nota_ufficiale"))
+        if not ab and cart:
+            b = x.get("bersaglio") or {}
+            url = b.get("link_normattiva_articolo") if x["esito"] != "atto_abrogato" else None
+            url = url or b.get("link_normattiva")
+            h = scarica(url, cart, 1.5) if url else None
+            ab = abrogante(testo(h)) if h else None
         if not ab:
             continue
         d = gg(ab["data"])
@@ -136,7 +143,7 @@ def main():
         doc = doc_sicuro(f"{i}: {cat}, \"{cit[:90]}\"")
         t, f = None, None
         if cat == "rinvio_abrogato":
-            t, f = teorema_rinvii(r), "Rinvii"
+            t, f = teorema_rinvii(r, os.path.join(cart, "normattiva")), "Rinvii"
         elif cat == "errore_data":
             x = teorema_data(r, cit)
             if x:

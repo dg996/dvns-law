@@ -46,11 +46,23 @@ theorem v2_002G0013_art_2__para_1 : (19880827 : Giorno) ≠ 19880823 := by decid
 /-- 002G0188#art_1__para_1: data citata diversa da quella dell'atto n. 600 (1973-09-29), "decreto del Presidente della Repubblica 29 dicembre 1973, n. 600" -/
 theorem v2_002G0188_art_1__para_1 : (19731229 : Giorno) ≠ 19730929 := by decide +kernel
 
+/-- 003G0181#art_7__para_5: data citata diversa da quella dell'atto n. 121 (2002-06-20), "decreto-legge 12 giugno 2002, n. 121" -/
+theorem v2_003G0181_art_7__para_5 : (20020612 : Giorno) ≠ 20020620 := by decide +kernel
+
 /-- 003G0303#art_39__para_5: data citata diversa da quella dell'atto n. 289 (2003-10-15), "legge 27 dicembre 2003, n. 289" -/
 theorem v2_003G0303_art_39__para_5 : (20031227 : Giorno) ≠ 20031015 := by decide +kernel
 
+/-- 003G0303#art_39__para_7: data citata diversa da quella dell'atto n. 388 (2000-12-23), "legge 14 dicembre 2000, n. 388" -/
+theorem v2_003G0303_art_39__para_7 : (20001214 : Giorno) ≠ 20001223 := by decide +kernel
+
 /-- 005G0210#art_1__para_1: data citata diversa da quella dell'atto n. 297 (1982-05-29), "legge 19 maggio 1982, n. 297" -/
 theorem v2_005G0210_art_1__para_1 : (19820519 : Giorno) ≠ 19820529 := by decide +kernel
+
+/-- 006G0242#art_36__para_22: data citata diversa da quella dell'atto n. 917 (1986-12-22), "decreto del Presidente della Repubblica 22 settembre 1986, n. 917" -/
+theorem v2_006G0242_art_36__para_22 : (19860922 : Giorno) ≠ 19861222 := by decide +kernel
+
+/-- 006G0242#art_36__para_23: data citata diversa da quella dell'atto n. 917 (1986-12-22), "decreto del Presidente della Repubblica 22 settembre 1986, n. 917" -/
+theorem v2_006G0242_art_36__para_23 : (19860922 : Giorno) ≠ 19861222 := by decide +kernel
 
 /-- 006G0242#art_37__para_38: data citata diversa da quella dell'atto n. 917 (1986-12-22), "decreto del Presidente della Repubblica 29 dicembre 1986, n. 917" -/
 theorem v2_006G0242_art_37__para_38 : (19861229 : Giorno) ≠ 19861222 := by decide +kernel
@@ -70,8 +82,23 @@ theorem v2_007G0259_art_30__para_1 : (19900208 : Giorno) ≠ 19900228 := by deci
 /-- 007X0246#art_67__para_3: data citata diversa da quella dell'atto n. 689 (1981-11-24), "legge 21 novembre 1981, n. 689" -/
 theorem v2_007X0246_art_67__para_3 : (19811121 : Giorno) ≠ 19811124 := by decide +kernel
 
+/-- 008G0117#art_5__para_9: data citata diversa da quella dell'atto n. 296 (2006-12-27), "legge 22 dicembre 2006, n. 296" -/
+theorem v2_008G0117_art_5__para_9 : (20061222 : Giorno) ≠ 20061227 := by decide +kernel
+
+/-- 008G0135#art_36__para_1: data citata diversa da quella dell'atto n. 244 (2007-12-24), "legge 4 dicembre 2007, n. 244" -/
+theorem v2_008G0135_art_36__para_1 : (20071204 : Giorno) ≠ 20071224 := by decide +kernel
+
 /-- 008G0135#art_82__para_23: data citata diversa da quella dell'atto n. 917 (1986-12-22), "29 dicembre 1986, n. 917" -/
 theorem v2_008G0135_art_82__para_23 : (19861229 : Giorno) ≠ 19861222 := by decide +kernel
+
+/-- 008G0203#art_1__para_1: data citata diversa da quella dell'atto n. 248 (2007-12-31), "decreto-legge 21 dicembre 2007, n. 248" -/
+theorem v2_008G0203_art_1__para_1 : (20071221 : Giorno) ≠ 20071231 := by decide +kernel
+
+/-- 008G0211#art_1__para_9: data citata diversa da quella dell'atto n. 720 (1984-10-29), "legge 29 settembre 1984, n. 720" -/
+theorem v2_008G0211_art_1__para_9 : (19840929 : Giorno) ≠ 19841029 := by decide +kernel
+
+/-- 008G0211#art_22__para_3: data citata diversa da quella dell'atto n. 112 (2008-06-25), "decreto-legge 26 giugno 2008, n. 112" -/
+theorem v2_008G0211_art_22__para_3 : (20080626 : Giorno) ≠ 20080625 := by decide +kernel
 
 /-- 0090G190#art_18__para_2: data citata diversa da quella dell'atto n. 93 (1983-03-29), "legge 23 marzo 1983, n. 93" -/
 theorem v2_0090G190_art_18__para_2 : (19830323 : Giorno) ≠ 19830329 := by decide +kernel
@@ -91,8 +118,17 @@ theorem v2_009G0132_art_1__para_1 : (20080808 : Giorno) ≠ 20080806 := by decid
 /-- 009G0132#art_2__para_1: data citata diversa da quella dell'atto n. 281 (1997-08-28), "decreto legislativo 23 agosto 1997, n. 281" -/
 theorem v2_009G0132_art_2__para_1 : (19970823 : Giorno) ≠ 19970828 := by decide +kernel
 
+/-- 010G0062#art_4__para_1: data citata diversa da quella dell'atto n. 296 (2006-12-27), "articolo 1, comma 847, della legge 23 dicembre 2006, n. 296" -/
+theorem v2_010G0062_art_4__para_1 : (20061223 : Giorno) ≠ 20061227 := by decide +kernel
+
+/-- 010G0101#art_12__para_11: data citata diversa da quella dell'atto n. 335 (1995-08-08), "legge 16 agosto 1995, n. 335" -/
+theorem v2_010G0101_art_12__para_11 : (19950816 : Giorno) ≠ 19950808 := by decide +kernel
+
 /-- 010G0101#art_49__para_2: data citata diversa da quella dell'atto n. 152 (2006-04-03), "decreto legislativo 30 aprile 2006, n. 152" -/
 theorem v2_010G0101_art_49__para_2 : (20060430 : Giorno) ≠ 20060403 := by decide +kernel
+
+/-- 011G0113#art_9__para_15: data citata diversa da quella dell'atto n. 240 (2010-12-30), "articolo 4, comma 1, della legge 31 dicembre 2010, n. 240" -/
+theorem v2_011G0113_art_9__para_15 : (20101231 : Giorno) ≠ 20101230 := by decide +kernel
 
 /-- 011G0199#art_7__para_4: data citata diversa da quella dell'atto n. 241 (1990-08-07), "legge 24 agosto 1990, n. 241" -/
 theorem v2_011G0199_art_7__para_4 : (19900824 : Giorno) ≠ 19900807 := by decide +kernel
@@ -105,6 +141,9 @@ theorem v2_011G0247_art_11__para_1 : (19720929 : Giorno) ≠ 19721026 := by deci
 
 /-- 011G0247#art_24__para_20: data citata diversa da quella dell'atto n. 165 (2011-09-06), "decreto legislativo 30 marzo 2011, n. 165" -/
 theorem v2_011G0247_art_24__para_20 : (20110330 : Giorno) ≠ 20110906 := by decide +kernel
+
+/-- 012G0009#art_12__para_2: data citata diversa da quella dell'atto n. 89 (1913-02-16), "legge 6 febbraio 1913, n. 89" -/
+theorem v2_012G0009_art_12__para_2 : (19130206 : Giorno) ≠ 19130216 := by decide +kernel
 
 /-- 012G0109#art_12__para_7: data citata diversa da quella dell'atto n. 51 (2006-02-23), "articolo 13, comma 2, della legge 28 febbraio 2006, n. 51" -/
 theorem v2_012G0109_art_12__para_7 : (20060228 : Giorno) ≠ 20060223 := by decide +kernel

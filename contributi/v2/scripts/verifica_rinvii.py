@@ -4,7 +4,7 @@ Uso: python3 -I verifica_rinvii.py <commi.jsonl.gz> <cartella giudizio> [--pausa
 
 Legge <cartella giudizio>/finale.jsonl (combina.py) e prende i candidati con stato da_verificare. Per ognuno,
 senza modelli:
-1. se la citazione non è nel testo vigente su Normattiva (normattiva.jsonl), il comma è già cambiato:
+1. se la citazione non è nel testo vigente su Normattiva (normattiva.jsonl e normattiva_bis.jsonl), il comma è già cambiato:
    classe superato_sul_vigente;
 2. per ogni rinvio che il controllo automatico dà come abrogato, trova l'atto che lo abroga: dalla nota
    ufficiale nel file dei commi o, se manca, dalla pagina Normattiva della norma citata;
@@ -126,7 +126,7 @@ def main():
                     fatto["taglia_leggi"] = bool(TAGLIA.search(tit or ""))
                     fatto["scritto_dopo_abrogante"] = (r["atto"]["data"] or "") > ab["data"]
                 fatti.append(fatto)
-            if c.get("normattiva") == "assente":
+            if c.get("normattiva") in ("assente", "presente_originale"):
                 classe = "superato_sul_vigente"
             elif not fatti:
                 classe = "nessun_rinvio_abrogato"

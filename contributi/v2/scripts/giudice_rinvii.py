@@ -1,7 +1,7 @@
 """Decisione sui rinvii a norme abrogate, con i fatti raccolti da verifica_rinvii.py (v2, stadio 3).
 
 Uso:
-  python3 -I giudice_rinvii.py prepara <cartella giudizio> [--campione 100] [--seme 20261211]
+  python3 -I giudice_rinvii.py prepara <cartella giudizio> [--campione 100] [--seme 20261211] [--escludi <lettore>]
   python3 -I giudice_rinvii.py regolo <cartella giudizio> <modello> <lettore>
   python3 -I giudice_rinvii.py raccogli <cartella giudizio> <lettore>
 
@@ -9,6 +9,9 @@ prepara: scrive rinvii/R<k>.json (pezzi da 10) con i casi delle classi rotto, ab
 nessun_rinvio_abrogato: testo del comma, nota del primo lettore, rinvii abrogati con atto abrogante, data,
 clausola trovata e indicazione se il comma è stato scritto dopo l'abrogazione. Scrive anche
 rinvii/campione.json, un campione casuale con seme fisso da far decidere a un secondo modello per misura.
+Con --escludi <lettore> prepara solo i casi che quel lettore non ha ancora deciso (per esempio quelli tornati
+in gioco dopo un nuovo riscontro su Normattiva): i pezzi nuovi continuano la numerazione dei vecchi e il
+campione già misurato non si tocca.
 regolo: fa decidere ogni pezzo a un modello servito da Regolo e scrive rinvii/risposte/<lettore>/R<k>.json.
 raccogli: controlla le risposte e scrive rinvii/decisioni_<lettore>.jsonl.
 Decisioni: errore (rinvio oggi rotto, nessuna clausola, non voluto), salvato (clausola di corrispondenza o
@@ -49,16 +52,21 @@ Usa solo ciò che è scritto. Rispondi solo con JSON:
 Una voce per ogni voce ricevuta, con lo stesso "j"; "motivo" sempre, in una frase."""
 
 
-def prepara(cart, campione, seme):
+def prepara(cart, campione, seme, escludi=None):
     fin = {x["id"]: x for x in map(json.loads, open(os.path.join(cart, "finale.jsonl"), encoding="utf-8"))}
     testi = {}
     for nome in json.load(open(os.path.join(cart, "lotti", "indice.json"))):
         voci = json.load(open(os.path.join(cart, "lotti", f"{nome}.json"), encoding="utf-8"))["voci"]
         for v, i in zip(voci, json.load(open(os.path.join(cart, "lotti", f"{nome}.chiavi.json")))):
             testi[i] = v
+    gia, primo = set(), 0
+    out = os.path.join(cart, "rinvii")
+    if escludi:
+        gia = {x["id"] for x in map(json.loads, open(os.path.join(out, f"decisioni_{escludi}.jsonl"), encoding="utf-8"))}
+        primo = len([f for f in os.listdir(out) if f.startswith("R") and f.endswith(".json")])
     casi = []
     for x in map(json.loads, open(os.path.join(cart, "rinvii.jsonl"), encoding="utf-8")):
-        if x["classe"] not in ("rotto", "abrogante_non_trovato", "nessun_rinvio_abrogato"):
+        if x["classe"] not in ("rotto", "abrogante_non_trovato", "nessun_rinvio_abrogato") or x["id"] in gia:
             continue
         v = testi[x["id"]]
         fatti = [{"rinvio": f["rinvio"], "norma_citata": f["citato"],
@@ -68,13 +76,15 @@ def prepara(cart, campione, seme):
         casi.append({"id": x["id"], "classe": x["classe"],
                      "voce": {"atto": v["atto"], "articolo": v["articolo"], "comma": v["comma"], "testo": v["testo"],
                               "nota_primo_lettore": fin[x["id"]].get("nota_opus"), "rinvii_abrogati": fatti}})
-    out = os.path.join(cart, "rinvii")
     os.makedirs(out, exist_ok=True)
     for k in range(0, len(casi), PEZZO):
         pezzo = casi[k:k + PEZZO]
         voci = [dict(c["voce"], j=j) for j, c in enumerate(pezzo, 1)]
-        json.dump({"ids": [c["id"] for c in pezzo], "voci": voci}, open(os.path.join(out, f"R{k // PEZZO:03d}.json"), "w"),
+        json.dump({"ids": [c["id"] for c in pezzo], "voci": voci}, open(os.path.join(out, f"R{primo + k // PEZZO:03d}.json"), "w"),
                   ensure_ascii=False)
+    if escludi:
+        print("casi nuovi", len(casi), "pezzi", (len(casi) + PEZZO - 1) // PEZZO, "da", f"R{primo:03d}")
+        return
     sc = sorted(random.Random(seme).sample(casi, min(campione, len(casi))), key=lambda c: c["id"])
     json.dump({"ids": [c["id"] for c in sc], "voci": [dict(c["voce"], j=j) for j, c in enumerate(sc, 1)]},
               open(os.path.join(out, "campione.json"), "w"), ensure_ascii=False, indent=0)
@@ -145,9 +155,10 @@ def main():
     ap.add_argument("altri", nargs="*")
     ap.add_argument("--campione", type=int, default=100)
     ap.add_argument("--seme", type=int, default=20261211)
+    ap.add_argument("--escludi")
     a = ap.parse_args()
     if a.azione == "prepara":
-        prepara(a.cartella, a.campione, a.seme)
+        prepara(a.cartella, a.campione, a.seme, a.escludi)
     elif a.azione == "regolo":
         regolo(a.cartella, *a.altri)
     else:
