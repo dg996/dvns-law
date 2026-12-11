@@ -78,6 +78,8 @@ ESCLUSI = {
                                 "(versione non elencata nell'indice delle versioni)",
     "012G0196#art_3__para_3": "art. 234, comma 2-bis, TUEL inserito dallo stesso DL 174/2012 (art. 3, comma 1, lettera m) "
                               "e poi non confermato in conversione: alla data dell'atto il comma esisteva",
+    "086U1020#art_1__para_1020": "gli articoli 8, 17 e 28 sono dello statuto SIAE allegato al DPR 726/1986",
+    "094G0291#art_317__para_3": "\"articolo 315\" è un rinvio interno al d.lgs 297/1994, non alla legge 104/1992",
 }
 
 

@@ -16,6 +16,10 @@ def atto_079U0095 : ATree :=
 def atto_065U1179 : ATree :=
   (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf)
 
+/-- Articoli di LEGGE 1986-01-24 n. 7 nell'indice Normattiva (086U0007). -/
+def atto_086U0007 : ATree :=
+  (.node (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf) ⟨200, false, false, .leaf, .leaf⟩ .leaf)
+
 /-- Articoli di LEGGE 1984-05-26 n. 183 nell'indice Normattiva (084U0183). -/
 def atto_084U0183 : ATree :=
   (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf)
@@ -31,6 +35,10 @@ def atto_023U1042 : ATree :=
 /-- Articoli di LEGGE 1986-08-07 n. 462 nell'indice Normattiva (086U0462). -/
 def atto_086U0462 : ATree :=
   (.node (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf) ⟨200, false, false, .leaf, .leaf⟩ (.node .leaf ⟨300, false, false, .leaf, .leaf⟩ .leaf))
+
+/-- Articoli di LEGGE 1991-06-13 n. 190 nell'indice Normattiva (091G0229). -/
+def atto_091G0229 : ATree :=
+  (.node (.node (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf) ⟨200, false, false, .leaf, .leaf⟩ .leaf) ⟨300, false, false, .leaf, .leaf⟩ (.node (.node .leaf ⟨400, false, false, .leaf, .leaf⟩ .leaf) ⟨500, false, false, .leaf, .leaf⟩ .leaf))
 
 /-- Articoli di DECRETO LEGISLATIVO 2006-11-07 n. 285 nell'indice Normattiva (006G0304). -/
 def atto_006G0304 : ATree :=
@@ -59,10 +67,6 @@ def atto_077U0135 : ATree :=
 /-- Articoli di DECRETO DEL PRESIDENTE DELLA REPUBBLICA 1984-11-21 n. 1211 nell'indice Normattiva (084U1211). -/
 def atto_084U1211 : ATree :=
   (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf)
-
-/-- Articoli di LEGGE 1986-01-24 n. 7 nell'indice Normattiva (086U0007). -/
-def atto_086U0007 : ATree :=
-  (.node (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf) ⟨200, false, false, .leaf, .leaf⟩ .leaf)
 
 /-- Articoli di LEGGE 1988-07-26 n. 291 nell'indice Normattiva (088G0356). -/
 def atto_088G0356 : ATree :=
@@ -129,6 +133,9 @@ theorem v2_000G0028_art_3__para_1_inesistente : esito ⟨false, atto_079U0095, .
 /-- 000G0155#art_7__para_3: rinvio_inesistente, "articolo 8 della legge 1o novembre 1965, n. 1179" -/
 theorem v2_000G0155_art_7__para_3_inesistente : esito ⟨false, atto_065U1179, .leaf, .leaf, true, false⟩ ⟨0, 800, 0⟩ = .articoloInesistente := by decide +kernel
 
+/-- 000G0306#art_26__para_1: rinvio_inesistente, "articoli 5" -/
+theorem v2_000G0306_art_26__para_1_inesistente : esito ⟨false, atto_086U0007, .leaf, .leaf, true, false⟩ ⟨0, 500, 0⟩ = .articoloInesistente := by decide +kernel
+
 /-- 001G0157#art_12__para_5: rinvio_inesistente, "articolo 44, terzo comma, della legge n. 183 del 1984" -/
 theorem v2_001G0157_art_12__para_5_inesistente : esito ⟨false, atto_084U0183, .leaf, .leaf, true, false⟩ ⟨0, 4400, 0⟩ = .articoloInesistente := by decide +kernel
 
@@ -140,6 +147,12 @@ theorem v2_002G0139_art_302__para_1_inesistente : esito ⟨false, atto_023U1042,
 
 /-- 003G0060#art_5__para_1: rinvio_inesistente, "articolo 6, comma 7, della legge n. 462/1986" -/
 theorem v2_003G0060_art_5__para_1_inesistente : esito ⟨false, atto_086U0462, .leaf, .leaf, true, false⟩ ⟨0, 600, 0⟩ = .articoloInesistente := by decide +kernel
+
+/-- 003G0303#art_32__para_43: rinvio_inesistente, "articoli 16" -/
+theorem v2_003G0303_art_32__para_43_inesistente : esito ⟨false, atto_091G0229, .leaf, .leaf, true, false⟩ ⟨0, 1600, 0⟩ = .articoloInesistente := by decide +kernel
+
+/-- 006G0171#art_175__para_1: rinvio_inesistente, "articoli 5" -/
+theorem v2_006G0171_art_175__para_1_inesistente : esito ⟨false, atto_086U0007, .leaf, .leaf, true, false⟩ ⟨0, 500, 0⟩ = .articoloInesistente := by decide +kernel
 
 /-- 009G0001#art_2__para_4: rinvio_inesistente, "articolo 19, comma 1, del decreto legislativo n. 285 del 2006" -/
 theorem v2_009G0001_art_2__para_4_inesistente : esito ⟨false, atto_006G0304, .leaf, .leaf, true, false⟩ ⟨0, 1900, 0⟩ = .articoloInesistente := by decide +kernel

@@ -6,7 +6,7 @@ Uso: python3 -I gen_lean_v2.py <commi.jsonl.gz> <cartella giudizio> <radice repo
 Legge <cartella giudizio>/esiti.jsonl (esiti_v2.py) e gli esiti.jsonl delle altre cartelle (esiti_completa.py,
 lettura completa) e prende gli errori confermati, una sola volta per comma e categoria. Per ognuno cerca una regola
 dei moduli Storico e Testo che si applichi ai fatti ufficiali registrati nel file dei commi:
-- rinvio a norma abrogata: per ogni rinvio che la banca dati dà come abrogato, la data dell'atto abrogante
+- rinvio a norma abrogata (tolti i commi in rinvii_esclusi.json di filtro_rinvii.py): per ogni rinvio che la banca dati dà come abrogato, la data dell'atto abrogante
   letta dalla nota ufficiale o, se manca, dalla pagina Normattiva della norma citata; il teorema dice che al 8 dicembre 2026 il rinvio punta a un atto, articolo o
   comma già abrogato (regola esitoAl della v1). La data dell'atto abrogante precede o coincide con quella in
   cui l'abrogazione ha effetto, quindi l'affermazione vale per il testo in vigore alla data del corpus;
@@ -16,6 +16,9 @@ dei moduli Storico e Testo che si applichi ai fatti ufficiali registrati nel fil
 - rinvio ad articolo o comma inesistente (verifica_inesistenti.py e filtro_inesistenti.py): esito della v1 sugli
   articoli dell'atto citato letti da Normattiva (.articoloInesistente) o sui commi di tutte le versioni
   dell'articolo (.commaInesistente);
+- atto citato inesistente (verifica_atti.py e verifica_atti_2.py): Normattiva non ha l'atto con quel tipo, data
+  e numero e ha un solo atto con stesso tipo, giorno e mese e una cifra diversa nell'anno o nel numero; il
+  teorema dice che la data (o il numero) citata differisce da quella dell'atto vero;
 - numerazione (salti e doppioni): salti e duplicati della v1, solo per esiti con i dati della verifica.
 Gli altri errori (refusi di lingua, contraddizioni, rinvi sbagliati e la numerazione segnalata solo dal lettore) dipendono da un giudizio sul
 senso del testo che una regola formale non contiene: non hanno teorema e sono contati a parte.
@@ -47,7 +50,7 @@ def desig(n, suf):
     return int(n) * 100 + (LAT.index(suf) if suf else 0)
 
 
-SUFFISSO = {"Rinvii": "rinvio", "Date": "data", "Testo": "ripetuta", "Inesistenti": "inesistente",
+SUFFISSO = {"Atti": "atto", "Rinvii": "rinvio", "Date": "data", "Testo": "ripetuta", "Inesistenti": "inesistente",
             "Numerazione": "numerazione"}
 
 
@@ -128,6 +131,25 @@ def doc_sicuro(s):
     return s.replace("-/", "- /").replace("/-", "/ -")
 
 
+_D = (r"(?P<tipo>[A-Z][A-Z.\s'-]{0,40}?)\s+(?P<g>\d{1,2})[°O]?\s+(?P<m>[A-Z]+)\s+(?P<a>\d{4}),?\s*N\.\s*(?P<n>\d+)")
+# nota ufficiale del rinvio: "ARTICOLO SOPPRESSO DAL ..." o "ABROGATO, CON EFFETTO ..., DAL ..."
+NOTA_ESTESA = [re.compile(r"SOPPRESS[OAIE]\s+(?:DALLA|DALLO|DALL'|DAL|DA)\s*" + _D, re.I),
+               re.compile(r"ABROGAT[OAIE][^()]{0,80}?(?:DALLA|DALLO|DALL'|DAL|DA)\s*" + _D, re.I)]
+# pagina dell'atto citato: solo la nota che riguarda l'intero provvedimento
+CONFERMA = re.compile(r"(?:IL|LA|L')\s*" + _D + r"[^()]{0,200}?HA CONFERMATO L'ABROGAZIONE DEL PRESENTE PROVVEDIMENTO", re.I)
+
+
+def abrogante_esteso(s, pattern):
+    for P in pattern:
+        m = P.search(s or "")
+        if m:
+            try:
+                return {"data": f"{m.group('a')}-{MESI.index(m.group('m').upper()) + 1:02d}-{int(m.group('g')):02d}"}
+            except ValueError:
+                return None
+    return None
+
+
 def teorema_rinvii(r, cart=None):
     """Congiunzione di esitoAl per ogni rinvio abrogato con atto abrogante leggibile e posizione nota."""
     parti = []
@@ -141,6 +163,9 @@ def teorema_rinvii(r, cart=None):
             url = url or b.get("link_normattiva")
             h = scarica(url, cart, 1.5) if url else None
             ab = abrogante(testo(h)) if h else None
+            ab = ab or abrogante_esteso(x.get("nota_ufficiale"), NOTA_ESTESA)
+            if not ab and h and x["esito"] == "atto_abrogato":
+                ab = abrogante_esteso(re.sub(r"<[^>]+>", "", h), [CONFERMA])
         if not ab:
             continue
         d = gg(ab["data"])
@@ -206,6 +231,14 @@ def main():
         for x in map(json.loads, open(os.path.join(c, "esiti.jsonl"), encoding="utf-8")):
             if x["stato"] in ("confermato", "confermato_originale"):
                 esiti.setdefault((x["id"], x["categoria"]), x)
+    # commi esclusi dal filtro finale dei rinvii (filtro_rinvii.py): modificativi, deleghe, clausole generali
+    esclusi = {}
+    for c in [cart] + sys.argv[4:]:
+        p = os.path.join(c, "rinvii_esclusi.json")
+        if os.path.exists(p):
+            esclusi.update(json.load(open(p, encoding="utf-8")))
+    for k in [k for k in esiti if k[1] == "rinvio_abrogato" and k[0] in esclusi]:
+        del esiti[k]
     ids = {i for i, _ in esiti}
     righe = {}
     for riga in gzip.open(commi, "rt", encoding="utf-8"):
@@ -228,6 +261,14 @@ def main():
             t, f = teorema_ripetuta(cit), "Testo"
         elif cat == "rinvio_inesistente" and e.get("dati"):
             t, f = teorema_inesistente(e["dati"], defs), "Inesistenti"
+        elif cat == "atto_inesistente" and e.get("dati"):
+            d = e["dati"]
+            if d["esito"] == "anno_sbagliato":
+                t = f"({gg(d['data'])} : Giorno) ≠ {gg(d['data_ufficiale'])}"
+            else:
+                t = f"({int(d['numero'])} : Nat) ≠ {int(d['numero_ufficiale'])}"
+            f = "Atti"
+            doc = doc_sicuro(f"{i}: atto citato inesistente, \"{cit[:90]}\"; l'atto vero è {d['titolo_ufficiale'][:90]}")
         elif cat == "numerazione" and e.get("dati"):
             t, f = teorema_numerazione(e["dati"]), "Numerazione"
             doc = doc_sicuro(f"{i}: {e['dati']['atto']}, numerazione {'degli articoli' if e['dati']['regola'] == 'articoli' else 'dei commi nel testo originale'}")
@@ -244,7 +285,7 @@ def main():
         open(os.path.join(out, f"{f}.lean"), "w", encoding="utf-8").write(HDR + pre + "\n".join(th) + "\nend Dvns.RepertiV2\n")
     open(os.path.join(repo, "DvnsLean", "RepertiV2.lean"), "w", encoding="utf-8").write(
         "".join(f"import DvnsLean.RepertiV2.{f}\n" for f in sorted(files)))
-    stat = {"teoremi": conta, "totale": sum(conta.values()), "errori_confermati": len(esiti), "commi_con_teorema": len({i for i, _ in fatti}), "senza_teorema": senza}
+    stat = {"rinvii_esclusi_dal_filtro": len(esclusi), "teoremi": conta, "totale": sum(conta.values()), "errori_confermati": len(esiti), "commi_con_teorema": len({i for i, _ in fatti}), "senza_teorema": senza}
     json.dump(stat, open(os.path.join(cart, "lean_v2.json"), "w"), indent=1, ensure_ascii=False)
     print(stat)
 
