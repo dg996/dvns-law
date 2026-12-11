@@ -20,10 +20,10 @@ Ispirato a [Lexifina](https://github.com/lexifina/lean-us-law) e al suo articolo
 
 | Errori pubblicati | Diritto italiano analizzato | Commi in vigore con un errore | Anni da cui i rinvii sono rotti |
 |---:|---:|---:|---:|
-| **1.658** | **96,9%** | **circa 17.400** (stima) | **12,7** (mediana) |
+| **1.647** | **96,9%** | **circa 17.400** (stima) | **12,7** (mediana) |
 | ognuno con un teorema Lean | dal 1861; 95,4% di quello in vigore | tra 9.000 e 32.900 | rinvii statali in vigore |
 
-I 1.658 errori sono quelli che i controlli automatici riconoscono, in gran parte rinvii a norme abrogate. Ognuno è provato in Lean e confermato sul testo ufficiale. Sono quindi un limite inferiore. Il 96,9% è la quota del diritto passata da questi controlli. La stima di circa 17.400 commi viene da una misura diversa. Abbiamo letto due volte un campione casuale di 400 commi con rinvii (200 statali e 200 regionali) e trovato errori in 11 statali e 12 regionali, circa il 5,5% e il 6%. Applicata a tutti i commi in vigore con rinvii, quella quota dà circa 17.400. L'intervallo è ampio (9.000-32.900) perché il campione è piccolo.
+I 1.647 errori sono quelli che i controlli automatici riconoscono, in gran parte rinvii a norme abrogate. Ognuno è provato in Lean e confermato sul testo ufficiale. Sono quindi un limite inferiore. Il 96,9% è la quota del diritto passata da questi controlli. La stima di circa 17.400 commi viene da una misura diversa. Abbiamo letto due volte un campione casuale di 400 commi con rinvii (200 statali e 200 regionali) e trovato errori in 11 statali e 12 regionali, circa il 5,5% e il 6%. Applicata a tutti i commi in vigore con rinvii, quella quota dà circa 17.400. L'intervallo è ampio (9.000-32.900) perché il campione è piccolo.
 
 ## Contenuto
 
@@ -42,27 +42,27 @@ I 1.658 errori sono quelli che i controlli automatici riconoscono, in gran parte
 
 | Blocco | Atti nel blocco | Analizzati | Quota | Errori pubblicati |
 |---|---:|---:|---:|---:|
-| Statale in vigore | 76.921 | 76.844 | 99,9% | 781 |
+| Statale in vigore | 76.921 | 76.844 | 99,9% | 770 |
 | Statale abrogato (analisi storica) | 123.235 | 123.234 | 100,0% | 302 |
 | Regionale (leggi regionali e delle Province autonome) | circa 52.800 | 45.112 | 85,5% | 575 |
-| **Totale** | **circa 252.900** | **245.190** | **96,9%** | **1.658** |
+| **Totale** | **circa 252.900** | **245.190** | **96,9%** | **1.647** |
 
-Degli errori pubblicati 1.054 sono certi e 604 probabili. La doppia lettura di 200 commi statali e 200 regionali trova errori nel 5,5% e nel 6,0% dei commi con rinvii, e la stima viene da queste quote. Per le Regioni la quota di copertura è un ordine di grandezza (i testi con articoli riconoscibili sono il 60,1%). I dettagli, le fonti dei totali e il metodo della stima sono in [METODO.md](METODO.md) e [risultati/copertura.json](risultati/copertura.json).
+Degli errori pubblicati 1.588 sono certi e 59 probabili. L'11 dicembre 2026 abbiamo applicato due verifiche successive alla v1. La prima controlla sul testo vigente i 604 errori allora probabili ([contributi/verifica_probabili](contributi/verifica_probabili)). La seconda riguarda le clausole di corrispondenza ([contributi/clausole](contributi/clausole)). Gli 11 errori non più presenti nel testo vigente sono usciti dai pubblicati. Il dettaglio è in [risultati/riepilogo.json](risultati/riepilogo.json), alla voce `aggiornamenti`. La doppia lettura di 200 commi statali e 200 regionali trova errori nel 5,5% e nel 6,0% dei commi con rinvii, e la stima viene da queste quote. Per le Regioni la quota di copertura è un ordine di grandezza (i testi con articoli riconoscibili sono il 60,1%). I dettagli, le fonti dei totali e il metodo della stima sono in [METODO.md](METODO.md) e [risultati/copertura.json](risultati/copertura.json).
 
-I 681 rinvii dello Stato in vigore che puntano a una norma abrogata sono rotti, in mediana, da 12,7 anni (massimo 74,4; 510 sopra i 10 anni), contati dall'abrogazione del bersaglio all'8 dicembre 2026.
+I 602 rinvii dello Stato in vigore che puntano a una norma abrogata, senza una clausola che li salvi, sono rotti in mediana da 12,7 anni (massimo 74,4; 466 sopra i 10 anni), contati dall'abrogazione del bersaglio all'8 dicembre 2026.
 
 ## Classi di errore
 
 | Classe | Cosa vuol dire | Statale in vigore | Statale abrogato | Regionale |
 |---|---|---:|---:|---:|
-| Rinvio a norma abrogata | una norma rimanda a un articolo che non esiste più | 681 | 297 | 446 |
+| Rinvio a norma abrogata | una norma rimanda a un articolo che non esiste più | 670 | 297 | 446 |
 | Rinvio a disposizione inesistente | rimanda a un articolo o comma che non c'è | 3 | | |
 | Data impossibile | "31 aprile", "30 febbraio" | 10 | 5 | 9 |
 | Parola ripetuta | "di di", "di cui di cui" | 60 | | 120 |
 | Termine già scaduto alla pubblicazione | un termine che non si poteva rispettare | 17 | | |
 | Rinvio che si romperà nel 2027 | rimanda a una norma con abrogazione già programmata | 9 | | |
 | Due articoli con lo stesso numero | numerazione doppia | 1 | | |
-| **Totale** | | **781** | **302** | **575** |
+| **Totale** | | **770** | **302** | **575** |
 
 Un esempio. L'[art. 32, comma 5, del d.lgs. 82/2005](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art32!vig=2026-12-08) (Codice dell'amministrazione digitale) rimanda all'"informativa prevista dall'articolo 13 del decreto legislativo 30 giugno 2003, n. 196", ma l'[art. 13 del Codice privacy](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art13!vig=2026-12-08) è stato abrogato dal [d.lgs. 101/2018](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-08-10;101). Altri esempi sono in [METODO.md](METODO.md). Quelli con la correzione proposta sono in [docs/primo-giro-statale.md](docs/primo-giro-statale.md).
 
@@ -86,14 +86,14 @@ theorem privacy_art13_abrogato :
     esito b_003G0218 ⟨1, 1300, 0⟩ = .articoloAbrogato := by decide +kernel
 ```
 
-Gli errori sulle leggi abrogate usano la stessa regola riferita a una data ([DvnsLean/Storico.lean](DvnsLean/Storico.lean)). Gli errori sul testo (date impossibili, parole ripetute, termini scaduti) usano le funzioni di [DvnsLean/Testo.lean](DvnsLean/Testo.lean). I 1.658 teoremi sono in [DvnsLean/Reperti/](DvnsLean/Reperti).
+Gli errori sulle leggi abrogate usano la stessa regola riferita a una data ([DvnsLean/Storico.lean](DvnsLean/Storico.lean)). Gli errori sul testo (date impossibili, parole ripetute, termini scaduti) usano le funzioni di [DvnsLean/Testo.lean](DvnsLean/Testo.lean). I 1.647 teoremi sono in [DvnsLean/Reperti/](DvnsLean/Reperti).
 
 Un teorema prova un'affermazione sul testo così come è stato letto, per esempio che un rinvio punta a un articolo che il testo ufficiale dà per abrogato. La correttezza della lettura si controlla con la verifica descritta sotto.
 
 ## Come sono stati verificati
 
 1. **Prova Lean** su fatti estratti dal testo ufficiale.
-2. **Verifica sul testo ufficiale.** Ogni frase è stata ricontrollata sulle pagine pubbliche di Normattiva o delle Regioni (1.103 errori), sulla copia del testo ufficiale pubblicata dalla banca dati regionale (540) o a mano (15).
+2. **Verifica sul testo ufficiale.** Ogni frase è stata ricontrollata sulle pagine pubbliche di Normattiva o delle Regioni (1.092 errori), sulla copia del testo ufficiale pubblicata dalla banca dati regionale (540) o a mano (15).
 3. **Lettura a mano di campioni** per misurare la precisione di ogni classe. Si pubblicano solo le classi con precisione alta e le altre restano conteggi.
 4. **Doppia lettura di 200 commi statali e 200 regionali** per stimare gli errori che i controlli automatici non vedono. Le due letture sono fatte dallo stesso agente AI, quindi sono poco indipendenti e l'accordo misurato è un limite superiore.
 5. **Esclusioni.** I casi non conclusivi non sono pubblicati, per esempio 170 casi statali con verifica online non conclusiva e 750 casi regionali probabili tenuti solo come conteggio. Il dettaglio è in [risultati/riepilogo.json](risultati/riepilogo.json).
@@ -104,11 +104,11 @@ Un errore è certo se è provato da Lean, è verificato sul testo ufficiale e ap
 
 | File | Contenuto |
 |---|---|
-| [errori.csv](risultati/errori.csv) e [errori.json](risultati/errori.json) | tutti i 1.658 errori: id, blocco, categoria, grado, ente, atto citante, frase esatta, rinvio, link al testo che cita, alla norma citata e all'atto abrogante, tipo di verifica, teorema Lean |
+| [errori.csv](risultati/errori.csv) e [errori.json](risultati/errori.json) | tutti i 1.647 errori: id, blocco, categoria, grado, ente, atto citante, frase esatta, rinvio, link al testo che cita, alla norma citata e all'atto abrogante, tipo di verifica, teorema Lean |
 | [riepilogo.json](risultati/riepilogo.json) | totali per blocco e categoria, esclusi, teoremi Lean |
 | [copertura.json](risultati/copertura.json) | atti totali e analizzati, quote, stima a scala piena con metodo |
 | [lettura_doppia.json](risultati/lettura_doppia.json) e [lettura_doppia_regioni.json](risultati/lettura_doppia_regioni.json) | le due letture dei 400 commi campione |
-| [semplificazione.json](risultati/semplificazione.json) | 1.130 rinvii da correggere raggruppati per atto abrogante, articoli con soli termini scaduti |
+| [semplificazione.json](risultati/semplificazione.json) | 982 rinvii da correggere raggruppati per atto abrogante, articoli con soli termini scaduti |
 | [peso_burocratico.json](risultati/peso_burocratico.json) | indicatori indiretti sul peso burocratico, con le misure ufficiali citate come contesto |
 | [note_ufficiali.json](risultati/note_ufficiali.json) | 4 note ufficiali di Normattiva in cui il legislatore cita la norma sbagliata (non nel conteggio) |
 
@@ -116,10 +116,10 @@ Nei file, `grado` vale `certo` o `probabile` e `verifica` vale `online`, `copia_
 
 ## Cosa si potrebbe semplificare
 
-- **1.130 rinvii da correggere** nel diritto in vigore (684 statali, 446 regionali). Molti si possono correggere in blocco, per esempio i 119 statali che puntano ad articoli abrogati dal d.lgs. 93/2016.
+- **982 rinvii da correggere** nel diritto in vigore (605 statali, 377 regionali). Altri 137 (68 statali, 69 regionali) sono salvati da una clausola di corrispondenza e non vanno corretti. Molti si possono correggere in blocco, per esempio i 119 statali che puntano ad articoli abrogati dal d.lgs. 93/2016.
 - **Circa 550 articoli in vigore con soli termini scaduti**, candidati all'abrogazione (654 candidati, precisione 17 su 20).
 - **Catene di rinvii.** Per applicare un articolo statale si apre in mediana 1 atto, che diventa 2 seguendo i rinvii degli articoli citati. Il 12,6% degli articoli porta a più di 10 atti.
-- **Peso burocratico.** È un'ipotesi e non attribuiamo cifre in euro agli errori trovati. Un terzo dei rinvii rotti in vigore (371 su 1.130) sta in atti che toccano imprese e lavoro. Le misure ufficiali in euro sono citate solo come contesto, con la fonte, in [risultati/peso_burocratico.json](risultati/peso_burocratico.json).
+- **Peso burocratico.** È un'ipotesi e non attribuiamo cifre in euro agli errori trovati. Nella v1 un terzo dei rinvii rotti in vigore (371 su 1.130) stava in atti che toccano imprese e lavoro. L'indicatore va ricalcolato sul corpus dopo l'aggiornamento dell'11 dicembre 2026. Le misure ufficiali in euro sono citate solo come contesto, con la fonte, in [risultati/peso_burocratico.json](risultati/peso_burocratico.json).
 
 ## Costruire e verificare
 
@@ -127,7 +127,7 @@ Nei file, `grado` vale `certo` o `probabile` e `verifica` vale `online`, `copia_
 lake build
 ```
 
-Serve [elan](https://github.com/leanprover/elan). La versione di Lean è fissata in [lean-toolchain](lean-toolchain) (Lean 4.36.0, solo la libreria standard). Il comando verifica i modelli, gli esempi e tutti i 1.658 teoremi, senza `sorry` e senza `native_decide`. Per compilare solo gli errori si usa `lake build DvnsLeanReperti`. Per rigenerare i dati dalle fonti vedi [RIPRODURRE.md](RIPRODURRE.md).
+Serve [elan](https://github.com/leanprover/elan). La versione di Lean è fissata in [lean-toolchain](lean-toolchain) (Lean 4.36.0, solo la libreria standard). Il comando verifica i modelli, gli esempi e tutti i 1.647 teoremi, senza `sorry` e senza `native_decide`. Per compilare solo gli errori si usa `lake build DvnsLeanReperti`. Per rigenerare i dati dalle fonti vedi [RIPRODURRE.md](RIPRODURRE.md).
 
 ## Limiti
 
@@ -147,4 +147,4 @@ Serve [elan](https://github.com/leanprover/elan). La versione di Lean è fissata
 
 ## English summary
 
-DVNS Law is an experiment by Dove Vanno I Nostri Soldi, inspired by [Lexifina's work on US law](https://github.com/lexifina/lean-us-law). It models Italian state and regional law in Lean 4 and looks for logical and formal faults, mostly cross-references to repealed provisions. As of 8 December 2026, it has analysed 245,190 acts (96.9% of all Italian law since 1861, 95.4% of law in force), 1,658 published faults (781 in state law in force, 302 in repealed state law, 575 in regional law), each backed by a Lean theorem checked by the kernel and by the official text. We estimate between about 9,000 and 32,900 subsections in force contain such a fault (central estimate 17,400, extrapolated from a sample). The project page and full report are on [dovevannoinostrisoldi.com/studi/dvns-law](https://dovevannoinostrisoldi.com/studi/dvns-law). Results are in [risultati/](risultati/). Build with `lake build`.
+DVNS Law is an experiment by Dove Vanno I Nostri Soldi, inspired by [Lexifina's work on US law](https://github.com/lexifina/lean-us-law). It models Italian state and regional law in Lean 4 and looks for logical and formal faults, mostly cross-references to repealed provisions. As of 8 December 2026, it has analysed 245,190 acts (96.9% of all Italian law since 1861, 95.4% of law in force), 1,647 published faults (770 in state law in force, 302 in repealed state law, 575 in regional law), each backed by a Lean theorem checked by the kernel and by the official text. We estimate between about 9,000 and 32,900 subsections in force contain such a fault (central estimate 17,400, extrapolated from a sample). The project page and full report are on [dovevannoinostrisoldi.com/studi/dvns-law](https://dovevannoinostrisoldi.com/studi/dvns-law). Results are in [risultati/](risultati/). Build with `lake build`.

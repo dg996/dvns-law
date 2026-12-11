@@ -10,8 +10,8 @@ Questo documento descrive il metodo, i risultati e i limiti di **DVNS Law**. Il 
    - [Model.lean](DvnsLean/Model.lean) controlla che un rinvio punti a una disposizione che esiste ed è in vigore.
    - [Storico.lean](DvnsLean/Storico.lean) applica la stessa regola a un giorno preciso, usando le date di abrogazione (`esitoAl`, `natoRotto`, `rottoInVita`).
    - [Testo.lean](DvnsLean/Testo.lean) controlla che una data citata esista nel calendario (`dataValida`), segnala come refuso due parole o due coppie uguali di seguito (`ripetute`, `coppieRipetute`) e segnala i termini già passati alla data di pubblicazione (`scadutoAllaPubblicazione`).
-4. **Teoremi.** [DvnsLean/Reperti/](DvnsLean/Reperti) contiene 1.658 teoremi, uno per errore pubblicato, chiusi da `decide +kernel`. `lake build DvnsLeanReperti` li verifica tutti. Un caso che Lean rifiuta non viene pubblicato. È successo con "bail-in in", che non è una parola ripetuta.
-5. **Verifica sul testo ufficiale.** Abbiamo ricontrollato la frase di ogni errore sul testo ufficiale. Per 1.103 errori la verifica è sulle pagine pubbliche di Normattiva o delle Regioni, per 540 sulla copia del testo ufficiale pubblicata dalla banca dati regionale, per 15 a mano. Per tutti i 446 rinvii regionali la norma citata risulta abrogata su Normattiva.
+4. **Teoremi.** [DvnsLean/Reperti/](DvnsLean/Reperti) contiene 1.647 teoremi, uno per errore pubblicato, chiusi da `decide +kernel`. `lake build DvnsLeanReperti` li verifica tutti. Un caso che Lean rifiuta non viene pubblicato. È successo con "bail-in in", che non è una parola ripetuta.
+5. **Verifica sul testo ufficiale.** Abbiamo ricontrollato la frase di ogni errore sul testo ufficiale. Per 1.092 errori la verifica è sulle pagine pubbliche di Normattiva o delle Regioni, per 540 sulla copia del testo ufficiale pubblicata dalla banca dati regionale, per 15 a mano. Per tutti i 446 rinvii regionali la norma citata risulta abrogata su Normattiva.
 6. **Lettura a mano.** In questo giro abbiamo letto a mano 238 reperti, per misurare la precisione di ogni classe, e abbiamo letto due volte 200 commi regionali. Pubblichiamo solo le classi con precisione misurata alta. Le altre restano conteggi.
 7. **Esclusioni.** Abbiamo escluso 14 rinvii in un preambolo ("Visto l'articolo..."), 2 date impossibili scritte in una nota redazionale della banca dati e non nella legge, 190 casi in cui la pagina ufficiale non permetteva una verifica conclusiva e 16 casi in cui l'abrogazione della norma citata non è confermata.
 
@@ -19,16 +19,16 @@ Questo documento descrive il metodo, i risultati e i limiti di **DVNS Law**. Il 
 
 | Categoria | Statale in vigore | Statale abrogato | Regionale | Precisione su campione letto a mano |
 |---|---:|---:|---:|---|
-| Rinvio a norma abrogata | 681 | 297 | 446 | 20/20 e 10/12 (statale); 15/15 (storico); 46/47 e 7/8 (regionale) |
+| Rinvio a norma abrogata | 670 | 297 | 446 | 20/20 e 10/12 (statale); 15/15 (storico); 46/47 e 7/8 (regionale) |
 | Rinvio a disposizione che non esiste | 3 | | | vedi giro statale |
 | Data impossibile ("31 giugno", "30 febbraio") | 10 | 5 | 9 | lette tutte |
 | Parola ripetuta ("di di", "di cui di cui") | 60 | | 120 | 20/22; 23/25 |
 | Termine già scaduto alla pubblicazione | 17 | | | 16/22 |
 | Rinvio che si romperà il 1° gennaio 2027 | 9 | | | lint sui nuovi testi unici fiscali |
 | Due articoli con lo stesso numero | 1 | | | nota ufficiale |
-| **Totale** | **781** | **302** | **575** | |
+| **Totale** | **770** | **302** | **575** | |
 
-Tra i rinvii a norme abrogate, 34 regionali e 79 storici sono "salvati da una clausola". In questi casi l'atto che ha abrogato la norma stabilisce che i rinvii valgono per le nuove disposizioni. Li consideriamo rinvii superati e nei file li contiamo a parte. Le 4 note ufficiali di Normattiva in cui il legislatore cita la norma sbagliata sono in [risultati/note_ufficiali.json](risultati/note_ufficiali.json). Non entrano nel conteggio perché non sono provate in Lean.
+Tra i rinvii a norme abrogate, 68 statali in vigore, 69 regionali e 79 storici sono "salvati da una clausola". In questi casi l'atto che ha abrogato la norma stabilisce che i rinvii valgono per le nuove disposizioni. Li consideriamo rinvii superati e nei file li contiamo a parte. Le 4 note ufficiali di Normattiva in cui il legislatore cita la norma sbagliata sono in [risultati/note_ufficiali.json](risultati/note_ufficiali.json). Non entrano nel conteggio perché non sono provate in Lean.
 
 ### Esempi
 
@@ -51,7 +51,7 @@ Nei 123.234 atti statali abrogati abbiamo controllato 250.630 rinvii, nel testo 
 | L'atto che ha abrogato il bersaglio è fuori dal corpus controllato | 77 |
 | Risolto dai "taglia-leggi" del 2008-2010, che hanno abrogato in blocco gli atti vecchi | 62 |
 
-Il tempo tra la rottura e l'abrogazione dell'atto citante ha mediana 2,3 anni, media 6,7 e massimo 53,9. 60 rinvii sono rimasti rotti più di 10 anni. Questi numeri riguardano solo i 297 rinvii scomparsi insieme all'atto abrogato. Per i 681 rinvii a norme abrogate ancora presenti nel diritto statale in vigore, contando dall'abrogazione del bersaglio all'8 dicembre 2026, la mediana è 12,7 anni (massimo 74,4; 510 sopra i 10 anni). 173 rotture risalgono agli anni 2000, quando il d.lgs. 165/2001 (pubblico impiego), il d.lgs. 66/2010 (ordinamento militare) e il d.l. 112/2008 hanno abrogato molti atti citati da norme antiche. La precisione è 15 su 15, su un campione letto dopo la verifica online.
+Il tempo tra la rottura e l'abrogazione dell'atto citante ha mediana 2,3 anni, media 6,7 e massimo 53,9. 60 rinvii sono rimasti rotti più di 10 anni. Questi numeri riguardano solo i 297 rinvii scomparsi insieme all'atto abrogato. Per i 602 rinvii a norme abrogate ancora presenti nel diritto statale in vigore e non salvati da una clausola, contando dall'abrogazione del bersaglio all'8 dicembre 2026, la mediana è 12,7 anni (massimo 74,4; 466 sopra i 10 anni). 173 rotture risalgono agli anni 2000, quando il d.lgs. 165/2001 (pubblico impiego), il d.lgs. 66/2010 (ordinamento militare) e il d.l. 112/2008 hanno abrogato molti atti citati da norme antiche. La precisione è 15 su 15, su un campione letto dopo la verifica online.
 
 ## Blocco 2: le leggi regionali
 
@@ -65,7 +65,7 @@ La doppia lettura di 200 commi regionali ha trovato 12 errori, con accordo 195/2
 
 Ogni proposta ha l'elenco dei casi in [risultati/semplificazione.json](risultati/semplificazione.json).
 
-1. **Correggere o cancellare 1.130 rinvii a norme abrogate o inesistenti** nel diritto in vigore (684 statali, 446 regionali). Molti si possono correggere in blocco. 119 rinvii statali puntano ad articoli abrogati dal d.lgs. 93/2016, quasi tutti della legge di contabilità (R.D. 2440/1923) e citati dalle leggi di bilancio. 61 puntano a norme abrogate dal d.lgs. 150/2015, 58 al Codice privacy prima del d.lgs. 101/2018, 47 al codice appalti 2006. Una norma di coordinamento per ciascuna di queste abrogazioni chiuderebbe centinaia di casi.
+1. **Correggere o cancellare 982 rinvii a norme abrogate o inesistenti** nel diritto in vigore (605 statali, 377 regionali). Non contiamo i 137 rinvii salvati da una clausola. Molti si possono correggere in blocco. 119 rinvii statali puntano ad articoli abrogati dal d.lgs. 93/2016, quasi tutti della legge di contabilità (R.D. 2440/1923) e citati dalle leggi di bilancio. 61 puntano a norme abrogate dal d.lgs. 150/2015, 16 al Codice privacy prima del d.lgs. 101/2018 (gli altri sono salvati dalla clausola dell'art. 22, comma 6, dello stesso decreto), 47 al codice appalti 2006. Una norma di coordinamento per ciascuna di queste abrogazioni chiuderebbe centinaia di casi.
 2. **Abrogare circa 550 articoli in vigore che contengono solo termini già scaduti** (654 candidati, precisione 17 su 20). Sono per esempio autorizzazioni di spesa per il 1947, bilanci del 2019-2021 e proroghe per un solo anno. Sono norme a efficacia esaurita e toglierle accorcia i testi senza cambiarne gli effetti.
 3. **Accorciare le catene di rinvii.** Per applicare un articolo statale in vigore bisogna aprire in mediana 1 atto (90° percentile 5). Se si seguono anche i rinvii degli articoli citati, la mediana sale a 2, il 90° percentile a 14 e il 99° a 590. Il 12,6% degli articoli porta a più di 10 atti. I casi estremi sono articoli che elencano decine di norme da abrogare o modificare.
 4. **Atti mai consolidati.** Questo dato non è misurato in modo affidabile, perché la nostra copia non indica se la banca dati ufficiale offre il testo aggiornato. Lo segnaliamo come limite.
@@ -74,7 +74,7 @@ Ogni proposta ha l'elenco dei casi in [risultati/semplificazione.json](risultati
 
 > Questa sezione propone un'ipotesi. Non attribuiamo nessuna cifra in euro agli errori trovati.
 
-- **Indicatori nostri.** Un terzo dei rinvii rotti in vigore (371 su 1.130) sta in atti che riguardano lavoro e previdenza (132), imprese, commercio, agricoltura e turismo (129), ambiente e rifiuti (91), fisco (74), edilizia (15) e appalti (10). Ogni rinvio rotto obbliga chi applica la norma a cercare la disposizione che la sostituisce.
+- **Indicatori nostri.** Nella v1, prima dell'aggiornamento dell'11 dicembre 2026, un terzo dei rinvii rotti in vigore (371 su 1.130) stava in atti che riguardano lavoro e previdenza (132), imprese, commercio, agricoltura e turismo (129), ambiente e rifiuti (91), fisco (74), edilizia (15) e appalti (10). Ogni rinvio rotto obbliga chi applica la norma a cercare la disposizione che la sostituisce.
 - **Misure ufficiali.** Il Piano per la semplificazione amministrativa 2010-2012 del Governo indica oltre 21,5 miliardi di euro annui di oneri amministrativi misurati sulle imprese nelle materie statali e tagli per 5,5 miliardi ([Funzione pubblica](https://www.funzionepubblica.gov.it/it/il-dipartimento/area-di-interesse/semplificazione/la-misurazione-degli-oneri/)). La misurazione MOA su 93 aree arriva a 30,98 miliardi annui per le PMI, con lavoro e previdenza a 9,94 e ambiente a 3,41 (dati della Presidenza del Consiglio riportati da [CGIA](https://www.diarioditalia.it/economia/burocrazia-alle-pmi-un-costo-improprio-per-31-miliardi-di-euro/)). Il progetto Voci della Funzione pubblica (2026) stima 826 milioni annui per le imprese turistiche, pari a 3.613 euro per impresa, di cui il 73% per consulenti esterni ([fonte](https://www.osservatoriorecovery.it/burocrazia-e-imprese-con-voci-la-pa-misura-gli-oneri-amministrativi/)).
 - **Ipotesi.** Le materie con più oneri misurati sono anche quelle con più rinvii rotti. Il dato è coerente con l'idea che i rinvii rotti aumentino il lavoro di consulenza, ma non la dimostra e non ne misura il costo.
 

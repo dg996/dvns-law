@@ -488,9 +488,6 @@ theorem r_E00181 : esitoAl ⟨0, [⟨6600, 0, [(300, 20161211)]⟩]⟩ ⟨0, 660
 /-- E00182: decreto 2004-06-22 n. 182, art_6__para_1: rinvio a comma abrogato -/
 theorem r_E00182 : esitoAl ⟨0, [⟨6600, 0, [(300, 20161211)]⟩]⟩ ⟨0, 6600, 300, 20261208⟩ = .commaGiaAbrogato := by decide +kernel
 
-/-- E00183: decreto-legge 2012-01-24 n. 1 (raccolta 2012), art_35__para_8: rinvio ad articolo abrogato -/
-theorem r_E00183 : esitoAl ⟨0, [⟨700, 20241230, []⟩]⟩ ⟨0, 700, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
-
 /-- E00184: decreto 2011-11-12 n. 226, art_2__para_1: rinvio ad articolo abrogato -/
 theorem r_E00184 : esitoAl ⟨0, [⟨11300, 20221223, []⟩]⟩ ⟨0, 11300, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
@@ -661,9 +658,6 @@ theorem r_E00244 : esitoAl ⟨0, [⟨3900, 20100304, []⟩]⟩ ⟨0, 3900, 0, 20
 
 /-- E00245: decreto 2004-07-23 n. 223, art_2__para_1: rinvio ad articolo abrogato -/
 theorem r_E00245 : esitoAl ⟨0, [⟨3800, 20100304, []⟩]⟩ ⟨0, 3800, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
-
-/-- E00246: decreto-legge 1995-01-31 n. 26, art_4__para_2: rinvio a comma abrogato -/
-theorem r_E00246 : esitoAl ⟨0, [⟨1200, 0, [(100, 20000818)]⟩]⟩ ⟨0, 1200, 100, 20261208⟩ = .commaGiaAbrogato := by decide +kernel
 
 /-- E00247: decreto 2004-06-23 n. 225, art_1__para_1: rinvio ad articolo abrogato -/
 theorem r_E00247 : esitoAl ⟨0, [⟨11200, 20180810, []⟩]⟩ ⟨0, 11200, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
@@ -935,9 +929,6 @@ theorem r_E00350 : esitoAl ⟨0, [⟨800, 20091201, []⟩]⟩ ⟨0, 800, 0, 2026
 /-- E00351: decreto-legge 2013-09-12 n. 104, art_24__para_2: rinvio a comma abrogato -/
 theorem r_E00351 : esitoAl ⟨0, [⟨500, 0, [(400, 20161125)]⟩]⟩ ⟨0, 500, 400, 20261208⟩ = .commaGiaAbrogato := by decide +kernel
 
-/-- E00352: legge 2012-06-28 n. 92, art_1__para_13: rinvio a comma abrogato -/
-theorem r_E00352 : esitoAl ⟨0, [⟨3200, 0, [(500, 20150615)]⟩]⟩ ⟨0, 3200, 500, 20261208⟩ = .commaGiaAbrogato := by decide +kernel
-
 /-- E00353: decreto del presidente della repubblica 1973-11-01 n. 687, art_7: rinvio ad articolo abrogato -/
 theorem r_E00353 : esitoAl ⟨0, [⟨3600, 20160512, []⟩]⟩ ⟨0, 3600, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
@@ -1172,9 +1163,6 @@ theorem r_E00436 : esitoAl ⟨0, [⟨600, 20060127, []⟩]⟩ ⟨0, 600, 0, 2026
 /-- E00437: decreto 2008-04-07 n. 104, art_2__para_1.__point_g: rinvio ad articolo abrogato -/
 theorem r_E00437 : esitoAl ⟨0, [⟨100, 20071121, []⟩]⟩ ⟨0, 100, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
-/-- E00438: legge 1999-05-13 n. 133, art_18__para_8: rinvio a comma abrogato -/
-theorem r_E00438 : esitoAl ⟨0, [⟨1700, 0, [(300, 20001223)]⟩]⟩ ⟨0, 1700, 300, 20261208⟩ = .commaGiaAbrogato := by decide +kernel
-
 /-- E00439: legge 1999-05-13 n. 133, art_35__para_2.__point_c: rinvio ad articolo abrogato -/
 theorem r_E00439 : esitoAl ⟨0, [⟨2000, 20251110, []⟩]⟩ ⟨0, 2000, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
@@ -1252,9 +1240,6 @@ theorem r_E00463 : esitoAl ⟨0, [⟨5000, 20110914, []⟩]⟩ ⟨0, 5000, 0, 20
 
 /-- E00464: decreto-legge 2008-06-25 n. 112, art_25__para_5: rinvio ad articolo abrogato -/
 theorem r_E00464 : esitoAl ⟨0, [⟨2000, 20251110, []⟩]⟩ ⟨0, 2000, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
-
-/-- E00465: decreto-legge 2008-06-25 n. 112, art_28__para_7: rinvio ad articolo abrogato -/
-theorem r_E00465 : esitoAl ⟨0, [⟨1000, 20260928, []⟩]⟩ ⟨0, 1000, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
 /-- E00466: decreto-legge 2008-06-25 n. 112, art_29__para_2: rinvio ad articolo abrogato -/
 theorem r_E00466 : esitoAl ⟨0, [⟨3600, 20180810, []⟩]⟩ ⟨0, 3600, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
@@ -1411,9 +1396,6 @@ theorem r_E00522 : esitoAl ⟨0, [⟨4300, 0, [(100, 20100315)]⟩]⟩ ⟨0, 430
 
 /-- E00523: legge 2000-08-10 n. 246, art_5__para_3: rinvio ad articolo abrogato -/
 theorem r_E00523 : esitoAl ⟨0, [⟨300, 20001005, []⟩]⟩ ⟨0, 300, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
-
-/-- E00524: decreto-legge 1996-08-08 n. 437, art_7__para_3: rinvio ad articolo abrogato -/
-theorem r_E00524 : esitoAl ⟨0, [⟨1000, 20080806, []⟩]⟩ ⟨0, 1000, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
 /-- E00526: legge 2000-08-10 n. 252, art_2__para_2: rinvio ad articolo abrogato -/
 theorem r_E00526 : esitoAl ⟨0, [⟨1000, 20060324, []⟩]⟩ ⟨0, 1000, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
@@ -1615,9 +1597,6 @@ theorem r_E00595 : esitoAl ⟨0, [⟨14000, 0, [(800, 20250718)]⟩]⟩ ⟨0, 14
 
 /-- E00596: decreto-legge 1974-07-06 n. 254, art_4: rinvio ad articolo abrogato -/
 theorem r_E00596 : esitoAl ⟨0, [⟨7900, 19790129, []⟩]⟩ ⟨0, 7900, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
-
-/-- E00597: decreto-legge 2014-04-24 n. 66, art_8__para_1: rinvio ad articolo abrogato -/
-theorem r_E00597 : esitoAl ⟨0, [⟨1100, 20160525, []⟩]⟩ ⟨0, 1100, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
 /-- E00598: legge 1980-04-30 n. 149, art_34: rinvio ad articolo abrogato -/
 theorem r_E00598 : esitoAl ⟨0, [⟨6102, 20180316, []⟩]⟩ ⟨0, 6102, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
@@ -1967,9 +1946,6 @@ theorem r_E00731 : esitoAl ⟨0, [⟨6102, 20180316, []⟩]⟩ ⟨0, 6102, 0, 20
 /-- E00732: legge 1975-12-22 n. 702, art_180: rinvio ad articolo abrogato -/
 theorem r_E00732 : esitoAl ⟨0, [⟨6102, 20180316, []⟩]⟩ ⟨0, 6102, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
-/-- E00736: legge 1991-10-29 n. 358, art_10__para_6: rinvio ad articolo abrogato -/
-theorem r_E00736 : esitoAl ⟨0, [⟨3400, 20010326, []⟩]⟩ ⟨0, 3400, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
-
 /-- E00737: legge 1991-10-29 n. 358, art_11__para_2: rinvio ad articolo abrogato -/
 theorem r_E00737 : esitoAl ⟨0, [⟨1200, 20080806, []⟩]⟩ ⟨0, 1200, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
@@ -1990,9 +1966,6 @@ theorem r_E00742 : esitoAl ⟨0, [⟨1100, 0, [(100, 20061227)]⟩]⟩ ⟨0, 110
 
 /-- E00743: decreto del presidente della repubblica 1986-07-19 n. 745, art_1: rinvio ad articolo abrogato -/
 theorem r_E00743 : esitoAl ⟨0, [⟨2800, 19950621, []⟩]⟩ ⟨0, 2800, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
-
-/-- E00744: decreto-legge 2004-03-22 n. 72, art_1__para_7: rinvio ad articolo abrogato -/
-theorem r_E00744 : esitoAl ⟨0, [⟨1700, 20240325, []⟩]⟩ ⟨0, 1700, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
 /-- E00745: decreto-legge 2004-03-22 n. 72, art_3__para_1: rinvio a comma abrogato -/
 theorem r_E00745 : esitoAl ⟨0, [⟨6000, 0, [(400, 20151228)]⟩]⟩ ⟨0, 6000, 400, 20261208⟩ = .commaGiaAbrogato := by decide +kernel
@@ -2023,12 +1996,6 @@ theorem r_E00754 : esitoAl ⟨0, [⟨300, 20140314, []⟩]⟩ ⟨0, 300, 0, 2026
 
 /-- E00755: decreto 2007-09-25 n. 185, art_5__para_1: rinvio ad articolo abrogato -/
 theorem r_E00755 : esitoAl ⟨0, [⟨1900, 20140314, []⟩]⟩ ⟨0, 1900, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
-
-/-- E00756: decreto 2007-09-25 n. 185, art_10__para_2.__point_h: rinvio ad articolo abrogato -/
-theorem r_E00756 : esitoAl ⟨0, [⟨900, 20140314, []⟩]⟩ ⟨0, 900, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
-
-/-- E00757: decreto 2007-09-25 n. 185, art_10__para_3: rinvio ad articolo abrogato -/
-theorem r_E00757 : esitoAl ⟨0, [⟨900, 20140314, []⟩]⟩ ⟨0, 900, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
 
 /-- E00758: decreto 2007-09-25 n. 185, art_15__para_4: rinvio ad articolo abrogato -/
 theorem r_E00758 : esitoAl ⟨0, [⟨1900, 20140314, []⟩]⟩ ⟨0, 1900, 0, 20261208⟩ = .articoloGiaAbrogato := by decide +kernel
