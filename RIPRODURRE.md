@@ -6,9 +6,9 @@
 lake build
 ```
 
-Serve [elan](https://github.com/leanprover/elan). La versione di Lean è in `lean-toolchain`. `lake build` compila `DvnsLean` (modello, regole storiche e sul testo), `DvnsLeanEsempi` e `DvnsLeanReperti` (un teorema per ognuno dei 1.658 errori). Se un teorema fosse falso, la compilazione fallirebbe. Per i soli errori: `lake build DvnsLeanReperti`.
+Serve [elan](https://github.com/leanprover/elan). La versione di Lean è in `lean-toolchain`. `lake build` compila `DvnsLean` (modello, regole storiche e sul testo), `DvnsLeanEsempi` e `DvnsLeanReperti` (un teorema per ognuno dei 1.658 errori). Se un teorema fosse falso, la compilazione fallirebbe. Per compilare solo gli errori si usa `lake build DvnsLeanReperti`.
 
-Il corpus completo generato (un valore Lean per ogni atto statale in vigore) non è nel repository: si genera con `python3 scripts/gen_lean.py` e si compila con `lake build DvnsLeanGen`. È molto più pesante della verifica dei reperti.
+Il corpus completo generato (un valore Lean per ogni atto statale in vigore) non è nel repository. Si genera con `python3 scripts/gen_lean.py` e si compila con `lake build DvnsLeanGen`. È molto più pesante della verifica dei reperti.
 
 ## 2. Rigenerare i dati dalle fonti (lungo)
 
@@ -18,7 +18,7 @@ Gli script in `scripts/` sono Python 3 (serve `lxml`; per i PDF regionali anche 
 - `DVNS_DATA`: cartella di lavoro per i file intermedi;
 - `DVNS_REPO`: cartella di questo repository (di solito `.`).
 
-Il corpus non è nel repository: i testi interi non sono ridistribuiti, e il codice che li scarica non è incluso. Anche gli esiti della verifica sul testo ufficiale (il campo `verifica` nei risultati) non sono rigenerabili da questo repository: sono inclusi in `risultati/` come risultato finale.
+Il corpus non è nel repository, perché i testi interi non sono ridistribuiti, e non è incluso nemmeno il codice che li scarica. Anche gli esiti della verifica sul testo ufficiale (il campo `verifica` nei risultati) non sono rigenerabili da questo repository e sono inclusi in `risultati/` come risultato finale.
 
 Ordine dei passi:
 
@@ -41,8 +41,8 @@ python3 scripts/build_risultati.py && python3 scripts/gen_lean_reperti.py && lak
 python3 scripts/statistiche_pubblicati.py && python3 scripts/scrivi_risultati.py
 ```
 
-`build_risultati.py` parte dall'elenco del primo giro statale (`errori_v1.json`, la versione precedente di `risultati/errori.json`) e dagli esiti delle verifiche sul testo ufficiale. Alcuni script sono stati scritti per una sessione di lavoro e non sono stati ripuliti: il punto di riferimento dei risultati è `risultati/`, non gli script.
+`build_risultati.py` parte dall'elenco del primo giro statale (`errori_v1.json`, la versione precedente di `risultati/errori.json`) e dagli esiti delle verifiche sul testo ufficiale. Alcuni script sono stati scritti per una singola sessione di lavoro e non sono stati ripuliti. Per i risultati il riferimento è la cartella `risultati/`.
 
 ## 3. Rifare la doppia lettura del campione
 
-Il campione di 400 commi (200 statali e 200 regionali) su cui si basa la stima degli errori non visti dai controlli automatici è in [campione/](campione/): i testi, i link alle fonti e le [istruzioni per il lettore](campione/istruzioni_lettore.md). Gli esiti delle nostre due letture sono in `risultati/lettura_doppia.json` e `risultati/lettura_doppia_regioni.json`. Se rifai la lettura, scrivi gli esiti in un file TSV come descritto nelle istruzioni e confrontali con i nostri.
+Il campione di 400 commi (200 statali e 200 regionali) su cui si basa la stima degli errori non visti dai controlli automatici è in [campione/](campione/), con i testi, i link alle fonti e le [istruzioni per il lettore](campione/istruzioni_lettore.md). Gli esiti delle nostre due letture sono in `risultati/lettura_doppia.json` e `risultati/lettura_doppia_regioni.json`. Se rifai la lettura, scrivi gli esiti in un file TSV come descritto nelle istruzioni e confrontali con i nostri.
