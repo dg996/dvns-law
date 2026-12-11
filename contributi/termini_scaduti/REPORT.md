@@ -56,7 +56,7 @@ Il titolo completo di ogni atto e il link alla pagina letta sono in `lettura_ter
 ## Domande per chi mantiene il progetto
 
 1. **Termine tra atto e Gazzetta.** In 6 degli 8 errori l'atto è firmato prima del termine e pubblicato dopo (E00790: Gazzetta del 17 novembre 2021, termine del 1 aprile 2021). La frase in Gazzetta chiede comunque di fare qualcosa entro una data già passata. È l'errore che la classe vuole contare, o la classe vale solo per il gruppo `termine_prima_dell_atto`?
-2. **Reiterazione.** I 4 casi `reiterazione_possibile` si possono decidere solo con il testo dei decreti decaduti in Gazzetta Ufficiale, che non è una fonte di `FONTI.md`. Restano «probabili», o si aggiunge quella fonte?
+2. **Reiterazione.** I 4 casi `reiterazione_possibile` si possono decidere solo con il testo dei decreti decaduti nella Serie Generale della Gazzetta Ufficiale: `FONTI.md` ha la Gazzetta Ufficiale solo per la 3ª Serie Speciale (Regioni). Restano «probabili», o si aggiunge quella fonte?
 3. **Falsi positivi del filtro.** 4 dei 5 `non_errore` usano la data come condizione o riferimento («avendo omesso di presentare entro il …», «provvedimenti adottati entro il …»). Ha senso segnalarlo a parte per `mech_filter.py`?
 
 ## Limiti
