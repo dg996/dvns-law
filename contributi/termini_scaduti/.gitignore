@@ -1,0 +1,3 @@
+# Rifatti da scripts/prepara.py (testo intero delle pagine: FONTI.md) e log delle CLI.
+lavoro/*.prompt.txt
+risposte/*/*.err
