@@ -28,10 +28,6 @@ def atto_084U0183 : ATree :=
 def atto_078U0988 : ATree :=
   (.node (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf) ⟨200, false, false, .leaf, .leaf⟩ .leaf)
 
-/-- Articoli di REGIO DECRETO 1923-05-03 n. 1042 nell'indice Normattiva (023U1042). -/
-def atto_023U1042 : ATree :=
-  (.node (.node (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf) ⟨200, false, false, .leaf, .leaf⟩ (.node .leaf ⟨300, false, false, .leaf, .leaf⟩ .leaf)) ⟨400, false, false, .leaf, .leaf⟩ (.node (.node .leaf ⟨500, false, false, .leaf, .leaf⟩ .leaf) ⟨600, false, false, .leaf, .leaf⟩ (.node .leaf ⟨700, false, false, .leaf, .leaf⟩ .leaf)))
-
 /-- Articoli di LEGGE 1986-08-07 n. 462 nell'indice Normattiva (086U0462). -/
 def atto_086U0462 : ATree :=
   (.node (.node .leaf ⟨100, false, false, .leaf, .leaf⟩ .leaf) ⟨200, false, false, .leaf, .leaf⟩ (.node .leaf ⟨300, false, false, .leaf, .leaf⟩ .leaf))
@@ -142,9 +138,6 @@ theorem v2_001G0157_art_12__para_5_inesistente : esito ⟨false, atto_084U0183, 
 /-- 001G0370#art_58__para_1: rinvio_inesistente, "articolo 11 del decreto del Presidente della Repubblica 18 agosto 1978, n. 988" -/
 theorem v2_001G0370_art_58__para_1_inesistente : esito ⟨false, atto_078U0988, .leaf, .leaf, true, false⟩ ⟨0, 1100, 0⟩ = .articoloInesistente := by decide +kernel
 
-/-- 002G0139#art_302__para_1: rinvio_inesistente, "art. 27, del regio decreto n. 1042/1923" -/
-theorem v2_002G0139_art_302__para_1_inesistente : esito ⟨false, atto_023U1042, .leaf, .leaf, true, false⟩ ⟨0, 2700, 0⟩ = .articoloInesistente := by decide +kernel
-
 /-- 003G0060#art_5__para_1: rinvio_inesistente, "articolo 6, comma 7, della legge n. 462/1986" -/
 theorem v2_003G0060_art_5__para_1_inesistente : esito ⟨false, atto_086U0462, .leaf, .leaf, true, false⟩ ⟨0, 600, 0⟩ = .articoloInesistente := by decide +kernel
 
@@ -156,9 +149,6 @@ theorem v2_006G0171_art_175__para_1_inesistente : esito ⟨false, atto_086U0007,
 
 /-- 009G0001#art_2__para_4: rinvio_inesistente, "articolo 19, comma 1, del decreto legislativo n. 285 del 2006" -/
 theorem v2_009G0001_art_2__para_4_inesistente : esito ⟨false, atto_006G0304, .leaf, .leaf, true, false⟩ ⟨0, 1900, 0⟩ = .articoloInesistente := by decide +kernel
-
-/-- 011G0002#art_57__para_7: rinvio_inesistente, "articolo 22, comma 3-ter del decreto legislativo 7 marzo 2005, n. 82" -/
-theorem v2_011G0002_art_57__para_7_inesistente : esito ⟨false, .node .leaf ⟨2200, false, true, (.node (.node (.node (.node .leaf 100 .leaf) 102 .leaf) 200 (.node .leaf 300 .leaf)) 400 (.node (.node .leaf 402 .leaf) 500 (.node .leaf 600 .leaf))), .leaf⟩ .leaf, .leaf, .leaf, true, false⟩ ⟨0, 2200, 303⟩ = .commaInesistente := by decide +kernel
 
 /-- 012G0010#art_1__para_1: rinvio_inesistente, "articolo 69 della legge 23 agosto 2004, n.239" -/
 theorem v2_012G0010_art_1__para_1_inesistente : esito ⟨false, atto_004G0259, .leaf, .leaf, true, false⟩ ⟨0, 6900, 0⟩ = .articoloInesistente := by decide +kernel

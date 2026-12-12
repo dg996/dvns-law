@@ -157,9 +157,6 @@ theorem v2_000G0246_art_16__para_3_rinvio : (esitoAl ⟨20030630, []⟩ ⟨0, 0,
 /-- 000G0246#art_18__para_1: rinvio_abrogato, "articolo 22 della legge 31 dicembre 1996, n. 675" -/
 theorem v2_000G0246_art_18__para_1_rinvio : (esitoAl ⟨20030630, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 000G0249#art_16__para_1: rinvio_abrogato, "articolo 6 del regio decreto legislativo 31 maggio 1946, n. 511" -/
-theorem v2_000G0249_art_16__para_1_rinvio : (esitoAl ⟨0, [⟨600, 20060127, []⟩]⟩ ⟨0, 600, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 000G0249#art_18__para_4: rinvio_abrogato, "articoli 30 e 31, comma 2, regio decreto legislativo 31 maggio 1946, n. 511" -/
 theorem v2_000G0249_art_18__para_4_rinvio : (esitoAl ⟨0, [⟨3000, 20060223, []⟩]⟩ ⟨0, 3000, 0, 20261208⟩ = .articoloGiaAbrogato) ∧ (esitoAl ⟨0, [⟨3100, 20060223, []⟩]⟩ ⟨0, 3100, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
@@ -219,9 +216,6 @@ theorem v2_000G0354_art_65_ter__para_7_rinvio : (esitoAl ⟨20100315, []⟩ ⟨0
 
 /-- 000G0357#art_7__para_2: rinvio_abrogato, "articolo 26, comma 5, del decreto legislativo n. 22/1997" -/
 theorem v2_000G0357_art_7__para_2_rinvio : (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 000G0358#art_15__para_1: rinvio_abrogato, "articolo 76, comma 1, del decreto legislativo 30 luglio 1999, n. 300" -/
-theorem v2_000G0358_art_15__para_1_rinvio : (esitoAl ⟨0, [⟨7600, 20200109, []⟩]⟩ ⟨0, 7600, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 000G0362#art_1__para_1: rinvio_abrogato, "articolo 20 del decreto legislativo 26 febbraio 1999, n. 60" -/
 theorem v2_000G0362_art_1__para_1_rinvio : (esitoAl ⟨0, [⟨2000, 20161114, []⟩]⟩ ⟨0, 2000, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
@@ -439,9 +433,6 @@ theorem v2_001G0125_art_58__para_1_rinvio : (esitoAl ⟨0, [⟨700, 20100315, []
 /-- 001G0138#art_3__para_3: rinvio_abrogato, "articolo 11, comma 3, lettera f), della legge 5 agosto 1978, n. 468" -/
 theorem v2_001G0138_art_3__para_3_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 001G0144#art_29__para_1: rinvio_abrogato, "comma 57 dell'articolo 3 della legge 24 dicembre 1993, n. 537" -/
-theorem v2_001G0144_art_29__para_1_rinvio : (esitoAl ⟨0, [⟨300, 0, [(5700, 20131227)]⟩]⟩ ⟨0, 300, 5700, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
-
 /-- 001G0148#art_10__para_5: rinvio_abrogato, "Osservatorio nazionale sui rifiuti di cui all'articolo 26 del citato decreto legislativo n" -/
 theorem v2_001G0148_art_10__para_5_rinvio : (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -474,9 +465,6 @@ theorem v2_001G0176_art_3__para_3_rinvio : (esitoAl ⟨20001228, []⟩ ⟨0, 0, 
 
 /-- 001G0176#art_8__para_1: rinvio_abrogato, "decreto del Presidente della Repubblica 10 novembre 1997, n. 513" -/
 theorem v2_001G0176_art_8__para_1_rinvio : (esitoAl ⟨20001228, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 001G0198#art_9__para_2: rinvio_abrogato, "articolo 8 del decreto del Presidente della Repubblica 16 marzo 1999, n. 255" -/
-theorem v2_001G0198_art_9__para_2_rinvio : (esitoAl ⟨0, [⟨800, 20020613, []⟩]⟩ ⟨0, 800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 001G0202#art_1__para_1: rinvio_abrogato, "decreto del Presidente della Repubblica 24 maggio 1988, n. 233" -/
 theorem v2_001G0202_art_1__para_1_rinvio : (esitoAl ⟨20030729, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20110707, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -586,9 +574,6 @@ theorem v2_001G0337_art_3__para_6_rinvio : (esitoAl ⟨20030630, []⟩ ⟨0, 0, 
 /-- 001G0337#art_4__para_1: rinvio_abrogato, "articoli 2 e 4 della legge 4 gennaio 1968, n. 15" -/
 theorem v2_001G0337_art_4__para_1_rinvio : (esitoAl ⟨20001228, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20001228, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 001G0339#art_1__para_6: rinvio_abrogato, "articolo 10 del decreto legislativo 16 marzo 1992, n. 268" -/
-theorem v2_001G0339_art_1__para_6_rinvio : (esitoAl ⟨0, [⟨1000, 19720831, []⟩]⟩ ⟨0, 1000, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 001G0349#art_3__para_1: rinvio_abrogato, "legge n. 675/1996" -/
 theorem v2_001G0349_art_3__para_1_rinvio : (esitoAl ⟨20030630, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -606,9 +591,6 @@ theorem v2_001G0360_art_2__para_1_rinvio : (esitoAl ⟨20200731, []⟩ ⟨0, 0, 
 
 /-- 001G0360#art_6__para_1: rinvio_abrogato, "decreto legislativo n. 230/1995" -/
 theorem v2_001G0360_art_6__para_1_rinvio : (esitoAl ⟨20200731, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 001G0372#art_11__para_3: rinvio_abrogato, "articolo 1, comma 1, della legge 21 dicembre 2001, n. 443" -/
-theorem v2_001G0372_art_11__para_3_rinvio : (esitoAl ⟨0, [⟨100, 0, [(100, 20160418)]⟩]⟩ ⟨0, 100, 100, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
 
 /-- 001G0372#art_11__para_4: rinvio_abrogato, "decreto del Presidente della Repubblica 21 dicembre 1999, n. 554" -/
 theorem v2_001G0372_art_11__para_4_rinvio : (esitoAl ⟨20101005, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -823,14 +805,8 @@ theorem v2_002G0205_art_7__para_5_rinvio : (esitoAl ⟨20060412, []⟩ ⟨0, 0, 
 /-- 002G0218#art_21__para_1: rinvio_abrogato, "articolo 35, comma 2, del decreto legislativo 11 maggio 1999, n. 152" -/
 theorem v2_002G0218_art_21__para_1_rinvio : (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 002G0228#art_1__para_1: rinvio_abrogato, "articolo 1, comma 1, della legge 21 dicembre 2001, n. 443" -/
-theorem v2_002G0228_art_1__para_1_rinvio : (esitoAl ⟨0, [⟨100, 0, [(100, 20160418)]⟩]⟩ ⟨0, 100, 100, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
-
 /-- 002G0228#art_2__para_1: rinvio_abrogato, "decreto del Presidente della Repubblica 19 settembre 1997, n. 318" -/
 theorem v2_002G0228_art_2__para_1_rinvio : (esitoAl ⟨20030801, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 002G0228#art_3__para_1: rinvio_abrogato, "articolo 1, comma 1, della legge 21 dicembre 2001, n. 443" -/
-theorem v2_002G0228_art_3__para_1_rinvio : (esitoAl ⟨0, [⟨100, 0, [(100, 20160418)]⟩]⟩ ⟨0, 100, 100, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
 
 /-- 002G0246#art_4__para_1: rinvio_abrogato, "titolo XII, capo III del decreto del Presidente della Repubblica 5 giugno 1976, n. 1076" -/
 theorem v2_002G0246_art_4__para_1_rinvio : (esitoAl ⟨20060221, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -1174,9 +1150,6 @@ theorem v2_003G0297_art_31__para_1_rinvio : (esitoAl ⟨20120622, []⟩ ⟨0, 0,
 /-- 003G0297#art_86__para_14: rinvio_abrogato, "articolo 11-ter, comma 7, della legge 5 agosto 1978, n. 468" -/
 theorem v2_003G0297_art_86__para_14_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 003G0297#art_9__para_3: rinvio_abrogato, "articolo 13 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_003G0297_art_9__para_3_rinvio : (esitoAl ⟨0, [⟨1300, 20180810, []⟩]⟩ ⟨0, 1300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 003G0310#art_5__para_4: rinvio_abrogato, "articolo 6 del decreto legislativo 27 gennaio 1992, n. 88" -/
 theorem v2_003G0310_art_5__para_4_rinvio : (esitoAl ⟨20100127, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -1200,9 +1173,6 @@ theorem v2_003G0335_art_1__para_1_rinvio : (esitoAl ⟨0, [⟨2000, 20251110, []
 
 /-- 003G0335#art_6__para_4: rinvio_abrogato, "decreto del Presidente della Repubblica 6 marzo 2001, n. 190" -/
 theorem v2_003G0335_art_6__para_4_rinvio : (esitoAl ⟨20130328, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 003G0335#art_8__para_3: rinvio_abrogato, "articolo 4 del decreto legislativo 30 giugno 1999, n. 233" -/
-theorem v2_003G0335_art_8__para_3_rinvio : (esitoAl ⟨0, [⟨400, 20251202, []⟩]⟩ ⟨0, 400, 0, 20261208⟩ = .articoloGiaAbrogato) ∧ (esitoAl ⟨20130328, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
 /-- 003G0356#art_3__para_2: rinvio_abrogato, "ai sensi degli articoli 2 e 3 del decreto legislativo 30 gennaio 1999, n. 36" -/
 theorem v2_003G0356_art_3__para_2_rinvio : (esitoAl ⟨20030903, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20030903, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -1345,9 +1315,6 @@ theorem v2_004G0272_art_1__para_33_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0,
 /-- 004G0272#art_1__para_43: rinvio_abrogato, "articolo 11, comma 3, della legge 5 agosto 1978, n. 468" -/
 theorem v2_004G0272_art_1__para_43_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 004G0275#art_2__para_5: rinvio_abrogato, "articolo 11 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_004G0275_art_2__para_5_rinvio : (esitoAl ⟨0, [⟨1100, 20180810, []⟩]⟩ ⟨0, 1100, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 004G0275#art_2__para_6: rinvio_abrogato, "del decreto del Presidente della Repubblica 28 luglio 1999, n. 318" -/
 theorem v2_004G0275_art_2__para_6_rinvio : (esitoAl ⟨20030630, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -1435,14 +1402,8 @@ theorem v2_005G0082_art_29_bis__para_4_rinvio : (esitoAl ⟨20051205, []⟩ ⟨0
 /-- 005G0086#art_10__para_4: rinvio_abrogato, "articolo 13 della legge 4 febbraio 2005, n. 11" -/
 theorem v2_005G0086_art_10__para_4_rinvio : (esitoAl ⟨20121224, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 005G0091#art_17__para_1: rinvio_abrogato, "articolo 8, comma 2, del decreto del Presidente della Repubblica 28 dicembre 2000, n. 445" -/
-theorem v2_005G0091_art_17__para_1_rinvio : (esitoAl ⟨0, [⟨800, 20050307, []⟩]⟩ ⟨0, 800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 005G0091#art_1__para_2: rinvio_abrogato, "articolo 4, comma 1, del decreto legislativo 12 febbraio 1993, n. 39" -/
 theorem v2_005G0091_art_1__para_2_rinvio : (esitoAl ⟨0, [⟨400, 20091201, []⟩]⟩ ⟨0, 400, 0, 20261208⟩ = .articoloGiaAbrogato) ∧ (esitoAl ⟨0, [⟨17600, 20180810, []⟩]⟩ ⟨0, 17600, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 005G0091#art_6__para_7: rinvio_abrogato, "articolo 14, comma 2, del decreto del Presidente della Repubblica 28 dicembre 2000, n. 445" -/
-theorem v2_005G0091_art_6__para_7_rinvio : (esitoAl ⟨0, [⟨1400, 20050307, []⟩]⟩ ⟨0, 1400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 005G0095#art_2__para_2: rinvio_abrogato, "decreto legislativo 27 gennaio 1992, n. 116" -/
 theorem v2_005G0095_art_2__para_2_rinvio : (esitoAl ⟨20140304, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -1450,26 +1411,11 @@ theorem v2_005G0095_art_2__para_2_rinvio : (esitoAl ⟨20140304, []⟩ ⟨0, 0, 
 /-- 005G0097#art_9__para_1: rinvio_abrogato, "articolo 10 del decreto legislativo n. 39 del 1993" -/
 theorem v2_005G0097_art_9__para_1_rinvio : (esitoAl ⟨0, [⟨1000, 20160826, []⟩]⟩ ⟨0, 1000, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
-/-- 005G0100#art_1__para_3: rinvio_abrogato, "articolo 48 del decreto legislativo 10 settembre 2003, n. 276" -/
-theorem v2_005G0100_art_1__para_3_rinvio : (esitoAl ⟨0, [⟨4800, 20110914, []⟩]⟩ ⟨0, 4800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 005G0100#art_2__para_5: rinvio_abrogato, "articolo 48 del decreto legislativo 10 settembre 2003, n. 276" -/
-theorem v2_005G0100_art_2__para_5_rinvio : (esitoAl ⟨0, [⟨4800, 20110914, []⟩]⟩ ⟨0, 4800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 005G0100#art_5__para_2: rinvio_abrogato, "con il contratto di apprendistato di cui all'articolo 48 del decreto legislativo 10 settem" -/
 theorem v2_005G0100_art_5__para_2_rinvio : (esitoAl ⟨0, [⟨4800, 20110914, []⟩]⟩ ⟨0, 4800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
-/-- 005G0101#art_1__para_1: rinvio_abrogato, "articolo 48 del decreto legislativo 10 settembre 2003, n. 276" -/
-theorem v2_005G0101_art_1__para_1_rinvio : (esitoAl ⟨0, [⟨4800, 20110914, []⟩]⟩ ⟨0, 4800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 005G0104#art_13-bis__para_1: rinvio_abrogato, "articolo 12, comma 6, del decreto legislativo 18 maggio 2018, n. 65" -/
 theorem v2_005G0104_art_13_bis__para_1_rinvio : (esitoAl ⟨20240904, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 005G0104#art_32__para_5: rinvio_abrogato, "articolo 13 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_005G0104_art_32__para_5_rinvio : (esitoAl ⟨0, [⟨1300, 20180810, []⟩]⟩ ⟨0, 1300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 005G0104#art_44__para_1-bis: rinvio_abrogato, "articolo 29 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_005G0104_art_44__para_1_bis_rinvio : (esitoAl ⟨0, [⟨2900, 20180810, []⟩]⟩ ⟨0, 2900, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 005G0104#art_46__para_1: rinvio_abrogato, "di cui all'articolo 4, comma 1, lettere d) ed e), del decreto legislativo 30 giugno 2003, " -/
 theorem v2_005G0104_art_46__para_1_rinvio : (esitoAl ⟨0, [⟨400, 20180810, []⟩]⟩ ⟨0, 400, 0, 20261208⟩ = .articoloGiaAbrogato) ∧ (esitoAl ⟨0, [⟨400, 20180810, []⟩]⟩ ⟨0, 400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
@@ -1542,12 +1488,6 @@ theorem v2_005G0240_art_2__para_2_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 
 
 /-- 005G0244#art_77__para_1: rinvio_abrogato, "codice dei contratti pubblici" -/
 theorem v2_005G0244_art_77__para_1_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 005G0246#art_15__para_7: rinvio_abrogato, "articolo 48 del decreto legislativo 10 settembre 2003, n. 276" -/
-theorem v2_005G0246_art_15__para_7_rinvio : (esitoAl ⟨0, [⟨4800, 20110914, []⟩]⟩ ⟨0, 4800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 005G0246#art_16__para_2: rinvio_abrogato, "articolo 48 del decreto legislativo 10 settembre 2003, n. 276" -/
-theorem v2_005G0246_art_16__para_2_rinvio : (esitoAl ⟨0, [⟨4800, 20110914, []⟩]⟩ ⟨0, 4800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 005G0248#art_5__para_2: rinvio_abrogato, "articolo 11-ter, comma 7, della legge 5 agosto 1978, n. 468" -/
 theorem v2_005G0248_art_5__para_2_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -1839,9 +1779,6 @@ theorem v2_006G0238_art_1__para_2_rinvio : (esitoAl ⟨20211108, []⟩ ⟨0, 0, 
 
 /-- 006G0238#art_3__para_1: rinvio_abrogato, "articolo 35, commi 1 e 2, del decreto legislativo 31 luglio 2005, n. 177" -/
 theorem v2_006G0238_art_3__para_1_rinvio : (esitoAl ⟨20211108, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20211108, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 006G0242#art_33__para_3: rinvio_abrogato, "articolo 16, comma 1, del decreto legislativo 30 dicembre 1992, n. 503" -/
-theorem v2_006G0242_art_33__para_3_rinvio : (esitoAl ⟨0, [⟨1600, 20140624, []⟩]⟩ ⟨0, 1600, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 006G0272#art_26__para_1: rinvio_abrogato, "articolo 7 del decreto legislativo 22 gennaio 2004, n. 28" -/
 theorem v2_006G0272_art_26__para_1_rinvio : (esitoAl ⟨20161114, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -2215,9 +2152,6 @@ theorem v2_008G0226_art_3__para_9_rinvio : (esitoAl ⟨0, [⟨3600, 20160512, []
 /-- 008G0226#art_8__para_7: rinvio_abrogato, "articolo 7 della legge 5 agosto 1978, n. 468" -/
 theorem v2_008G0226_art_8__para_7_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 008G0231#art_4__para_1: rinvio_abrogato, "articolo 9 del decreto del Presidente della Repubblica 14 maggio 2007, n. 90" -/
-theorem v2_008G0231_art_4__para_1_rinvio : (esitoAl ⟨0, [⟨900, 20170616, []⟩]⟩ ⟨0, 900, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 009G0012#art_8__para_3: rinvio_abrogato, "articolo 11-ter, comma 7, della legge 5 agosto 1978, n. 468" -/
 theorem v2_009G0012_art_8__para_3_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -2263,9 +2197,6 @@ theorem v2_009G0074_art_8__para_3_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 
 /-- 009G0091#art_1__para_4: rinvio_abrogato, "articolo 11-ter, comma 7, della legge 5 agosto 1978, n. 468" -/
 theorem v2_009G0091_art_1__para_4_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 009G0091#art_3__para_4-ter: rinvio_abrogato, "articolo 11, comma 1, del decreto legislativo 16 marzo 1999, n. 79" -/
-theorem v2_009G0091_art_3__para_4_ter_rinvio : (esitoAl ⟨0, [⟨1100, 0, [(100, 20110303)]⟩]⟩ ⟨0, 1100, 100, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
-
 /-- 009G0091#art_4-sexies__para_1: rinvio_abrogato, "articolo 11 del decreto legislativo 8 luglio 2003, n. 188" -/
 theorem v2_009G0091_art_4_sexies__para_1_rinvio : (esitoAl ⟨20150715, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -2283,9 +2214,6 @@ theorem v2_009G0100_art_24__para_30_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0
 
 /-- 009G0100#art_49__para_4: rinvio_abrogato, "articolo 11-ter, comma 2, della legge 5 agosto 1978, n. 468" -/
 theorem v2_009G0100_art_49__para_4_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 009G0111#art_27__para_6: rinvio_abrogato, "articolo 8 del decreto legislativo 11 febbraio 1998, n. 32" -/
-theorem v2_009G0111_art_27__para_6_rinvio : (esitoAl ⟨0, [⟨800, 20121231, []⟩]⟩ ⟨0, 800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 009G0111#art_3__para_1: rinvio_abrogato, "codice dei contratti pubblici" -/
 theorem v2_009G0111_art_3__para_1_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -2547,12 +2475,6 @@ theorem v2_010G0091_art_568__para_1_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0
 
 /-- 010G0091#art_636__para_3: rinvio_abrogato, "14 del decreto del Presidente della Repubblica 9 maggio 1994, n. 487" -/
 theorem v2_010G0091_art_636__para_3_rinvio : (esitoAl ⟨0, [⟨1400, 20230616, []⟩]⟩ ⟨0, 1400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 010G0091#art_684__para_2: rinvio_abrogato, "articolo 112 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_010G0091_art_684__para_2_rinvio : (esitoAl ⟨0, [⟨11200, 20180810, []⟩]⟩ ⟨0, 11200, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 010G0091#art_695__para_3: rinvio_abrogato, "articolo 19, comma 2, del decreto legislativo n. 196 del 2003" -/
-theorem v2_010G0091_art_695__para_3_rinvio : (esitoAl ⟨0, [⟨1900, 20180810, []⟩]⟩ ⟨0, 1900, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 010G0091#art_84__para_4: rinvio_abrogato, "articolo 215 del decreto legislativo 12 aprile 2006, n. 163" -/
 theorem v2_010G0091_art_84__para_4_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -2890,9 +2812,6 @@ theorem v2_012G0015_art_4__para_3_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 
 /-- 012G0015#art_5__para_3: rinvio_abrogato, "articolo 153, commi 19" -/
 theorem v2_012G0015_art_5__para_3_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 012G0016#art_10__para_4: rinvio_abrogato, "articolo 4, comma 1, della legge 17 maggio 1999, n. 144" -/
-theorem v2_012G0016_art_10__para_4_rinvio : (esitoAl ⟨0, [⟨400, 0, [(100, 20181230)]⟩]⟩ ⟨0, 400, 100, 20261208⟩ = .commaGiaAbrogato) ∧ (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
 /-- 012G0016#art_1__para_1: rinvio_abrogato, "decreto legislativo 12 aprile 2006, n. 163" -/
 theorem v2_012G0016_art_1__para_1_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -3124,9 +3043,6 @@ theorem v2_086U0663_art_32__para_1_rinvio : (esitoAl ⟨20000630, []⟩ ⟨0, 0,
 /-- 086U0668#art_15__para_1: rinvio_abrogato, "articolo 94 del testo unico delle norme sulla circolazione" -/
 theorem v2_086U0668_art_15__para_1_rinvio : (esitoAl ⟨20070206, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨19920430, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 086U0668#art_16__para_1: rinvio_abrogato, "terzo comma dell'articolo 46 del decreto del Presidente della Repubblica 29 dicembre 1973," -/
-theorem v2_086U0668_art_16__para_1_rinvio : (esitoAl ⟨0, [⟨4600, 19971227, []⟩]⟩ ⟨0, 4600, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 086U0668#art_23__para_2: rinvio_abrogato, "articolo 30" -/
 theorem v2_086U0668_art_23__para_2_rinvio : (esitoAl ⟨20010907, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20010907, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -3144,9 +3060,6 @@ theorem v2_086U0835_art_8__para_4_rinvio : (esitoAl ⟨20101213, []⟩ ⟨0, 0, 
 
 /-- 086U0867#art_1__para_1: rinvio_abrogato, "legge 25 ottobre 1968, n. 1089" -/
 theorem v2_086U0867_art_1__para_1_rinvio : (esitoAl ⟨20101213, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 086U0878#art_3__para_8: rinvio_abrogato, "articolo 12 della legge 24 aprile 1980, n. 146" -/
-theorem v2_086U0878_art_3__para_8_rinvio : (esitoAl ⟨0, [⟨1200, 20080625, []⟩]⟩ ⟨0, 1200, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 086U0878#art_6__para_1: rinvio_abrogato, "articolo 15 della legge 5 agosto 1978, n. 468" -/
 theorem v2_086U0878_art_6__para_1_rinvio : (esitoAl ⟨20091231, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -3604,12 +3517,6 @@ theorem v2_091G0103_art_22__para_1_rinvio : (esitoAl ⟨19890203, []⟩ ⟨0, 0,
 /-- 091G0103#art_23__para_1: rinvio_abrogato, "legge 21 marzo 1958, n. 253" -/
 theorem v2_091G0103_art_23__para_1_rinvio : (esitoAl ⟨19890203, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 091G0129#art_8__para_3: rinvio_abrogato, "primo comma dell'articolo 44 del decreto del Presidente della Repubblica 26 ottobre 1972, " -/
-theorem v2_091G0129_art_8__para_3_rinvio : (esitoAl ⟨0, [⟨4400, 19971218, []⟩]⟩ ⟨0, 4400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 091G0189#art_10__para_2: rinvio_abrogato, "articolo 24 del decreto legislativo 20 novembre 1990, n. 356" -/
-theorem v2_091G0189_art_10__para_2_rinvio : (esitoAl ⟨0, [⟨2400, 19930901, []⟩]⟩ ⟨0, 2400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 091G0235#art_1__para_1: rinvio_abrogato, "art. 20 della legge 4 gennaio 1968, n. 15" -/
 theorem v2_091G0235_art_1__para_1_rinvio : (esitoAl ⟨20001228, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -3690,9 +3597,6 @@ theorem v2_091G0370_art_2__para_2_rinvio : (esitoAl ⟨20001228, []⟩ ⟨0, 0, 
 
 /-- 091G0370#art_5__para_2: rinvio_abrogato, "legge 19 gennaio 1955, n. 25" -/
 theorem v2_091G0370_art_5__para_2_rinvio : (esitoAl ⟨20110914, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 091G0373#art_11__para_2: rinvio_abrogato, "articolo 12, quarto comma, della legge 24 aprile 1980, n. 146" -/
-theorem v2_091G0373_art_11__para_2_rinvio : (esitoAl ⟨0, [⟨1200, 20080625, []⟩]⟩ ⟨0, 1200, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 091G0373#art_12__para_13: rinvio_abrogato, "terzo comma dell'articolo 11 della legge 24 aprile 1980, n. 146" -/
 theorem v2_091G0373_art_12__para_13_rinvio : (esitoAl ⟨0, [⟨1100, 20080625, []⟩]⟩ ⟨0, 1100, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
@@ -4069,9 +3973,6 @@ theorem v2_093G0440_art_8__para_4_rinvio : (esitoAl ⟨20020530, []⟩ ⟨0, 0, 
 /-- 093G0440#art_9__para_1: rinvio_abrogato, "art. 30 della legge 30 gennaio 1968, n. 46" -/
 theorem v2_093G0440_art_9__para_1_rinvio : (esitoAl ⟨19990522, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 093G0445#art_5__para_2: rinvio_abrogato, "articolo 8 del decreto legislativo 12 febbraio 1993, n. 39" -/
-theorem v2_093G0445_art_5__para_2_rinvio : (esitoAl ⟨0, [⟨800, 20091201, []⟩]⟩ ⟨0, 800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 093G0472#art_11__para_1: rinvio_abrogato, "legge 14 febbraio 1963, n. 60" -/
 theorem v2_093G0472_art_11__para_1_rinvio : (esitoAl ⟨19770808, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -4191,9 +4092,6 @@ theorem v2_094G0325_art_1__para_1_rinvio : (esitoAl ⟨20060412, []⟩ ⟨0, 0, 
 
 /-- 094G0327#art_3__para_2-bis: rinvio_abrogato, "decreto del Presidente della Repubblica 6 ottobre 1999, n. 407" -/
 theorem v2_094G0327_art_3__para_2_bis_rinvio : (esitoAl ⟨20171220, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20171220, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 094G0342#art_2__para_1: rinvio_abrogato, "art. 20, comma 1, del decreto del Presidente della Repubblica 30 giugno 1965, n. 1124" -/
-theorem v2_094G0342_art_2__para_1_rinvio : (esitoAl ⟨0, [⟨2000, 20080625, []⟩]⟩ ⟨0, 2000, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 094G0350#art_5__para_2: rinvio_abrogato, "art. 11 della legge 26 dicembre 1969, n. 990" -/
 theorem v2_094G0350_art_5__para_2_rinvio : (esitoAl ⟨20050907, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20100211, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -4627,9 +4525,6 @@ theorem v2_097G0117_art_6__para_1_rinvio : (esitoAl ⟨19980331, []⟩ ⟨0, 0, 
 /-- 097G0122#art_2__para_1: rinvio_abrogato, "legge 18 maggio 1989, n. 183" -/
 theorem v2_097G0122_art_2__para_1_rinvio : (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 097G0136#art_6__para_3: rinvio_abrogato, "articolo 15, comma 1, della legge 15 marzo 1997, n. 59" -/
-theorem v2_097G0136_art_6__para_3_rinvio : (esitoAl ⟨0, [⟨1500, 0, [(100, 20050307)]⟩]⟩ ⟨0, 1500, 100, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
-
 /-- 097G0137#art_1__para_1: rinvio_abrogato, "articolo 1, comma 1 della legge 10 aprile 1991, n. 126" -/
 theorem v2_097G0137_art_1__para_1_rinvio : (esitoAl ⟨20050906, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -4765,9 +4660,6 @@ theorem v2_097G0313_art_3__para_1_rinvio : (esitoAl ⟨20000610, []⟩ ⟨0, 0, 
 /-- 097G0313#art_3__para_5: rinvio_abrogato, "articoli 2" -/
 theorem v2_097G0313_art_3__para_5_rinvio : (esitoAl ⟨20000610, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20000610, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 097G0326#art_20__para_1: rinvio_abrogato, "articolo 18, lettera d), del decreto del Presidente della Repubblica 3 dicembre 1975, n. 8" -/
-theorem v2_097G0326_art_20__para_1_rinvio : (esitoAl ⟨0, [⟨1800, 20090702, []⟩]⟩ ⟨0, 1800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 097G0340#art_19__para_1: rinvio_abrogato, "decreto legislativo 3 marzo 1993, n. 123" -/
 theorem v2_097G0340_art_19__para_1_rinvio : (esitoAl ⟨20210202, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -4794,9 +4686,6 @@ theorem v2_097G0369_art_9__para_1_rinvio : (esitoAl ⟨20200731, []⟩ ⟨0, 0, 
 
 /-- 097G0373#art_1__para_6: rinvio_abrogato, "articolo 25 della legge 11 febbraio 1994, n. 109" -/
 theorem v2_097G0373_art_1__para_6_rinvio : (esitoAl ⟨20060412, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 097G0382#art_1__para_4: rinvio_abrogato, "articolo 14, comma 7, della legge 28 febbraio 1986, n. 41" -/
-theorem v2_097G0382_art_1__para_4_rinvio : (esitoAl ⟨0, [⟨1400, 0, [(700, 20070514)]⟩]⟩ ⟨0, 1400, 700, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
 
 /-- 097G0382#art_7__para_4: rinvio_abrogato, "articolo 25, commi 1" -/
 theorem v2_097G0382_art_7__para_4_rinvio : (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -4825,29 +4714,8 @@ theorem v2_097G0478_art_3__para_2_rinvio : (esitoAl ⟨20051205, []⟩ ⟨0, 0, 
 /-- 097G0478#art_6__para_1: rinvio_abrogato, "articolo 9, comma 1, del decreto legislativo 28 febbraio 2005, n. 38" -/
 theorem v2_097G0478_art_6__para_1_rinvio : (esitoAl ⟨0, [⟨900, 0, [(100, 20150818)]⟩]⟩ ⟨0, 900, 100, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
 
-/-- 097G0484#art_15__para_2: rinvio_abrogato, "articolo 8 del decreto legislativo 12 febbraio 1993, n. 39" -/
-theorem v2_097G0484_art_15__para_2_rinvio : (esitoAl ⟨0, [⟨800, 20091201, []⟩]⟩ ⟨0, 800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 097G0484#art_1__para_1: rinvio_abrogato, "articolo 12 del decreto legislativo 12 febbraio 1993, n. 39" -/
-theorem v2_097G0484_art_1__para_1_rinvio : (esitoAl ⟨0, [⟨1200, 20160826, []⟩]⟩ ⟨0, 1200, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 097G0484#art_2__para_1: rinvio_abrogato, "articolo 10, comma 1, del decreto legislativo 12 febbraio 1993, n. 39" -/
-theorem v2_097G0484_art_2__para_1_rinvio : (esitoAl ⟨0, [⟨1000, 20160826, []⟩]⟩ ⟨0, 1000, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 097G0484#art_2__para_2: rinvio_abrogato, "decreto legislativo 24 luglio 1992, n. 358" -/
 theorem v2_097G0484_art_2__para_2_rinvio : (esitoAl ⟨20060412, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20060412, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 097G0484#art_34__para_2: rinvio_abrogato, "articolo 8 del decreto legislativo 12 febbraio 1993, n. 39" -/
-theorem v2_097G0484_art_34__para_2_rinvio : (esitoAl ⟨0, [⟨800, 20091201, []⟩]⟩ ⟨0, 800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 097G0484#art_3__para_2: rinvio_abrogato, "articolo 9" -/
-theorem v2_097G0484_art_3__para_2_rinvio : (esitoAl ⟨0, [⟨900, 20091201, []⟩]⟩ ⟨0, 900, 0, 20261208⟩ = .articoloGiaAbrogato) ∧ (esitoAl ⟨0, [⟨1700, 20091201, []⟩]⟩ ⟨0, 1700, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 097G0484#art_7__para_3: rinvio_abrogato, "articolo 7, comma 1, del decreto legislativo 12 febbraio 1993, n. 39" -/
-theorem v2_097G0484_art_7__para_3_rinvio : (esitoAl ⟨0, [⟨700, 20091201, []⟩]⟩ ⟨0, 700, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 097G0484#art_9__para_2: rinvio_abrogato, "articolo 8 del decreto legislativo 12 febbraio 1993, n. 39" -/
-theorem v2_097G0484_art_9__para_2_rinvio : (esitoAl ⟨0, [⟨800, 20091201, []⟩]⟩ ⟨0, 800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 097G0488#art_1__para_4: rinvio_abrogato, "decreto del Presidente della Repubblica 7 novembre 1994, n. 681" -/
 theorem v2_097G0488_art_1__para_4_rinvio : (esitoAl ⟨20100709, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20100709, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -4939,9 +4807,6 @@ theorem v2_098G0090_art_6__para_3_rinvio : (esitoAl ⟨20030630, []⟩ ⟨0, 0, 
 /-- 098G0096#art_1__para_1: rinvio_abrogato, "regio decreto 11 giugno 1936, n. 1067" -/
 theorem v2_098G0096_art_1__para_1_rinvio : (esitoAl ⟨20101213, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 098G0098#art_1__para_3: rinvio_abrogato, "articolo 22, comma 11, del decreto legislativo 5 febbraio 1997, n. 22" -/
-theorem v2_098G0098_art_1__para_3_rinvio : (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
 /-- 098G0110#art_14__para_1: rinvio_abrogato, "decreto del Presidente della Repubblica 17 maggio 1978, n. 509" -/
 theorem v2_098G0110_art_14__para_1_rinvio : (esitoAl ⟨20010820, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -5020,12 +4885,6 @@ theorem v2_098G0160_art_6__para_1_rinvio : (esitoAl ⟨20030630, []⟩ ⟨0, 0, 
 /-- 098G0162#art_1__para_1: rinvio_abrogato, "articolo 1, comma 1, del decreto legislativo 12 febbraio 1993, n. 39" -/
 theorem v2_098G0162_art_1__para_1_rinvio : (esitoAl ⟨0, [⟨100, 20160826, []⟩]⟩ ⟨0, 100, 0, 20261208⟩ = .articoloGiaAbrogato) ∧ (esitoAl ⟨0, [⟨1500, 0, [(100, 20050307)]⟩]⟩ ⟨0, 1500, 100, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
 
-/-- 098G0162#art_3__para_4: rinvio_abrogato, "articolo 9, comma 4, del decreto legislativo 12 febbraio 1993, n. 39" -/
-theorem v2_098G0162_art_3__para_4_rinvio : (esitoAl ⟨0, [⟨900, 20091201, []⟩]⟩ ⟨0, 900, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 098G0164#art_57__para_1: rinvio_abrogato, "articolo 57, comma 4, della legge 19 febbraio 1992, n. 142" -/
-theorem v2_098G0164_art_57__para_1_rinvio : (esitoAl ⟨0, [⟨5700, 0, [(400, 19971119)]⟩]⟩ ⟨0, 5700, 400, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
-
 /-- 098G0171#art_2__para_9: rinvio_abrogato, "decreto legislativo 27 gennaio 1992, n. 109" -/
 theorem v2_098G0171_art_2__para_9_rinvio : (esitoAl ⟨20171215, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20171215, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -5043,9 +4902,6 @@ theorem v2_098G0180_art_6__para_3_rinvio : (esitoAl ⟨20030630, []⟩ ⟨0, 0, 
 
 /-- 098G0184#art_3__para_1: rinvio_abrogato, "articolo 1, comma 5, della legge 10 marzo 1987, n. 100" -/
 theorem v2_098G0184_art_3__para_1_rinvio : (esitoAl ⟨20100315, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 098G0195#art_22__para_3: rinvio_abrogato, "articolo 20, comma 5, della legge 15 marzo 1997, n. 59" -/
-theorem v2_098G0195_art_22__para_3_rinvio : (esitoAl ⟨0, [⟨2000, 20251110, []⟩]⟩ ⟨0, 2000, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 098G0197#art_10__para_10: rinvio_abrogato, "articolo 55, quarto comma, del decreto del Presidente della Repubblica 29 settembre 1973, " -/
 theorem v2_098G0197_art_10__para_10_rinvio : (esitoAl ⟨0, [⟨5500, 19971218, []⟩]⟩ ⟨0, 5500, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
@@ -5185,14 +5041,8 @@ theorem v2_098G0423_art_2__para_1_rinvio : (esitoAl ⟨20060403, []⟩ ⟨0, 0, 
 /-- 098G0423#art_6__para_1: rinvio_abrogato, "decreto legislativo 24 febbraio 1997, n. 39" -/
 theorem v2_098G0423_art_6__para_1_rinvio : (esitoAl ⟨20050819, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 098G0424#art_1__para_2: rinvio_abrogato, "articolo 148 del decreto legislativo 31 marzo 1998, n. 112" -/
-theorem v2_098G0424_art_1__para_2_rinvio : (esitoAl ⟨0, [⟨14800, 20040122, []⟩]⟩ ⟨0, 14800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 098G0424#art_3__para_2: rinvio_abrogato, "articolo 154 del decreto legislativo 31 marzo 1998, n. 112" -/
 theorem v2_098G0424_art_3__para_2_rinvio : (esitoAl ⟨0, [⟨15400, 20060324, []⟩]⟩ ⟨0, 15400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 098G0424#art_3__para_3: rinvio_abrogato, "articolo 155 del decreto legislativo 31 marzo 1998, n. 112" -/
-theorem v2_098G0424_art_3__para_3_rinvio : (esitoAl ⟨0, [⟨15500, 20060324, []⟩]⟩ ⟨0, 15500, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 098G0452#art_1__para_2: rinvio_abrogato, "articoli 16" -/
 theorem v2_098G0452_art_1__para_2_rinvio : (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20060403, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -5506,23 +5356,11 @@ theorem v2_099G0441_art_24__para_5_rinvio : (esitoAl ⟨20010326, []⟩ ⟨0, 0,
 /-- 099G0441#art_40__para_3: rinvio_abrogato, "legge 30 dicembre 1971, n. 1204" -/
 theorem v2_099G0441_art_40__para_3_rinvio : (esitoAl ⟨20010326, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20100315, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 099G0451#art_10__para_2: rinvio_abrogato, "articolo 6 del decreto legislativo 30 gennaio 1999, n. 19" -/
-theorem v2_099G0451_art_10__para_2_rinvio : (esitoAl ⟨0, [⟨600, 20030604, []⟩]⟩ ⟨0, 600, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 099G0451#art_10__para_3: rinvio_abrogato, "articolo 12 del decreto legislativo 30 gennaio 1999, n. 19" -/
-theorem v2_099G0451_art_10__para_3_rinvio : (esitoAl ⟨0, [⟨1200, 20030604, []⟩]⟩ ⟨0, 1200, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 099G0451#art_3__para_7: rinvio_abrogato, "decreto legislativo 27 gennaio 1992, n. 88" -/
 theorem v2_099G0451_art_3__para_7_rinvio : (esitoAl ⟨20100127, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 099G0451#art_8__para_3: rinvio_abrogato, "articolo 3, comma 2, del decreto legislativo 30 gennaio 1999, n. 19" -/
-theorem v2_099G0451_art_8__para_3_rinvio : (esitoAl ⟨0, [⟨300, 20030604, []⟩]⟩ ⟨0, 300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 099G0453#art_11__para_3: rinvio_abrogato, "articolo 5, comma 3, del decreto legislativo 8 agosto 1991, n. 257" -/
 theorem v2_099G0453_art_11__para_3_rinvio : (esitoAl ⟨19990817, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 099G0501#art_3__para_9: rinvio_abrogato, "articolo 10 del decreto legislativo 20 ottobre 1998, n. 368" -/
-theorem v2_099G0501_art_3__para_9_rinvio : (esitoAl ⟨0, [⟨1000, 20060324, []⟩]⟩ ⟨0, 1000, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 099G0515#art_11__para_1: rinvio_abrogato, "articolo 4 del decreto legislativo 5 giugno 1998, n. 204" -/
 theorem v2_099G0515_art_11__para_1_rinvio : (esitoAl ⟨0, [⟨400, 20030604, []⟩]⟩ ⟨0, 400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
@@ -5638,20 +5476,11 @@ theorem v2_13G00076_art_23__para_1_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0,
 /-- 13G00076#art_7-bis__para_1: rinvio_abrogato, "di cui all'articolo 4, comma 1, lettere d) ed e), del decreto legislativo 30 giugno 2003, " -/
 theorem v2_13G00076_art_7_bis__para_1_rinvio : (esitoAl ⟨0, [⟨400, 20180810, []⟩]⟩ ⟨0, 400, 0, 20261208⟩ = .articoloGiaAbrogato) ∧ (esitoAl ⟨0, [⟨400, 20180810, []⟩]⟩ ⟨0, 400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
-/-- 13G00076#art_7-bis__para_5: rinvio_abrogato, "articolo 4, comma 1, lettera d), del decreto legislativo n. 196 del 2003" -/
-theorem v2_13G00076_art_7_bis__para_5_rinvio : (esitoAl ⟨0, [⟨400, 20180810, []⟩]⟩ ⟨0, 400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 13G00080#art_2__para_4-ter: rinvio_abrogato, "dall'articolo 80, comma 4, del decreto legislativo 18 aprile 2016, n. 50" -/
 theorem v2_13G00080_art_2__para_4_ter_rinvio : (esitoAl ⟨20230331, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 13G00116#art_31__para_3: rinvio_abrogato, "articolo 3, comma 1, lettera b), del decreto del Presidente della Repubblica n. 207 del 20" -/
-theorem v2_13G00116_art_31__para_3_rinvio : (esitoAl ⟨0, [⟨300, 20160418, []⟩]⟩ ⟨0, 300, 0, 20261208⟩ = .articoloGiaAbrogato) ∧ (esitoAl ⟨0, [⟨300, 20160418, []⟩]⟩ ⟨0, 300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 13G00116#art_31__para_4: rinvio_abrogato, "articolo 38, comma 1, lettera i), del decreto legislativo 12 aprile 2006, n. 163" -/
 theorem v2_13G00116_art_31__para_4_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 13G00116#art_31__para_5: rinvio_abrogato, "articolo 3, comma 1, lettera b), del decreto del Presidente della Repubblica n. 207 del 20" -/
-theorem v2_13G00116_art_31__para_5_rinvio : (esitoAl ⟨0, [⟨300, 20160418, []⟩]⟩ ⟨0, 300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 13G00116#art_31__para_6: rinvio_abrogato, "decreto legislativo 12 aprile 2006, n. 163" -/
 theorem v2_13G00116_art_31__para_6_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -5662,9 +5491,6 @@ theorem v2_13G00135_art_11__para_17_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0
 /-- 13G00144#art_4__para_10: rinvio_abrogato, "articolo 10, comma 4-ter, del decreto legislativo 6 settembre 2001, n. 368" -/
 theorem v2_13G00144_art_4__para_10_rinvio : (esitoAl ⟨20150615, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 13G00152#art_3__para_1: rinvio_abrogato, "articolo 58, comma 2, del decreto legislativo 7 marzo 2005, n. 82" -/
-theorem v2_13G00152_art_3__para_1_rinvio : (esitoAl ⟨0, [⟨5800, 20160826, []⟩]⟩ ⟨0, 5800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 13G00191#art_1__para_248: rinvio_abrogato, "decreto legislativo 12 aprile 2006, n. 163" -/
 theorem v2_13G00191_art_1__para_248_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -5674,14 +5500,8 @@ theorem v2_13G00192_art_10__para_6_rinvio : (esitoAl ⟨20221005, []⟩ ⟨0, 0,
 /-- 14G00005#art_9__para_2: rinvio_abrogato, "legge 6 febbraio 1992, n. 180" -/
 theorem v2_14G00005_art_9__para_2_rinvio : (esitoAl ⟨19670105, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 14G00009#art_10__para_3: rinvio_abrogato, "articolo 13 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_14G00009_art_10__para_3_rinvio : (esitoAl ⟨0, [⟨1300, 20180810, []⟩]⟩ ⟨0, 1300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 14G00009#art_12__para_2: rinvio_abrogato, "articolo 31 e seguenti del decreto legislativo 30 giugno 2003, n. 196" -/
 theorem v2_14G00009_art_12__para_2_rinvio : (esitoAl ⟨0, [⟨3100, 20180810, []⟩]⟩ ⟨0, 3100, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 14G00009#art_12__para_5: rinvio_abrogato, "articolo 11, comma 1, lettera e) del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_14G00009_art_12__para_5_rinvio : (esitoAl ⟨0, [⟨1100, 20180810, []⟩]⟩ ⟨0, 1100, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 14G00017#art_8__para_1: rinvio_abrogato, "articolo 24, comma 1, lettera a), del decreto legislativo 30 giugno 2003, n. 196" -/
 theorem v2_14G00017_art_8__para_1_rinvio : (esitoAl ⟨0, [⟨2400, 20180810, []⟩]⟩ ⟨0, 2400, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
@@ -5712,12 +5532,6 @@ theorem v2_14G00058_art_29__para_1_rinvio : (esitoAl ⟨20100629, []⟩ ⟨0, 0,
 
 /-- 14G00064#art_1__para_1: rinvio_abrogato, "180-bis" -/
 theorem v2_14G00064_art_1__para_1_rinvio : (esitoAl ⟨0, [⟨18002, 20200903, []⟩]⟩ ⟨0, 18002, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 14G00064#art_27__para_1: rinvio_abrogato, "articolo 180-bis, comma 2, del decreto legislativo 3 aprile 2006, n. 152" -/
-theorem v2_14G00064_art_27__para_1_rinvio : (esitoAl ⟨0, [⟨18002, 20200903, []⟩]⟩ ⟨0, 18002, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 14G00064#art_7__para_1: rinvio_abrogato, "articolo 180-bis, comma 2, del decreto legislativo 3 aprile 2006, n. 152" -/
-theorem v2_14G00064_art_7__para_1_rinvio : (esitoAl ⟨0, [⟨18002, 20200903, []⟩]⟩ ⟨0, 18002, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 14G00068#art_1__para_1: rinvio_abrogato, "articolo 7, comma 1, del decreto legislativo 31 marzo 1998, n. 123" -/
 theorem v2_14G00068_art_1__para_1_rinvio : (esitoAl ⟨20251127, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -5791,15 +5605,6 @@ theorem v2_14G00204_art_2__para_31_rinvio : (esitoAl ⟨0, [⟨3600, 20160512, [
 /-- 15G00001#art_17__para_1: rinvio_abrogato, "articolo 176 del decreto legislativo 12 aprile 2006, n. 163" -/
 theorem v2_15G00001_art_17__para_1_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 15G00002#art_6__para_1: rinvio_abrogato, "articolo 7 del decreto legislativo n. 196 del 2003" -/
-theorem v2_15G00002_art_6__para_1_rinvio : (esitoAl ⟨0, [⟨700, 20180810, []⟩]⟩ ⟨0, 700, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 15G00020#art_15__para_4: rinvio_abrogato, "articolo 7 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_15G00020_art_15__para_4_rinvio : (esitoAl ⟨0, [⟨700, 20180810, []⟩]⟩ ⟨0, 700, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 15G00020#art_15__para_5: rinvio_abrogato, "articolo 3 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_15G00020_art_15__para_5_rinvio : (esitoAl ⟨0, [⟨300, 20180810, []⟩]⟩ ⟨0, 300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 15G00029#art_11__para_1: rinvio_abrogato, "articoli 20" -/
 theorem v2_15G00029_art_11__para_1_rinvio : (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) ∧ (esitoAl ⟨20160418, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -5838,9 +5643,6 @@ theorem v2_15G00038_art_7__para_2_rinvio : (esitoAl ⟨0, [⟨7200, 20160826, []
 
 /-- 15G00038#art_7__para_5: rinvio_abrogato, "articolo 31 e seguenti del decreto legislativo 30 giugno 2003, n. 196" -/
 theorem v2_15G00038_art_7__para_5_rinvio : (esitoAl ⟨0, [⟨3100, 20180810, []⟩]⟩ ⟨0, 3100, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 15G00046#art_12__para_4: rinvio_abrogato, "articolo 6 del decreto del Presidente della Repubblica 5 ottobre 2010, n. 207" -/
-theorem v2_15G00046_art_12__para_4_rinvio : (esitoAl ⟨0, [⟨600, 20160418, []⟩]⟩ ⟨0, 600, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 15G00085#art_12__para_3: rinvio_abrogato, "articolo 4 del regio decreto-legge 14 dicembre 1933, n. 1733" -/
 theorem v2_15G00085_art_12__para_3_rinvio : (esitoAl ⟨20081222, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -5905,12 +5707,6 @@ theorem v2_15G00192_art_9__para_2_rinvio : (esitoAl ⟨0, [⟨8400, 20180810, []
 /-- 16G00006#art_15__para_1: rinvio_abrogato, "articolo 3, comma 4-bis, del decreto-legge 1° luglio 2009, n. 78" -/
 theorem v2_16G00006_art_15__para_1_rinvio : (esitoAl ⟨0, [⟨300, 0, [(402, 20110303)]⟩]⟩ ⟨0, 300, 402, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
 
-/-- 16G00009#art_16__para_1: rinvio_abrogato, "articolo 1, comma 5, del decreto legislativo 15 dicembre 2014, n. 188" -/
-theorem v2_16G00009_art_16__para_1_rinvio : (esitoAl ⟨0, [⟨100, 0, [(500, 20210927)]⟩]⟩ ⟨0, 100, 500, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
-
-/-- 16G00009#art_17__para_2: rinvio_abrogato, "articolo 1, comma 5, del decreto legislativo 15 dicembre 2014, n. 188" -/
-theorem v2_16G00009_art_17__para_2_rinvio : (esitoAl ⟨0, [⟨100, 0, [(500, 20210927)]⟩]⟩ ⟨0, 100, 500, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
-
 /-- 16G00041#art_7__para_2-ter: rinvio_abrogato, "decreto legislativo 18 aprile 2016, n. 50" -/
 theorem v2_16G00041_art_7__para_2_ter_rinvio : (esitoAl ⟨20230331, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
@@ -5922,9 +5718,6 @@ theorem v2_16G00084_art_22__para_1_rinvio : (esitoAl ⟨0, [⟨21000, 20101203, 
 
 /-- 16G00091#art_33__para_2: rinvio_abrogato, "articoli 150" -/
 theorem v2_16G00091_art_33__para_2_rinvio : (esitoAl ⟨0, [⟨15000, 20180810, []⟩]⟩ ⟨0, 15000, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 16G00091#art_3__para_5: rinvio_abrogato, "articolo 50-bis del decreto legislativo 7 marzo 2005, n. 82" -/
-theorem v2_16G00091_art_3__para_5_rinvio : (esitoAl ⟨0, [⟨5002, 20160826, []⟩]⟩ ⟨0, 5002, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 16G00091#art_3__para_7: rinvio_abrogato, "articolo 28 del decreto legislativo 30 giugno 2003, n. 196" -/
 theorem v2_16G00091_art_3__para_7_rinvio : (esitoAl ⟨0, [⟨2800, 20180810, []⟩]⟩ ⟨0, 2800, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
@@ -6079,9 +5872,6 @@ theorem v2_17G00096_art_12__para_3_rinvio : (esitoAl ⟨20230331, []⟩ ⟨0, 0,
 /-- 17G00100#art_2__para_1: rinvio_abrogato, "articolo 210 del decreto legislativo 18 aprile 2016, n. 50" -/
 theorem v2_17G00100_art_2__para_1_rinvio : (esitoAl ⟨20230331, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
 
-/-- 17G00103#art_13-ter__para_17: rinvio_abrogato, "articolo 222, comma 1, del decreto legislativo 13 ottobre 2005, n. 217" -/
-theorem v2_17G00103_art_13_ter__para_17_rinvio : (esitoAl ⟨0, [⟨22200, 20230422, []⟩]⟩ ⟨0, 22200, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
 /-- 17G00103#art_17-bis__para_2: rinvio_abrogato, "posizioni organizzative di cui agli articoli 199 e 223 del decreto legislativo 13 ottobre " -/
 theorem v2_17G00103_art_17_bis__para_2_rinvio : (esitoAl ⟨0, [⟨22300, 20230422, []⟩]⟩ ⟨0, 22300, 0, 20261208⟩ = .articoloGiaAbrogato) ∧ (esitoAl ⟨0, [⟨22300, 20230422, []⟩]⟩ ⟨0, 22300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
@@ -6093,12 +5883,6 @@ theorem v2_17G00141_art_5__para_1_rinvio : (esitoAl ⟨20230331, []⟩ ⟨0, 0, 
 
 /-- 17G00141#art_5__para_4: rinvio_abrogato, "decreto legislativo 18 aprile 2016, n. 50" -/
 theorem v2_17G00141_art_5__para_4_rinvio : (esitoAl ⟨20230331, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 17G00164#art_4__para_1: rinvio_abrogato, "articolo 13 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_17G00164_art_4__para_1_rinvio : (esitoAl ⟨0, [⟨1300, 20180810, []⟩]⟩ ⟨0, 1300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
-
-/-- 17G00164#art_7__para_1: rinvio_abrogato, "articolo 13 del decreto legislativo 30 giugno 2003, n. 196" -/
-theorem v2_17G00164_art_7__para_1_rinvio : (esitoAl ⟨0, [⟨1300, 20180810, []⟩]⟩ ⟨0, 1300, 0, 20261208⟩ = .articoloGiaAbrogato) := by decide +kernel
 
 /-- 17G00171#art_11__para_3: rinvio_abrogato, "decreto legislativo 18 aprile 2016, n. 50" -/
 theorem v2_17G00171_art_11__para_3_rinvio : (esitoAl ⟨20230331, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
@@ -6321,9 +6105,6 @@ theorem v2_20G00199_art_6__para_1_rinvio : (esitoAl ⟨20240904, []⟩ ⟨0, 0, 
 
 /-- 20G00202#art_11__para_5: rinvio_abrogato, "regio decreto 6 febbraio 1933, n. 391" -/
 theorem v2_20G00202_art_11__para_5_rinvio : (esitoAl ⟨20221005, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel
-
-/-- 21G00012#art_3__para_1: rinvio_abrogato, "articolo 50, comma 2, del decreto legislativo 5 aprile 2006, n. 160" -/
-theorem v2_21G00012_art_3__para_1_rinvio : (esitoAl ⟨0, [⟨5000, 0, [(200, 20240328)]⟩]⟩ ⟨0, 5000, 200, 20261208⟩ = .commaGiaAbrogato) := by decide +kernel
 
 /-- 21G00033#art_3__para_1: rinvio_abrogato, "articolo 80, comma 4, del decreto legislativo 18 aprile 2016, n. 50" -/
 theorem v2_21G00033_art_3__para_1_rinvio : (esitoAl ⟨20230331, []⟩ ⟨0, 0, 0, 20261208⟩ = .attoGiaAbrogato) := by decide +kernel

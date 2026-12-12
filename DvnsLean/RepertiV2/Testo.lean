@@ -4,15 +4,6 @@ set_option maxRecDepth 100000
 namespace Dvns.RepertiV2
 open Dvns Dvns.Testo
 
-/-- 000G0085#art_4__para_3: parola_ripetuta, "e' maggiorato , per per un periodo transitorio" -/
-theorem v2_000G0085_art_4__para_3_ripetuta : 3 ∈ ripetute ["e'", "maggiorato", "", "per", "per", "un", "periodo", "transitorio"] := by decide +kernel
-
-/-- 001G0438#art_8__para_4: refuso_lingua, "o nei modi di di cui al decreto legislativo 9 luglio 1997, n. 237" -/
-theorem v2_001G0438_art_8__para_4_ripetuta : 3 ∈ ripetute ["o", "nei", "modi", "di", "di", "cui", "al", "decreto"] := by decide +kernel
-
-/-- 002G0139#art_302__para_1: parola_ripetuta, "disposizioni di attuazione del del codice di procedura" -/
-theorem v2_002G0139_art_302__para_1_ripetuta : 3 ∈ ripetute ["disposizioni", "di", "attuazione", "del", "del", "codice", "di", "procedura"] := by decide +kernel
-
 /-- 005G0104#art_1__para_1: parola_ripetuta, "firma qualificata basata su un su un sistema di chiavi" -/
 theorem v2_005G0104_art_1__para_1_ripetuta : 3 ∈ coppieRipetute ["firma", "qualificata", "basata", "su", "un", "su", "un", "sistema", "di", "chiavi"] := by decide +kernel
 
@@ -67,14 +58,8 @@ theorem v2_091G0460_art_5__para_1_ripetuta : 3 ∈ ripetute ["50", "per", "cento
 /-- 092G0550#art_5__para_2: refuso_lingua, "di cui di cui agli articoli" -/
 theorem v2_092G0550_art_5__para_2_ripetuta : 0 ∈ coppieRipetute ["di", "cui", "di", "cui", "agli", "articoli"] := by decide +kernel
 
-/-- 093G0451#art_5__para_6: parola_ripetuta, "stessa , per gli gli impianti termici di" -/
-theorem v2_093G0451_art_5__para_6_ripetuta : 3 ∈ ripetute ["stessa", "", "per", "gli", "gli", "impianti", "termici", "di"] := by decide +kernel
-
 /-- 094G0729#art_1__para_1: parola_ripetuta, "le materie di cui cui numeri da 1" -/
 theorem v2_094G0729_art_1__para_1_ripetuta : 3 ∈ ripetute ["le", "materie", "di", "cui", "cui", "numeri", "da", "1"] := by decide +kernel
-
-/-- 095G0458#art_5__para_1: refuso_lingua, "dopo le le parole" -/
-theorem v2_095G0458_art_5__para_1_ripetuta : 1 ∈ ripetute ["dopo", "le", "le", "parole"] := by decide +kernel
 
 /-- 097G0180#art_1__para_12: parola_ripetuta, "contenute nell'articolo 5 del decreto del decreto del presidente della" -/
 theorem v2_097G0180_art_1__para_12_ripetuta : 3 ∈ coppieRipetute ["contenute", "nell'articolo", "5", "del", "decreto", "del", "decreto", "del", "presidente", "della"] := by decide +kernel

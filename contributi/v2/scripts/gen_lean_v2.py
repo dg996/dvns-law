@@ -6,6 +6,7 @@ Uso: python3 -I gen_lean_v2.py <commi.jsonl.gz> <cartella giudizio> <radice repo
 Legge <cartella giudizio>/esiti.jsonl (esiti_v2.py) e gli esiti.jsonl delle altre cartelle (esiti_completa.py,
 lettura completa) e prende gli errori confermati, una sola volta per comma e categoria. Per ognuno cerca una regola
 dei moduli Storico e Testo che si applichi ai fatti ufficiali registrati nel file dei commi:
+I commi già pubblicati come errore nella v1 (risultati/errori.json, stesso atto e stessa posizione) sono esclusi.
 - rinvio a norma abrogata (tolti i commi in rinvii_esclusi.json di filtro_rinvii.py): per ogni rinvio che la banca dati dà come abrogato, la data dell'atto abrogante
   letta dalla nota ufficiale o, se manca, dalla pagina Normattiva della norma citata; il teorema dice che al 8 dicembre 2026 il rinvio punta a un atto, articolo o
   comma già abrogato (regola esitoAl della v1). La data dell'atto abrogante precede o coincide con quella in
@@ -245,6 +246,21 @@ def main():
         r = json.loads(riga)
         if r["id"] in ids:
             righe[r["id"]] = r
+    # commi già pubblicati come errore nella v1 (risultati/errori.json): non si contano una seconda volta,
+    # qualunque sia la categoria; se la v1 indica solo l'articolo, vale per tutti i commi di quell'articolo
+    v1 = set()
+    for x in json.load(open(os.path.join(repo, "risultati", "errori.json"), encoding="utf-8")):
+        m = re.search(r"urn:nir:stato:([^~!&]+)", x.get("link_citante") or "")
+        if m:
+            v1.add((m.group(1), x["dove"]))
+    gia_v1 = set()
+    for k in list(esiti):
+        a = (righe.get(k[0]) or {}).get("atto") or {}
+        urn = (a.get("urn") or "").replace("urn:nir:stato:", "")
+        dove = k[0].split("#", 1)[1]
+        if (urn, dove) in v1 or (urn, dove.split("__")[0]) in v1:
+            gia_v1.add(k[0])
+            del esiti[k]
     files, conta, senza, fatti, defs = {}, {}, {}, set(), {}
     for (i, cat), e in sorted(esiti.items()):
         r, cit = righe.get(i, {}), e.get("citazione") or ""
@@ -285,7 +301,7 @@ def main():
         open(os.path.join(out, f"{f}.lean"), "w", encoding="utf-8").write(HDR + pre + "\n".join(th) + "\nend Dvns.RepertiV2\n")
     open(os.path.join(repo, "DvnsLean", "RepertiV2.lean"), "w", encoding="utf-8").write(
         "".join(f"import DvnsLean.RepertiV2.{f}\n" for f in sorted(files)))
-    stat = {"rinvii_esclusi_dal_filtro": len(esclusi), "teoremi": conta, "totale": sum(conta.values()), "errori_confermati": len(esiti), "commi_con_teorema": len({i for i, _ in fatti}), "senza_teorema": senza}
+    stat = {"rinvii_esclusi_dal_filtro": len(esclusi), "commi_gia_in_v1": len(gia_v1), "teoremi": conta, "totale": sum(conta.values()), "errori_confermati": len(esiti), "commi_con_teorema": len({i for i, _ in fatti}), "senza_teorema": senza}
     json.dump(stat, open(os.path.join(cart, "lean_v2.json"), "w"), indent=1, ensure_ascii=False)
     print(stat)
 

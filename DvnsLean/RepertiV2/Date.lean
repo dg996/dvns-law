@@ -136,9 +136,6 @@ theorem v2_002G0091_art_6__para_1_data : (19980426 : Giorno) ≠ 19980408 := by 
 /-- 002G0137#art_295__para_1: data citata diversa da quella dell'atto n. 134 (2001-03-29), "28 marzo 2001, n. 134" -/
 theorem v2_002G0137_art_295__para_1_data : (20010328 : Giorno) ≠ 20010329 := by decide +kernel
 
-/-- 002G0137#art_299__para_1: data citata diversa da quella dell'atto n. 320 (1963-03-02), "2 febbraio 1963, n. 320" -/
-theorem v2_002G0137_art_299__para_1_data : (19630202 : Giorno) ≠ 19630302 := by decide +kernel
-
 /-- 002G0139#art_295__para_1: data citata diversa da quella dell'atto n. 134 (2001-03-29), "28 marzo 2001, n. 134" -/
 theorem v2_002G0139_art_295__para_1_data : (20010328 : Giorno) ≠ 20010329 := by decide +kernel
 
@@ -1009,9 +1006,6 @@ theorem v2_090G0363_art_94__para_6_data : (19860610 : Giorno) ≠ 19861010 := by
 /-- 090G0391#art_6__para_2: data citata diversa da quella dell'atto n. 600 (1973-09-29), "29 marzo 1973, n. 600" -/
 theorem v2_090G0391_art_6__para_2_data : (19730329 : Giorno) ≠ 19730929 := by decide +kernel
 
-/-- 090G0461#art_6__para_2: data citata diversa da quella dell'atto n. 633 (1972-10-26), "27 ottobre 1972, n. 633" -/
-theorem v2_090G0461_art_6__para_2_data : (19721027 : Giorno) ≠ 19721026 := by decide +kernel
-
 /-- 091G0015#art_37__para_3: data citata diversa da quella dell'atto n. 373 (1976-03-30), "30 aprile 1976, n. 373" -/
 theorem v2_091G0015_art_37__para_3_data : (19760430 : Giorno) ≠ 19760330 := by decide +kernel
 
@@ -1200,9 +1194,6 @@ theorem v2_094G0350_art_5__para_2_data : (19691226 : Giorno) ≠ 19691224 := by 
 
 /-- 094G0350#art_5__para_6: data citata diversa da quella dell'atto n. 1527 (1962-11-08), "21 dicembre 1962, n. 1527" -/
 theorem v2_094G0350_art_5__para_6_data : (19621221 : Giorno) ≠ 19621108 := by decide +kernel
-
-/-- 094G0353#art_6__para_2: data citata diversa da quella dell'atto n. 470 (1993-11-18), "10 novembre 1993, n. 470" -/
-theorem v2_094G0353_art_6__para_2_data : (19931110 : Giorno) ≠ 19931118 := by decide +kernel
 
 /-- 094G0371#art_11__para_2: data citata diversa da quella dell'atto n. 470 (1993-11-18), "10 novembre 1993, n. 470" -/
 theorem v2_094G0371_art_11__para_2_data : (19931110 : Giorno) ≠ 19931118 := by decide +kernel
@@ -1461,9 +1452,6 @@ theorem v2_098G0044_art_13__para_1_data : (19970328 : Giorno) ≠ 19970528 := by
 
 /-- 098G0079#art_1-bis__para_1: data citata diversa da quella dell'atto n. 448 (2001-12-28), "29 dicembre 2001, n. 448" -/
 theorem v2_098G0079_art_1_bis__para_1_data : (20011229 : Giorno) ≠ 20011228 := by decide +kernel
-
-/-- 098G0098#art_1__para_1: data citata diversa da quella dell'atto n. 59 (1997-03-15), "1 marzo 1997, n. 59" -/
-theorem v2_098G0098_art_1__para_1_data : (19970301 : Giorno) ≠ 19970315 := by decide +kernel
 
 /-- 098G0132#art_11__para_1: data citata diversa da quella dell'atto n. 580 (1993-12-29), "23 dicembre 1993, n. 580" -/
 theorem v2_098G0132_art_11__para_1_data : (19931223 : Giorno) ≠ 19931229 := by decide +kernel
