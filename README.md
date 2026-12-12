@@ -1,6 +1,11 @@
 # DVNS Law
 
-DVNS Law rappresenta in Lean 4 il diritto italiano statale e regionale, in vigore e storico. Lean controlla la coerenza dei testi e trova gli errori, in gran parte rinvii a norme che non esistono più.
+DVNS Law rappresenta in Lean 4 il diritto italiano statale e regionale, in vigore e storico, e cerca gli errori nei testi di legge: rinvii a norme che non esistono più, date e atti citati in modo sbagliato, parole ripetute. Ogni errore pubblicato è confermato sul testo ufficiale e provato da un teorema che il kernel di Lean verifica.
+
+Il progetto ha due versioni:
+
+- **v1** ha analizzato 245.190 atti statali e regionali dal 1861 con controlli automatici e ha pubblicato 1.647 errori.
+- **v2** ha controllato tutti i 116.748 commi statali su cui la v1 basava la stima e ha certificato un errore in 3.002 commi, nessuno dei quali era già tra i 1.647.
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-blue)](lean-toolchain)
 [![Codice: MIT](https://img.shields.io/badge/codice-MIT-green)](LICENSE)
@@ -18,17 +23,18 @@ DVNS Law rappresenta in Lean 4 il diritto italiano statale e regionale, in vigor
 
 Ispirato a [Lexifina](https://github.com/lexifina/lean-us-law) e al suo articolo [Logical errors in US law](https://lexifina.com/blog/logical-errors-in-us-law). Data di riferimento: 8 dicembre 2026.
 
-| Errori pubblicati | Diritto italiano analizzato | Commi in vigore con un errore | Anni da cui i rinvii sono rotti |
+| Teoremi Lean | Commi statali con errore certificato (v2) | Commi in vigore con un errore (stima v1) | Anni da cui i rinvii sono rotti |
 |---:|---:|---:|---:|
-| **1.647** | **96,9%** | **circa 17.400** (stima) | **12,7** (mediana) |
-| ognuno con un teorema Lean | dal 1861; 95,4% di quello in vigore | tra 9.000 e 32.900 | rinvii statali in vigore |
+| **4.681** | **3.002** su 116.748 | **circa 17.400** | **12,7** (mediana) |
+| 1.647 della v1 e 3.034 della v2 | il 2,57%, un limite inferiore | tra 9.000 e 32.900 | rinvii statali in vigore |
 
-I 1.647 errori sono quelli che i controlli automatici riconoscono, in gran parte rinvii a norme abrogate. Ognuno è provato in Lean e confermato sul testo ufficiale. Sono quindi un limite inferiore. Il 96,9% è la quota del diritto passata da questi controlli. La stima di circa 17.400 commi viene da una misura diversa. Abbiamo letto due volte un campione casuale di 400 commi con rinvii (200 statali e 200 regionali) e trovato errori in 11 statali e 12 regionali, circa il 5,5% e il 6%. Applicata a tutti i commi in vigore con rinvii, quella quota dà circa 17.400. L'intervallo è ampio (9.000-32.900) perché il campione è piccolo.
+I 1.647 errori della v1 sono quelli che i controlli automatici riconoscono, in gran parte rinvii a norme abrogate. Ognuno è provato in Lean e confermato sul testo ufficiale. Sono quindi un limite inferiore. Il 96,9% è la quota del diritto passata da questi controlli. La stima di circa 17.400 commi viene da una misura diversa. Abbiamo letto due volte un campione casuale di 400 commi con rinvii (200 statali e 200 regionali) e trovato errori in 11 statali e 12 regionali, circa il 5,5% e il 6%. Applicata a tutti i commi in vigore con rinvii, quella quota dà circa 17.400. L'intervallo è ampio (9.000-32.900) perché il campione è piccolo.
 
 ## Contenuto
 
-- [Risultati in breve](#risultati-in-breve)
-- [Classi di errore](#classi-di-errore)
+- [La v2: tutti i commi statali](#la-v2-tutti-i-commi-statali)
+- [Risultati della v1](#risultati-della-v1)
+- [Classi di errore (v1)](#classi-di-errore-v1)
 - [Come si prova un errore in Lean](#come-si-prova-un-errore-in-lean)
 - [Come sono stati verificati](#come-sono-stati-verificati)
 - [File dei risultati](#file-dei-risultati)
@@ -38,7 +44,39 @@ I 1.647 errori sono quelli che i controlli automatici riconoscono, in gran parte
 - [Licenza e fonti](#licenza-e-fonti)
 - [English summary](#english-summary)
 
-## Risultati in breve
+## La v2: tutti i commi statali
+
+La stima statale della v1 veniva da un campione di 200 commi, estesa a 116.748 commi statali: 52.541 con testo consolidato e 64.207 con il solo testo originale. La v2 ha controllato tutti i 116.748.
+
+| Tipo di errore | Teoremi |
+|---|---:|
+| Rinvio ad atto, articolo o comma abrogato | 2.177 |
+| Data dell'atto citato sbagliata o inesistente | 750 |
+| Parola ripetuta | 49 |
+| Rinvio ad articolo o comma che non esiste | 47 |
+| Atto citato che non esiste | 11 |
+| **Totale** | **3.034 in 3.002 commi** |
+
+Un esempio. Il [Codice dell'ambiente, art. 171](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art171!vig=2026-12-08) cita la "legge 26 giugno 1990, n. 1651", che non esiste: l'atto vero è la [legge 26 giugno 1990, n. 165](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-06-26;165).
+
+Come sono stati trovati:
+
+- **Scansione di tutti i commi.** Una scansione senza modelli cerca i candidati per le regole che Lean può certificare. Ogni candidato si verifica sulle pagine di Normattiva.
+- **Lettura di 29.813 commi.** Un modello ha letto 29.813 commi, e un secondo modello ha giudicato ogni segnalazione.
+- **Rinvii abrogati.** Sono confermati solo se due modelli diversi, in modo indipendente, dicono che il rinvio è rotto. Sono esclusi 772 commi che non sono errori:
+  - commi che modificano o convertono un altro atto;
+  - deleghe;
+  - rinvii coperti da una clausola dell'atto che abroga ("i richiami a ... si intendono riferiti a ...").
+- **Niente doppioni con la v1.** I commi già pubblicati come errore nella v1 non sono contati.
+
+I 3.002 commi sono un limite inferiore. Restano fuori:
+
+- 3.766 rinvii che nessuna regola separa con sicurezza;
+- gli errori confermati che Lean non può certificare, come i 1.150 refusi di lingua.
+
+Metodo, esclusioni, limiti e comandi per riprodurre sono in [contributi/v2/REPORT.md](contributi/v2/REPORT.md). I teoremi sono in [DvnsLean/RepertiV2/](DvnsLean/RepertiV2) e gli script in [contributi/v2/scripts/](contributi/v2/scripts).
+
+## Risultati della v1
 
 | Blocco | Atti nel blocco | Analizzati | Quota | Errori pubblicati |
 |---|---:|---:|---:|---:|
@@ -49,11 +87,9 @@ I 1.647 errori sono quelli che i controlli automatici riconoscono, in gran parte
 
 Degli errori pubblicati 1.588 sono certi e 59 probabili. L'11 dicembre 2026 abbiamo applicato due verifiche successive alla v1. La prima controlla sul testo vigente i 604 errori allora probabili ([contributi/verifica_probabili](contributi/verifica_probabili)). La seconda riguarda le clausole di corrispondenza ([contributi/clausole](contributi/clausole)). Gli 11 errori non più presenti nel testo vigente sono usciti dai pubblicati. Il dettaglio è in [risultati/riepilogo.json](risultati/riepilogo.json), alla voce `aggiornamenti`. La doppia lettura di 200 commi statali e 200 regionali trova errori nel 5,5% e nel 6,0% dei commi con rinvii, e la stima viene da queste quote. Per le Regioni la quota di copertura è un ordine di grandezza (i testi con articoli riconoscibili sono il 60,1%). I dettagli, le fonti dei totali e il metodo della stima sono in [METODO.md](METODO.md) e [risultati/copertura.json](risultati/copertura.json).
 
-**v2, dicembre 2026.** Abbiamo controllato tutti i 116.748 commi statali su cui si basa la stima. In 3.002 commi c'è un errore confermato su Normattiva e provato da un teorema Lean (3.034 teoremi in [DvnsLean/RepertiV2/](DvnsLean/RepertiV2)): 2.177 rinvii a norme abrogate, 750 date sbagliate, 49 parole ripetute, 47 rinvii ad articoli o commi che non esistono, 11 atti citati che non esistono. Nessuno di questi commi è tra i 1.647 errori della v1. È un limite inferiore: restano fuori i refusi che Lean non certifica e 3.766 rinvii incerti. Metodo, esclusioni e limiti sono in [contributi/v2/REPORT.md](contributi/v2/REPORT.md).
-
 I 602 rinvii dello Stato in vigore che puntano a una norma abrogata, senza una clausola che li salvi, sono rotti in mediana da 12,7 anni (massimo 74,4; 466 sopra i 10 anni), contati dall'abrogazione del bersaglio all'8 dicembre 2026.
 
-## Classi di errore
+## Classi di errore (v1)
 
 | Classe | Cosa vuol dire | Statale in vigore | Statale abrogato | Regionale |
 |---|---|---:|---:|---:|
@@ -88,7 +124,7 @@ theorem privacy_art13_abrogato :
     esito b_003G0218 ⟨1, 1300, 0⟩ = .articoloAbrogato := by decide +kernel
 ```
 
-Gli errori sulle leggi abrogate usano la stessa regola riferita a una data ([DvnsLean/Storico.lean](DvnsLean/Storico.lean)). Gli errori sul testo (date impossibili, parole ripetute, termini scaduti) usano le funzioni di [DvnsLean/Testo.lean](DvnsLean/Testo.lean). I 1.647 teoremi sono in [DvnsLean/Reperti/](DvnsLean/Reperti).
+Gli errori sulle leggi abrogate usano la stessa regola riferita a una data ([DvnsLean/Storico.lean](DvnsLean/Storico.lean)). Gli errori sul testo (date impossibili, parole ripetute, termini scaduti) usano le funzioni di [DvnsLean/Testo.lean](DvnsLean/Testo.lean). I 1.647 teoremi della v1 sono in [DvnsLean/Reperti/](DvnsLean/Reperti) e i 3.034 della v2 in [DvnsLean/RepertiV2/](DvnsLean/RepertiV2).
 
 Un teorema prova un'affermazione sul testo così come è stato letto, per esempio che un rinvio punta a un articolo che il testo ufficiale dà per abrogato. La correttezza della lettura si controlla con la verifica descritta sotto.
 
@@ -112,6 +148,8 @@ Un errore è certo se è provato da Lean, è verificato sul testo ufficiale e ap
 | [lettura_doppia.json](risultati/lettura_doppia.json) e [lettura_doppia_regioni.json](risultati/lettura_doppia_regioni.json) | le due letture dei 400 commi campione |
 | [semplificazione.json](risultati/semplificazione.json) | 982 rinvii da correggere raggruppati per atto abrogante, articoli con soli termini scaduti |
 | [peso_burocratico.json](risultati/peso_burocratico.json) | indicatori indiretti sul peso burocratico, con le misure ufficiali citate come contesto |
+| [contributi/v2/REPORT.md](contributi/v2/REPORT.md) | la v2: metodo, conteggi per tipo, esclusioni, errori confermati ma non certificati, limiti |
+| [DvnsLean/RepertiV2/](DvnsLean/RepertiV2) | i 3.034 teoremi della v2; il commento di ogni teorema riporta id del comma, tipo di errore e frase citata |
 | [note_ufficiali.json](risultati/note_ufficiali.json) | 4 note ufficiali di Normattiva in cui il legislatore cita la norma sbagliata (non nel conteggio) |
 
 Nei file, `grado` vale `certo` o `probabile` e `verifica` vale `online`, `copia_ufficiale` o `lettura_manuale`. I link a Normattiva portano all'articolo nella versione vigente all'8 dicembre 2026 (Normattiva non ha link ai singoli commi, quindi il comma è indicato in `dove`).
@@ -138,6 +176,7 @@ Serve [elan](https://github.com/leanprover/elan). La versione di Lean è fissata
 - La classe più debole è "termine scaduto alla pubblicazione" (precisione 16 su 22 sul campione letto).
 - Gli atti abrogati senza nota datata sfuggono ai controlli.
 - La stima a scala piena è un'estrapolazione da 400 commi, con intervallo di confidenza ampio.
+- La v2 copre solo i commi statali. Nella prima fase lettore e giudice sono modelli linguistici, e ogni errore contato è stato poi confermato su Normattiva. I modelli decidono anche quali rinvii abrogati sono errori: contano solo i casi su cui due modelli diversi concordano.
 - I rinvii a fonti esterne (UE, codici non nel corpus) non sono controllati.
 
 ## Licenza e fonti
@@ -149,4 +188,4 @@ Serve [elan](https://github.com/leanprover/elan). La versione di Lean è fissata
 
 ## English summary
 
-DVNS Law is an experiment by Dove Vanno I Nostri Soldi, inspired by [Lexifina's work on US law](https://github.com/lexifina/lean-us-law). It models Italian state and regional law in Lean 4 and looks for logical and formal faults, mostly cross-references to repealed provisions. As of 8 December 2026, it has analysed 245,190 acts (96.9% of all Italian law since 1861, 95.4% of law in force), 1,647 published faults (770 in state law in force, 302 in repealed state law, 575 in regional law), each backed by a Lean theorem checked by the kernel and by the official text. We estimate between about 9,000 and 32,900 subsections in force contain such a fault (central estimate 17,400, extrapolated from a sample). The project page and full report are on [dovevannoinostrisoldi.com/studi/dvns-law](https://dovevannoinostrisoldi.com/studi/dvns-law). Results are in [risultati/](risultati/). Build with `lake build`.
+DVNS Law is an experiment by Dove Vanno I Nostri Soldi, inspired by [Lexifina's work on US law](https://github.com/lexifina/lean-us-law). It models Italian state and regional law in Lean 4 and looks for logical and formal faults, mostly cross-references to repealed provisions. As of 8 December 2026, it has analysed 245,190 acts (96.9% of all Italian law since 1861, 95.4% of law in force), 1,647 published faults (770 in state law in force, 302 in repealed state law, 575 in regional law), each backed by a Lean theorem checked by the kernel and by the official text. We estimate between about 9,000 and 32,900 subsections in force contain such a fault (central estimate 17,400, extrapolated from a sample). Version 2 checked all 116,748 state subsections behind that estimate and certified a fault in 3,002 of them (3,034 Lean theorems: repealed cross-references, wrong dates, references to articles or acts that do not exist, repeated words), none already among the 1,647. This is a lower bound; details are in [contributi/v2/REPORT.md](contributi/v2/REPORT.md). The project page and full report are on [dovevannoinostrisoldi.com/studi/dvns-law](https://dovevannoinostrisoldi.com/studi/dvns-law). Results are in [risultati/](risultati/). Build with `lake build`.
