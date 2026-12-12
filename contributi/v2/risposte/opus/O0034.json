@@ -1,0 +1,934 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 8 febbraio 1954, n. 320",
+"nota": "Regolamento di polizia veterinaria richiamato come norma vigente ma abrogato."
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "superato_salvato",
+"citazione": "All'articolo 5, comma 1, del decreto legislativo 17 gennaio 2003, n. 5",
+"nota": "Il comma modifica la norma poi abrogata."
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "superato_salvato",
+"citazione": "All'articolo 7 del decreto legislativo n. 5 del 2003",
+"nota": "Il comma modifica la norma poi abrogata."
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "refuso",
+"citazione": "e' sostituito da seguente",
+"nota": "Manca l'articolo: \"sostituito dal seguente\"."
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "superato_salvato",
+"citazione": "All'articolo 8 del decreto legislativo n. 5 del 2003",
+"nota": "Il comma modifica la norma poi abrogata."
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "superato_salvato",
+"citazione": "All'articolo 10 del decreto legislativo n. 5 del 2003",
+"nota": "Il comma modifica la norma poi abrogata."
+},
+{
+"i": 46,
+"esito": "superato_salvato",
+"citazione": "All'articolo 17 del decreto legislativo n. 5 del 2003",
+"nota": "Il comma modifica la norma poi abrogata."
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "superato_salvato",
+"citazione": "ai sensi dell'articolo 21, comma 3, del decreto legislativo 8 maggio 2001, n. 215",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 53,
+"esito": "superato_salvato",
+"citazione": "regio decreto 2 febbraio 1928, n. 263",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 54,
+"esito": "superato_salvato",
+"citazione": "regio decreto 6 febbraio 1933, n. 391",
+"nota": "Norma della legge di bilancio 2005, storica."
+},
+{
+"i": 55,
+"esito": "superato_salvato",
+"citazione": "legge 6 agosto 1991, n. 255",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "errore_banca_dati",
+"citazione": "nell'ambitodelle",
+"nota": "Parole unite per spazio mancante."
+},
+{
+"i": 58,
+"esito": "superato_salvato",
+"citazione": "articolo 2 del decreto legislativo 28 dicembre 1998, n. 496",
+"nota": "Norma di bilancio 2005, storica."
+},
+{
+"i": 59,
+"esito": "superato_salvato",
+"citazione": "regio decreto 2 febbraio 1928, n. 263",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 60,
+"esito": "superato_salvato",
+"citazione": "decreto del Presidente della Repubblica 15 novembre 2000, n. 424",
+"nota": "Norma di bilancio 2005, storica."
+},
+{
+"i": 61,
+"esito": "superato_salvato",
+"citazione": "articolo 4 della legge 8 gennaio 1952, n. 15",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 62,
+"esito": "superato_salvato",
+"citazione": "ai sensi dell'articolo 21, comma 3, del decreto legislativo 8 maggio 2001, n. 215",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 63,
+"esito": "superato_salvato",
+"citazione": "articolo 6, comma 1-bis, del decreto legislativo 5 ottobre 2000, n. 298",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 64,
+"esito": "superato_salvato",
+"citazione": "legge 10 giugno 1964, n. 447",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 65,
+"esito": "errore_banca_dati",
+"citazione": "regio decreto-legge P luglio 1938",
+"nota": "\"P\" e' residuo OCR di \"1°\"."
+},
+{
+"i": 66,
+"esito": "errore_banca_dati",
+"citazione": "ultimo comma,della",
+"nota": "Spazio mancante dopo la virgola."
+},
+{
+"i": 67,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 12 maggio 1995, n. 198",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 68,
+"esito": "superato_salvato",
+"citazione": "articolo 61-bis del regio decreto 18 novembre 1923, n. 2440",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "errore_banca_dati",
+"citazione": "n. 41,recante",
+"nota": "Spazio mancante dopo la virgola."
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "errore_banca_dati",
+"citazione": "stato di' previsione",
+"nota": "Apostrofo spurio dopo \"di\"."
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "errore_banca_dati",
+"citazione": "di' informazione",
+"nota": "Apostrofo spurio dopo \"di\"."
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "errore_banca_dati",
+"citazione": "variazioni di' bilancio",
+"nota": "Apostrofo spurio dopo \"di\"."
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "superato_salvato",
+"citazione": "articolo 20 della legge 5 agosto 1978, n. 468",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "errore_banca_dati",
+"citazione": "unita' previsionali di' base",
+"nota": "Apostrofo spurio dopo \"di\"."
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "refuso",
+"citazione": "l'individuzione",
+"nota": "Parola errata: \"individuazione\"."
+},
+{
+"i": 93,
+"esito": "errore_banca_dati",
+"citazione": "Efatto obbligo",
+"nota": "Residui di impaginazione/OCR (anche \"add|'\")."
+},
+{
+"i": 94,
+"esito": "errore_banca_dati",
+"citazione": "Avvertenza: In supplemento ordinario",
+"nota": "Avvertenza redazionale inclusa nel testo del comma."
+},
+{
+"i": 95,
+"esito": "superato_salvato",
+"citazione": "articolo 9 della legge 5 agosto 1978, n. 468",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "superato_salvato",
+"citazione": "articolo 36 del regio decreto 18 novembre 1923, n. 2440",
+"nota": "Norma di bilancio 2005, storica."
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "superato_salvato",
+"citazione": "articolo 36, secondo comma, del regio decreto 18 novembre 1923, n. 2440",
+"nota": "Norma di bilancio 2005, storica."
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "errore_banca_dati",
+"citazione": "1 limiti di cui",
+"nota": "\"1\" e' residuo OCR di \"I\"."
+},
+{
+"i": 115,
+"esito": "da_verificare",
+"citazione": "articoli 7, 8, 9 e 9-bis",
+"nota": "Quattro articoli ma cinque importi \"rispettivamente\": corrispondenza da verificare."
+},
+{
+"i": 116,
+"esito": "superato_salvato",
+"citazione": "articolo 7 della legge 5 agosto 1978, n. 468",
+"nota": "Norma di bilancio 2005, storica."
+},
+{
+"i": 117,
+"esito": "superato_salvato",
+"citazione": "articolo 12, commi primo e secondo, della legge 5 agosto 1978, n. 468",
+"nota": "Norma di bilancio 2005, storica."
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "superato_salvato",
+"citazione": "legge 17 febbraio 1992, n. 166",
+"nota": "Norma di bilancio limitata al 2005."
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "errore_banca_dati",
+"citazione": "legge 1.0 dicembre 1993",
+"nota": "\"1.0\" e' residuo OCR di \"1°\"."
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "errore_banca_dati",
+"citazione": "delIarticolo",
+"nota": "Residuo OCR (\"dell'articolo\"); anche \"d'ufficioe\"."
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "superato_salvato",
+"citazione": "articolo 7 della legge 5 agosto 1978, n. 468",
+"nota": "Norma di bilancio 2005, storica."
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "superato_salvato",
+"citazione": "decreto-legge 12 novembre 2004, n. 273",
+"nota": "Legge di conversione: rinvio storico."
+},
+{
+"i": 131,
+"esito": "refuso",
+"citazione": "Il Ministro dell'economia o delle finanze",
+"nota": "Congiunzione errata: \"dell'economia e delle finanze\"."
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "superato_salvato",
+"citazione": "legge 14 febbraio 1992, n. 185, allora vigente",
+"nota": "Clausola \"allora vigente\" salva il rinvio."
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "rinvio_sbagliato",
+"citazione": "controlli di cui all'articolo 1-bis",
+"nota": "Il 1-bis e' un comma dell'art. 18 (inserito dal comma precedente), non un articolo."
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "rinvio_sbagliato",
+"citazione": "paragrafo 21",
+"nota": "Paragrafo impossibile dell'art. 10 del reg. 1788/2003; verosimilmente paragrafo 2."
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "refuso",
+"citazione": "pubblicazioni in lingua italiana di minoranze linguistiche",
+"nota": "Manca \"o\": in lingua italiana o di minoranze linguistiche a questa equiparate."
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "superato_salvato",
+"citazione": "legge 8 luglio 1961, n. 642",
+"nota": "Missione 2005, norma storica."
+},
+{
+"i": 158,
+"esito": "superato_salvato",
+"citazione": "decreti legislativi 30 dicembre 1997, n. 490, e 5 ottobre 2000, n. 298",
+"nota": "Missioni 2005, norma storica."
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 8 maggio 2001, n. 215",
+"nota": "Norma limitata al 2005."
+},
+{
+"i": 163,
+"esito": "superato_salvato",
+"citazione": "articolo 64 della legge 10 aprile 1954, n. 113",
+"nota": "Norma limitata al 2005."
+},
+{
+"i": 164,
+"esito": "errore_banca_dati",
+"citazione": "1'operativita'",
+"nota": "\"1\" al posto dell'apostrofo, residuo OCR."
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "refuso",
+"citazione": "dell'articolo 4-ter decreto-legge",
+"nota": "Manca \"del\" prima di \"decreto-legge\"."
+},
+{
+"i": 169,
+"esito": "superato_salvato",
+"citazione": "articolo 1 del decreto-legge 24 giugno 2004, n. 160",
+"nota": "Missione 2005, norma storica."
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "errore_banca_dati",
+"citazione": "1'articolo 2, comma 2",
+"nota": "\"1\" al posto dell'apostrofo, residuo OCR."
+},
+{
+"i": 173,
+"esito": "errore_banca_dati",
+"citazione": "1'affidamento",
+"nota": "\"1\" al posto dell'apostrofo, residuo OCR."
+},
+{
+"i": 174,
+"esito": "superato_salvato",
+"citazione": "articolo 4, comma 1, del decreto-legge 24 giugno 2004, n. 160",
+"nota": "Proroga 2005, norma storica."
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "errore_banca_dati",
+"citazione": "decretolegge",
+"nota": "Trattino mancante in \"decreto-legge\"."
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "superato_salvato",
+"citazione": "articolo 24, comma 1, lettera b), della legge 11 febbraio 1994, n. 109",
+"nota": "Interventi 2005, norma storica."
+},
+{
+"i": 190,
+"esito": "superato_salvato",
+"citazione": "decreto legislativo 17 marzo 1995, n. 157",
+"nota": "Interventi 2005, norma storica."
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "superato_salvato",
+"citazione": "articolo 11-ter, comma 7, della legge 5 agosto 1978, n. 468",
+"nota": "Norma storica legata al decreto 2005."
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "errore_data",
+"citazione": "legge 24 dicembre 2004, n. 350",
+"nota": "La legge n. 350 e' del 24 dicembre 2003; anno incoerente con un decreto dell'11 novembre 2004."
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 27 aprile 1955, n. 547",
+"nota": "DPR 547/1955 abrogato, richiamato come norma da applicare."
+}
+]
+}

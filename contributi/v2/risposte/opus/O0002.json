@@ -1,0 +1,942 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "rinvio_abrogato",
+"citazione": "nel rispetto delle disposizioni del decreto legislativo 17 marzo 1995, n. 157",
+"nota": "Rinvio da applicare al d.lgs. 157/1995, abrogato dal d.lgs. 163/2006."
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 1, comma 2, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993, abrogato dal d.lgs. 165/2001."
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 1, comma 2, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993, abrogato dal d.lgs. 165/2001."
+},
+{
+"i": 9,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 7, comma 6, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993, abrogato dal d.lgs. 165/2001."
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "rinvio_abrogato",
+"citazione": "istituito dall'articolo 2 della legge 29 luglio 1981, n. 394",
+"nota": "Definizioni fondate sulla legge 394/1981, abrogata."
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 19, comma 1, lettera b), della legge 11 febbraio 1994, n. 109",
+"nota": "Rinvio alla legge 109/1994, abrogata."
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "rinvio_abrogato",
+"citazione": "articoli 1 e 3, comma 1, del decreto legge 25 luglio 1992, n. 349",
+"nota": "Rinvio al d.l. 349/1992 e alla legge di conversione, abrogati dal d.lgs. 66/2010."
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 36, comma 3, del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio a principi del d.lgs. 29/1993 e all'art. 22 d.lgs. 80/1998, abrogati dal d.lgs. 165/2001."
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "superato_salvato",
+"citazione": "il decreto legislativo 30 dicembre 1992, n. 535, e' abrogato",
+"nota": "E' il comma stesso ad abrogare il d.lgs. 535/1992; il rinvio all'art. 13 e' interno."
+},
+{
+"i": 34,
+"esito": "rinvio_abrogato",
+"citazione": "recate dal decreto legislativo 5 febbraio 1997, n. 22",
+"nota": "Rinvio al d.lgs. 22/1997, abrogato dal d.lgs. 152/2006."
+},
+{
+"i": 35,
+"esito": "rinvio_abrogato",
+"citazione": "di cui al decreto legislativo 30 dicembre 1992, n. 536",
+"nota": "Rinvio al d.lgs. 536/1992, abrogato dal d.lgs. 214/2005."
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 6, comma 1, del decreto legislativo 30 dicembre 1992, n. 536",
+"nota": "Rinvio al d.lgs. 536/1992, abrogato dal d.lgs. 214/2005."
+},
+{
+"i": 38,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 3 novembre 1998, n. 455",
+"nota": "Rinvio al d.lgs. 455/1998, abrogato dal d.lgs. 30/2005."
+},
+{
+"i": 39,
+"esito": "rinvio_abrogato",
+"citazione": "della legge 31 dicembre 1996, n. 675",
+"nota": "Rinvio alla legge 675/1996, abrogata."
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "refuso",
+"citazione": "contro la pubblica amministrazione la fede pubblica",
+"nota": "Manca la virgola nell'elenco dei beni tutelati: 'pubblica amministrazione, la fede pubblica'."
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "refuso",
+"citazione": "di rilievo e applicazioni nazionale o interregionale",
+"nota": "Concordanza errata: 'applicazione nazionale' (cosi' nel corpo dell'articolo)."
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "superato_salvato",
+"citazione": "L'articolo 12 del decreto legislativo 3 agosto 1998, n. 314, e' sostituito dal seguente",
+"nota": "Il comma sostituisce la norma poi abrogata dal d.lgs. 104/2011."
+},
+{
+"i": 51,
+"esito": "superato_salvato",
+"citazione": "come sostituito dall'articolo 1 del presente decreto",
+"nota": "Rinvio al d.lgs. 314/1998 come modificato dallo stesso decreto; norma poi abrogata."
+},
+{
+"i": 52,
+"esito": "superato_salvato",
+"citazione": "come modificato dall'articolo 3 e' adottato entro trenta giorni",
+"nota": "Disposizione transitoria sul d.lgs. 314/1998 modificato dallo stesso decreto."
+},
+{
+"i": 53,
+"esito": "superato_salvato",
+"citazione": "ai sensi del decreto legislativo n. 314 del 1998",
+"nota": "Disposizione transitoria riferita al d.lgs. 314/1998, poi abrogato."
+},
+{
+"i": 54,
+"esito": "superato_salvato",
+"citazione": "come modificato dall'articolo 9, e' adottato entro trenta giorni",
+"nota": "Disposizione transitoria sul d.lgs. 314/1998 modificato dallo stesso decreto."
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "superato_salvato",
+"citazione": "L'articolo 1 del decreto legislativo 3 agosto 1998, n. 314, e' sostituito dal seguente",
+"nota": "Il comma sostituisce la norma poi abrogata dal d.lgs. 104/2011."
+},
+{
+"i": 57,
+"esito": "superato_salvato",
+"citazione": "All'articolo 2, comma 1, del decreto legislativo 3 agosto 1998, n. 314, sono apportate le seguenti modifiche",
+"nota": "Il comma modifica la norma poi abrogata."
+},
+{
+"i": 58,
+"esito": "superato_salvato",
+"citazione": "L'articolo 4 del decreto legislativo 3 agosto 1998, n. 314, e' sostituito dal seguente",
+"nota": "Il comma sostituisce la norma poi abrogata."
+},
+{
+"i": 59,
+"esito": "superato_salvato",
+"citazione": "L'articolo 5 del decreto legislativo 3 agosto 1998, n. 314, e' sostituito dal seguente",
+"nota": "Il comma sostituisce la norma poi abrogata."
+},
+{
+"i": 60,
+"esito": "superato_salvato",
+"citazione": "L'articolo 6 del decreto legislativo 3 agosto 1998, n. 314, e' sostituito dal seguente",
+"nota": "Il comma sostituisce la norma poi abrogata."
+},
+{
+"i": 61,
+"esito": "superato_salvato",
+"citazione": "All'articolo 8 del decreto legislativo 3 agosto 1998, n. 314, sono apportate le seguenti modifiche",
+"nota": "Il comma modifica la norma poi abrogata."
+},
+{
+"i": 62,
+"esito": "superato_salvato",
+"citazione": "L'articolo 9 del decreto legislativo 3 agosto 1998, n. 314, e' sostituito dal seguente",
+"nota": "Il comma sostituisce la norma poi abrogata."
+},
+{
+"i": 63,
+"esito": "superato_salvato",
+"citazione": "L'articolo 10 del decreto legislativo 3 agosto 1998, n. 314, e' sostituito dal seguente",
+"nota": "Il comma sostituisce la norma poi abrogata."
+},
+{
+"i": 64,
+"esito": "refuso",
+"citazione": "decreto legislativo3 agosto 1998",
+"nota": "Manca lo spazio tra 'legislativo' e la data."
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "superato_salvato",
+"citazione": "All'articolo 4 del decreto legislativo 13 aprile 1999 n. 123, il comma 12 e' sostituito dal seguente",
+"nota": "Il comma modifica il d.lgs. 123/1999, poi abrogato dal d.lgs. 27/2021."
+},
+{
+"i": 75,
+"esito": "refuso",
+"citazione": "nella valutazione del singoli casi",
+"nota": "Concordanza errata: 'dei singoli casi'."
+},
+{
+"i": 76,
+"esito": "refuso",
+"citazione": "di campionatura, ecc,)",
+"nota": "Virgola al posto del punto dopo 'ecc'."
+},
+{
+"i": 77,
+"esito": "superato_salvato",
+"citazione": "come modificato dal presente decreto",
+"nota": "Disposizione attuativa del d.lgs. 123/1999 modificato dallo stesso decreto, poi abrogato."
+},
+{
+"i": 78,
+"esito": "superato_salvato",
+"citazione": "All'articolo 5, comma 2, del decreto legislativo 13 aprile 1999, n. 123",
+"nota": "Il comma modifica il d.lgs. 123/1999, poi abrogato."
+},
+{
+"i": 79,
+"esito": "superato_salvato",
+"citazione": "All'articolo 6 del decreto legislativo 13 aprile 1999, n. 123, il comma 3 e' sostituito dal seguente",
+"nota": "Il comma modifica il d.lgs. 123/1999, poi abrogato."
+},
+{
+"i": 80,
+"esito": "superato_salvato",
+"citazione": "All'articolo 6 del decreto legislativo 13 aprile 1999, n. 123, il comma 4 e' sostituito dal seguente",
+"nota": "Il comma modifica il d.lgs. 123/1999, poi abrogato."
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "rinvio_abrogato",
+"citazione": "art. 1 della legge 11 luglio 1986, n. 390",
+"nota": "Rinvio alla legge 390/1986, abrogata."
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 12 agosto 1982, n. 736",
+"nota": "Rinvio al d.P.R. 736/1982, abrogato dal d.lgs. 22/2007."
+},
+{
+"i": 89,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 23 agosto 1982, n. 857",
+"nota": "Rinvio al d.P.R. 857/1982, abrogato dal d.lgs. 22/2007."
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "errore_banca_dati",
+"citazione": "----> Parte di provvedimento in formato grafico <----",
+"nota": "Residuo di impaginazione della banca dati al posto del testo."
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "rinvio_abrogato",
+"citazione": "non possono svolgersi in deroga alla legge 23 ottobre 1960, n. 1369",
+"nota": "Rinvio alla legge 1369/1960, abrogata."
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "rinvio_abrogato",
+"citazione": "anche in deroga all'articolo 1 della legge 23 ottobre 1960, n. 1369",
+"nota": "Rinvio alla legge 1369/1960, abrogata (comma troncato dalla preparazione)."
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "errore_data",
+"citazione": "e' differito al 31 luglio 1999",
+"nota": "Una legge del 30 giugno 2000 differisce un beneficio a una data gia' trascorsa."
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "errore_data",
+"citazione": "legge 30 dicembre 1996, n. 675",
+"nota": "La legge n. 675 e' del 31 dicembre 1996 (cosi' citata altrove nello stesso lotto)."
+},
+{
+"i": 108,
+"esito": "refuso",
+"citazione": "program-mazione",
+"nota": "Sillabazione residua nella parola 'programmazione'; inoltre 'seguente;' con punto e virgola al posto dei due punti."
+},
+{
+"i": 109,
+"esito": "refuso",
+"citazione": "incarichi dingenziali",
+"nota": "Parola errata: 'dirigenziali'."
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "refuso",
+"citazione": "assicurazione obbligatoria providenziale",
+"nota": "Parola errata: 'previdenziale'."
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 7 del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Rinvio al d.lgs. 29/1993, abrogato dal d.lgs. 165/2001."
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "rinvio_abrogato",
+"citazione": "legge 31 dicembre 1996, n. 675",
+"nota": "Rinvio alla legge 675/1996 e al d.P.R. 318/1999, abrogati."
+},
+{
+"i": 123,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 8 della legge 31 dicembre 1996, n. 675",
+"nota": "Rinvio alla legge 675/1996, abrogata."
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 22 della legge 31 dicembre 1996, n. 675",
+"nota": "Rinvio alla legge 675/1996, abrogata."
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "refuso",
+"citazione": "Il possesso dei requisiti previsti",
+"nota": "Concordanza errata: soggetto singolare 'Il possesso' con verbo plurale 'sono oggetto'."
+},
+{
+"i": 133,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 6 del regio decreto legislativo 31 maggio 1946, n. 511",
+"nota": "Rinvio ad articolo abrogato dal d.lgs. 25/2006."
+},
+{
+"i": 134,
+"esito": "rinvio_abrogato",
+"citazione": "articoli 30 e 31, comma 2, regio decreto legislativo 31 maggio 1946, n. 511",
+"nota": "Rinvio ad articoli abrogati dal d.lgs. 109/2006."
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "superato_salvato",
+"citazione": "E' abrogato il decreto del Presidente della Repubblica 28 agosto 1992, n. 404",
+"nota": "Il comma stesso abroga l'atto citato."
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 27, comma 6, della legge 8 giugno 1990, n. 142",
+"nota": "Rinvio alla legge 142/1990, abrogata."
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "superato_salvato",
+"citazione": "E' abrogato l'articolo 105, secondo comma",
+"nota": "Il comma modifica il r.d. 1038/1933, poi abrogato dal d.lgs. 174/2016."
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "refuso",
+"citazione": "l'impugnativa di cui dall'articolo 25",
+"nota": "Preposizione errata: 'di cui all'articolo'."
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "superato_salvato",
+"citazione": "All'articolo 38 del regio decreto 17 agosto 1907, n. 642",
+"nota": "Il comma modifica il r.d. 642/1907, poi abrogato."
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "refuso",
+"citazione": "sul buon esito del 6.",
+"nota": "Parola mancante: 'sul buon esito del ricorso.' prima del comma 6."
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "refuso",
+"citazione": "aventi ad oggetti diritti soggettivi",
+"nota": "Parola errata: 'ad oggetto' (cosi' al comma 1)."
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "rinvio_abrogato",
+"citazione": "approvato con decreto del Presidente della Repubblica 23 gennaio 1973, n. 43",
+"nota": "Rinvio al d.P.R. 43/1973, abrogato dal d.lgs. 141/2024."
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "superato_salvato",
+"citazione": "l'articolo 79 del testo unico delle disposizioni legislative in materia doganale",
+"nota": "Il comma sostituisce un articolo del d.P.R. 43/1973, poi abrogato."
+},
+{
+"i": 184,
+"esito": "rinvio_abrogato",
+"citazione": "In deroga al disposto dell'articolo 48, primo comma, lettera e)",
+"nota": "Rinvio al d.P.R. 43/1973, abrogato dal d.lgs. 141/2024."
+},
+{
+"i": 185,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica n. 43 del 1973",
+"nota": "Rinvio al d.P.R. 43/1973, abrogato dal d.lgs. 141/2024."
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "superato_salvato",
+"citazione": "All'articolo 50, primo comma, del testo unico",
+"nota": "Il comma modifica il d.P.R. 43/1973, poi abrogato."
+},
+{
+"i": 190,
+"esito": "refuso",
+"citazione": "albi professionali, istituti con legge",
+"nota": "Parola errata: 'istituiti'."
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 21 della legge 30 dicembre 1991, n. 413",
+"nota": "Rinvio ad articolo abrogato dal d.lgs. 156/2015."
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

@@ -1,6 +1,6 @@
 name = "DvnsLean"
 version = "0.1.0"
-defaultTargets = ["DvnsLean", "DvnsLeanEsempi", "DvnsLeanReperti"]
+defaultTargets = ["DvnsLean", "DvnsLeanEsempi", "DvnsLeanReperti", "DvnsLeanRepertiV2"]
 
 [[lean_lib]]
 name = "DvnsLean"
@@ -19,3 +19,9 @@ roots = ["DvnsLean.Gen"]
 [[lean_lib]]
 name = "DvnsLeanReperti"
 roots = ["DvnsLean.Reperti"]
+
+# Un teorema per ogni errore v2 che una regola formale può certificare
+# (python3 contributi/v2/scripts/gen_lean_v2.py, committato).
+[[lean_lib]]
+name = "DvnsLeanRepertiV2"
+roots = ["DvnsLean.RepertiV2"]

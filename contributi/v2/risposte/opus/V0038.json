@@ -1,0 +1,886 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 48 del decreto legislativo 10 settembre 2003, n. 276",
+"nota": "L'art. 48 del d.lgs. 276/2003 (apprendistato) e' abrogato; rinvio applicativo senza clausola di salvezza nel comma."
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "rinvio_abrogato",
+"citazione": "con il contratto di apprendistato di cui all'articolo 48 del decreto legislativo 10 settembre 2003, n. 276",
+"nota": "Rinvio all'art. 48 d.lgs. 276/2003, abrogato."
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "rinvio_abrogato",
+"citazione": "con il contratto di apprendistato ai sensi dell'articolo 48 del decreto legislativo 10 settembre 2003, n. 276",
+"nota": "Rinvio all'art. 48 d.lgs. 276/2003, abrogato."
+},
+{
+"i": 21,
+"esito": "refuso",
+"citazione": "decreto legislativo 28 agosto 1997, n. 28l",
+"nota": "Lettera 'l' al posto della cifra 1 nel numero del d.lgs. 281/1997."
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "refuso",
+"citazione": "con l'obiettivo prioritario di' riconoscerne",
+"nota": "Apostrofo spurio: 'di'' invece di 'di'."
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 12, comma 6, del decreto legislativo 18 maggio 2018, n. 65",
+"nota": "Il d.lgs. 65/2018 e' abrogato; inoltre il testo inizia con un residuo di numerazione '1.'."
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "refuso",
+"citazione": "Le pubbliche amministrazioni, quantificano",
+"nota": "Virgola spuria tra soggetto e verbo."
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "errore_banca_dati",
+"citazione": "sistemi informativi cooperativi;(28)",
+"nota": "Residuo di nota '(28)' nel testo."
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "errore_banca_dati",
+"citazione": "comma 3­bis",
+"nota": "Carattere di sillabazione morbida (soft hyphen) al posto del trattino in '3-bis'."
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "refuso",
+"citazione": "basata su un su un sistema di chiavi crittografiche",
+"nota": "Parole ripetute 'su un su un'."
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "errore_banca_dati",
+"citazione": "2-bis). Salvo il caso di sottoscrizione autenticata",
+"nota": "Commi 2, 2-bis e 2-ter fusi in un unico comma con numerazione residua '2-bis).' e '2-ter.'."
+},
+{
+"i": 60,
+"esito": "ok"
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "errore_banca_dati",
+"citazione": "((elettronica))avanzata",
+"nota": "Manca lo spazio tra la parola inserita e 'avanzata'."
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "errore_banca_dati",
+"citazione": "N. 217. (29)",
+"nota": "Residuo di nota '(29)'."
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "refuso",
+"citazione": "decreto legislativo 30 giugno 2003, n. 196;",
+"nota": "Il comma termina con punto e virgola invece del punto."
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "refuso",
+"citazione": "obblighi del Regolamento eIDAS o del presente Codice relative alla prestazione",
+"nota": "Concordanza errata: 'obblighi ... relative' invece di 'relativi'."
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "rinvio_abrogato",
+"citazione": "l'informativa prevista dall'articolo 13 del decreto legislativo 30 giugno 2003, n. 196",
+"nota": "L'art. 13 del d.lgs. 196/2003 e' abrogato dal d.lgs. 101/2018 (informativa ora art. 13 GDPR)."
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "errore_banca_dati",
+"citazione": "legge 7 agosto 1990, n. 241. (28)",
+"nota": "Residuo di nota '(28)'."
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "rinvio_abrogato",
+"citazione": "di cui all'articolo 29 del decreto legislativo 30 giugno 2003, n. 196",
+"nota": "L'art. 29 del d.lgs. 196/2003 (responsabile del trattamento) e' abrogato dal d.lgs. 101/2018."
+},
+{
+"i": 109,
+"esito": "rinvio_abrogato",
+"citazione": "di cui all'articolo 4, comma 1, lettere d) ed e), del decreto legislativo 30 giugno 2003, n. 196",
+"nota": "L'art. 4 del d.lgs. 196/2003 nella versione con le definizioni di dati sensibili e giudiziari e' abrogato dal d.lgs. 101/2018."
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "errore_banca_dati",
+"citazione": "conformi alle Linee guida. ((31))",
+"nota": "Residuo di nota '((31))'."
+},
+{
+"i": 113,
+"esito": "refuso",
+"citazione": "con le banche dati dell'Agenzie delle entrate",
+"nota": "'dell'Agenzie' invece di 'dell'Agenzia'; manca anche 'di' in 'in materia interoperabilita''."
+},
+{
+"i": 114,
+"esito": "refuso",
+"citazione": "entrata in vigore della presente disposizione,,",
+"nota": "Doppia virgola."
+},
+{
+"i": 115,
+"esito": "rinvio_sbagliato",
+"citazione": "articoli 43, commi 4 e 71",
+"nota": "Rinvio impossibile ai 'commi 4 e 71' dell'art. 43: si intende art. 43, comma 4, e art. 71 del d.P.R. 445/2000."
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "errore_banca_dati",
+"citazione": "comma 4 del medesimo decreto. (38)",
+"nota": "Residuo di nota '(38)'."
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "refuso",
+"citazione": "ad eccezione dei casi in cui la pubblicazione riguardi dati personali del presente Codice",
+"nota": "'del presente Codice' ripetuto in modo spurio dopo 'dati personali'."
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "refuso",
+"citazione": "sono, comunque, rese accessibili",
+"nota": "Concordanza errata: soggetto misto ('I dati ..., le sentenze e le altre decisioni') richiede 'resi'."
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "da_verificare",
+"citazione": "decreto legislativo 27 dicembre 2018, n. 148",
+"nota": "Il controllo segnala il d.lgs. 148/2018 come abrogato; serve il testo ufficiale per confermare."
+},
+{
+"i": 145,
+"esito": "errore_banca_dati",
+"citazione": "amministrazioni pubbliche , incluso",
+"nota": "Spazio spurio prima della virgola e punto finale mancante."
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "refuso",
+"citazione": "n. 503. f-quater)",
+"nota": "Punto al posto del punto e virgola tra le lettere f-ter) e f-quater); presenti anche residui '((38))'."
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "refuso",
+"citazione": "nel rispetto delle normativa speciale",
+"nota": "'delle' invece di 'della'."
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "errore_banca_dati",
+"citazione": "legge 7 agosto 2012, n. 135. (28)",
+"nota": "Residuo di nota '(28)'."
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "refuso",
+"citazione": "\"Anagrafe e censimento degli italiani all'estero\" Tale base di dati",
+"nota": "Manca il punto prima di 'Tale'."
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "errore_banca_dati",
+"citazione": "comma 6-bis. (38)",
+"nota": "Residuo di nota '(38)'."
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "errore_banca_dati",
+"citazione": "n. 223. (38)",
+"nota": "Residuo di nota '(38)'."
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "errore_banca_dati",
+"citazione": "secondo le modalita' di cui all'articolo (50)",
+"nota": "Numero di articolo racchiuso tra parentesi spurie."
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "errore_banca_dati",
+"citazione": "legge 30 luglio 2010, n. 122 .",
+"nota": "Spazio spurio prima del punto."
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "da_verificare",
+"citazione": "ai sensi dell'articolo 17 del decreto legislativo 9 aprile 2003, n. 70",
+"nota": "Il controllo segnala l'art. 17 del d.lgs. 70/2003 come abrogato; da verificare sul testo ufficiale."
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "errore_banca_dati",
+"citazione": "N. 235. (11)",
+"nota": "Residuo di nota '(11)'."
+},
+{
+"i": 185,
+"esito": "refuso",
+"citazione": "carta nazionale dei servizi;;",
+"nota": "Doppio punto e virgola (anche dopo 'documento d'identita'')."
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "refuso",
+"citazione": "delle carte nazionale dei servizi",
+"nota": "Concordanza errata ('carte nazionale', 'delle carta nazionale'); presente anche residuo '(28)'."
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "errore_banca_dati",
+"citazione": "N. 179. (28)",
+"nota": "Residuo di nota '(28)'."
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

@@ -49,6 +49,8 @@ I 1.647 errori sono quelli che i controlli automatici riconoscono, in gran parte
 
 Degli errori pubblicati 1.588 sono certi e 59 probabili. L'11 dicembre 2026 abbiamo applicato due verifiche successive alla v1. La prima controlla sul testo vigente i 604 errori allora probabili ([contributi/verifica_probabili](contributi/verifica_probabili)). La seconda riguarda le clausole di corrispondenza ([contributi/clausole](contributi/clausole)). Gli 11 errori non più presenti nel testo vigente sono usciti dai pubblicati. Il dettaglio è in [risultati/riepilogo.json](risultati/riepilogo.json), alla voce `aggiornamenti`. La doppia lettura di 200 commi statali e 200 regionali trova errori nel 5,5% e nel 6,0% dei commi con rinvii, e la stima viene da queste quote. Per le Regioni la quota di copertura è un ordine di grandezza (i testi con articoli riconoscibili sono il 60,1%). I dettagli, le fonti dei totali e il metodo della stima sono in [METODO.md](METODO.md) e [risultati/copertura.json](risultati/copertura.json).
 
+**v2, dicembre 2026.** Abbiamo controllato tutti i 116.748 commi statali su cui si basa la stima. In 3.002 commi c'è un errore confermato su Normattiva e provato da un teorema Lean (3.034 teoremi in [DvnsLean/RepertiV2/](DvnsLean/RepertiV2)): 2.177 rinvii a norme abrogate, 750 date sbagliate, 49 parole ripetute, 47 rinvii ad articoli o commi che non esistono, 11 atti citati che non esistono. Nessuno di questi commi è tra i 1.647 errori della v1. È un limite inferiore: restano fuori i refusi che Lean non certifica e 3.766 rinvii incerti. Metodo, esclusioni e limiti sono in [contributi/v2/REPORT.md](contributi/v2/REPORT.md).
+
 I 602 rinvii dello Stato in vigore che puntano a una norma abrogata, senza una clausola che li salvi, sono rotti in mediana da 12,7 anni (massimo 74,4; 466 sopra i 10 anni), contati dall'abrogazione del bersaglio all'8 dicembre 2026.
 
 ## Classi di errore
@@ -127,7 +129,7 @@ Nei file, `grado` vale `certo` o `probabile` e `verifica` vale `online`, `copia_
 lake build
 ```
 
-Serve [elan](https://github.com/leanprover/elan). La versione di Lean è fissata in [lean-toolchain](lean-toolchain) (Lean 4.36.0, solo la libreria standard). Il comando verifica i modelli, gli esempi e tutti i 1.647 teoremi, senza `sorry` e senza `native_decide`. Per compilare solo gli errori si usa `lake build DvnsLeanReperti`. Per rigenerare i dati dalle fonti vedi [RIPRODURRE.md](RIPRODURRE.md).
+Serve [elan](https://github.com/leanprover/elan). La versione di Lean è fissata in [lean-toolchain](lean-toolchain) (Lean 4.36.0, solo la libreria standard). Il comando verifica i modelli, gli esempi, i 1.647 teoremi della v1 e i 3.034 della v2, senza `sorry` e senza `native_decide`. Per compilare solo gli errori si usa `lake build DvnsLeanReperti` (v1) o `lake build DvnsLeanRepertiV2` (v2). Per rigenerare i dati dalle fonti vedi [RIPRODURRE.md](RIPRODURRE.md).
 
 ## Limiti
 

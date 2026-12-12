@@ -1,0 +1,872 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "superato_salvato",
+"citazione": "Sono abrogati gli articoli 31 e 32 del decreto legislativo 30 luglio 1999, n. 300.",
+"nota": "Il comma stesso abroga gli articoli citati."
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "superato_salvato",
+"citazione": "del decreto legislativo 11 maggio 1999, n. 152",
+"nota": "Modifica di un allegato del d.lgs. 152/1999, poi abrogato: il comma modifica la norma stessa."
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "superato_salvato",
+"citazione": "All'articolo 23, comma 1, del decreto legislativo 27 gennaio 1992, n. 87",
+"nota": "Modifica del d.lgs. 87/1992, successivamente abrogato."
+},
+{
+"i": 51,
+"esito": "superato_salvato",
+"citazione": "All'articolo 23 del decreto legislativo 27 gennaio 1992, n. 87",
+"nota": "Modifica del d.lgs. 87/1992, successivamente abrogato."
+},
+{
+"i": 52,
+"esito": "superato_salvato",
+"citazione": "All'articolo 40, comma 1, del decreto legislativo 27 gennaio 1992, n. 87",
+"nota": "Modifica del d.lgs. 87/1992, successivamente abrogato."
+},
+{
+"i": 53,
+"esito": "superato_salvato",
+"citazione": "All'articolo 3, comma 2, del decreto legislativo 27 gennaio 1992, n. 87",
+"nota": "Modifica del d.lgs. 87/1992, successivamente abrogato."
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi dell'articolo 4, comma 1, lettera f), del codice in materia di protezione dei dati personali",
+"nota": "Rinvio a una disposizione del codice privacy abrogata, usata come norma vigente."
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi dell'articolo 59 del decreto del Presidente della Repubblica 5 gennaio 1967, n. 200",
+"nota": "Rinvio a disposizione del d.P.R. 200/1967 abrogata, usata come base vigente dell'esenzione."
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "refuso",
+"citazione": "articolo 61, commi 2, 3, 4, e 5,",
+"nota": "Virgola spuria prima di 'e 5'."
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "refuso",
+"citazione": "che ha richiesto l'scrizione",
+"nota": "Lettera mancante: 'l'iscrizione'."
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "rinvio_abrogato",
+"citazione": "si applica il decreto legislativo 27 gennaio 1992, n. 109, e successive modificazioni",
+"nota": "Rinvio applicativo al d.lgs. 109/1992, abrogato."
+},
+{
+"i": 85,
+"esito": "superato_salvato",
+"citazione": "E' abrogata la legge 31 marzo 1980, n. 139.",
+"nota": "Il comma stesso abroga la legge citata."
+},
+{
+"i": 86,
+"esito": "refuso",
+"citazione": "Le fatture in lingua stranieradevono essere tradotte",
+"nota": "Spazio mancante tra 'straniera' e 'devono'."
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "rinvio_abrogato",
+"citazione": "fatto salvo quanto previsto agli articoli 14, 15, 16 e 17 del decreto legislativo 9 aprile 2003, n. 70",
+"nota": "Rinvio agli artt. 14-17 del d.lgs. 70/2003, abrogati."
+},
+{
+"i": 113,
+"esito": "rinvio_abrogato",
+"citazione": "fatto salvo quanto previsto dagli articoli 14, 15, 16 e 17 del decreto legislativo 9 aprile 2003, n. 70",
+"nota": "Rinvio agli artt. 14-17 del d.lgs. 70/2003, abrogati."
+},
+{
+"i": 114,
+"esito": "rinvio_abrogato",
+"citazione": "dall'articolo 17, comma 3, del decreto legislativo 9 aprile 2003, n. 70",
+"nota": "Rinvio all'art. 17 del d.lgs. 70/2003, abrogato."
+},
+{
+"i": 115,
+"esito": "refuso",
+"citazione": "relativamente alle quali sia stata depositato presso la competente direzione generale",
+"nota": "Concordanza errata: 'sia stata depositato' (il risultato... sia stato depositato)."
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "refuso",
+"citazione": "dall'articolo 12, della legge 12 dicembre 2002, n. 273",
+"nota": "Virgola spuria tra il numero dell'articolo e l'atto."
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "errore_banca_dati",
+"citazione": "iscritte ne1 registro delle imprese",
+"nota": "Cifra '1' al posto della 'l' ('nel'), residuo di trascrizione."
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "superato_salvato",
+"citazione": "disposta dall'articolo 25 del decreto del Presidente della Repubblica 2 novembre 2000, n. 362",
+"nota": "Interpretazione dell'abrogazione disposta dal d.P.R. 362/2000, abrogato dallo stesso atto (art. 27, comma 2)."
+},
+{
+"i": 155,
+"esito": "superato_salvato",
+"citazione": "E' abrogato il decreto del Presidente della Repubblica 2 novembre 2000, n. 362.",
+"nota": "Il comma stesso abroga il d.P.R. citato."
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "refuso",
+"citazione": "articoli 70, terzo comma, 71 e 74, della legge 13 maggio 1961, n. 469",
+"nota": "Virgola spuria dopo '74' (cfr. commi analoghi dello stesso atto senza virgola)."
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "superato_salvato",
+"citazione": "All'articolo 1 del decreto del Presidente della Repubblica 14 maggio 2001, n. 258",
+"nota": "Modifica del d.P.R. 258/2001, successivamente abrogato."
+},
+{
+"i": 164,
+"esito": "superato_salvato",
+"citazione": "Al comma 2 dell'articolo 2 del decreto del Presidente della Repubblica 14 maggio 2001, n. 258",
+"nota": "Modifica del d.P.R. 258/2001 e aggiornamento del rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 165,
+"esito": "superato_salvato",
+"citazione": "All'articolo 3 del decreto del Presidente della Repubblica 14 maggio 2001, n. 258",
+"nota": "Modifica del d.P.R. 258/2001, successivamente abrogato."
+},
+{
+"i": 166,
+"esito": "superato_salvato",
+"citazione": "All'articolo 5 del decreto del Presidente della Repubblica 14 maggio 2001, n. 258",
+"nota": "Modifica del d.P.R. 258/2001, successivamente abrogato."
+},
+{
+"i": 167,
+"esito": "superato_salvato",
+"citazione": "All'articolo 8 del decreto del Presidente della Repubblica 14 maggio 2001, n. 258",
+"nota": "Modifica del d.P.R. 258/2001 e sostituzione dei rinvii al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 168,
+"esito": "superato_salvato",
+"citazione": "All'articolo 10 del decreto del Presidente della Repubblica 14 maggio 2001, n. 258",
+"nota": "Modifica del d.P.R. 258/2001 e sostituzione dei rinvii al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 169,
+"esito": "superato_salvato",
+"citazione": "Al comma 2 dell'articolo 11 del decreto del Presidente della Repubblica 14 maggio 2001, n. 258",
+"nota": "Modifica del d.P.R. 258/2001 e sostituzione del rinvio al d.lgs. 29/1993 abrogato."
+},
+{
+"i": 170,
+"esito": "superato_salvato",
+"citazione": "Dopo l'articolo 11 del decreto del Presidente della Repubblica 14 maggio 2001, n. 258",
+"nota": "Integrazione del d.P.R. 258/2001, successivamente abrogato."
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "refuso",
+"citazione": "dell'articolo 31 delle legge 27 dicembre 2002, n. 289",
+"nota": "'delle legge' invece di 'della legge'."
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "refuso",
+"citazione": "sull'ordinameno degli enti locali",
+"nota": "Lettera mancante: 'ordinamento'."
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "rinvio_abrogato",
+"citazione": "di cui all'articolo 10 del decreto legislativo 12 febbraio 1993, n. 39",
+"nota": "Rinvio all'art. 10 del d.lgs. 39/1993, abrogato."
+},
+{
+"i": 200,
+"esito": "rinvio_abrogato",
+"citazione": "a norma dell'articolo 28 del decreto legislativo 30 giugno 2003, n. 196",
+"nota": "Rinvio all'art. 28 del codice privacy, abrogato."
+}
+]
+}

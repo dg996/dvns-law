@@ -1,0 +1,924 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "superato_salvato",
+"citazione": "legge 17 febbraio 1992, n. 166",
+"nota": "Norma di bilancio 2001 a efficacia annuale: rinvio storico ad atto poi abrogato."
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "superato_salvato",
+"citazione": "secondo comma dell'articolo 36 del regio decreto 18 novembre 1923, n. 2440",
+"nota": "Disposizione limitata all'anno finanziario 2001: rinvio storico."
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "superato_salvato",
+"citazione": "articolo 18 della legge 11 febbraio 1994, n. 109",
+"nota": "Norma annuale 2001: rinvio storico ad atto poi abrogato."
+},
+{
+"i": 12,
+"esito": "superato_salvato",
+"citazione": "articolo 45 del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Norma annuale 2001: rinvio storico ad atto poi abrogato."
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "superato_salvato",
+"citazione": "quinto e nel settimo comma dell'articolo 20 della legge 5 agosto 1978, n. 468",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 18,
+"esito": "superato_salvato",
+"citazione": "articolo 14, comma 4, della legge 28 luglio 1999, n. 266",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "da_verificare",
+"citazione": "- Dipartimento politiche fiscali: 2.1.2.2 \"Restituzione e rimborsi di imposte\" (cap. 1619, 1621 e 1625)",
+"nota": "Nella Tabella A lo stesso centro di responsabilita' compare due volte con capitoli diversi: probabile denominazione errata del secondo dipartimento."
+},
+{
+"i": 23,
+"esito": "refuso",
+"citazione": "del Ministero del tesoro, del bilancio della programmazione economica",
+"nota": "Manca la congiunzione 'e' (del bilancio e della programmazione economica); anche 'pubblicato del supplemento' per 'nel'."
+},
+{
+"i": 24,
+"esito": "superato_salvato",
+"citazione": "articolo 12, commi primo e secondo, della legge 5 agosto 1978, n. 468",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 25,
+"esito": "superato_salvato",
+"citazione": "articolo 9 della legge 5 agosto 1978, n. 468",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "superato_salvato",
+"citazione": "articolo 31 della legge 18 maggio 1989, n. 183",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "superato_salvato",
+"citazione": "articolo 36 del regio decreto 18 novembre 1923, n. 2440",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "superato_salvato",
+"citazione": "articoli 7, 8, 9 e 9-bis della legge 5 agosto 1978, n. 468",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 44,
+"esito": "superato_salvato",
+"citazione": "articolo 7 della legge 5 agosto 1978, n. 468",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "superato_salvato",
+"citazione": "articolo 7 della legge 5 agosto 1978, n. 468",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "superato_salvato",
+"citazione": "legge 6 agosto 1991, n. 255",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "superato_salvato",
+"citazione": "legge 6 agosto 1991, n. 255",
+"nota": "Contingente fissato per il solo 2001: rinvio storico."
+},
+{
+"i": 61,
+"esito": "superato_salvato",
+"citazione": "articolo 15 della legge 19 maggio 1986, n. 224",
+"nota": "Contingente fissato per il solo 2001: rinvio storico."
+},
+{
+"i": 62,
+"esito": "superato_salvato",
+"citazione": "articolo 4 del decreto legislativo 30 dicembre 1997, n. 490",
+"nota": "Contingente fissato per il solo 2001: rinvio storico."
+},
+{
+"i": 63,
+"esito": "superato_salvato",
+"citazione": "articoli 7 e 8 del decreto legislativo 12 maggio 1995, n. 196",
+"nota": "Contingente fissato per il solo 2001: rinvio storico."
+},
+{
+"i": 64,
+"esito": "superato_salvato",
+"citazione": "articolo 11 del decreto legislativo 12 maggio 1995, n. 196",
+"nota": "Contingente fissato per il solo 2001: rinvio storico."
+},
+{
+"i": 65,
+"esito": "superato_salvato",
+"citazione": "regio decreto 2 febbraio 1928, n. 263",
+"nota": "Norma annuale 2001: rinvio storico."
+},
+{
+"i": 66,
+"esito": "superato_salvato",
+"citazione": "regio decreto 6 febbraio 1933, n. 391",
+"nota": "Disposizione della legge di bilancio 2001: rinvio storico."
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "refuso",
+"citazione": "richie- sta",
+"nota": "Sillabazione rimasta nel testo: 'richiesta'."
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 32, comma 2, della legge 11 febbraio 1994, n. 109",
+"nota": "Il regolamento rinvia come fonte vigente alla legge quadro sui lavori pubblici, abrogata, senza clausola di salvezza."
+},
+{
+"i": 73,
+"esito": "rinvio_abrogato",
+"citazione": "per \"legge\" si intende la legge 11 febbraio 1994, n. 109",
+"nota": "Definizione che rinvia a legge abrogata senza clausola di salvezza."
+},
+{
+"i": 74,
+"esito": "rinvio_abrogato",
+"citazione": "terzo comma dell'articolo 150 del decreto del Presidente della Repubblica 21 dicembre 1999, n. 554",
+"nota": "Rinvio a regolamento abrogato."
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "refuso",
+"citazione": "nel-l'elenco",
+"nota": "Trattino spurio che spezza la parola 'nell'elenco'."
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "refuso",
+"citazione": "n 228",
+"nota": "Manca il punto dopo 'n' nell'estremo della legge."
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "superato_salvato",
+"citazione": "decreto-legge 28 gennaio 1999, n. 12",
+"nota": "Proroga di missioni per il 2001: rinvio storico ad atti poi abrogati."
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "superato_salvato",
+"citazione": "Sono abrogate le leggi 6 dicembre 1949, n. 898, e 2 aprile 1968, n. 514",
+"nota": "Il comma stesso abroga le norme citate."
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "superato_salvato",
+"citazione": "articolo 4 della legge 4 novembre 1965, n. 1213",
+"nota": "Il comma modifica la norma citata, poi abrogata."
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "superato_salvato",
+"citazione": "articolo 10, comma 1, lettera b), del decreto legislativo 20 ottobre 1998, n. 368",
+"nota": "Il comma modifica la norma citata."
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 1 della legge 4 novembre 1965, n. 1213",
+"nota": "Rinvio a legge abrogata per definire le finalita' della legge."
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "superato_salvato",
+"citazione": "articolo 6 del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Disposizione transitoria (concorsi entro 180 giorni): rinvio storico."
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 28 del decreto legislativo 3 febbraio 1993, n. 29",
+"nota": "Estensione a regime al comparto sanita' di norma di atto abrogato, senza clausola di salvezza nel testo."
+},
+{
+"i": 114,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 8 agosto 1991, n. 256",
+"nota": "Rinvio a decreto legislativo abrogato."
+},
+{
+"i": 115,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Deroga a decreto legislativo abrogato."
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "refuso",
+"citazione": "altesi'",
+"nota": "Lettera mancante: 'altresi''."
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "refuso",
+"citazione": "da effetture",
+"nota": "Lettera mancante: 'effettuare'."
+},
+{
+"i": 128,
+"esito": "superato_salvato",
+"citazione": "L'articolo 52 del decreto del Presidente della Repubblica 21 dicembre 1999, n. 554, e' sostituito",
+"nota": "Il comma sostituisce la norma citata."
+},
+{
+"i": 129,
+"esito": "refuso",
+"citazione": "rispetto gli obblighi",
+"nota": "Manca la preposizione: 'rispetto agli obblighi'."
+},
+{
+"i": 130,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 4, comma 11, della legge 4 novembre 1965, n. 1213",
+"nota": "Regolamento che rinvia a legge abrogata."
+},
+{
+"i": 131,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi della legge 4 gennaio 1968, n. 15, e del decreto del Presidente della Repubblica 20 ottobre 1998, n. 403",
+"nota": "Rinvio ad atti abrogati in materia di dichiarazioni sostitutive."
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "rinvio_abrogato",
+"citazione": "resa ai sensi e per gli effetti della legge 4 gennaio 1968, n. 15",
+"nota": "Rinvio a legge abrogata."
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "superato_salvato",
+"citazione": "il decreto del Presidente della Repubblica 14 gennaio 1997, n. 15",
+"nota": "Il comma stesso abroga la norma citata."
+},
+{
+"i": 136,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 4 del decreto legislativo 27 maggio 1999, n. 165",
+"nota": "Rinvio ad articolo abrogato."
+},
+{
+"i": 137,
+"esito": "rinvio_abrogato",
+"citazione": "articoli 4 e 7 del decreto legislativo 27 maggio 1999, n. 165",
+"nota": "Rinvio ad articoli abrogati."
+},
+{
+"i": 138,
+"esito": "errore_banca_dati",
+"citazione": "al lo gennaio 2001",
+"nota": "Trascrizione errata di '1o gennaio'."
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "refuso",
+"citazione": "ad alti requisiti",
+"nota": "Parola sbagliata: 'altri requisiti'."
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "errore_banca_dati",
+"citazione": "di seguito \"data di notifica .",
+"nota": "Testo dell'articolo sostituito interrotto e virgolette perse nella trascrizione."
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "refuso",
+"citazione": "at-tribuiti",
+"nota": "Trattino spurio che spezza la parola 'attribuiti'."
+},
+{
+"i": 152,
+"esito": "errore_banca_dati",
+"citazione": "2. Operazioni di assicurazione e riassicurazione.",
+"nota": "Allegato spezzato dalla banca dati: i punti successivi finiscono in un comma separato; virgolette di chiusura perse."
+},
+{
+"i": 153,
+"esito": "errore_banca_dati",
+"citazione": "Servizi concernenti operazioni a termine o in opzione.",
+"nota": "Frammento dell'allegato trascritto come comma autonomo."
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "superato_salvato",
+"citazione": "sono abrogati gli articoli 581, 582, 585, 586 del decreto legislativo 16 aprile 1994, n. 297",
+"nota": "Il comma stesso abroga le norme citate."
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "superato_salvato",
+"citazione": "Al decreto del Presidente della Repubblica 30 dicembre 1992, n. 558",
+"nota": "Il comma modifica la norma citata."
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "numerazione",
+"citazione": "c) gli articoli 46, 47 e 48 sono abrogati",
+"nota": "Lettera c) ripetuta: la successiva e' d)."
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "superato_salvato",
+"citazione": "All'articolo 5, comma 3, del decreto legislativo 30 dicembre 1992, n. 539",
+"nota": "Il comma modifica la norma citata."
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "superato_salvato",
+"citazione": "approvato con decreto del Presidente della Repubblica 31 agosto 1972, n. 670",
+"nota": "Il comma modifica la norma citata."
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "superato_salvato",
+"citazione": "decreto del Presidente della Repubblica 31 agosto 1972, n. 670",
+"nota": "Compilazione del testo statutario: rinvio voluto."
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

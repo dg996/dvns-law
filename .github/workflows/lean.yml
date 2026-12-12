@@ -58,7 +58,8 @@ jobs:
           df -h / /mnt
           free -h
 
-      # lake build on the default targets of lakefile.toml: DvnsLean, DvnsLeanEsempi, DvnsLeanReperti.
+      # lake build on the default targets of lakefile.toml: DvnsLean, DvnsLeanEsempi, DvnsLeanReperti,
+      # DvnsLeanRepertiV2.
       # LEAN_NUM_THREADS sets the size of Lean's task pool, which Lake uses to run build jobs, so "1"
       # makes Lake compile one module at a time and keeps the memory peak to that of a single module.
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
@@ -91,6 +92,6 @@ jobs:
           cp lean-toolchain .axiom-audit/lean-toolchain
           (cd .axiom-audit && lake build)
           rc=0
-          lake env .axiom-audit/.lake/build/bin/axiom-audit --root DvnsLean --modules DvnsLean,DvnsLean.Reperti || rc=1
+          lake env .axiom-audit/.lake/build/bin/axiom-audit --root DvnsLean --modules DvnsLean,DvnsLean.Reperti,DvnsLean.RepertiV2 || rc=1
           lake env .axiom-audit/.lake/build/bin/axiom-audit --root DvnsLean --modules DvnsLean.Esempi || rc=1
           exit "$rc"

@@ -1,0 +1,858 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "da_verificare",
+"citazione": "autorizzate dall'autorita' gerarchicamente o funzionalmente sopra ordinata al dipendente",
+"nota": "Inciso finale estraneo al contesto delle missioni internazionali: verosimile frase spuria, da confrontare col testo ufficiale."
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "refuso",
+"citazione": "sono cosi determinate",
+"nota": "Manca l'accento/apostrofo: 'cosi'' (cosi')."
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "refuso",
+"citazione": "nel limite della vacanze organiche",
+"nota": "Concordanza errata: 'delle vacanze organiche'."
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "ok"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "ok"
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "ok"
+},
+{
+"i": 60,
+"esito": "ok"
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "refuso",
+"citazione": "legge 5 febbraio1992, n. 104",
+"nota": "Manca lo spazio tra 'febbraio' e '1992'."
+},
+{
+"i": 90,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Norma primaria abrogata citata come base vigente del trattamento, senza clausola di salvezza."
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "rinvio_abrogato",
+"citazione": "decreto legislativo 17 marzo 1995, n. 230",
+"nota": "Norma primaria abrogata citata come base vigente del trattamento, senza clausola di salvezza."
+},
+{
+"i": 93,
+"esito": "rinvio_abrogato",
+"citazione": "legge 11 marzo 1926, n. 416",
+"nota": "Atti abrogati (L. 416/1926, L. 913/1980) citati come base vigente del trattamento."
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "refuso",
+"citazione": "Presidenza del Consiglio di Ministri",
+"nota": "Denominazione errata: 'Presidenza del Consiglio dei Ministri'."
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "errore_banca_dati",
+"citazione": "articolo 1079, comma l ,",
+"nota": "Lettera 'l' al posto della cifra '1' e spazio spurio prima della virgola."
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "refuso",
+"citazione": "decreto del Presidente Repubblica 29 ottobre 2001, n. 461",
+"nota": "Manca 'della': 'Presidente della Repubblica'."
+},
+{
+"i": 115,
+"esito": "refuso",
+"citazione": "sono sostitute dalle parole",
+"nota": "Lettera mancante: 'sostituite'. Presente anche residuo di nota redazionale."
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "errore_data",
+"citazione": "La Maddalena (r.d. n. 5629 del 1988)",
+"nota": "Anno errato: il r.d. n. 5629 e' del 1888, come nelle altre voci."
+},
+{
+"i": 120,
+"esito": "superato_salvato",
+"citazione": "articolo 196, comma 1, del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Regola transitoria ('nelle more') riferita ad atti poi abrogati."
+},
+{
+"i": 121,
+"esito": "superato_salvato",
+"citazione": "articolo 196, comma 2, del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Regola transitoria ('nelle more') riferita ad atto poi abrogato."
+},
+{
+"i": 122,
+"esito": "superato_salvato",
+"citazione": "articolo 196, comma 2, del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Disposizione transitoria sull'abrogazione futura, legata al d.lgs. 163/2006 poi abrogato."
+},
+{
+"i": 123,
+"esito": "superato_salvato",
+"citazione": "approvato con regio decreto 24 agosto 1941, n. 1236",
+"nota": "Regola transitoria voluta che mantiene regolamenti storici per il personale in congedo."
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "superato_salvato",
+"citazione": "regio decreto 12 luglio 1938, n. 1324, conferite fino al 1997",
+"nota": "Norma storica di conversione di medaglie conferite in base all'atto abrogato."
+},
+{
+"i": 126,
+"esito": "superato_salvato",
+"citazione": "articolo 7 del regio decreto 12 luglio 1938, n. 1324",
+"nota": "Norma storica per gli insigniti in base all'atto abrogato."
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "refuso",
+"citazione": "articolo 2, commi 1, lettera a)",
+"nota": "'commi' plurale con un solo comma; anche l'etichetta '4-bis).' e' anomala."
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "refuso",
+"citazione": "legge 19 marzo 1990, n. 55. 2)",
+"nota": "Punto al posto del punto e virgola tra i numeri dell'elenco."
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "refuso",
+"citazione": "finanziaria e contabile c) e' dotata",
+"nota": "Manca il punto e virgola che chiude la lettera b)."
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 90 del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Requisiti richiesti da articolo di codice abrogato, applicato come vigente."
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "ok"
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "refuso",
+"citazione": "a tre Vice capo di Gabinetto",
+"nota": "Concordanza: 'Vice capi di Gabinetto'."
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "ok"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "rinvio_abrogato",
+"citazione": "emanato con decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Definizione rinvia al codice dei contratti 2006, abrogato, senza clausola di salvezza nel testo."
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "errore_banca_dati",
+"citazione": "--------------- Nota redazionale",
+"nota": "Residuo di nota redazionale della banca dati nel testo del comma."
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "refuso",
+"citazione": "dei predetti Enti assicuratori: b)",
+"nota": "Due punti al posto del punto e virgola tra le lettere dell'elenco."
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "ok"
+},
+{
+"i": 200,
+"esito": "refuso",
+"citazione": "attestato di frequenza ed essere trascritte",
+"nota": "Costrutto sgrammaticato (manca il verbo reggente, es. 'e devono essere'); presente anche residuo di nota redazionale."
+}
+]
+}

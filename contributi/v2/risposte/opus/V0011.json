@@ -1,0 +1,944 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "superato_salvato",
+"citazione": "legge 12 novembre 1955, n. 1137",
+"nota": "Disapplicazione di articoli di legge poi abrogata: rinvio storico, non da applicare oggi."
+},
+{
+"i": 5,
+"esito": "refuso",
+"citazione": "sono approvate le seguenti modificazioni",
+"nota": "'approvate' al posto di 'apportate'."
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "superato_salvato",
+"citazione": "e' abrogato l'articolo 48, della legge 12 novembre 1955, n. 1137",
+"nota": "Il comma stesso abroga la norma citata."
+},
+{
+"i": 8,
+"esito": "refuso",
+"citazione": "Sono inoltre, abrogati",
+"nota": "Virgola spuria tra 'inoltre' e 'abrogati'; per il resto il comma abroga le norme citate."
+},
+{
+"i": 9,
+"esito": "superato_salvato",
+"citazione": "e' abrogato l'articolo 6, del Regio Decreto 3 giugno 1926, n. 1163",
+"nota": "Il comma stesso abroga la norma citata."
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "obsolescenza",
+"citazione": "lire 500.000 annue lorde",
+"nota": "Importo in lire; inoltre virgolette di chiusura mancanti dopo 'buono'."
+},
+{
+"i": 14,
+"esito": "errore_data",
+"citazione": "decreto del Presidente della Repubblica 3 gennaio 1957, n. 3",
+"nota": "Il d.P.R. n. 3 del 1957 e' del 10 gennaio 1957 (cosi' citato altrove nel lotto)."
+},
+{
+"i": 15,
+"esito": "errore_data",
+"citazione": "decreto del Presidente della Repubblica 3 gennaio 1957, n. 3",
+"nota": "Il d.P.R. n. 3 del 1957 e' del 10 gennaio 1957."
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "errore_banca_dati",
+"citazione": "non inferiore a \"buono e che",
+"nota": "Virgolette di chiusura mancanti dopo 'buono' (trascrizione)."
+},
+{
+"i": 18,
+"esito": "errore_data",
+"citazione": "decreto del Presidente della Repubblica 3 gennaio 1957, n. 3",
+"nota": "Il d.P.R. n. 3 del 1957 e' del 10 gennaio 1957."
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "errore_data",
+"citazione": "decreto del Presidente della Repubblica 3 gennaio 1957, n. 3",
+"nota": "Il d.P.R. n. 3 del 1957 e' del 10 gennaio 1957; inoltre virgolette di chiusura mancanti ('buono .', 'sostituto commissario )')."
+},
+{
+"i": 22,
+"esito": "refuso",
+"citazione": "allegata dal presente decreto",
+"nota": "'dal' al posto di 'al'."
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "ok"
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "refuso",
+"citazione": "di cui il comma 2",
+"nota": "'di cui il' al posto di 'di cui al'."
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "refuso",
+"citazione": "gruuppi sportivi",
+"nota": "Lettera raddoppiata; inoltre 'esenti alle imperfezioni' per 'dalle'."
+},
+{
+"i": 34,
+"esito": "obsolescenza",
+"citazione": "in lire 3.400 milioni per l'anno 2001",
+"nota": "Importi in lire."
+},
+{
+"i": 35,
+"esito": "errore_data",
+"citazione": "decreto del Presidente della Repubblica 3 gennaio 1957, n. 3",
+"nota": "Il d.P.R. n. 3 del 1957 e' del 10 gennaio 1957."
+},
+{
+"i": 36,
+"esito": "errore_banca_dati",
+"citazione": "inferiore a \"buono e sanzione",
+"nota": "Virgolette di chiusura mancanti dopo 'buono' (trascrizione)."
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "obsolescenza",
+"citazione": "lire 370.000 annue lorde",
+"nota": "Importo in lire; inoltre virgolette di chiusura mancanti dopo 'buono'."
+},
+{
+"i": 40,
+"esito": "errore_data",
+"citazione": "decreto del Presidente della Repubblica 3 gennaio 1957, n. 3",
+"nota": "Il d.P.R. n. 3 del 1957 e' del 10 gennaio 1957."
+},
+{
+"i": 41,
+"esito": "errore_banca_dati",
+"citazione": "inferiore a \"buono .",
+"nota": "Virgolette di chiusura mancanti dopo 'buono' (trascrizione)."
+},
+{
+"i": 42,
+"esito": "refuso",
+"citazione": "o ammesso, ai riti alternativi",
+"nota": "Virgola spuria (anche 'procedimento disciplinare, per'); il d.P.R. n. 3/1957 e' inoltre del 10 gennaio, non del 3."
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "refuso",
+"citazione": "la differenza vanno ad aumentare",
+"nota": "Concordanza errata: 'la differenza va'."
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "refuso",
+"citazione": "all'articolo l non",
+"nota": "Lettera 'l' al posto della cifra '1'."
+},
+{
+"i": 53,
+"esito": "refuso",
+"citazione": "giudizio non- inferiore",
+"nota": "Trattino spurio; inoltre 'una funzione disciplinare' al posto di 'sanzione'."
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "refuso",
+"citazione": "nella lattera d)",
+"nota": "'lattera' per 'lettera'."
+},
+{
+"i": 56,
+"esito": "refuso",
+"citazione": "il primo di corso di formazione",
+"nota": "'di' spurio; inoltre 'Forze polizia' senza 'di'."
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "refuso",
+"citazione": "precendenti commi",
+"nota": "'precendenti' per 'precedenti'."
+},
+{
+"i": 60,
+"esito": "refuso",
+"citazione": "abbia maturatd tre anni",
+"nota": "'maturatd' per 'maturato'."
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "refuso",
+"citazione": "lire tremilacentoventiquattro per l'anno 2005",
+"nota": "Manca 'milioni' (le altre annualita' lo riportano); importi in lire."
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "errore_data",
+"citazione": "legge 9 dicembre 1997, n. 903",
+"nota": "La legge n. 903 e' del 9 dicembre 1977 (cosi' nell'art. 2, comma 3); inoltre 'territorio delle Stato'."
+},
+{
+"i": 72,
+"esito": "refuso",
+"citazione": "alle condizioni previsto",
+"nota": "Concordanza errata: 'previste'."
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "rinvio_sbagliato",
+"citazione": "legge n. 183 del 1984",
+"nota": "L'adozione e' disciplinata dalla legge n. 184 del 1983, citata ovunque altrove."
+},
+{
+"i": 77,
+"esito": "refuso",
+"citazione": "salva che non sia tenuto",
+"nota": "'salva' per 'salvo'; rinvia anche a legge n. 15/1968 e DPR 403/1998 abrogati."
+},
+{
+"i": 78,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 13, comma 2, della legge 30 dicembre 1971, n. 1204",
+"nota": "Legge n. 1204/1971 abrogata (testo unico maternita' d.lgs. 151/2001)."
+},
+{
+"i": 79,
+"esito": "refuso",
+"citazione": "del presento articolo",
+"nota": "'presento' per 'presente'."
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 22 della legge 31 dicembre 1996, n. 675",
+"nota": "Legge n. 675/1996 abrogata (d.lgs. 196/2003), nessuna clausola di salvezza nel testo."
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "ok"
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "errore_banca_dati",
+"citazione": "antecedenti ad uno degli eventi di cui al comma 3. c) quando la donna",
+"nota": "La lettera c) e' ripetuta due volte identica."
+},
+{
+"i": 102,
+"esito": "rinvio_sbagliato",
+"citazione": "della citata legge n. 194 del 1983",
+"nota": "La legge citata e' la n. 184 del 1983; inoltre 'al sensi'."
+},
+{
+"i": 103,
+"esito": "refuso",
+"citazione": "corrisposti da danni di lavoro",
+"nota": "'danni' per 'datori'."
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "refuso",
+"citazione": "di maternita' spettanti o percepiti",
+"nota": "Concordanza errata con 'trattamento' (singolare)."
+},
+{
+"i": 111,
+"esito": "ok"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "refuso",
+"citazione": "e successivo modificazioni",
+"nota": "'successivo' per 'successive'."
+},
+{
+"i": 114,
+"esito": "refuso",
+"citazione": "in base alle leggi e ai regolamenti, la diffusione",
+"nota": "Virgola al posto del punto e virgola (cfr. art. 21, comma 3); rinvio anche a legge n. 675/1996 abrogata."
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "refuso",
+"citazione": "decreto legislativo 31 marzo 1998, come modificato",
+"nota": "Manca il numero dell'atto (n. 109)."
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "ok"
+},
+{
+"i": 119,
+"esito": "ok"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "ok"
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "superato_salvato",
+"citazione": "Sono abrogate tutte le norme relative all'amministrazione finanziaria",
+"nota": "Il comma abroga gli atti citati."
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "superato_salvato",
+"citazione": "E' abrogato il decreto legislativo 11 luglio 1996, n. 445.",
+"nota": "Il comma stesso abroga l'atto citato."
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "errore_data",
+"citazione": "decreto legislativo del 24 marzo, n. 85",
+"nota": "Manca l'anno (2000) nella data del decreto legislativo."
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "refuso",
+"citazione": "nei confronti del il Ministero",
+"nota": "Articolo ripetuto 'del il'."
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "obsolescenza",
+"citazione": "L. 311.990 mensili pro-capite",
+"nota": "Importi in lire."
+},
+{
+"i": 140,
+"esito": "obsolescenza",
+"citazione": "Segretario generale L. 35.286.000",
+"nota": "Importi in lire."
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "ok"
+},
+{
+"i": 143,
+"esito": "obsolescenza",
+"citazione": "ambasciatore .... L. 29.993.000",
+"nota": "Importi in lire."
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "obsolescenza",
+"citazione": "Segretario generale L. 40.444.000",
+"nota": "Importi in lire."
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "obsolescenza",
+"citazione": "valutato in lire 28.000 milioni",
+"nota": "Importi in lire."
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 4 della legge 30 dicembre 1971, n. 1204",
+"nota": "Legge n. 1204/1971 abrogata dal d.lgs. 151/2001."
+},
+{
+"i": 159,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 7, comma 1, lettera a), della legge 30 dicembre 1971, n. 1204",
+"nota": "Legge n. 1204/1971 abrogata dal d.lgs. 151/2001."
+},
+{
+"i": 160,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 7, comma 4 della legge 30 dicembre 1971, n. 1204",
+"nota": "Legge n. 1204/1971 abrogata dal d.lgs. 151/2001."
+},
+{
+"i": 161,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 10 della legge 30 dicembre 1971, n. 1204",
+"nota": "Legge n. 1204/1971 abrogata dal d.lgs. 151/2001."
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 10 novembre 1997, n. 513",
+"nota": "DPR 513/1997 abrogato (DPR 445/2000)."
+},
+{
+"i": 170,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 10 novembre 1997, n. 513",
+"nota": "DPR 513/1997 abrogato (DPR 445/2000)."
+},
+{
+"i": 171,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 18 del decreto del Presidente della Repubblica 10 novembre 1997, n. 513",
+"nota": "DPR 513/1997 abrogato (DPR 445/2000)."
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "rinvio_abrogato",
+"citazione": "decreto del Presidente della Repubblica 10 novembre 1997, n. 513",
+"nota": "DPR 513/1997 abrogato (DPR 445/2000)."
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "refuso",
+"citazione": "e di altri di mezzi di pagamento",
+"nota": "'di' spurio."
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "obsolescenza",
+"citazione": "in lire 55,5 miliardi",
+"nota": "Importi in lire."
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "obsolescenza",
+"citazione": "Lire livello V",
+"nota": "Importi in lire."
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "ok"
+},
+{
+"i": 193,
+"esito": "obsolescenza",
+"citazione": "Lire - livello V",
+"nota": "Importi in lire."
+},
+{
+"i": 194,
+"esito": "obsolescenza",
+"citazione": "Grado lire lire 1° Caporal maggiore",
+"nota": "Importi in lire."
+},
+{
+"i": 195,
+"esito": "obsolescenza",
+"citazione": "Tenente.... 2.565.000",
+"nota": "Importi in lire."
+},
+{
+"i": 196,
+"esito": "obsolescenza",
+"citazione": "Capitano.... 2.205.000",
+"nota": "Importi in lire."
+},
+{
+"i": 197,
+"esito": "obsolescenza",
+"citazione": "L. 2.500 per ogni ora",
+"nota": "Importo in lire."
+},
+{
+"i": 198,
+"esito": "obsolescenza",
+"citazione": "Attestato A.... 408.000",
+"nota": "Importi in lire."
+},
+{
+"i": 199,
+"esito": "refuso",
+"citazione": "dal l gennaio 2001",
+"nota": "Lettera 'l' al posto della cifra '1'; importi in lire."
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

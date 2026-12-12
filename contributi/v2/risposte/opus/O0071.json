@@ -1,0 +1,908 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "ok"
+},
+{
+"i": 3,
+"esito": "ok"
+},
+{
+"i": 4,
+"esito": "ok"
+},
+{
+"i": 5,
+"esito": "superato_salvato",
+"citazione": "e', o resta abrogato, il decreto del Presidente della Repubblica 22 dicembre 1954, n. 1510",
+"nota": "Il comma abroga l'atto citato."
+},
+{
+"i": 6,
+"esito": "superato_salvato",
+"citazione": "e' abrogato il decreto del Presidente della Repubblica 7 novembre 1994, n. 681",
+"nota": "Il comma abroga l'atto citato."
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "ok"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "refuso",
+"citazione": "accesa preso la tesoreria",
+"nota": "'preso' per 'presso'."
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "ok"
+},
+{
+"i": 24,
+"esito": "ok"
+},
+{
+"i": 25,
+"esito": "ok"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "rinvio_abrogato",
+"citazione": "registro dei revisori contabili di cui al decreto legislativo 27 gennaio 1992, n. 88",
+"nota": "Rinvio operativo a decreto legislativo abrogato."
+},
+{
+"i": 29,
+"esito": "ok"
+},
+{
+"i": 30,
+"esito": "ok"
+},
+{
+"i": 31,
+"esito": "ok"
+},
+{
+"i": 32,
+"esito": "refuso",
+"citazione": "articolo 111, comma l , lettera c)",
+"nota": "Lettera 'l' al posto della cifra 1 e spazio spurio."
+},
+{
+"i": 33,
+"esito": "ok"
+},
+{
+"i": 34,
+"esito": "superato_salvato",
+"citazione": "in conformita' all'articolo 25 del decreto legislativo 3 novembre 1998, n. 455",
+"nota": "Disciplina transitoria su diritti versati in base alla norma abrogata."
+},
+{
+"i": 35,
+"esito": "superato_salvato",
+"citazione": "dall'articolo 24-bis del regio decreto 29 giugno 1939, n. 1127",
+"nota": "Regime storico voluto per invenzioni conseguite nel vigore della norma."
+},
+{
+"i": 36,
+"esito": "superato_salvato",
+"citazione": "Il decreto-legge 10 gennaio 2006, n. 3",
+"nota": "Il comma abroga l'atto citato."
+},
+{
+"i": 37,
+"esito": "superato_salvato",
+"citazione": "L'articolo 18 del decreto del Presidente della Repubblica 12 agosto 1975, n. 974",
+"nota": "Il comma abroga l'articolo citato."
+},
+{
+"i": 38,
+"esito": "superato_salvato",
+"citazione": "I commi da 10 a 13 dell'articolo 19 della legge 23 luglio 2009, n. 99",
+"nota": "Il comma abroga i commi citati."
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "ok"
+},
+{
+"i": 42,
+"esito": "rinvio_sbagliato",
+"citazione": "legge 19 ottobre 1991, n. 939",
+"nota": "Altrove nello stesso articolo la legge e' la n. 349 del 19 ottobre 1991: numero errato."
+},
+{
+"i": 43,
+"esito": "ok"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "superato_salvato",
+"citazione": "\"istituita con regio decreto 29 giugno 1939, n. 1127\" sono soppresse",
+"nota": "Il comma sopprime il riferimento all'atto abrogato."
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "ok"
+},
+{
+"i": 49,
+"esito": "superato_salvato",
+"citazione": "consultiva istituita dall'articolo 18 del decreto del Presidente della Repubblica 12 agosto 1975, n. 974",
+"nota": "Il comma sostituisce il riferimento alla norma abrogata."
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "refuso",
+"citazione": "e' punito e' punito",
+"nota": "Parole ripetute."
+},
+{
+"i": 52,
+"esito": "ok"
+},
+{
+"i": 53,
+"esito": "rinvio_sbagliato",
+"citazione": "Nei casi di cui alle lettere e), d) ed e)",
+"nota": "Lettera e) citata due volte: la prima dovrebbe essere c) (ripetuto anche al comma 3)."
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "ok"
+},
+{
+"i": 56,
+"esito": "ok"
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "ok"
+},
+{
+"i": 59,
+"esito": "refuso",
+"citazione": "Decreto del Presidente della Consiglio dei Ministri",
+"nota": "'della' per 'del'."
+},
+{
+"i": 60,
+"esito": "superato_salvato",
+"citazione": "e' abrogato il decreto del Presidente della Repubblica 23 dicembre 2005, n. 303",
+"nota": "Il comma abroga l'atto citato."
+},
+{
+"i": 61,
+"esito": "ok"
+},
+{
+"i": 62,
+"esito": "ok"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "refuso",
+"citazione": "delle Commissione tecniche di censimento",
+"nota": "Concordanza errata: 'Commissione' per 'Commissioni'."
+},
+{
+"i": 65,
+"esito": "ok"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "refuso",
+"citazione": "ai sensi all'articolo 326",
+"nota": "'ai sensi all'' per 'ai sensi dell''."
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "ok"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi dell'articolo 29 del decreto legislativo 30 giugno 2003, n. 196",
+"nota": "Articolo abrogato."
+},
+{
+"i": 72,
+"esito": "rinvio_abrogato",
+"citazione": "del Comitato di cui all'articolo 17 del decreto legislativo 6 settembre 1989, n. 322",
+"nota": "Articolo 17 abrogato (v. DPR 166/2010 art. 6 nel lotto)."
+},
+{
+"i": 73,
+"esito": "rinvio_abrogato",
+"citazione": "del Comitato di cui all'articolo 17 del decreto legislativo 6 settembre 1989, n. 322",
+"nota": "Articolo 17 abrogato (v. DPR 166/2010 art. 6 nel lotto)."
+},
+{
+"i": 74,
+"esito": "rinvio_abrogato",
+"citazione": "del Comitato di cui all'articolo 17 del medesimo decreto legislativo",
+"nota": "Articolo 17 del d.lgs. 322/1989 abrogato."
+},
+{
+"i": 75,
+"esito": "rinvio_abrogato",
+"citazione": "articoli 31 e seguenti del decreto legislativo 30 giugno 2003, n. 196",
+"nota": "Articoli abrogati."
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "refuso",
+"citazione": "di cui comma 1",
+"nota": "Manca 'al'."
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "ok"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "refuso",
+"citazione": "«tipo di veicolo per quanto riguarda",
+"nota": "Manca la chiusura delle virgolette dopo 'tipo di veicolo'."
+},
+{
+"i": 83,
+"esito": "da_verificare",
+"citazione": "decreto del Ministro delle infrastrutture e dei trasporti 2 maggio 2001, n. 277",
+"nota": "Lo stesso decreto e' altrove attribuito al Ministro dei trasporti e della navigazione; denominazione incoerente con la data."
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "refuso",
+"citazione": "di cui alla lettere a)",
+"nota": "Concordanza errata 'alla lettere'."
+},
+{
+"i": 89,
+"esito": "ok"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "ok"
+},
+{
+"i": 93,
+"esito": "ok"
+},
+{
+"i": 94,
+"esito": "ok"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "ok"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "superato_salvato",
+"citazione": "e' abrogato il decreto del Presidente della Repubblica 18 aprile 1994, n. 777",
+"nota": "Il comma abroga l'atto citato."
+},
+{
+"i": 100,
+"esito": "ok"
+},
+{
+"i": 101,
+"esito": "ok"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "ok"
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "ok"
+},
+{
+"i": 108,
+"esito": "ok"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "errore_banca_dati",
+"citazione": "--------------- Nota redazionale Il testo del presente articolo",
+"nota": "Nota redazionale inserita nel testo del comma."
+},
+{
+"i": 112,
+"esito": "refuso",
+"citazione": "del 9 luglio 2008. organismi",
+"nota": "Punto al posto della virgola."
+},
+{
+"i": 113,
+"esito": "ok"
+},
+{
+"i": 114,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 5 del decreto legislativo 12 aprile 2006, n.163",
+"nota": "Codice dei contratti 2006 abrogato."
+},
+{
+"i": 115,
+"esito": "ok"
+},
+{
+"i": 116,
+"esito": "ok"
+},
+{
+"i": 117,
+"esito": "ok"
+},
+{
+"i": 118,
+"esito": "superato_salvato",
+"citazione": "sono o restano abrogate le seguenti disposizioni",
+"nota": "Il comma abroga le disposizioni citate."
+},
+{
+"i": 119,
+"esito": "superato_salvato",
+"citazione": "si intendono riferiti al comma 1 dell'articolo 3 del presente regolamento",
+"nota": "Clausola di salvezza dei riferimenti."
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "rinvio_abrogato",
+"citazione": "in attuazione dell'articolo 23-bis del decreto-legge 25 giugno 2008, n. 112",
+"nota": "Articolo 23-bis abrogato."
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "ok"
+},
+{
+"i": 124,
+"esito": "ok"
+},
+{
+"i": 125,
+"esito": "ok"
+},
+{
+"i": 126,
+"esito": "ok"
+},
+{
+"i": 127,
+"esito": "ok"
+},
+{
+"i": 128,
+"esito": "rinvio_abrogato",
+"citazione": "le disposizioni di cui al decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Atto abrogato."
+},
+{
+"i": 129,
+"esito": "rinvio_abrogato",
+"citazione": "L'articolo 32, comma 3, del decreto legislativo 12 aprile 2006, n. 163",
+"nota": "Atto abrogato."
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "rinvio_abrogato",
+"citazione": "ai sensi dell'articolo 23-bis, comma 3",
+"nota": "Articolo 23-bis abrogato."
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "ok"
+},
+{
+"i": 134,
+"esito": "ok"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "ok"
+},
+{
+"i": 138,
+"esito": "ok"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "ok"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "superato_salvato",
+"citazione": "sono abrogati, nel decreto legislativo 6 settembre 1989, n. 322, l'articolo 16, comma 4, gli articoli 17 e 18",
+"nota": "Il comma abroga le norme citate."
+},
+{
+"i": 143,
+"esito": "ok"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "refuso",
+"citazione": "3.873.426, 75",
+"nota": "Spazio spurio nell'importo."
+},
+{
+"i": 148,
+"esito": "ok"
+},
+{
+"i": 149,
+"esito": "ok"
+},
+{
+"i": 150,
+"esito": "ok"
+},
+{
+"i": 151,
+"esito": "ok"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "ok"
+},
+{
+"i": 154,
+"esito": "ok"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "superato_salvato",
+"citazione": "sono abrogati: a) il decreto del Presidente della Repubblica 10 ottobre 1994, n. 645",
+"nota": "Il comma abroga gli atti citati."
+},
+{
+"i": 157,
+"esito": "ok"
+},
+{
+"i": 158,
+"esito": "refuso",
+"citazione": "come determinato, dalla Tabella C",
+"nota": "Virgola spuria."
+},
+{
+"i": 159,
+"esito": "ok"
+},
+{
+"i": 160,
+"esito": "ok"
+},
+{
+"i": 161,
+"esito": "ok"
+},
+{
+"i": 162,
+"esito": "ok"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "ok"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "ok"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "ok"
+},
+{
+"i": 173,
+"esito": "ok"
+},
+{
+"i": 174,
+"esito": "refuso",
+"citazione": "o per, un significativo",
+"nota": "Virgola spuria."
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "ok"
+},
+{
+"i": 178,
+"esito": "ok"
+},
+{
+"i": 179,
+"esito": "ok"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "ok"
+},
+{
+"i": 184,
+"esito": "superato_salvato",
+"citazione": "All'articolo 10 della legge 31 maggio 1965, n. 575",
+"nota": "Il comma modifica l'atto citato."
+},
+{
+"i": 185,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 10, comma 5-bis.2, della legge 31 maggio 1965, n. 575",
+"nota": "Legge 575/1965 abrogata."
+},
+{
+"i": 186,
+"esito": "refuso",
+"citazione": "di cui al del decreto legislativo",
+"nota": "'al del' doppia preposizione."
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "ok"
+},
+{
+"i": 189,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 16, comma 3, della legge 4 febbraio 2005, n. 11",
+"nota": "Legge 11/2005 abrogata."
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "rinvio_abrogato",
+"citazione": "articoli 1, 2 e 3 del decreto legislativo 19 novembre 2008, n. 194",
+"nota": "Atto abrogato."
+},
+{
+"i": 192,
+"esito": "refuso",
+"citazione": "- 1 Presso",
+"nota": "Manca il punto dopo il numero del comma."
+},
+{
+"i": 193,
+"esito": "ok"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "ok"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "superato_salvato",
+"citazione": "Il comma 5-bis dell'articolo 4 del decreto legislativo 25 luglio 1997, n. 250, e' soppresso",
+"nota": "Il comma sopprime la norma citata."
+},
+{
+"i": 198,
+"esito": "refuso",
+"citazione": "fatto salvo quanto stabilito del decreto legislativo",
+"nota": "'del' per 'dal'."
+},
+{
+"i": 199,
+"esito": "rinvio_abrogato",
+"citazione": "articolo 52 del decreto legislativo 19 agosto 2005, n. 214",
+"nota": "Atto abrogato."
+},
+{
+"i": 200,
+"esito": "ok"
+}
+]
+}

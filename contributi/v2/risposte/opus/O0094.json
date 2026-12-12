@@ -1,0 +1,976 @@
+{
+"risultati": [
+{
+"i": 1,
+"esito": "ok"
+},
+{
+"i": 2,
+"esito": "superato_salvato",
+"citazione": "Dalla stessa data resta abrogata la legge 4 aprile 1922, n. 419",
+"nota": "il comma stesso abroga le norme citate"
+},
+{
+"i": 3,
+"esito": "refuso",
+"citazione": "Casarano e Melissano (Lecco)",
+"nota": "Casarano e Melissano sono in provincia di Lecce, non Lecco"
+},
+{
+"i": 4,
+"esito": "refuso",
+"citazione": "in occasione della legge 4 ottobre 1920, n. 1447",
+"nota": "formula attesa 'in esecuzione della legge'"
+},
+{
+"i": 5,
+"esito": "ok"
+},
+{
+"i": 6,
+"esito": "ok"
+},
+{
+"i": 7,
+"esito": "ok"
+},
+{
+"i": 8,
+"esito": "ok"
+},
+{
+"i": 9,
+"esito": "superato_salvato",
+"citazione": "viene abrogato il R. decreto 6 maggio 1923, n. 1090",
+"nota": "il comma stesso abroga il decreto citato"
+},
+{
+"i": 10,
+"esito": "ok"
+},
+{
+"i": 11,
+"esito": "ok"
+},
+{
+"i": 12,
+"esito": "ok"
+},
+{
+"i": 13,
+"esito": "ok"
+},
+{
+"i": 14,
+"esito": "ok"
+},
+{
+"i": 15,
+"esito": "ok"
+},
+{
+"i": 16,
+"esito": "ok"
+},
+{
+"i": 17,
+"esito": "ok"
+},
+{
+"i": 18,
+"esito": "ok"
+},
+{
+"i": 19,
+"esito": "ok"
+},
+{
+"i": 20,
+"esito": "ok"
+},
+{
+"i": 21,
+"esito": "ok"
+},
+{
+"i": 22,
+"esito": "ok"
+},
+{
+"i": 23,
+"esito": "superato_salvato",
+"citazione": "l'articolo 2 del decreto del Presidente della Repubblica 1 dicembre 1999, n. 477, con le seguenti modificazioni",
+"nota": "il comma modifica la norma poi abrogata"
+},
+{
+"i": 24,
+"esito": "superato_salvato",
+"citazione": "All'articolo 6 del decreto del Presidente della Repubblica 1 dicembre 1999, n. 477, dopo il comma 2, e' aggiunto",
+"nota": "novella della norma poi abrogata"
+},
+{
+"i": 25,
+"esito": "superato_salvato",
+"citazione": "viene revocato il R. decreto 30 novembre 1911, n. 1329",
+"nota": "il comma revoca il decreto citato"
+},
+{
+"i": 26,
+"esito": "ok"
+},
+{
+"i": 27,
+"esito": "ok"
+},
+{
+"i": 28,
+"esito": "superato_salvato",
+"citazione": "viene modificato il R. decreto del 18 gennaio 1934, n. 544",
+"nota": "il comma modifica il decreto citato"
+},
+{
+"i": 29,
+"esito": "refuso",
+"citazione": "Cappella del Terzo Ordine in tossiccia (Teramo)",
+"nota": "nome del comune storpiato e minuscolo (Tossicia)"
+},
+{
+"i": 30,
+"esito": "superato_salvato",
+"citazione": "in sostituzione di quello approvato con R. decreto 8 luglio 1929, n. 1780",
+"nota": "sostituzione dello statuto approvato con il decreto citato"
+},
+{
+"i": 31,
+"esito": "refuso",
+"citazione": "Comitato do1 Ministri",
+"nota": "'do1' per 'dei'"
+},
+{
+"i": 32,
+"esito": "ok"
+},
+{
+"i": 33,
+"esito": "errore_data",
+"citazione": "R. decreto 23 marzo 1939",
+"nota": "l'atto e' del 25 marzo 1939"
+},
+{
+"i": 34,
+"esito": "refuso",
+"citazione": "rate mensili corrispondenti ai sensi del calendario",
+"nota": "atteso 'ai mesi del calendario' (cfr. formula parallela)"
+},
+{
+"i": 35,
+"esito": "ok"
+},
+{
+"i": 36,
+"esito": "ok"
+},
+{
+"i": 37,
+"esito": "ok"
+},
+{
+"i": 38,
+"esito": "ok"
+},
+{
+"i": 39,
+"esito": "ok"
+},
+{
+"i": 40,
+"esito": "ok"
+},
+{
+"i": 41,
+"esito": "superato_salvato",
+"citazione": "approvato con R. Decreto 3 dicembre 1940, n. 1982, viene sostituito",
+"nota": "sostituzione dello statuto approvato col decreto citato"
+},
+{
+"i": 42,
+"esito": "refuso",
+"citazione": "Ministro per la pubblica, istruzione",
+"nota": "virgola spuria (anche 'Accademia, nazionale')"
+},
+{
+"i": 43,
+"esito": "refuso",
+"citazione": "che appartengono al personale statale e sono dipendenti dalle province",
+"nota": "congiunzione incoerente: non si puo' essere personale statale e dipendente provinciale insieme"
+},
+{
+"i": 44,
+"esito": "ok"
+},
+{
+"i": 45,
+"esito": "ok"
+},
+{
+"i": 46,
+"esito": "ok"
+},
+{
+"i": 47,
+"esito": "ok"
+},
+{
+"i": 48,
+"esito": "refuso",
+"citazione": "Registrato alla Corte del conti",
+"nota": "'del' per 'dei'"
+},
+{
+"i": 49,
+"esito": "ok"
+},
+{
+"i": 50,
+"esito": "ok"
+},
+{
+"i": 51,
+"esito": "ok"
+},
+{
+"i": 52,
+"esito": "refuso",
+"citazione": "10° aprile 1947, n. 261",
+"nota": "segno di grado spurio nella data"
+},
+{
+"i": 53,
+"esito": "ok"
+},
+{
+"i": 54,
+"esito": "ok"
+},
+{
+"i": 55,
+"esito": "refuso",
+"citazione": "per ogni, singola ditta",
+"nota": "virgola spuria"
+},
+{
+"i": 56,
+"esito": "superato_salvato",
+"citazione": "vengono apportate alcune modificazioni allo statuto organico",
+"nota": "modifica dello statuto approvato con il decreto citato"
+},
+{
+"i": 57,
+"esito": "ok"
+},
+{
+"i": 58,
+"esito": "superato_salvato",
+"citazione": "che sostituisce, a tutti gli effetti, quello approvato con regio decreto 6 febbraio 1942, n. 157",
+"nota": "sostituzione dello statuto"
+},
+{
+"i": 59,
+"esito": "refuso",
+"citazione": "in titoli di Consolidato 5%, gia' accettate",
+"nota": "concordanza errata: la donazione gia' accettata"
+},
+{
+"i": 60,
+"esito": "ok"
+},
+{
+"i": 61,
+"esito": "refuso",
+"citazione": "3 agostu 1949",
+"nota": "'agostu' per 'agosto'"
+},
+{
+"i": 62,
+"esito": "superato_salvato",
+"citazione": "approvato con regio decreto 13 maggio 1940, n. 1439, viene sostituito",
+"nota": "sostituzione di articolo dello statuto"
+},
+{
+"i": 63,
+"esito": "ok"
+},
+{
+"i": 64,
+"esito": "ok"
+},
+{
+"i": 65,
+"esito": "superato_salvato",
+"citazione": "approvato con regio decreto 8 settembre 1939, n. 1543, viene abrogato",
+"nota": "il comma abroga lo statuto citato"
+},
+{
+"i": 66,
+"esito": "ok"
+},
+{
+"i": 67,
+"esito": "ok"
+},
+{
+"i": 68,
+"esito": "ok"
+},
+{
+"i": 69,
+"esito": "refuso",
+"citazione": "ag1i articoli",
+"nota": "cifra 1 al posto della l"
+},
+{
+"i": 70,
+"esito": "ok"
+},
+{
+"i": 71,
+"esito": "ok"
+},
+{
+"i": 72,
+"esito": "ok"
+},
+{
+"i": 73,
+"esito": "ok"
+},
+{
+"i": 74,
+"esito": "ok"
+},
+{
+"i": 75,
+"esito": "ok"
+},
+{
+"i": 76,
+"esito": "ok"
+},
+{
+"i": 77,
+"esito": "ok"
+},
+{
+"i": 78,
+"esito": "ok"
+},
+{
+"i": 79,
+"esito": "ok"
+},
+{
+"i": 80,
+"esito": "refuso",
+"citazione": "decreto-1egge",
+"nota": "cifra 1 al posto della l"
+},
+{
+"i": 81,
+"esito": "ok"
+},
+{
+"i": 82,
+"esito": "ok"
+},
+{
+"i": 83,
+"esito": "ok"
+},
+{
+"i": 84,
+"esito": "ok"
+},
+{
+"i": 85,
+"esito": "ok"
+},
+{
+"i": 86,
+"esito": "ok"
+},
+{
+"i": 87,
+"esito": "ok"
+},
+{
+"i": 88,
+"esito": "ok"
+},
+{
+"i": 89,
+"esito": "errore_data",
+"citazione": "si applicano a decorrere dal 1° gennaio 2001",
+"nota": "decorrenza anteriore alla norma richiamata del 2003"
+},
+{
+"i": 90,
+"esito": "ok"
+},
+{
+"i": 91,
+"esito": "ok"
+},
+{
+"i": 92,
+"esito": "superato_salvato",
+"citazione": "viene sostituito l'art. 3 dello statuto organico",
+"nota": "sostituzione di articolo dello statuto approvato con decreti abrogati"
+},
+{
+"i": 93,
+"esito": "superato_salvato",
+"citazione": "viene sostituito l'art. 4 dello statuto organico",
+"nota": "sostituzione di articolo dello statuto"
+},
+{
+"i": 94,
+"esito": "errore_data",
+"citazione": "Decreto del Presidente della Repubblica 20 aprile 1950",
+"nota": "l'atto e' del 29 aprile 1950 (anche 'viene autorizza')"
+},
+{
+"i": 95,
+"esito": "ok"
+},
+{
+"i": 96,
+"esito": "ok"
+},
+{
+"i": 97,
+"esito": "superato_salvato",
+"citazione": "vengono apportate modifiche al testo dell'art. 4 dello statuto",
+"nota": "modifica dello statuto approvato con il decreto citato"
+},
+{
+"i": 98,
+"esito": "ok"
+},
+{
+"i": 99,
+"esito": "superato_salvato",
+"citazione": "abrogando quello precedentemente approvato con regio decreto 18 gennaio 1934, n. 279",
+"nota": "il comma abroga lo statuto citato"
+},
+{
+"i": 100,
+"esito": "superato_salvato",
+"citazione": "viene apportata una modificazione all'art. 2 dello statuto",
+"nota": "modifica dello statuto"
+},
+{
+"i": 101,
+"esito": "refuso",
+"citazione": "vengono asportate modificazioni",
+"nota": "'asportate' per 'apportate' (anche 'gente dell'aula' per 'dell'aria')"
+},
+{
+"i": 102,
+"esito": "ok"
+},
+{
+"i": 103,
+"esito": "superato_salvato",
+"citazione": "viene trasformata in",
+"nota": "trasformazione della fondazione istituita col decreto citato"
+},
+{
+"i": 104,
+"esito": "ok"
+},
+{
+"i": 105,
+"esito": "ok"
+},
+{
+"i": 106,
+"esito": "ok"
+},
+{
+"i": 107,
+"esito": "superato_salvato",
+"citazione": "vengono rettificate le dichiarazioni di zona di endemia malarica",
+"nota": "rettifica dei decreti citati"
+},
+{
+"i": 108,
+"esito": "superato_salvato",
+"citazione": "ne viene abrogato il precedente statuto approvato con regio decreto 3 agosto 1930, n. 1223",
+"nota": "abrogazione dello statuto citato"
+},
+{
+"i": 109,
+"esito": "ok"
+},
+{
+"i": 110,
+"esito": "ok"
+},
+{
+"i": 111,
+"esito": "superato_salvato",
+"citazione": "vengono sostituiti gli articoli 13 e 17 dello statuto",
+"nota": "sostituzione di articoli dello statuto"
+},
+{
+"i": 112,
+"esito": "ok"
+},
+{
+"i": 113,
+"esito": "superato_salvato",
+"citazione": "viene revocata la dichiarazione di zona di endemia malarica contenuta nel regio decreto 1 agosto 1904, n. 477",
+"nota": "revoca del decreto citato"
+},
+{
+"i": 114,
+"esito": "superato_salvato",
+"citazione": "viene revocata la dichiarazione di zona di endemia malarica contenuta nel regio decreto 1 giugno 1905, n. 315",
+"nota": "revoca del decreto citato"
+},
+{
+"i": 115,
+"esito": "superato_salvato",
+"citazione": "viene revocata la dichiarazione di zona di endemia malarica, contenuta nel regio decreto 1 agosto 1904, n. 477",
+"nota": "revoca del decreto citato"
+},
+{
+"i": 116,
+"esito": "refuso",
+"citazione": "Registrato atta Corte dei conti",
+"nota": "'atta' per 'alla'"
+},
+{
+"i": 117,
+"esito": "superato_salvato",
+"citazione": "viene revocata la dichiarazione di zona di endemia malarica contenuta nel regio decreto 1 agosto 1904, n. 477",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 118,
+"esito": "superato_salvato",
+"citazione": "viene rettificata la dichiarazione di zona di endemia malarica",
+"nota": "rettifica dei decreti citati"
+},
+{
+"i": 119,
+"esito": "superato_salvato",
+"citazione": "vengono rettificate le dichiarazioni di zona di endemia malarica",
+"nota": "rettifica dei decreti citati"
+},
+{
+"i": 120,
+"esito": "ok"
+},
+{
+"i": 121,
+"esito": "refuso",
+"citazione": "Accademia lingustica di belle arti",
+"nota": "'lingustica' per 'ligustica'"
+},
+{
+"i": 122,
+"esito": "ok"
+},
+{
+"i": 123,
+"esito": "refuso",
+"citazione": "viene autorizzata, ad accettare",
+"nota": "virgola spuria"
+},
+{
+"i": 124,
+"esito": "refuso",
+"citazione": "viene revocata la dichiarazioni",
+"nota": "concordanza errata"
+},
+{
+"i": 125,
+"esito": "superato_salvato",
+"citazione": "sono revocate le dichiarazioni di endemia malarica",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 126,
+"esito": "superato_salvato",
+"citazione": "sono revocati i regi decreti",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 127,
+"esito": "superato_salvato",
+"citazione": "vengono revocate le dichiarazioni di zona di endemia malarica",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 128,
+"esito": "ok"
+},
+{
+"i": 129,
+"esito": "ok"
+},
+{
+"i": 130,
+"esito": "ok"
+},
+{
+"i": 131,
+"esito": "ok"
+},
+{
+"i": 132,
+"esito": "ok"
+},
+{
+"i": 133,
+"esito": "superato_salvato",
+"citazione": "vengono revocate le dichiarazioni di zona di endemia malarica",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 134,
+"esito": "refuso",
+"citazione": "maturita scientifica",
+"nota": "manca l'accento/apostrofo: 'maturita''"
+},
+{
+"i": 135,
+"esito": "ok"
+},
+{
+"i": 136,
+"esito": "ok"
+},
+{
+"i": 137,
+"esito": "refuso",
+"citazione": "Consiglio del Ministri",
+"nota": "'del' per 'dei'"
+},
+{
+"i": 138,
+"esito": "refuso",
+"citazione": "silla proposta",
+"nota": "'silla' per 'sulla'"
+},
+{
+"i": 139,
+"esito": "ok"
+},
+{
+"i": 140,
+"esito": "refuso",
+"citazione": "Registrato alla Corte del conti",
+"nota": "'del' per 'dei'"
+},
+{
+"i": 141,
+"esito": "ok"
+},
+{
+"i": 142,
+"esito": "superato_salvato",
+"citazione": "viene sostituito l'art. 6 dello statuto organico",
+"nota": "sostituzione di articolo dello statuto"
+},
+{
+"i": 143,
+"esito": "refuso",
+"citazione": "del l'art. 5",
+"nota": "spazio spurio che spezza 'dell'art.'"
+},
+{
+"i": 144,
+"esito": "ok"
+},
+{
+"i": 145,
+"esito": "ok"
+},
+{
+"i": 146,
+"esito": "ok"
+},
+{
+"i": 147,
+"esito": "ok"
+},
+{
+"i": 148,
+"esito": "superato_salvato",
+"citazione": "viene abrogato ed in sostituzione di esso viene approvato il nuovo statuto",
+"nota": "abrogazione dello statuto citato"
+},
+{
+"i": 149,
+"esito": "superato_salvato",
+"citazione": "sono revocate",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 150,
+"esito": "superato_salvato",
+"citazione": "sono abrogati e sostituiti",
+"nota": "abrogazione e sostituzione di articoli dello statuto"
+},
+{
+"i": 151,
+"esito": "refuso",
+"citazione": "ing, Giovanni Canesi",
+"nota": "virgola al posto del punto"
+},
+{
+"i": 152,
+"esito": "ok"
+},
+{
+"i": 153,
+"esito": "refuso",
+"citazione": "comuni a, mazzi",
+"nota": "virgola spuria"
+},
+{
+"i": 154,
+"esito": "refuso",
+"citazione": "I comma primo e secondo",
+"nota": "'comma' per 'commi'"
+},
+{
+"i": 155,
+"esito": "ok"
+},
+{
+"i": 156,
+"esito": "ok"
+},
+{
+"i": 157,
+"esito": "superato_salvato",
+"citazione": "viene abrogato ed in sua vece viene approvato lo statuto",
+"nota": "abrogazione dello statuto citato"
+},
+{
+"i": 158,
+"esito": "refuso",
+"citazione": "Ministro per il lavoro e di previdenza sociale",
+"nota": "'di' per 'la'"
+},
+{
+"i": 159,
+"esito": "rinvio_sbagliato",
+"citazione": "lettera o) dell'art. 1",
+"nota": "rinvio a una lettera o) improbabile nell'art. 1"
+},
+{
+"i": 160,
+"esito": "refuso",
+"citazione": "dell'Istituto predetta",
+"nota": "concordanza errata"
+},
+{
+"i": 161,
+"esito": "refuso",
+"citazione": "sulla proposta dei Ministro",
+"nota": "'dei' per 'del'"
+},
+{
+"i": 162,
+"esito": "refuso",
+"citazione": "dil testo unico",
+"nota": "'dil' per 'del'"
+},
+{
+"i": 163,
+"esito": "ok"
+},
+{
+"i": 164,
+"esito": "ok"
+},
+{
+"i": 165,
+"esito": "ok"
+},
+{
+"i": 166,
+"esito": "ok"
+},
+{
+"i": 167,
+"esito": "superato_salvato",
+"citazione": "vengono revocate le dichiarazioni di zona di endemia malarica",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 168,
+"esito": "ok"
+},
+{
+"i": 169,
+"esito": "refuso",
+"citazione": "Registrato alla Corte del conti",
+"nota": "'del' per 'dei'"
+},
+{
+"i": 170,
+"esito": "ok"
+},
+{
+"i": 171,
+"esito": "ok"
+},
+{
+"i": 172,
+"esito": "refuso",
+"citazione": "sia nazionali chic di importazione",
+"nota": "'chic' per 'che'"
+},
+{
+"i": 173,
+"esito": "numerazione",
+"citazione": "5) di copertura",
+"nota": "lettera d) numerata come 5)"
+},
+{
+"i": 174,
+"esito": "superato_salvato",
+"citazione": "viene rettificata la dichiarazione di zona di endemia malarica",
+"nota": "rettifica del decreto citato"
+},
+{
+"i": 175,
+"esito": "ok"
+},
+{
+"i": 176,
+"esito": "ok"
+},
+{
+"i": 177,
+"esito": "refuso",
+"citazione": "Scuola secondaria, statale",
+"nota": "virgola spuria"
+},
+{
+"i": 178,
+"esito": "superato_salvato",
+"citazione": "viene abrogato e sostituito lo statuto",
+"nota": "abrogazione dello statuto"
+},
+{
+"i": 179,
+"esito": "superato_salvato",
+"citazione": "sono revocate",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 180,
+"esito": "ok"
+},
+{
+"i": 181,
+"esito": "ok"
+},
+{
+"i": 182,
+"esito": "ok"
+},
+{
+"i": 183,
+"esito": "superato_salvato",
+"citazione": "vengono revocate le dichiarazioni di zona di endemia malarica",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 184,
+"esito": "ok"
+},
+{
+"i": 185,
+"esito": "ok"
+},
+{
+"i": 186,
+"esito": "ok"
+},
+{
+"i": 187,
+"esito": "ok"
+},
+{
+"i": 188,
+"esito": "superato_salvato",
+"citazione": "sono revocate",
+"nota": "revoca dei decreti citati"
+},
+{
+"i": 189,
+"esito": "ok"
+},
+{
+"i": 190,
+"esito": "ok"
+},
+{
+"i": 191,
+"esito": "ok"
+},
+{
+"i": 192,
+"esito": "refuso",
+"citazione": "Ministro per agricoltura",
+"nota": "manca l'articolo 'l''"
+},
+{
+"i": 193,
+"esito": "refuso",
+"citazione": "ne vie approvato",
+"nota": "'vie' per 'viene'"
+},
+{
+"i": 194,
+"esito": "ok"
+},
+{
+"i": 195,
+"esito": "superato_salvato",
+"citazione": "viene modificato",
+"nota": "modifica dello statuto approvato con il decreto citato"
+},
+{
+"i": 196,
+"esito": "ok"
+},
+{
+"i": 197,
+"esito": "ok"
+},
+{
+"i": 198,
+"esito": "ok"
+},
+{
+"i": 199,
+"esito": "refuso",
+"citazione": "lo statuto della, Fondazione",
+"nota": "virgola spuria"
+},
+{
+"i": 200,
+"esito": "refuso",
+"citazione": "Ginigiano",
+"nota": "'Ginigiano' per 'Cinigiano'"
+}
+]
+}
