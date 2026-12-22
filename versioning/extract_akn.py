@@ -39,7 +39,11 @@ NIR_URN_RE = re.compile(
     r"urn:nir:[^:]+:([^:]+):(\d{4}-\d{2}-\d{2});([^#;]+)",
     re.IGNORECASE,
 )
-AGGIORNAMENTO_RE = re.compile(r"^-*\s*AGGIORNAMENTO\s*\(\d+\)", re.IGNORECASE)
+AGGIORNAMENTO_RE = re.compile(r"^-*\s*AGGIORNAMENTO\s*\(\d+[a-z]?\)", re.IGNORECASE)
+# Nota AGGIORNAMENTO dentro un nodo (a inizio testo o dopo una riga di trattini): da li in poi e redazionale
+_AGGIORNAMENTO_TAIL_RE = re.compile(
+    r"(?:^|\s)(?:-{3,}\s*)?AGGIORNAMENTO\s*\(\d+[a-z]?\).*$", re.DOTALL
+)
 HEADING_PAREN_RE = re.compile(r"^\s*(?:Art\.\s*[\w\-]+\.?\s*)?(\([^)]{2,180}\))", re.IGNORECASE)
 ART_NUM_PREFIX_RE = re.compile(r"^\s*(Art(?:icolo)?\.?\s*[\d]+(?:-[a-z]+)?\.?)", re.IGNORECASE)
 
@@ -144,7 +148,9 @@ def _clean_ws(value: str) -> str:
 _SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:!?)\]])")
 _SPACE_AFTER_OPEN_RE = re.compile(r"([(\[])\s+")
 # Rimando a nota in coda al nodo dopo la fine di un periodo: "civico. ((24))", "moglie. 355", "2026. (22)"
-_TRAILING_NOTE_ANCHOR_RE = re.compile(r"(?P<word>[\w')\]»]+)(?P<punct>[.;:])\s*\(*\s*\d{1,4}\s*\)*\s*$", re.UNICODE)
+_TRAILING_NOTE_ANCHOR_RE = re.compile(
+    r"(?P<word>[\w')\]»]+)(?P<punct>[.;:])(?P<anchors>(?:\s*\(*\s*\d{1,4}[a-z]?\s*\)*)+)\s*$", re.UNICODE
+)
 # Le "Note all'art. N:" di Normattiva sono redazionali: si taglia da li alla fine del nodo
 _NOTE_ALL_ART_RE = re.compile(r"(?:^|\s)Not[ae]\s+all'art(?:icolo|\.)?\s*[\w\-]+\s*:.*$", re.DOTALL)
 _NBSP_RE = re.compile(r"[\u00a0\u2007\u202f\u200b]")
@@ -167,9 +173,12 @@ def _strip_trailing_note_anchor(text: str) -> str:
     m = _TRAILING_NOTE_ANCHOR_RE.search(text)
     if not m:
         return text
+    anchors = m.group("anchors")
+    # Piu rimandi in fila ("(65) 91") o un rimando fra parentesi sono sempre note
+    sure_note = "(" in anchors or len(re.findall(r"\d+", anchors)) > 1
     # "dell'art." -> "art": conta la parola dopo l'ultimo apostrofo
     word = m.group("word").strip("')]»").split("'")[-1]
-    if not (len(word) >= 5 or re.fullmatch(r"\d{4}", word)):
+    if not (sure_note or len(word) >= 5 or re.fullmatch(r"\d{4}", word)):
         return text
     return text[: m.start("punct") + 1].rstrip()
 
@@ -229,6 +238,7 @@ def clean_node_text(value: str) -> str:
     """Testo normativo di un nodo: marcatori, note redazionali e rimandi a nota rimossi."""
     text = strip_editorial_markers(value)
     text = _NOTE_ALL_ART_RE.sub("", text).strip()
+    text = _AGGIORNAMENTO_TAIL_RE.sub("", text).strip()
     return _strip_trailing_note_anchor(text)
 
 
@@ -488,6 +498,12 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
     editorial_notes_count = 0
 
     def add_node(node_key: str, eid: str, node_type: str, num: str, heading: str, text: str) -> None:
+        cleaned = clean_node_text(text)
+        # Un comma o una lettera fatti solo di note redazionali non sono testo normativo
+        if node_type != "article" and text.strip() and not cleaned and _AGGIORNAMENTO_TAIL_RE.search(
+            strip_editorial_markers(text)
+        ):
+            return
         base_key = node_key
         count = seen_keys.get(base_key, 0)
         seen_keys[base_key] = count + 1
@@ -499,7 +515,7 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
                 node_type=node_type,
                 num=strip_editorial_markers(num),
                 heading=strip_editorial_markers(heading),
-                text=clean_node_text(text),
+                text=cleaned,
                 position=len(nodes),
             )
         )

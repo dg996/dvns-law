@@ -116,6 +116,23 @@ class NormalizationTests(unittest.TestCase):
         p = parse_akn_bytes(_xml("<hcontainer><content><p>Vittorio Emanuele III dispone quanto segue.</p></content></hcontainer>"))
         self.assertEqual([(n.node_key, n.text) for n in p.nodes], [("body_text", "Vittorio Emanuele III dispone quanto segue.")])
 
+    def test_aggiornamento_notes_inside_body_nodes_removed(self) -> None:
+        # Run v3, Q19: 14.234 nodi con note AGGIORNAMENTO nel corpo dell'atto o in coda agli allegati
+        self.assertEqual(clean_node_text(
+            "partire. 1 ------------ AGGIORNAMENTO (1) La Corte Costituzionale ha dichiarato"), "partire.")
+        self.assertEqual(clean_node_text(
+            "secondo comma. 171 --------------- AGGIORNAMENTO (113a) Il D.L. 14 marzo 2005"), "secondo comma.")
+        self.assertEqual(clean_node_text("cita l'AGGIORNAMENTO del catasto"), "cita l'AGGIORNAMENTO del catasto")
+        nota = "<paragraph><content><p>--------------- AGGIORNAMENTO (28) La L. 30 dicembre 1991, n. 413 ha disposto.</p></content></paragraph>"
+        p = parse_akn_bytes(_xml(_art("Testo del comma.") .replace("</article>", nota + "</article>")))
+        self.assertEqual([n.text for n in p.nodes if n.node_type == "paragraph"], ["Testo del comma."])
+
+    def test_trailing_note_anchor_sequences_removed(self) -> None:
+        # Run v3, campione 9: "comma 6. (65) 91" -> "comma 6. (65) (91)" era l'unico cambiamento
+        self.assertEqual(clean_node_text("fissate dal comma 6. (65) 91"), "fissate dal comma 6.")
+        self.assertEqual(clean_node_text("fissate dal comma 6. (65) (91)"), "fissate dal comma 6.")
+        self.assertEqual(clean_node_text("ai sensi dell'art. 3"), "ai sensi dell'art. 3")
+
     def test_html_error_page_is_an_error_not_an_empty_act(self) -> None:
         with self.assertRaises(ValueError):
             parse_akn_bytes(b"<html><body>Servizio non disponibile</body></html>")
