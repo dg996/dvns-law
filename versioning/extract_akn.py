@@ -145,12 +145,16 @@ def _clean_ws(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
-_SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:!?)\]])")
+_SPACE_BEFORE_PUNCT_RE = re.compile(r"(?<!\s)\s+([,.;:!?)\]])")
 _SPACE_AFTER_OPEN_RE = re.compile(r"([(\[])\s+")
 # Rimando a nota in coda al nodo dopo la fine di un periodo: "civico. ((24))", "moglie. 355", "2026. (22)"
+# Ogni rimando ha una sola lettura possibile: il numero non puo essere spezzato ((?!\d)), le parentesi sono
+# al massimo una per lato e i rimandi sono al massimo 4. Cosi il tempo resta lineare anche su testi tabellari
+# pieni di numeri (con la versione precedente un allegato con "51129 51129 51646" bloccava il worker).
 _TRAILING_NOTE_ANCHOR_RE = re.compile(
-    r"(?P<word>[\w')\]»]+)(?P<punct>[.;:])(?P<anchors>(?:\s*\(*\s*\d{1,4}[a-z]?\s*\)*)+)\s*$", re.UNICODE
+    r"(?<![\w')\]»])(?P<word>[\w')\]»]{1,60})(?P<punct>[.;:])(?P<anchors>(?:\s*\(?\d{1,4}(?!\d)[a-z]?\)?){1,4})\s*$", re.UNICODE
 )
+_ANCHOR_TAIL_CHARS = 120
 # Le "Note all'art. N:" di Normattiva sono redazionali: si taglia da li alla fine del nodo
 _NOTE_ALL_ART_RE = re.compile(r"(?:^|\s)Not[ae]\s+all'art(?:icolo|\.)?\s*[\w\-]+\s*:.*$", re.DOTALL)
 _NBSP_RE = re.compile(r"[\u00a0\u2007\u202f\u200b]")
@@ -170,7 +174,9 @@ def _strip_trailing_note_anchor(text: str) -> str:
     Per non toccare abbreviazioni come "n. 5" o "art. 3" la parola prima del punto
     deve avere almeno 5 caratteri oppure essere un anno a 4 cifre.
     """
-    m = _TRAILING_NOTE_ANCHOR_RE.search(text)
+    # Il rimando sta in coda: basta guardare gli ultimi caratteri (costo costante anche su allegati enormi)
+    offset = max(0, len(text) - _ANCHOR_TAIL_CHARS)
+    m = _TRAILING_NOTE_ANCHOR_RE.search(text, offset)
     if not m:
         return text
     anchors = m.group("anchors")

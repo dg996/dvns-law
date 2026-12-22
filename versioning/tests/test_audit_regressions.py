@@ -133,6 +133,35 @@ class NormalizationTests(unittest.TestCase):
         self.assertEqual(clean_node_text("fissate dal comma 6. (65) (91)"), "fissate dal comma 6.")
         self.assertEqual(clean_node_text("ai sensi dell'art. 3"), "ai sensi dell'art. 3")
 
+    def test_regexes_stay_linear_on_adversarial_text(self) -> None:
+        # Run v4: _TRAILING_NOTE_ANCHOR_RE andava in backtracking esponenziale sulle tabelle numeriche
+        # di 001G0509 ("cap. 7421) 51129 51129 51646 - - 3 Legge n.") e bloccava tutti i worker
+        import re as _re
+        import time as _time
+
+        import versioning.diff_engine as _de
+        import versioning.extract_akn as _ea
+
+        grok = "Fondo incentivi alle imprese cap. 7421) " + "51129 " * 300 + "- - 3 Legge n. "
+        t0 = _time.perf_counter()
+        self.assertEqual(clean_node_text(grok), clean_node_text(grok))
+        p = parse_akn_bytes(_xml(_art(grok * 20)))
+        self.assertEqual(len(p.nodes), 2)
+        self.assertLess(_time.perf_counter() - t0, 2.0)
+
+        units = ["51129 ", "1 ", "(1) ", "((", "))", ". ", "1.", "--- ", "'", "  ", " ,", "( ", "x" * 200 + ". "]
+        for mod in (_ea, _de):
+            for name, pat in vars(mod).items():
+                if not isinstance(pat, _re.Pattern):
+                    continue
+                for u in units:
+                    for tail in ("", " -", ". 12"):
+                        text = "parola. " + u * 3000 + tail
+                        t0 = _time.perf_counter()
+                        pat.search(text)
+                        pat.sub("", text)
+                        self.assertLess(_time.perf_counter() - t0, 0.5, f"{mod.__name__}.{name} lenta su {u!r}")
+
     def test_html_error_page_is_an_error_not_an_empty_act(self) -> None:
         with self.assertRaises(ValueError):
             parse_akn_bytes(b"<html><body>Servizio non disponibile</body></html>")
