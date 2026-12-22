@@ -39,10 +39,15 @@ NIR_URN_RE = re.compile(
     r"urn:nir:[^:]+:([^:]+):(\d{4}-\d{2}-\d{2});([^#;]+)",
     re.IGNORECASE,
 )
-AGGIORNAMENTO_RE = re.compile(r"^-*\s*AGGIORNAMENTO\s*\(\d+[a-z]?\)", re.IGNORECASE)
+AGGIORNAMENTO_RE = re.compile(r"^-*\s*AGGIORNAMENTO\s*\(\d+[a-zA-Z]?\)", re.IGNORECASE)
 # Nota AGGIORNAMENTO dentro un nodo (a inizio testo o dopo una riga di trattini): da li in poi e redazionale
 _AGGIORNAMENTO_TAIL_RE = re.compile(
-    r"(?:^|\s)(?:-{3,}\s*)?AGGIORNAMENTO\s*\(\d+[a-z]?\).*$", re.DOTALL
+    # maiuscolo da solo, o in qualsiasi forma dopo la riga di trattini ("--- Aggiornamento (89)"); numero
+    # con lettera minuscola o maiuscola ("(113a)", "(15A)"). "aggiornamento (di seguito ...)" resta testo.
+    # In coda anche l'avvertenza redazionale standard sulle note.
+    r"(?:^|\s)(?:(?:-{3,}\s*)?AGGIORNAMENTO|-{3,}\s*[Aa]ggiornamento)\s*\(\d+[a-zA-Z]?\).*$"
+    r"|(?:^|\s)Avvertenza:\s*Il testo delle note qui pubblicato.*$",
+    re.DOTALL,
 )
 HEADING_PAREN_RE = re.compile(r"^\s*(?:Art\.\s*[\w\-]+\.?\s*)?(\([^)]{2,180}\))", re.IGNORECASE)
 ART_NUM_PREFIX_RE = re.compile(r"^\s*(Art(?:icolo)?\.?\s*[\d]+(?:-[a-z]+)?\.?)", re.IGNORECASE)

@@ -123,6 +123,14 @@ class NormalizationTests(unittest.TestCase):
         self.assertEqual(clean_node_text(
             "secondo comma. 171 --------------- AGGIORNAMENTO (113a) Il D.L. 14 marzo 2005"), "secondo comma.")
         self.assertEqual(clean_node_text("cita l'AGGIORNAMENTO del catasto"), "cita l'AGGIORNAMENTO del catasto")
+        # Run v4b, residui di Q19: minuscolo dopo i trattini, lettera maiuscola, avvertenza sulle note
+        self.assertEqual(clean_node_text(
+            "non riconoscibili. --------------- Aggiornamento (89) Il D.L. 13 giugno 2023"), "non riconoscibili.")
+        self.assertEqual(clean_node_text("annuale. ---------------- AGGIORNAMENTO (15A) Il D.P.R."), "annuale.")
+        self.assertEqual(clean_node_text(
+            "n. 537. Avvertenza: Il testo delle note qui pubblicato e' stato redatto"), "n. 537.")
+        legit = "addestramento e aggiornamento (di seguito istituti di istruzione) di cui"
+        self.assertEqual(clean_node_text(legit), legit)
         nota = "<paragraph><content><p>--------------- AGGIORNAMENTO (28) La L. 30 dicembre 1991, n. 413 ha disposto.</p></content></paragraph>"
         p = parse_akn_bytes(_xml(_art("Testo del comma.") .replace("</article>", nota + "</article>")))
         self.assertEqual([n.text for n in p.nodes if n.node_type == "paragraph"], ["Testo del comma."])
