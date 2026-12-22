@@ -22,6 +22,8 @@ from .diff_engine import (
     StoredNode,
     build_act_history,
     build_inverse_index,
+    digest_sequence,
+    reconstruct_previous_order,
 )
 from .extract_akn import (
     VersionIndexEntry,
@@ -69,7 +71,11 @@ CREATE TABLE IF NOT EXISTS law_acts (
   tipo TEXT NOT NULL DEFAULT '',
   data_atto TEXT,
   gu_date TEXT,
-  titolo TEXT NOT NULL DEFAULT ''
+  titolo TEXT NOT NULL DEFAULT '',
+  -- ok | partial (una versione intermedia illeggibile) | stale_current (ultima versione illeggibile:
+  -- law_current_nodes NON e il testo vigente) | unparsed (nessuna versione leggibile, solo metadati)
+  parse_status TEXT NOT NULL DEFAULT 'ok' CHECK (parse_status IN ('ok', 'partial', 'stale_current', 'unparsed')),
+  failed_versions INTEGER NOT NULL DEFAULT 0
 );
 
 CREATE TABLE IF NOT EXISTS law_versions (
@@ -82,11 +88,11 @@ CREATE TABLE IF NOT EXISTS law_versions (
   xml_sha256 TEXT NOT NULL,
   node_count INTEGER NOT NULL DEFAULT 0,
   event_count INTEGER NOT NULL DEFAULT 0,
-  UNIQUE (act_codice, tag)
+  tree_digest TEXT NOT NULL DEFAULT '',
+  recovered INTEGER NOT NULL DEFAULT 0,
+  UNIQUE (act_codice, tag),
+  UNIQUE (act_codice, version_seq)
 );
-
-CREATE INDEX IF NOT EXISTS law_versions_act_seq_idx
-  ON law_versions (act_codice, version_seq);
 
 CREATE TABLE IF NOT EXISTS law_nodes (
   node_hash TEXT PRIMARY KEY,
@@ -117,10 +123,11 @@ CREATE TABLE IF NOT EXISTS law_commits (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   commit_hash TEXT NOT NULL UNIQUE,
   act_codice TEXT NOT NULL REFERENCES law_acts(codice) ON DELETE CASCADE,
-  version_id INTEGER NOT NULL REFERENCES law_versions(id) ON DELETE CASCADE,
-  parent_commit_id INTEGER REFERENCES law_commits(id) ON DELETE SET NULL,
-  commit_type TEXT NOT NULL CHECK (commit_type IN ('initial', 'modification', 'metadata_only')),
+  version_id INTEGER NOT NULL UNIQUE REFERENCES law_versions(id) ON DELETE CASCADE,
+  parent_commit_id INTEGER UNIQUE REFERENCES law_commits(id) ON DELETE SET NULL,
+  commit_type TEXT NOT NULL CHECK (commit_type IN ('initial', 'modification', 'repeal', 'metadata_only')),
   vigenza_date TEXT,
+  effective_date TEXT,
   summary TEXT NOT NULL,
   nodes_added INTEGER NOT NULL DEFAULT 0,
   nodes_modified INTEGER NOT NULL DEFAULT 0,
@@ -130,29 +137,35 @@ CREATE TABLE IF NOT EXISTS law_commits (
 CREATE INDEX IF NOT EXISTS law_commits_timeline_idx
   ON law_commits (act_codice, vigenza_date DESC, id DESC);
 
-CREATE INDEX IF NOT EXISTS law_commits_version_id_idx
-  ON law_commits (version_id);
-
-CREATE INDEX IF NOT EXISTS law_commits_parent_id_idx
-  ON law_commits (parent_commit_id)
-  WHERE parent_commit_id IS NOT NULL;
+CREATE INDEX IF NOT EXISTS law_commits_effective_idx
+  ON law_commits (act_codice, effective_date DESC, id DESC);
 
 CREATE TABLE IF NOT EXISTS law_node_diffs (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   commit_id INTEGER NOT NULL REFERENCES law_commits(id) ON DELETE CASCADE,
+  act_codice TEXT NOT NULL,
   node_key TEXT NOT NULL,
   eid TEXT NOT NULL DEFAULT '',
   node_type TEXT NOT NULL,
-  change_type TEXT NOT NULL CHECK (change_type IN ('added', 'modified', 'removed')),
+  change_type TEXT NOT NULL CHECK (change_type IN ('added', 'modified', 'repealed', 'removed')),
   old_node_hash TEXT REFERENCES law_nodes(node_hash),
   new_node_hash TEXT REFERENCES law_nodes(node_hash),
   word_diff TEXT,
+  meta_diff TEXT,
   words_added INTEGER NOT NULL DEFAULT 0,
-  words_deleted INTEGER NOT NULL DEFAULT 0
+  words_deleted INTEGER NOT NULL DEFAULT 0,
+  old_position INTEGER,
+  new_position INTEGER,
+  prev_key TEXT,
+  CHECK ((change_type = 'added') = (old_node_hash IS NULL)),
+  CHECK ((change_type = 'removed') = (new_node_hash IS NULL))
 );
 
 CREATE INDEX IF NOT EXISTS law_node_diffs_commit_idx
   ON law_node_diffs (commit_id, change_type);
+
+CREATE INDEX IF NOT EXISTS law_node_diffs_node_history_idx
+  ON law_node_diffs (act_codice, node_key, commit_id);
 
 CREATE TABLE IF NOT EXISTS law_commit_sources (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -162,6 +175,7 @@ CREATE TABLE IF NOT EXISTS law_commit_sources (
   source_label TEXT NOT NULL,
   event_date TEXT,
   match_method TEXT NOT NULL CHECK (match_method IN ('lifecycle_delta', 'lifecycle_date', 'textual_mod')),
+  confidence TEXT NOT NULL DEFAULT 'medium' CHECK (confidence IN ('high', 'medium', 'low')),
   UNIQUE (commit_id, source_urn)
 );
 
@@ -186,6 +200,7 @@ CREATE INDEX IF NOT EXISTS pipeline_progress_status_idx
 CREATE TABLE IF NOT EXISTS pipeline_errors (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   act_codice TEXT NOT NULL,
+  severity TEXT NOT NULL DEFAULT 'error' CHECK (severity IN ('error', 'warning')),
   stage TEXT NOT NULL,
   error_type TEXT NOT NULL,
   message TEXT NOT NULL,
@@ -200,14 +215,28 @@ class ActWorkerPayload:
     codice: str
     status: str  # "ok" | "error"
     duration_ms: int
-    errors: list[tuple[str, str, str, str | None]]  # (stage, error_type, message, xml_path)
+    errors: list[tuple[str, str, str, str | None, str]]  # (stage, error_type, message, xml_path, severity)
     act_meta: tuple[str, str, str, str, str | None, str | None, str] | None
-    versions: list[tuple[str, int, str | None, int, str, int, int]]
+    versions: list[tuple[str, int, str | None, int, str, int, int, str, int]]
     current_node_refs: list[tuple[str, str, str, int]]
     commits: list[CommitRecord]
     nodes: list[StoredNode]
     total_node_instances: int
     unique_nodes_count: int
+    parse_status: str = "ok"
+    failed_versions: int = 0
+
+
+def _act_meta_from_entry(entry: VersionIndexEntry) -> tuple[str, str, str, str, str | None, str | None, str]:
+    return (
+        entry.urn,
+        entry.eli,
+        entry.frbr,
+        entry.tipo,
+        entry.data_atto or None,
+        entry.gu_date or None,
+        entry.titolo,
+    )
 
 
 def _utc_now_iso() -> str:
@@ -227,6 +256,15 @@ def init_sqlite(db_path: Path, *, reset: bool = False) -> sqlite3.Connection:
     db_path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(str(db_path), isolation_level=None)
     _configure_sqlite_connection(conn)
+    existing = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type = 'table'")}
+    if "law_node_diffs" in existing:
+        cols = {r[1] for r in conn.execute("PRAGMA table_info(law_node_diffs)")}
+        if "prev_key" not in cols:
+            conn.close()
+            raise RuntimeError(
+                f"{db_path} usa lo schema precedente (senza posizioni, meta_diff, confidence): "
+                "rilanciare con --reset o su un nuovo file, perche hash e diff sono cambiati."
+            )
     conn.executescript(SQLITE_SCHEMA)
     return conn
 
@@ -252,11 +290,11 @@ def _process_act_worker(
     codice, entries, corpus_dir_str = task
     t0 = time.perf_counter()
     corpus_dir = Path(corpus_dir_str)
-    errors: list[tuple[str, str, str, str | None]] = []
+    errors: list[tuple[str, str, str, str | None, str]] = []
 
     if not entries:
         elapsed_ms = int((time.perf_counter() - t0) * 1000)
-        errors.append(("load_versions", "NoVersionsError", "Nessuna versione XML disponibile per l'atto", None))
+        errors.append(("load_versions", "NoVersionsError", "Nessuna versione XML disponibile per l'atto", None, "error"))
         return ActWorkerPayload(
             codice=codice,
             status="error",
@@ -272,22 +310,39 @@ def _process_act_worker(
         )
 
     parsed_pairs = []
+    failed_tags: list[str] = []
     for entry in entries:
         xml_path = corpus_dir / "store" / entry.storage_path
         try:
             parsed = parse_akn_file(xml_path)
             parsed_pairs.append((entry, parsed))
+            if parsed.recovered:
+                errors.append(("parse_xml_recovered", "XMLSyntaxError", parsed.recover_error, entry.storage_path, "warning"))
         except Exception as exc:
-            errors.append(("parse_xml", type(exc).__name__, str(exc)[:500], entry.storage_path))
+            failed_tags.append(entry.tag)
+            errors.append(("parse_xml", type(exc).__name__, str(exc)[:500], entry.storage_path, "error"))
+
+    if not failed_tags:
+        parse_status = "ok"
+    elif not parsed_pairs:
+        parse_status = "unparsed"
+    elif failed_tags[-1] == entries[-1].tag:
+        # L'ultima versione e illeggibile: il testo "corrente" sarebbe quello di una versione vecchia
+        parse_status = "stale_current"
+    else:
+        parse_status = "partial"
 
     if not parsed_pairs:
         elapsed_ms = int((time.perf_counter() - t0) * 1000)
+        # I metadati dall'indice restano: l'atto esiste in law_acts come 'unparsed'
         return ActWorkerPayload(
             codice=codice,
             status="error",
             duration_ms=elapsed_ms,
             errors=errors,
-            act_meta=None,
+            act_meta=_act_meta_from_entry(entries[-1]),
+            parse_status="unparsed",
+            failed_versions=len(failed_tags),
             versions=[],
             current_node_refs=[],
             commits=[],
@@ -301,7 +356,7 @@ def _process_act_worker(
         act_res = build_act_history(codice, parsed_pairs, local_node_store)
     except Exception as exc:
         elapsed_ms = int((time.perf_counter() - t0) * 1000)
-        errors.append(("build_history", type(exc).__name__, str(exc)[:500], None))
+        errors.append(("build_history", type(exc).__name__, str(exc)[:500], None, "error"))
         return ActWorkerPayload(
             codice=codice,
             status="error",
@@ -318,27 +373,13 @@ def _process_act_worker(
 
     latest = act_res.versions[-1]
     latest_entry = latest.entry
-    act_meta = (
-        latest_entry.urn,
-        latest_entry.eli,
-        latest_entry.frbr,
-        latest_entry.tipo,
-        latest_entry.data_atto or None,
-        latest_entry.gu_date or None,
-        latest_entry.titolo,
-    )
-    version_rows = [
-        (
-            snap.entry.tag,
-            1 if snap.entry.is_original else 0,
-            snap.entry.vigenza_date,
-            snap.version_seq,
-            snap.entry.sha256,
-            len(snap.node_refs),
-            snap.event_count,
-        )
-        for snap in act_res.versions
-    ]
+    # Titolo e metadati dalla riga d'indice piu recente che ne ha uno (alcune righe hanno titolo vuoto)
+    act_meta = _act_meta_from_entry(latest_entry)
+    if not act_meta[6]:
+        titled = next((e for e in reversed(entries) if e.titolo), None)
+        if titled is not None:
+            act_meta = act_meta[:6] + (titled.titolo,)
+    version_rows = _version_rows(act_res)
     current_refs = latest.node_refs
     used_hashes = _referenced_node_hashes(current_refs, act_res.commits)
     used_nodes = [local_node_store[h] for h in used_hashes if h in local_node_store]
@@ -356,7 +397,53 @@ def _process_act_worker(
         nodes=used_nodes,
         total_node_instances=act_res.total_node_instances,
         unique_nodes_count=len(used_hashes),
+        parse_status=parse_status,
+        failed_versions=len(failed_tags),
     )
+
+
+def _version_rows(act_res: ActBuildResult) -> list[tuple[str, int, str | None, int, str, int, int, str, int]]:
+    return [
+        (
+            snap.entry.tag,
+            1 if snap.entry.is_original else 0,
+            snap.entry.vigenza_date,
+            snap.version_seq,
+            snap.entry.sha256,
+            len(snap.node_refs),
+            snap.event_count,
+            snap.tree_digest,
+            1 if snap.recovered else 0,
+        )
+        for snap in act_res.versions
+    ]
+
+
+_INSERT_ERROR_SQL = """
+INSERT INTO pipeline_errors (act_codice, severity, stage, error_type, message, xml_path, created_at)
+VALUES (?, ?, ?, ?, ?, ?, ?)
+"""
+
+
+def _error_rows(codice: str, errors: list[tuple[str, str, str, str | None, str]], now_iso: str) -> list[tuple]:
+    return [(codice, sev, st, et, msg, xp, now_iso) for (st, et, msg, xp, sev) in errors]
+
+
+_UPSERT_PROGRESS_SQL = """
+INSERT INTO pipeline_progress (act_codice, status, versions_count, commits_count, duration_ms, updated_at)
+VALUES (?, ?, ?, ?, ?, ?)
+ON CONFLICT(act_codice) DO UPDATE SET
+  status = excluded.status,
+  versions_count = excluded.versions_count,
+  commits_count = excluded.commits_count,
+  duration_ms = excluded.duration_ms,
+  updated_at = excluded.updated_at
+"""
+
+_INSERT_ACT_SQL = """
+INSERT INTO law_acts (codice, urn, eli, frbr_uri, tipo, data_atto, gu_date, titolo, parse_status, failed_versions)
+VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+"""
 
 
 def write_act_payload(
@@ -371,30 +458,13 @@ def write_act_payload(
         conn.execute("BEGIN")
         try:
             conn.execute("DELETE FROM law_acts WHERE codice = ?", (payload.codice,))
+            conn.execute("DELETE FROM pipeline_errors WHERE act_codice = ?", (payload.codice,))
+            if payload.act_meta is not None:
+                # Atto illeggibile: resta in anagrafica con i metadati dell'indice (link a Normattiva in UI)
+                conn.execute(_INSERT_ACT_SQL, (payload.codice, *payload.act_meta, "unparsed", payload.failed_versions))
             if payload.errors:
-                conn.executemany(
-                    """
-                    INSERT INTO pipeline_errors (act_codice, stage, error_type, message, xml_path, created_at)
-                    VALUES (?, ?, ?, ?, ?, ?)
-                    """,
-                    [
-                        (payload.codice, st, et, msg, xp, now_iso)
-                        for (st, et, msg, xp) in payload.errors
-                    ],
-                )
-            conn.execute(
-                """
-                INSERT INTO pipeline_progress (act_codice, status, versions_count, commits_count, duration_ms, updated_at)
-                VALUES (?, 'error', 0, 0, ?, ?)
-                ON CONFLICT(act_codice) DO UPDATE SET
-                  status = excluded.status,
-                  versions_count = excluded.versions_count,
-                  commits_count = excluded.commits_count,
-                  duration_ms = excluded.duration_ms,
-                  updated_at = excluded.updated_at
-                """,
-                (payload.codice, payload.duration_ms, now_iso),
-            )
+                conn.executemany(_INSERT_ERROR_SQL, _error_rows(payload.codice, payload.errors, now_iso))
+            conn.execute(_UPSERT_PROGRESS_SQL, (payload.codice, "error", 0, 0, payload.duration_ms, now_iso))
             conn.execute("COMMIT")
         except Exception:
             conn.execute("ROLLBACK")
@@ -412,6 +482,7 @@ def write_act_payload(
     try:
         # Idempotenza: rimuove eventuale stato precedente dello stesso atto
         cur.execute("DELETE FROM law_acts WHERE codice = ?", (payload.codice,))
+        cur.execute("DELETE FROM pipeline_errors WHERE act_codice = ?", (payload.codice,))
 
         if payload.nodes:
             cur.executemany(
@@ -425,25 +496,19 @@ def write_act_payload(
                 ],
             )
 
-        urn, eli, frbr, tipo, data_atto, gu_date, titolo = payload.act_meta
-        cur.execute(
-            """
-            INSERT INTO law_acts (codice, urn, eli, frbr_uri, tipo, data_atto, gu_date, titolo)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-            """,
-            (payload.codice, urn, eli, frbr, tipo, data_atto, gu_date, titolo),
-        )
+        cur.execute(_INSERT_ACT_SQL, (payload.codice, *payload.act_meta, payload.parse_status, payload.failed_versions))
 
         version_id_by_tag: dict[str, int] = {}
         latest_vid = -1
-        for tag, is_orig, vig_date, vseq, sha, ncount, ecount in payload.versions:
+        for tag, is_orig, vig_date, vseq, sha, ncount, ecount, digest, recovered in payload.versions:
             cur.execute(
                 """
                 INSERT INTO law_versions
-                  (act_codice, tag, is_original, vigenza_date, version_seq, xml_sha256, node_count, event_count)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                  (act_codice, tag, is_original, vigenza_date, version_seq, xml_sha256,
+                   node_count, event_count, tree_digest, recovered)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
-                (payload.codice, tag, is_orig, vig_date, vseq, sha, ncount, ecount),
+                (payload.codice, tag, is_orig, vig_date, vseq, sha, ncount, ecount, digest, recovered),
             )
             vid = int(cur.lastrowid)
             version_id_by_tag[tag] = vid
@@ -469,8 +534,8 @@ def write_act_payload(
                 """
                 INSERT INTO law_commits
                   (commit_hash, act_codice, version_id, parent_commit_id, commit_type,
-                   vigenza_date, summary, nodes_added, nodes_modified, nodes_removed)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                   vigenza_date, effective_date, summary, nodes_added, nodes_modified, nodes_removed)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     commit.commit_hash,
@@ -479,6 +544,7 @@ def write_act_payload(
                     parent_id,
                     commit.commit_type,
                     commit.vigenza_date,
+                    commit.effective_date,
                     commit.summary,
                     commit.nodes_added,
                     commit.nodes_modified,
@@ -492,13 +558,15 @@ def write_act_payload(
                 cur.executemany(
                     """
                     INSERT INTO law_node_diffs
-                      (commit_id, node_key, eid, node_type, change_type,
-                       old_node_hash, new_node_hash, word_diff, words_added, words_deleted)
-                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                      (commit_id, act_codice, node_key, eid, node_type, change_type,
+                       old_node_hash, new_node_hash, word_diff, meta_diff, words_added, words_deleted,
+                       old_position, new_position, prev_key)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """,
                     [
                         (
                             cid,
+                            payload.codice,
                             d.node_key,
                             d.eid,
                             d.node_type,
@@ -506,8 +574,12 @@ def write_act_payload(
                             d.old_node_hash,
                             d.new_node_hash,
                             json.dumps(d.word_diff, ensure_ascii=False) if d.word_diff is not None else None,
+                            json.dumps(d.meta_diff, ensure_ascii=False) if d.meta_diff else None,
                             d.words_added,
                             d.words_deleted,
+                            d.old_position,
+                            d.new_position,
+                            d.prev_key,
                         )
                         for d in commit.diffs
                     ],
@@ -517,8 +589,8 @@ def write_act_payload(
                 cur.executemany(
                     """
                     INSERT OR IGNORE INTO law_commit_sources
-                      (commit_id, source_urn, source_codice, source_label, event_date, match_method)
-                    VALUES (?, ?, ?, ?, ?, ?)
+                      (commit_id, source_urn, source_codice, source_label, event_date, match_method, confidence)
+                    VALUES (?, ?, ?, ?, ?, ?, ?)
                     """,
                     [
                         (
@@ -528,35 +600,18 @@ def write_act_payload(
                             s.source_label,
                             s.event_date,
                             s.match_method,
+                            s.confidence,
                         )
                         for s in commit.sources
                     ],
                 )
 
         if payload.errors:
-            cur.executemany(
-                """
-                INSERT INTO pipeline_errors (act_codice, stage, error_type, message, xml_path, created_at)
-                VALUES (?, ?, ?, ?, ?, ?)
-                """,
-                [
-                    (payload.codice, st, et, msg, xp, now_iso)
-                    for (st, et, msg, xp) in payload.errors
-                ],
-            )
+            cur.executemany(_INSERT_ERROR_SQL, _error_rows(payload.codice, payload.errors, now_iso))
 
         cur.execute(
-            """
-            INSERT INTO pipeline_progress (act_codice, status, versions_count, commits_count, duration_ms, updated_at)
-            VALUES (?, 'ok', ?, ?, ?, ?)
-            ON CONFLICT(act_codice) DO UPDATE SET
-              status = excluded.status,
-              versions_count = excluded.versions_count,
-              commits_count = excluded.commits_count,
-              duration_ms = excluded.duration_ms,
-              updated_at = excluded.updated_at
-            """,
-            (payload.codice, len(payload.versions), len(payload.commits), payload.duration_ms, now_iso),
+            _UPSERT_PROGRESS_SQL,
+            (payload.codice, "ok", len(payload.versions), len(payload.commits), payload.duration_ms, now_iso),
         )
         conn.execute("COMMIT")
         return "ok"
@@ -565,25 +620,10 @@ def write_act_payload(
         conn.execute("BEGIN")
         try:
             conn.execute(
-                """
-                INSERT INTO pipeline_errors (act_codice, stage, error_type, message, xml_path, created_at)
-                VALUES (?, 'sqlite_write', ?, ?, NULL, ?)
-                """,
-                (payload.codice, type(exc).__name__, str(exc)[:500], now_iso),
+                _INSERT_ERROR_SQL,
+                (payload.codice, "error", "sqlite_write", type(exc).__name__, str(exc)[:500], None, now_iso),
             )
-            conn.execute(
-                """
-                INSERT INTO pipeline_progress (act_codice, status, versions_count, commits_count, duration_ms, updated_at)
-                VALUES (?, 'error', 0, 0, ?, ?)
-                ON CONFLICT(act_codice) DO UPDATE SET
-                  status = excluded.status,
-                  versions_count = excluded.versions_count,
-                  commits_count = excluded.commits_count,
-                  duration_ms = excluded.duration_ms,
-                  updated_at = excluded.updated_at
-                """,
-                (payload.codice, payload.duration_ms, now_iso),
-            )
+            conn.execute(_UPSERT_PROGRESS_SQL, (payload.codice, "error", 0, 0, payload.duration_ms, now_iso))
             conn.execute("COMMIT")
         except Exception:
             conn.execute("ROLLBACK")
@@ -601,34 +641,14 @@ def load_into_sqlite(
         if not res.versions:
             continue
         latest = res.versions[-1]
-        latest_entry = latest.entry
         used_hashes = _referenced_node_hashes(latest.node_refs, res.commits)
         payload = ActWorkerPayload(
             codice=res.codice,
             status="ok",
             duration_ms=0,
             errors=[],
-            act_meta=(
-                latest_entry.urn,
-                latest_entry.eli,
-                latest_entry.frbr,
-                latest_entry.tipo,
-                latest_entry.data_atto or None,
-                latest_entry.gu_date or None,
-                latest_entry.titolo,
-            ),
-            versions=[
-                (
-                    snap.entry.tag,
-                    1 if snap.entry.is_original else 0,
-                    snap.entry.vigenza_date,
-                    snap.version_seq,
-                    snap.entry.sha256,
-                    len(snap.node_refs),
-                    snap.event_count,
-                )
-                for snap in res.versions
-            ],
+            act_meta=_act_meta_from_entry(latest.entry),
+            versions=_version_rows(res),
             current_node_refs=latest.node_refs,
             commits=res.commits,
             nodes=[node_store[h] for h in used_hashes if h in node_store],
@@ -644,13 +664,74 @@ def finalize_sqlite(conn: sqlite3.Connection) -> None:
     conn.execute("ANALYZE;")
 
 
+def _verify_round_trip(conn: sqlite3.Connection, *, sample: int | None = None) -> dict[str, Any]:
+    acts = [
+        r[0]
+        for r in conn.execute(
+            "SELECT codice FROM law_acts WHERE parse_status != 'unparsed' ORDER BY codice"
+        ).fetchall()
+    ]
+    if sample is not None and sample < len(acts):
+        acts = sorted(random.Random(0).sample(acts, sample))
+    versions_checked = 0
+    mismatches: list[dict[str, Any]] = []
+    acts_failed: set[str] = set()
+    for codice in acts:
+        current = [
+            (r[0], r[1])
+            for r in conn.execute(
+                "SELECT node_key, node_hash FROM law_current_nodes WHERE act_codice = ? ORDER BY position",
+                (codice,),
+            ).fetchall()
+        ]
+        commits = conn.execute(
+            """
+            SELECT c.id, v.tree_digest, v.tag FROM law_commits c JOIN law_versions v ON v.id = c.version_id
+            WHERE c.act_codice = ? ORDER BY v.version_seq DESC
+            """,
+            (codice,),
+        ).fetchall()
+        diffs_by_commit: dict[int, list[dict[str, Any]]] = {}
+        for r in conn.execute(
+            """
+            SELECT commit_id, node_key, change_type, old_node_hash, old_position, prev_key
+            FROM law_node_diffs WHERE act_codice = ?
+            """,
+            (codice,),
+        ).fetchall():
+            diffs_by_commit.setdefault(r[0], []).append(
+                {"node_key": r[1], "change_type": r[2], "old_node_hash": r[3], "old_position": r[4], "prev_key": r[5]}
+            )
+        seq: list[tuple[str, str]] | None = current
+        for idx, (cid, digest, tag) in enumerate(commits):
+            versions_checked += 1
+            if seq is None or digest_sequence(seq) != digest:
+                acts_failed.add(codice)
+                if len(mismatches) < 50:
+                    mismatches.append({"act_codice": codice, "version_tag": tag})
+                break
+            if idx + 1 < len(commits):
+                seq = reconstruct_previous_order(seq, diffs_by_commit.get(cid, []))
+    return {
+        "passed": not acts_failed,
+        "acts_checked": len(acts),
+        "versions_checked": versions_checked,
+        "acts_failed": len(acts_failed),
+        "mismatch_sample": mismatches,
+    }
+
+
 def verify_sqlite(
     db_path: Path,
     *,
     expected_acts: int | None = None,
     report_out: Path | None = None,
+    round_trip_sample: int | None = None,
 ) -> dict[str, Any]:
-    """Esegue la suite completa di controlli di integrita sul DB SQLite."""
+    """Esegue la suite completa di controlli di integrita sul DB SQLite.
+
+    round_trip_sample: None = ricostruisce la storia di tutti gli atti; N = solo N atti (deterministico).
+    """
     t0 = time.perf_counter()
     conn = sqlite3.connect(str(db_path))
     conn.execute("PRAGMA foreign_keys = ON;")
@@ -672,21 +753,27 @@ def verify_sqlite(
     if not fk_ok:
         failures.append(f"foreign_key_check found {len(fk_rows)} violations")
 
-    # 3. Copertura atti e riepilogo errori
+    # 3. Copertura atti e riepilogo errori (warning separati dagli errori)
     progress_counts = dict(
         conn.execute("SELECT status, COUNT(*) FROM pipeline_progress GROUP BY status").fetchall()
     )
     acts_ok = int(progress_counts.get("ok", 0))
     acts_error = int(progress_counts.get("error", 0))
     acts_in_law_acts = int(conn.execute("SELECT COUNT(*) FROM law_acts").fetchone()[0])
-    errors_total = int(conn.execute("SELECT COUNT(*) FROM pipeline_errors").fetchone()[0])
+    acts_unparsed = int(conn.execute("SELECT COUNT(*) FROM law_acts WHERE parse_status = 'unparsed'").fetchone()[0])
+    errors_total = int(conn.execute("SELECT COUNT(*) FROM pipeline_errors WHERE severity = 'error'").fetchone()[0])
+    warnings_total = int(conn.execute("SELECT COUNT(*) FROM pipeline_errors WHERE severity = 'warning'").fetchone()[0])
     errors_by_type = [
-        {"stage": r[0], "error_type": r[1], "count": int(r[2])}
+        {"severity": r[0], "stage": r[1], "error_type": r[2], "count": int(r[3])}
         for r in conn.execute(
-            "SELECT stage, error_type, COUNT(*) FROM pipeline_errors GROUP BY stage, error_type ORDER BY COUNT(*) DESC"
+            """
+            SELECT severity, stage, error_type, COUNT(*) FROM pipeline_errors
+            GROUP BY severity, stage, error_type ORDER BY COUNT(*) DESC
+            """
         ).fetchall()
     ]
-    coverage_ok = acts_ok == acts_in_law_acts
+    # Ogni atto elaborato ha una riga in law_acts: quelli illeggibili come 'unparsed'
+    coverage_ok = acts_in_law_acts == acts_ok + acts_error and acts_unparsed <= acts_error
     if expected_acts is not None:
         coverage_ok = coverage_ok and (acts_ok + acts_error == expected_acts)
     checks["coverage"] = {
@@ -694,8 +781,11 @@ def verify_sqlite(
         "acts_ok": acts_ok,
         "acts_error": acts_error,
         "acts_in_law_acts": acts_in_law_acts,
+        "acts_unparsed": acts_unparsed,
         "expected_acts": expected_acts,
+        "expected_acts_checked": expected_acts is not None,
         "errors_total": errors_total,
+        "warnings_total": warnings_total,
         "errors_by_type": errors_by_type,
     }
     if not coverage_ok:
@@ -703,7 +793,7 @@ def verify_sqlite(
             f"coverage mismatch: ok={acts_ok}, error={acts_error}, law_acts={acts_in_law_acts}, expected={expected_acts}"
         )
 
-    # 4. Catene commit e coerenza law_current_nodes -> ultima version_id
+    # 4. Catene commit (law_acts 'unparsed' esclusi: non hanno versioni)
     acts_bad_initial = int(
         conn.execute(
             """
@@ -712,6 +802,7 @@ def verify_sqlite(
                      SUM(CASE WHEN c.commit_type = 'initial' THEN 1 ELSE 0 END) AS init_cnt
               FROM law_acts a
               LEFT JOIN law_commits c ON c.act_codice = a.codice
+              WHERE a.parse_status != 'unparsed'
               GROUP BY a.codice
               HAVING init_cnt != 1
             )
@@ -738,35 +829,33 @@ def verify_sqlite(
             """
         ).fetchone()[0]
     )
-    branching_parents = int(
+    # Vigenze non decrescenti lungo la catena
+    non_monotonic_vigenza = int(
         conn.execute(
             """
-            SELECT COUNT(*) FROM (
-              SELECT parent_commit_id
-              FROM law_commits
-              WHERE parent_commit_id IS NOT NULL
-              GROUP BY parent_commit_id
-              HAVING COUNT(*) > 1
-            )
+            SELECT COUNT(*)
+            FROM law_commits c
+            JOIN law_commits p ON p.id = c.parent_commit_id
+            WHERE p.vigenza_date IS NOT NULL AND c.vigenza_date IS NOT NULL AND c.vigenza_date < p.vigenza_date
+              AND p.commit_type != 'initial'
             """
         ).fetchone()[0]
     )
-    stale_current_nodes = int(
+    # Contatori del commit uguali alle righe di law_node_diffs
+    counter_mismatch = int(
         conn.execute(
             """
-            WITH latest_versions AS (
-              SELECT v.act_codice, v.id AS latest_vid
-              FROM law_versions v
-              JOIN (
-                SELECT act_codice, MAX(version_seq) AS max_seq
-                FROM law_versions
-                GROUP BY act_codice
-              ) m ON m.act_codice = v.act_codice AND m.max_seq = v.version_seq
-            )
-            SELECT COUNT(*)
-            FROM law_current_nodes cn
-            LEFT JOIN latest_versions lv ON lv.act_codice = cn.act_codice
-            WHERE lv.latest_vid IS NULL OR cn.version_id != lv.latest_vid
+            SELECT COUNT(*) FROM law_commits c
+            LEFT JOIN (
+              SELECT commit_id,
+                     SUM(change_type = 'added') AS a,
+                     SUM(change_type IN ('modified', 'repealed')) AS m,
+                     SUM(change_type = 'removed') AS r
+              FROM law_node_diffs GROUP BY commit_id
+            ) d ON d.commit_id = c.id
+            WHERE c.commit_type != 'initial'
+              AND (c.nodes_added != COALESCE(d.a, 0) OR c.nodes_modified != COALESCE(d.m, 0)
+                   OR c.nodes_removed != COALESCE(d.r, 0))
             """
         ).fetchone()[0]
     )
@@ -775,35 +864,37 @@ def verify_sqlite(
         and initial_with_parent == 0
         and non_initial_missing_parent == 0
         and broken_or_cyclic_parent == 0
-        and branching_parents == 0
-        and stale_current_nodes == 0
+        and non_monotonic_vigenza == 0
+        and counter_mismatch == 0
     )
-    checks["commit_chains_and_current_nodes"] = {
+    checks["commit_chains"] = {
         "passed": chains_ok,
         "acts_without_single_initial": acts_bad_initial,
         "initial_with_parent": initial_with_parent,
         "non_initial_missing_parent": non_initial_missing_parent,
         "broken_or_cyclic_parent": broken_or_cyclic_parent,
-        "branching_parents": branching_parents,
-        "stale_current_nodes": stale_current_nodes,
+        "non_monotonic_vigenza": non_monotonic_vigenza,
+        "commit_counter_mismatch": counter_mismatch,
     }
     if not chains_ok:
-        failures.append(f"commit_chains_and_current_nodes failed: {checks['commit_chains_and_current_nodes']}")
+        failures.append(f"commit_chains failed: {checks['commit_chains']}")
 
-    # 5. Zero diff modified con old_node_hash == new_node_hash
-    noop_modified = int(
+    # 5. Diff "modified" vuoti: nessuna parola cambiata e nessuna variazione di num/rubrica
+    #    (il vecchio controllo old_hash = new_hash non poteva mai fallire)
+    empty_modified = int(
         conn.execute(
             """
-            SELECT COUNT(*)
-            FROM law_node_diffs
-            WHERE change_type = 'modified' AND old_node_hash = new_node_hash
+            SELECT COUNT(*) FROM law_node_diffs
+            WHERE change_type IN ('modified', 'repealed')
+              AND (old_node_hash = new_node_hash
+                   OR (words_added = 0 AND words_deleted = 0 AND meta_diff IS NULL))
             """
         ).fetchone()[0]
     )
-    noop_ok = noop_modified == 0
-    checks["zero_noop_modified_diffs"] = {"passed": noop_ok, "noop_modified_count": noop_modified}
-    if not noop_ok:
-        failures.append(f"found {noop_modified} modified diffs with identical old/new hash")
+    empty_ok = empty_modified == 0
+    checks["zero_empty_modified_diffs"] = {"passed": empty_ok, "empty_modified_count": empty_modified}
+    if not empty_ok:
+        failures.append(f"found {empty_modified} modified diffs without any visible change")
 
     # 6. Zero law_nodes orfani
     orphan_nodes = int(
@@ -827,6 +918,88 @@ def verify_sqlite(
     checks["zero_orphan_law_nodes"] = {"passed": orphan_ok, "orphan_nodes_count": orphan_nodes}
     if not orphan_ok:
         failures.append(f"found {orphan_nodes} orphan law_nodes")
+
+    # 6b. Fonti: URN locali non risolti e codici inesistenti
+    local_urns = int(conn.execute("SELECT COUNT(*) FROM law_commit_sources WHERE source_urn LIKE '#%'").fetchone()[0])
+    sources_ok = local_urns == 0
+    checks["sources"] = {
+        "passed": sources_ok,
+        "unresolved_local_urns": local_urns,
+        "by_method_confidence": [
+            {"match_method": r[0], "confidence": r[1], "count": int(r[2])}
+            for r in conn.execute(
+                "SELECT match_method, confidence, COUNT(*) FROM law_commit_sources GROUP BY 1, 2 ORDER BY 3 DESC"
+            ).fetchall()
+        ],
+        "event_after_vigenza": int(
+            conn.execute(
+                """
+                SELECT COUNT(*) FROM law_commit_sources s JOIN law_commits c ON c.id = s.commit_id
+                WHERE s.event_date IS NOT NULL AND c.vigenza_date IS NOT NULL AND s.event_date > c.vigenza_date
+                """
+            ).fetchone()[0]
+        ),
+        "source_codice_not_in_law_acts": int(
+            conn.execute(
+                """
+                SELECT COUNT(DISTINCT s.source_codice) FROM law_commit_sources s
+                WHERE s.source_codice IS NOT NULL
+                  AND NOT EXISTS (SELECT 1 FROM law_acts a WHERE a.codice = s.source_codice)
+                """
+            ).fetchone()[0]
+        ),
+    }
+    if not sources_ok:
+        failures.append(f"found {local_urns} commit sources with unresolved local urn")
+
+    # 6c. Round trip: dal testo corrente si annullano i commit a ritroso e ogni versione ricostruita
+    #     deve avere la stessa impronta (tree_digest) calcolata sull'XML originale.
+    rt = _verify_round_trip(conn, sample=round_trip_sample)
+    checks["round_trip"] = rt
+    if not rt["passed"]:
+        failures.append(f"round_trip failed on {rt['acts_failed']} acts")
+
+    # 6d. Qualita dei dati: non blocca la verifica ma va mostrata (UI, priorita di riscaricamento)
+    stale = [
+        {"act_codice": r[0], "parse_status": r[1], "failed_versions": r[2], "titolo": r[3]}
+        for r in conn.execute(
+            """
+            SELECT codice, parse_status, failed_versions, titolo FROM law_acts
+            WHERE parse_status != 'ok' ORDER BY parse_status, codice LIMIT 200
+            """
+        ).fetchall()
+    ]
+    checks["data_quality_warnings"] = {
+        "passed": True,
+        "acts_by_parse_status": dict(
+            conn.execute("SELECT parse_status, COUNT(*) FROM law_acts GROUP BY parse_status").fetchall()
+        ),
+        "acts_not_ok_sample": stale,
+        "acts_without_nodes": int(
+            conn.execute(
+                """
+                SELECT COUNT(*) FROM law_acts a WHERE a.parse_status != 'unparsed'
+                  AND NOT EXISTS (SELECT 1 FROM law_current_nodes c WHERE c.act_codice = a.codice)
+                """
+            ).fetchone()[0]
+        ),
+        "acts_without_title": int(conn.execute("SELECT COUNT(*) FROM law_acts WHERE trim(titolo) = ''").fetchone()[0]),
+        "recovered_versions": int(conn.execute("SELECT COUNT(*) FROM law_versions WHERE recovered = 1").fetchone()[0]),
+        "residual_markers_in_nodes": int(
+            conn.execute(
+                """
+                SELECT COUNT(*) FROM law_nodes
+                WHERE text_body LIKE '%((%' OR text_body LIKE '%))%' OR num LIKE '%((%' OR num LIKE '%))%'
+                """
+            ).fetchone()[0]
+        ),
+        "aggiornamento_notes_in_nodes": int(
+            conn.execute("SELECT COUNT(*) FROM law_nodes WHERE text_body LIKE '%AGGIORNAMENTO (%'").fetchone()[0]
+        ),
+        "commits_by_type": dict(
+            conn.execute("SELECT commit_type, COUNT(*) FROM law_commits GROUP BY commit_type").fetchall()
+        ),
+    }
 
     # 7. Statistiche per tabella (righe e MB via dbstat)
     tables = [
@@ -889,12 +1062,12 @@ def verify_sqlite(
 def query_commit_timeline(conn: sqlite3.Connection, act_codice: str, limit: int = 10) -> list[dict[str, Any]]:
     cur = conn.execute(
         """
-        SELECT c.commit_hash, c.commit_type, c.vigenza_date, c.summary,
+        SELECT c.commit_hash, c.commit_type, c.vigenza_date, c.effective_date, c.summary,
                c.nodes_added, c.nodes_modified, c.nodes_removed, v.tag
         FROM law_commits c
         JOIN law_versions v ON v.id = c.version_id
         WHERE c.act_codice = ?
-        ORDER BY c.vigenza_date DESC, c.id DESC
+        ORDER BY v.version_seq DESC
         LIMIT ?
         """,
         (act_codice, limit),
@@ -906,8 +1079,8 @@ def query_commit_timeline(conn: sqlite3.Connection, act_codice: str, limit: int 
 def query_inverse_view(conn: sqlite3.Connection, source_urn: str) -> list[dict[str, Any]]:
     cur = conn.execute(
         """
-        SELECT s.source_urn, s.source_codice, s.source_label, s.event_date, s.match_method,
-               c.act_codice, a.titolo AS act_titolo, c.commit_hash, c.vigenza_date,
+        SELECT s.source_urn, s.source_codice, s.source_label, s.event_date, s.match_method, s.confidence,
+               c.act_codice, a.titolo AS act_titolo, c.commit_hash, c.vigenza_date, c.effective_date,
                c.nodes_added, c.nodes_modified, c.nodes_removed, c.summary
         FROM law_commit_sources s
         JOIN law_commits c ON c.id = s.commit_id
@@ -1052,7 +1225,7 @@ def extract_samples(conn: sqlite3.Connection) -> dict[str, Any]:
                SUM(c.nodes_added + c.nodes_modified + c.nodes_removed) AS total_nodes_changed
         FROM law_commit_sources s
         JOIN law_commits c ON c.id = s.commit_id
-        WHERE c.commit_type = 'modification'
+        WHERE c.commit_type IN ('modification', 'repeal')
         GROUP BY s.source_urn
         HAVING acts_touched >= 2
         ORDER BY acts_touched DESC, total_nodes_changed DESC
@@ -1239,12 +1412,12 @@ def run_pipeline(
             processed_err += 1
 
         non_init = [c for c in payload.commits if c.commit_type != "initial"]
-        mod_c = sum(1 for c in non_init if c.commit_type == "modification")
+        mod_c = sum(1 for c in non_init if c.commit_type in ("modification", "repeal"))
         meta_c = sum(1 for c in non_init if c.commit_type == "metadata_only")
         linked_c = sum(1 for c in non_init if c.sources)
         n_diffs = sum(len(c.diffs) for c in non_init)
         w_diffs = sum(
-            1 for c in non_init for d in c.diffs if d.change_type == "modified" and d.word_diff is not None
+            1 for c in non_init for d in c.diffs if d.change_type in ("modified", "repealed") and d.word_diff is not None
         )
         inv_l = sum(len(c.sources) for c in non_init)
 
@@ -1318,16 +1491,36 @@ def run_pipeline(
             max_in_flight = effective_workers * 4
             pending_queue: deque[str] = deque(pending_codici)
             in_flight: set[Future[ActWorkerPayload]] = set()
+            future_codice: dict[Future[ActWorkerPayload], str] = {}
 
             with ProcessPoolExecutor(max_workers=effective_workers) as pool:
                 while pending_queue and len(in_flight) < max_in_flight:
                     c = pending_queue.popleft()
-                    in_flight.add(pool.submit(_process_act_worker, (c, versions_by_act.get(c, []), corpus_dir_str)))
+                    f = pool.submit(_process_act_worker, (c, versions_by_act.get(c, []), corpus_dir_str))
+                    future_codice[f] = c
+                    in_flight.add(f)
 
                 while in_flight:
                     done_set, in_flight = wait(in_flight, return_when=FIRST_COMPLETED)
                     for fut in done_set:
-                        payload = fut.result()
+                        try:
+                            payload = fut.result()
+                        except Exception as exc:  # crash del worker: si registra l'atto, il run continua
+                            failed_codice = future_codice.get(fut, "?")
+                            payload = ActWorkerPayload(
+                                codice=failed_codice,
+                                status="error",
+                                duration_ms=0,
+                                errors=[("worker", type(exc).__name__, str(exc)[:500], None, "error")],
+                                act_meta=None,
+                                versions=[],
+                                current_node_refs=[],
+                                commits=[],
+                                nodes=[],
+                                total_node_instances=0,
+                                unique_nodes_count=0,
+                            )
+                        future_codice.pop(fut, None)
                         _consume_payload(payload)
                         done_in_run += 1
                         if not _check_disk_and_log(done_in_run, len(pending_codici)):
@@ -1337,9 +1530,9 @@ def run_pipeline(
                     if not stopped_for_disk_space:
                         while pending_queue and len(in_flight) < max_in_flight:
                             c = pending_queue.popleft()
-                            in_flight.add(
-                                pool.submit(_process_act_worker, (c, versions_by_act.get(c, []), corpus_dir_str))
-                            )
+                            f = pool.submit(_process_act_worker, (c, versions_by_act.get(c, []), corpus_dir_str))
+                            future_codice[f] = c
+                            in_flight.add(f)
 
     if deferred_lookup and deferred_payloads:
         needed_keys = {
@@ -1376,7 +1569,9 @@ def run_pipeline(
             tot_unique_versions = int(conn.execute("SELECT COUNT(*) FROM law_versions").fetchone()[0])
             tot_commits = int(conn.execute("SELECT COUNT(*) FROM law_commits").fetchone()[0])
             tot_mod_commits = int(
-                conn.execute("SELECT COUNT(*) FROM law_commits WHERE commit_type = 'modification'").fetchone()[0]
+                conn.execute(
+                    "SELECT COUNT(*) FROM law_commits WHERE commit_type IN ('modification', 'repeal')"
+                ).fetchone()[0]
             )
             tot_meta_commits = int(
                 conn.execute("SELECT COUNT(*) FROM law_commits WHERE commit_type = 'metadata_only'").fetchone()[0]
@@ -1384,7 +1579,7 @@ def run_pipeline(
             tot_node_diffs = int(conn.execute("SELECT COUNT(*) FROM law_node_diffs").fetchone()[0])
             tot_word_diffs = int(
                 conn.execute(
-                    "SELECT COUNT(*) FROM law_node_diffs WHERE change_type = 'modified' AND word_diff IS NOT NULL"
+                    "SELECT COUNT(*) FROM law_node_diffs WHERE change_type IN ('modified', 'repealed') AND word_diff IS NOT NULL"
                 ).fetchone()[0]
             )
             tot_non_init_commits = int(
@@ -1403,6 +1598,15 @@ def run_pipeline(
 
         smoke_codice = all_codici[0] if all_codici else ""
         sqlite_stats = {
+            "acts_by_parse_status": dict(
+                conn.execute("SELECT parse_status, COUNT(*) FROM law_acts GROUP BY parse_status").fetchall()
+            ),
+            "commits_by_type": dict(
+                conn.execute("SELECT commit_type, COUNT(*) FROM law_commits GROUP BY commit_type").fetchall()
+            ),
+            "sources_by_confidence": dict(
+                conn.execute("SELECT confidence, COUNT(*) FROM law_commit_sources GROUP BY confidence").fetchall()
+            ),
             "db_size_mb": round(sqlite_out.stat().st_size / (1024 * 1024), 2),
             "timeline_smoke_check": len(query_commit_timeline(conn, smoke_codice, limit=5)) if smoke_codice else 0,
             "current_nodes_total": int(conn.execute("SELECT COUNT(*) FROM law_current_nodes").fetchone()[0]),
@@ -1466,7 +1670,12 @@ def main() -> None:
     )
     parser.add_argument("--verify", metavar="SQLITE_PATH", help="Esegue la suite di verifica integrita su un DB SQLite esistente")
     parser.add_argument("--verify-report-out", help="Percorso del JSON di report per --verify")
-    parser.add_argument("--expected-acts", type=int, help="Numero atteso di atti per la verifica copertura")
+    parser.add_argument("--expected-acts", type=int, help="Numero atteso di atti per la verifica copertura (es. 200156)")
+    parser.add_argument(
+        "--round-trip-sample",
+        type=int,
+        help="Ricostruisce la storia solo di N atti (default: tutti) nella verifica round trip",
+    )
 
     parser.add_argument("--corpus-dir", help="Cartella radice del corpus Normattiva")
     group = parser.add_mutually_exclusive_group()
@@ -1489,6 +1698,7 @@ def main() -> None:
             Path(args.verify),
             expected_acts=args.expected_acts,
             report_out=Path(args.verify_report_out) if args.verify_report_out else None,
+            round_trip_sample=args.round_trip_sample,
         )
         print(json.dumps(vrep, ensure_ascii=False, indent=2))
         sys.exit(0 if vrep["passed"] else 1)

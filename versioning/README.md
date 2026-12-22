@@ -28,6 +28,22 @@ La cartella contiene tre blocchi modulari:
 
 Normattiva racchiude tra doppie parentesi `((...))` i brani aggiornati nella vigenza corrente e le sposta a ogni modifica successiva. Non fanno parte del testo di legge: `strip_editorial_markers` in `extract_akn.py` le rimuove dal testo e dalla rubrica di ogni nodo in fase di estrazione (anche se spaiate ai margini di un nodo spezzato) e normalizza gli spazi residui. Le parentesi singole come `(a)`, `(1)` o `(omissis)` restano invariate. Cosi `node_hash`, `law_node_diffs` e `word_diff` sono calcolati sul testo pulito: un semplice spostamento dei marcatori non genera diff, e una vigenza senza altri cambiamenti diventa un commit `metadata_only`.
 
+## Correzioni dopo l'audit del 22/12/2026
+
+Le correzioni cambiano hash e diff: il DB va **rigenerato da zero** (`--reset` o nuovo file). Un DB con lo schema precedente viene rifiutato all'avvio.
+
+- **Normalizzazione sempre applicata** (anche ai testi senza `((...))`) a numero, rubrica e testo; l'hash del nodo ignora gli spazi, quindi le differenze di sola spaziatura non generano diff.
+- **Note escluse dal testo**: `authorialNote`, `noteRef`, rimandi a nota in coda al nodo (`civico. ((24))`, `moglie. 355`), blocchi `AGGIORNAMENTO (N)` su piu paragrafi negli allegati, "Note all'art. N:".
+- **Testo non piu perso**: lettere figlie dirette dell'articolo, atti senza `<article>` (nodo `body_text`), paragrafi annidati e strutture citate negli allegati.
+- **XML**: parser rigoroso prima, `recover` solo come fallback segnalato (`law_versions.recovered`, warning in `pipeline_errors`); pagine HTML e radici non Akoma Ntoso sono errori, non atti vuoti.
+- **Stato dell'atto** in `law_acts.parse_status`: `ok`, `partial`, `stale_current` (ultima versione illeggibile: il testo corrente NON e quello vigente), `unparsed` (atto mantenuto con i soli metadati).
+- **Diff**: variazioni di num/rubrica in `meta_diff`; confronto che ignora gli spazi; pulizia semantica; abrogazioni integrali come blocco unico con `change_type = 'repealed'` e `commit_type = 'repeal'`.
+- **Date**: `effective_date` (dalle fonti affidabili) distinta da `vigenza_date` (data dello snapshot Normattiva).
+- **Fonti**: colonna `confidence` (`high`/`medium`/`low`); `lifecycle_date` solo nella finestra (vigenza precedente, vigenza corrente]; `textualMod` solo se nuove rispetto alla versione precedente e con `#rpN` risolto; circolari a bassa confidenza.
+- **Ricostruzione storica**: `old_position`, `new_position`, `prev_key` nei diff e `tree_digest` per versione; `--verify` ricostruisce ogni versione a ritroso e la confronta con l'impronta dell'XML.
+- **`--verify`**: i controlli che passavano per costruzione sono stati sostituiti (diff senza cambiamenti visibili, contatori dei commit, vigenze monotone, URN locali non risolti, round trip, copertura con `--expected-acts`), piu una sezione `data_quality_warnings` che non blocca.
+- **Schema**: `unique` su `version_id`, `parent_commit_id` e `(act_codice, version_seq)`; FK composite atto/versione; indice `(act_codice, node_key, commit_id)` per la storia di un articolo; `pg_trgm` sui titoli; RLS con sola lettura per `anon`/`authenticated`.
+
 ## Esecuzione locale
 
 Dalla root del repository:
@@ -57,6 +73,7 @@ python3 -m versioning.pipeline \
 # Verifica integrita completa sul DB SQLite generato
 python3 -m versioning.pipeline \
   --verify /tmp/law_versioning_full.sqlite \
+  --expected-acts 200156 \
   --verify-report-out /tmp/verify_report.json
 ```
 
@@ -67,6 +84,8 @@ python3 -m unittest discover -s versioning/tests -v
 ```
 
 ## Risultati reali sul blocco MVP (11 atti)
+
+> Numeri calcolati prima delle correzioni dell'audit: vanno rigenerati.
 
 Esecuzione completa con schema `law_current_nodes` e pulizia dei marcatori `((...))` (dettagli completi in `mvp_report.json` ed esempi estratti in `mvp_samples.json`):
 

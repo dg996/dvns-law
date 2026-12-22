@@ -24,6 +24,8 @@ NS = "{" + AKN_NS_URI + "}"
 NS_MAP = {"akn": AKN_NS_URI}
 
 QUOTED_TAGS = frozenset({"quotedStructure", "mod", "quotedText", "embeddedStructure"})
+# Note editoriali e rimandi a nota: non fanno parte del testo di legge
+EDITORIAL_TAGS = frozenset({"authorialNote", "noteRef"})
 SKIP_OWN_TEXT = frozenset({"num", "heading"})
 STRUCTURAL_CHILDREN = frozenset({"paragraph", "point", "article"})
 
@@ -107,6 +109,8 @@ class ParsedVersion:
     passive_refs: dict[str, str] = field(default_factory=dict)
     textual_mods: list[TextualModMeta] = field(default_factory=list)
     editorial_notes_count: int = 0
+    recovered: bool = False
+    recover_error: str = ""
 
 
 @dataclass(slots=True)
@@ -139,18 +143,51 @@ def _clean_ws(value: str) -> str:
 
 _SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:!?)\]])")
 _SPACE_AFTER_OPEN_RE = re.compile(r"([(\[])\s+")
+# Rimando a nota in coda al nodo dopo la fine di un periodo: "civico. ((24))", "moglie. 355", "2026. (22)"
+_TRAILING_NOTE_ANCHOR_RE = re.compile(r"(?P<word>[\w')\]»]+)(?P<punct>[.;:])\s*\(*\s*\d{1,4}\s*\)*\s*$", re.UNICODE)
+# Le "Note all'art. N:" di Normattiva sono redazionali: si taglia da li alla fine del nodo
+_NOTE_ALL_ART_RE = re.compile(r"(?:^|\s)Not[ae]\s+all'art(?:icolo|\.)?\s*[\w\-]+\s*:.*$", re.DOTALL)
+_NBSP_RE = re.compile(r"[\u00a0\u2007\u202f\u200b]")
+
+
+def _normalize_spacing(text: str) -> str:
+    text = _NBSP_RE.sub(" ", text)
+    text = re.sub(r"\s+", " ", text)
+    text = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", text)
+    text = _SPACE_AFTER_OPEN_RE.sub(r"\1", text)
+    return text.strip()
+
+
+def _strip_trailing_note_anchor(text: str) -> str:
+    """Rimuove un numero di nota in coda al nodo dopo la fine di un periodo.
+
+    Per non toccare abbreviazioni come "n. 5" o "art. 3" la parola prima del punto
+    deve avere almeno 5 caratteri oppure essere un anno a 4 cifre.
+    """
+    m = _TRAILING_NOTE_ANCHOR_RE.search(text)
+    if not m:
+        return text
+    # "dell'art." -> "art": conta la parola dopo l'ultimo apostrofo
+    word = m.group("word").strip("')]»").split("'")[-1]
+    if not (len(word) >= 5 or re.fullmatch(r"\d{4}", word)):
+        return text
+    return text[: m.start("punct") + 1].rstrip()
 
 
 def strip_editorial_markers(value: str) -> str:
-    """Rimuove i marcatori editoriali ((...)) di Normattiva lasciando intatte le parentesi singole.
+    """Rimuove i marcatori editoriali ((...)) di Normattiva e normalizza il testo.
 
     Normattiva racchiude tra doppie parentesi i brani aggiornati nella vigenza
     corrente e le sposta a ogni modifica successiva: non fanno parte del testo
     di legge. Le parentesi singole come (a), (1) o (omissis) restano invariate.
     Gestisce anche marcatori spaiati ai margini di un nodo spezzato.
+    La normalizzazione degli spazi e applicata SEMPRE, anche ai testi senza
+    marcatori, cosi due versioni dello stesso testo producono la stessa stringa.
     """
-    if not value or ("((" not in value and "))" not in value):
-        return value
+    if not value:
+        return ""
+    if "((" not in value and "))" not in value:
+        return _normalize_spacing(value)
     out: list[str] = []
     stack: list[str] = []  # "M" = marcatore ((, "S" = parentesi singola
     i = 0
@@ -180,26 +217,41 @@ def strip_editorial_markers(value: str) -> str:
                 out.append(" ")
                 i += 2
                 continue
-            if stack and stack[-1] == "M":
-                # ')' singola dentro un marcatore senza '(' corrispondente: testo originale
-                out.append(ch)
-                i += 1
-                continue
             out.append(ch)
             i += 1
             continue
         out.append(ch)
         i += 1
-    text = re.sub(r"\s+", " ", "".join(out))
-    text = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", text)
-    text = _SPACE_AFTER_OPEN_RE.sub(r"\1", text)
-    return text.strip()
+    return _normalize_spacing("".join(out))
+
+
+def clean_node_text(value: str) -> str:
+    """Testo normativo di un nodo: marcatori, note redazionali e rimandi a nota rimossi."""
+    text = strip_editorial_markers(value)
+    text = _NOTE_ALL_ART_RE.sub("", text).strip()
+    return _strip_trailing_note_anchor(text)
+
+
+def _text_excluding(elem: etree._Element, excluded: frozenset[str]) -> str:
+    parts: list[str] = []
+
+    def walk(node: etree._Element) -> None:
+        if node.text:
+            parts.append(node.text)
+        for child in node:
+            if _local_name(child.tag) not in excluded:
+                walk(child)
+            if child.tail:
+                parts.append(child.tail)
+
+    walk(elem)
+    return "".join(parts)
 
 
 def _full_text(elem: etree._Element | None) -> str:
     if elem is None:
         return ""
-    return _clean_ws("".join(elem.itertext()))
+    return _clean_ws(_text_excluding(elem, EDITORIAL_TAGS))
 
 
 def _num_text(elem: etree._Element) -> str:
@@ -223,7 +275,7 @@ def _own_text(elem: etree._Element) -> str:
                 if child.tail:
                     parts.append(child.tail)
                 continue
-            if lname in STRUCTURAL_CHILDREN or lname in QUOTED_TAGS:
+            if lname in STRUCTURAL_CHILDREN or lname in QUOTED_TAGS or lname in EDITORIAL_TAGS:
                 if child.tail:
                     parts.append(child.tail)
                 continue
@@ -319,18 +371,39 @@ def _has_quoted_ancestor(elem: etree._Element, stop_elem: etree._Element | None 
     return False
 
 
+def _has_ancestor(elem: etree._Element, local_name: str, stop_elem: etree._Element | None = None) -> bool:
+    for anc in elem.iterancestors():
+        if stop_elem is not None and anc is stop_elem:
+            return False
+        if _local_name(anc.tag) == local_name:
+            return True
+    return False
+
+
 def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
     """Estrae struttura normativa e metadati di modifica da bytes XML Akoma Ntoso 3.0."""
     xml_data = _decode_xml_bytes(raw_bytes)
     if not xml_data or not xml_data.lstrip().startswith(b"<"):
         raise ValueError("Contenuto XML vuoto o non valido")
 
-    parser = etree.XMLParser(huge_tree=True, recover=True)
-    root = etree.fromstring(xml_data, parser)
+    # Prima il parser rigoroso; recover solo come fallback dichiarato, perche
+    # recover=True accetta anche file troncati restituendo solo i nodi leggibili.
+    recovered = False
+    recover_error = ""
+    try:
+        root = etree.fromstring(xml_data, etree.XMLParser(huge_tree=True, recover=False))
+    except etree.XMLSyntaxError as exc:
+        recovered = True
+        recover_error = str(exc)[:300]
+        root = etree.fromstring(xml_data, etree.XMLParser(huge_tree=True, recover=True))
     if root is None:
-        raise ValueError("Impossibile analizzare il documento XML")
+        detail = f": {recover_error}" if recover_error else ""
+        raise ValueError(f"Impossibile analizzare il documento XML{detail}")
+    # Una pagina HTML di errore o un XML di altro tipo non e un atto vuoto: e un errore da riscaricare
+    if root.tag != NS + "akomaNtoso":
+        raise ValueError(f"Documento non Akoma Ntoso 3.0 (radice: {str(root.tag)[:80]})")
     if len(root) == 0:
-        return ParsedVersion(frbr_work_uri="", frbr_expr_date="")
+        raise ValueError("Documento Akoma Ntoso senza contenuto")
 
     act = root.find(NS + "act")
     if act is None:
@@ -424,9 +497,9 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
                 node_key=final_key,
                 eid=eid,
                 node_type=node_type,
-                num=num,
+                num=strip_editorial_markers(num),
                 heading=strip_editorial_markers(heading),
-                text=strip_editorial_markers(text),
+                text=clean_node_text(text),
                 position=len(nodes),
             )
         )
@@ -468,6 +541,24 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
                     pt_key = pt_eid if pt_eid else f"{p_key}__pt_{_norm_token(pt_num or str(pt_idx))}"
                     add_node(pt_key, pt_eid, "point", pt_num, "", pt_text)
 
+            # Lettere figlie dirette dell'articolo (article > list > point, senza comma):
+            # prima venivano perse perche escluse anche dal testo dell'articolo.
+            loose_idx = 0
+            for pt in art.iter(NS + "point"):
+                if _has_quoted_ancestor(pt, stop_elem=art) or _has_ancestor(pt, "paragraph", stop_elem=art):
+                    continue
+                loose_idx += 1
+                pt_eid = (pt.get("eId") or "").strip()
+                pt_num = _num_text(pt)
+                pt_key = pt_eid if pt_eid else f"{art_key}__pt_{_norm_token(pt_num or str(loose_idx))}"
+                add_node(pt_key, pt_eid, "point", pt_num, "", _own_text(pt))
+
+        # Atti senza <article> (es. vecchi regi decreti con testo diretto nel body)
+        if art_idx == 0:
+            body_text = _own_text(body)
+            if body_text:
+                add_node("body_text", "", "article", "", "", body_text)
+
     # 2. Estrazione allegati normativi (<attachments><attachment><doc>)
     attachments = act.find(NS + "attachments")
     if attachments is not None:
@@ -481,12 +572,23 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
                 continue
 
             normative_parts: list[str] = []
-            for p in main_body.findall(f".//{NS}paragraph"):
+            in_notes = False
+            for p in main_body.iter(NS + "paragraph"):
+                # Paragrafi annidati: il testo e gia nel paragrafo esterno
+                if _has_ancestor(p, "paragraph", stop_elem=main_body):
+                    continue
+                if _has_quoted_ancestor(p, stop_elem=main_body):
+                    continue
                 p_txt = _full_text(p)
                 if not p_txt:
                     continue
                 if AGGIORNAMENTO_RE.match(p_txt):
                     editorial_notes_count += 1
+                    # Le note AGGIORNAMENTO stanno in coda all'articolo e possono
+                    # occupare piu paragrafi: da qui in poi e tutto redazionale.
+                    in_notes = True
+                    continue
+                if in_notes:
                     continue
                 normative_parts.append(p_txt)
 
@@ -515,6 +617,8 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
         passive_refs=passive_refs,
         textual_mods=textual_mods,
         editorial_notes_count=editorial_notes_count,
+        recovered=recovered,
+        recover_error=recover_error,
     )
 
 

@@ -427,7 +427,7 @@ class ProductionPipelineTests(unittest.TestCase):
             cid = conn.execute("SELECT id FROM law_commits WHERE commit_type = 'modification' LIMIT 1").fetchone()[0]
             existing_h = conn.execute("SELECT node_hash FROM law_current_nodes LIMIT 1").fetchone()[0]
             conn.execute(
-                "INSERT INTO law_node_diffs (commit_id, node_key, eid, node_type, change_type, old_node_hash, new_node_hash, word_diff, words_added, words_deleted) VALUES (?, 'k_noop', '', 'paragraph', 'modified', ?, ?, '[]', 0, 0)",
+                "INSERT INTO law_node_diffs (commit_id, act_codice, node_key, eid, node_type, change_type, old_node_hash, new_node_hash, word_diff, words_added, words_deleted) VALUES (?, '24G00229', 'k_noop', '', 'paragraph', 'modified', ?, ?, '[]', 0, 0)",
                 (cid, existing_h, existing_h),
             )
             conn.commit()
@@ -437,8 +437,8 @@ class ProductionPipelineTests(unittest.TestCase):
             self.assertFalse(broken["passed"])
             self.assertFalse(broken["checks"]["zero_orphan_law_nodes"]["passed"])
             self.assertEqual(broken["checks"]["zero_orphan_law_nodes"]["orphan_nodes_count"], 1)
-            self.assertFalse(broken["checks"]["zero_noop_modified_diffs"]["passed"])
-            self.assertEqual(broken["checks"]["zero_noop_modified_diffs"]["noop_modified_count"], 1)
+            self.assertFalse(broken["checks"]["zero_empty_modified_diffs"]["passed"])
+            self.assertEqual(broken["checks"]["zero_empty_modified_diffs"]["empty_modified_count"], 1)
 
 
 if __name__ == "__main__":
