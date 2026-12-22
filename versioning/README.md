@@ -22,6 +22,10 @@ La cartella contiene tre blocchi modulari:
    - Schema dedicato `law_versioning` idempotente con tabelle `law_acts`, `law_versions`, `law_nodes`, `law_version_nodes`, `law_commits`, `law_node_diffs` e `law_commit_sources`.
    - Indici mirati su chiavi esterne, timeline per atto (`(act_codice, vigenza_date desc, id desc)`), diff per commit e vista inversa (`source_urn`, `source_codice`).
 
+## Marcatori editoriali ((...))
+
+Normattiva racchiude tra doppie parentesi `((...))` i brani aggiornati nella vigenza corrente e le sposta a ogni modifica successiva. Non fanno parte del testo di legge: `strip_editorial_markers` in `extract_akn.py` le rimuove dal testo e dalla rubrica di ogni nodo in fase di estrazione (anche se spaiate ai margini di un nodo spezzato) e normalizza gli spazi residui. Le parentesi singole come `(a)`, `(1)` o `(omissis)` restano invariate. Così `node_hash`, `law_node_diffs` e `word_diff` sono calcolati sul testo pulito: un semplice spostamento dei marcatori non genera diff, e una vigenza senza altri cambiamenti diventa un commit `metadata_only`.
+
 ## Esecuzione locale
 
 Dalla root del repository:

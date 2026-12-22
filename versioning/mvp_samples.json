@@ -36,7 +36,7 @@
         "heading": "Lesione personale",
         "words_added": 2,
         "words_deleted": 0,
-        "inline_preview": "Art. 582. (Lesione personale) Chiunque cagiona ad alcuno una [...] ostanze aggravanti previste negli articoli 583, 583-quater, [+((primo comma,)) +]secondo comma, primo periodo, [-((-]e terzo comma[-,))-][+,+] e 585, ad eccezione di quelle indicate nel primo comma, num [...] commesso contro persona incapace, per eta' o per infermita'.",
+        "inline_preview": "Art. 582. (Lesione personale) Chiunque cagiona ad alcuno una [...] ostanze aggravanti previste negli articoli 583, 583-quater, [+primo comma, +]secondo comma, primo periodo, e terzo comma, e 585, ad eccez [...] commesso contro persona incapace, per eta' o per infermita'.",
         "word_diff_hunks": [
           [
             "eq",
@@ -44,31 +44,11 @@
           ],
           [
             "ins",
-            "((primo comma,)) "
+            "primo comma, "
           ],
           [
             "eq",
-            "secondo comma, primo periodo, "
-          ],
-          [
-            "del",
-            "(("
-          ],
-          [
-            "eq",
-            "e terzo comma"
-          ],
-          [
-            "del",
-            ",))"
-          ],
-          [
-            "ins",
-            ","
-          ],
-          [
-            "eq",
-            " e 585, ad eccezione di quelle indicate nel primo comma, numero 1), e nel secondo comma dell'articolo 577. Si procede altresi' d'ufficio se la malattia ha una durata superiore a venti giorni quando il fatto e' commesso contro persona incapace, per eta' o per infermita'."
+            "secondo comma, primo periodo, e terzo comma, e 585, ad eccezione di quelle indicate nel primo comma, numero 1), e nel secondo comma dell'articolo 577. Si procede altresi' d'ufficio se la malattia ha una durata superiore a venti giorni quando il fatto e' commesso contro persona incapace, per eta' o per infermita'."
           ]
         ]
       }
@@ -79,10 +59,10 @@
       "commit_hash": "06359ad55be743a2c905435115f1eca0",
       "version_tag": "VIGENZA_2026-11-12_V32",
       "vigenza_date": "2026-11-12",
-      "summary": "Modificati 5 commi (D.L. 08/10/2026, n. 177, D.L. 22/10/2026, n. 190 e altri 1)",
+      "summary": "Modificati 4 commi (D.L. 08/10/2026, n. 177, D.L. 22/10/2026, n. 190 e altri 1)",
       "counts": {
         "nodes_added": 0,
-        "nodes_modified": 5,
+        "nodes_modified": 4,
         "nodes_removed": 0
       },
       "sources": [
@@ -116,31 +96,23 @@
         "heading": "",
         "words_added": 29,
         "words_deleted": 0,
-        "inline_preview": "Il contributo di cui al comma 694 e' concesso per metro quad [...] ontributo. Il contributo e' concesso nel limite massimo del [+((+]70 per cento[+ o, limitatamente agli istanti titolari di un reddito imponibile a fini fiscali, al netto del reddito dell'abitazione principale, inferiore a 28.000 euro, del 100 per cento))+] del costo da sostenere e ritenuto ammissibile in applicazione dei criteri stabiliti con il decreto di cui al comma 701. (42)[+ ((46))+]",
+        "inline_preview": "Il contributo di cui al comma 694 e' concesso per metro quad [...]  contributo e' concesso nel limite massimo del 70 per cento [+o, limitatamente agli istanti titolari di un reddito imponibile a fini fiscali, al netto del reddito dell'abitazione principale, inferiore a 28.000 euro, del 100 per cento +]del costo da sostenere e ritenuto ammissibile in applicazione dei criteri stabiliti con il decreto di cui al comma 701. (42)[+ 46+]",
         "word_diff_hunks": [
           [
             "eq",
-            "Il contributo di cui al comma 694 e' concesso per metro quadrato di superficie complessiva dell'edificio, come individuata ai sensi dell'articolo 3, comma 1, lettera ff), dell'allegato 1 all'ordinanza del Commissario straordinario del Governo n. 130 del 15 dicembre 2022 ai fini della ricostruzione nei territori interessati dagli eventi sismici verificatisi a far data dal 24 agosto 2016, pubblicata nella Gazzetta Ufficiale n. 20 del 25 gennaio 2023, al proprietario o all'usufruttuario dell'unita' immobiliare interessata ovvero al conduttore a tal fine delegato dal proprietario o dall'usufruttuario dell'unita' immobiliare; in tale ultimo caso il conduttore presenta, unitamente alla domanda di contributo, l'atto di delega alla riqualificazione sismica dell'immobile rilasciato dal proprietario o dall'usufruttuario. Per ogni unita' immobiliare e' ammissibile una sola domanda di contributo. Il contributo e' concesso nel limite massimo del "
+            "Il contributo di cui al comma 694 e' concesso per metro quadrato di superficie complessiva dell'edificio, come individuata ai sensi dell'articolo 3, comma 1, lettera ff), dell'allegato 1 all'ordinanza del Commissario straordinario del Governo n. 130 del 15 dicembre 2022 ai fini della ricostruzione nei territori interessati dagli eventi sismici verificatisi a far data dal 24 agosto 2016, pubblicata nella Gazzetta Ufficiale n. 20 del 25 gennaio 2023, al proprietario o all'usufruttuario dell'unita' immobiliare interessata ovvero al conduttore a tal fine delegato dal proprietario o dall'usufruttuario dell'unita' immobiliare; in tale ultimo caso il conduttore presenta, unitamente alla domanda di contributo, l'atto di delega alla riqualificazione sismica dell'immobile rilasciato dal proprietario o dall'usufruttuario. Per ogni unita' immobiliare e' ammissibile una sola domanda di contributo. Il contributo e' concesso nel limite massimo del 70 per cento "
           ],
           [
             "ins",
-            "(("
+            "o, limitatamente agli istanti titolari di un reddito imponibile a fini fiscali, al netto del reddito dell'abitazione principale, inferiore a 28.000 euro, del 100 per cento "
           ],
           [
             "eq",
-            "70 per cento"
+            "del costo da sostenere e ritenuto ammissibile in applicazione dei criteri stabiliti con il decreto di cui al comma 701. (42)"
           ],
           [
             "ins",
-            " o, limitatamente agli istanti titolari di un reddito imponibile a fini fiscali, al netto del reddito dell'abitazione principale, inferiore a 28.000 euro, del 100 per cento))"
-          ],
-          [
-            "eq",
-            " del costo da sostenere e ritenuto ammissibile in applicazione dei criteri stabiliti con il decreto di cui al comma 701. (42)"
-          ],
-          [
-            "ins",
-            " ((46))"
+            " 46"
           ]
         ]
       }
@@ -151,10 +123,10 @@
       "commit_hash": "21c368c215eda4cba11b991285cd8ffc",
       "version_tag": "VIGENZA_2026-04-25_V258",
       "vigenza_date": "2026-04-25",
-      "summary": "Modificati 11 commi e 4 lettere, aggiunti 6 commi e 8 lettere, abrogati 11 commi (L. 24/04/2026, n. 54)",
+      "summary": "Modificati 8 commi e 1 lettera, aggiunti 6 commi e 8 lettere, abrogati 11 commi (L. 24/04/2026, n. 54)",
       "counts": {
         "nodes_added": 14,
-        "nodes_modified": 15,
+        "nodes_modified": 9,
         "nodes_removed": 11
       },
       "sources": [
@@ -174,23 +146,11 @@
         "heading": "",
         "words_added": 0,
         "words_deleted": 9,
-        "inline_preview": "[-((-]Chiunque, in violazione degli obblighi di cui ai commi 1 o 4 [...] zione amministrativa accessoria della confisca del veicolo, [+((+]salvo che [-non -]appartenga[+))+] a persona estranea al reato. Si applicano le disposizioni di cui al Titolo VI, Capo II, Sezione II [-del decreto legislativo 30 aprile 1992, n. 285.))-][+((...)).+]",
+        "inline_preview": "Chiunque, in violazione degli obblighi di cui ai commi 1 o 4 [...] nistrativa accessoria della confisca del veicolo, salvo che [-non -]appartenga a persona estranea al reato. Si applicano le disposizioni di cui al Titolo VI, Capo II, Sezione II[- del decreto legislativo 30 aprile 1992, n. 285.-][+....+]",
         "word_diff_hunks": [
           [
-            "del",
-            "(("
-          ],
-          [
             "eq",
-            "Chiunque, in violazione degli obblighi di cui ai commi 1 o 4, si dia alla fuga con modalita' tali da mettere in pericolo l'altrui incolumita', e' punito con la reclusione da sei mesi a cinque anni. Si applicano la sanzione amministrativa accessoria della sospensione della patente di guida da uno a due anni e la sanzione amministrativa accessoria della confisca del veicolo, "
-          ],
-          [
-            "ins",
-            "(("
-          ],
-          [
-            "eq",
-            "salvo che "
+            "Chiunque, in violazione degli obblighi di cui ai commi 1 o 4, si dia alla fuga con modalita' tali da mettere in pericolo l'altrui incolumita', e' punito con la reclusione da sei mesi a cinque anni. Si applicano la sanzione amministrativa accessoria della sospensione della patente di guida da uno a due anni e la sanzione amministrativa accessoria della confisca del veicolo, salvo che "
           ],
           [
             "del",
@@ -198,23 +158,15 @@
           ],
           [
             "eq",
-            "appartenga"
-          ],
-          [
-            "ins",
-            "))"
-          ],
-          [
-            "eq",
-            " a persona estranea al reato. Si applicano le disposizioni di cui al Titolo VI, Capo II, Sezione II "
+            "appartenga a persona estranea al reato. Si applicano le disposizioni di cui al Titolo VI, Capo II, Sezione II"
           ],
           [
             "del",
-            "del decreto legislativo 30 aprile 1992, n. 285.))"
+            " del decreto legislativo 30 aprile 1992, n. 285."
           ],
           [
             "ins",
-            "((...))."
+            "...."
           ]
         ]
       }
@@ -227,7 +179,7 @@
       "source_label": "D.L. 31/12/2025, n. 200",
       "acts_touched_in_mvp": 7,
       "commits_count": 10,
-      "total_nodes_changed": 92,
+      "total_nodes_changed": 78,
       "impacted_commits": [
         {
           "act_codice": "24G00229",
@@ -236,9 +188,9 @@
           "vigenza_date": "2026-03-01",
           "match_method": "lifecycle_delta",
           "nodes_added": 0,
-          "nodes_modified": 6,
+          "nodes_modified": 3,
           "nodes_removed": 0,
-          "summary": "Modificati 6 commi (D.L. 31/12/2025, n. 200, L. 27/02/2026, n. 26)"
+          "summary": "Modificati 3 commi (D.L. 31/12/2025, n. 200, L. 27/02/2026, n. 26)"
         },
         {
           "act_codice": "25G00212",
@@ -247,9 +199,9 @@
           "vigenza_date": "2026-02-27",
           "match_method": "lifecycle_delta",
           "nodes_added": 1,
-          "nodes_modified": 5,
+          "nodes_modified": 4,
           "nodes_removed": 0,
-          "summary": "Modificati 5 commi, aggiunto 1 comma (D.L. 31/12/2025, n. 200, D.L. 27/02/2026, n. 25)"
+          "summary": "Modificati 4 commi, aggiunto 1 comma (D.L. 31/12/2025, n. 200, D.L. 27/02/2026, n. 25)"
         },
         {
           "act_codice": "006G0171",
@@ -258,9 +210,9 @@
           "vigenza_date": "2026-02-20",
           "match_method": "lifecycle_delta",
           "nodes_added": 3,
-          "nodes_modified": 10,
+          "nodes_modified": 6,
           "nodes_removed": 1,
-          "summary": "Modificati 10 commi, aggiunti 3 commi, abrogato 1 comma (D.L. 31/12/2025, n. 200, D.L. 19/02/2026, n. 19)"
+          "summary": "Modificati 6 commi, aggiunti 3 commi, abrogato 1 comma (D.L. 31/12/2025, n. 200, D.L. 19/02/2026, n. 19)"
         },
         {
           "act_codice": "000G0304",
@@ -269,9 +221,9 @@
           "vigenza_date": "2026-01-01",
           "match_method": "lifecycle_delta",
           "nodes_added": 3,
-          "nodes_modified": 10,
+          "nodes_modified": 9,
           "nodes_removed": 3,
-          "summary": "Modificato 1 articolo, 6 commi, 3 lettere, aggiunti 3 commi, abrogati 2 commi e 1 lettera (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+          "summary": "Modificato 1 articolo, 6 commi, 2 lettere, aggiunti 3 commi, abrogati 2 commi e 1 lettera (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
         },
         {
           "act_codice": "22G00211",
@@ -280,9 +232,9 @@
           "vigenza_date": "2026-01-01",
           "match_method": "lifecycle_date",
           "nodes_added": 0,
-          "nodes_modified": 7,
+          "nodes_modified": 6,
           "nodes_removed": 0,
-          "summary": "Modificati 7 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+          "summary": "Modificati 6 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
         },
         {
           "act_codice": "23G00223",
@@ -324,9 +276,9 @@
           "vigenza_date": "2025-12-31",
           "match_method": "lifecycle_delta",
           "nodes_added": 0,
-          "nodes_modified": 5,
+          "nodes_modified": 2,
           "nodes_removed": 0,
-          "summary": "Modificati 5 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+          "summary": "Modificati 2 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
         },
         {
           "act_codice": "23G00223",
@@ -335,9 +287,9 @@
           "vigenza_date": "2025-12-31",
           "match_method": "lifecycle_delta",
           "nodes_added": 0,
-          "nodes_modified": 3,
+          "nodes_modified": 2,
           "nodes_removed": 0,
-          "summary": "Modificati 3 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+          "summary": "Modificati 2 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
         }
       ]
     },
@@ -347,7 +299,7 @@
       "source_label": "L. 30/12/2025, n. 199",
       "acts_touched_in_mvp": 6,
       "commits_count": 8,
-      "total_nodes_changed": 124,
+      "total_nodes_changed": 112,
       "impacted_commits": [
         {
           "act_codice": "000G0304",
@@ -356,9 +308,9 @@
           "vigenza_date": "2026-01-01",
           "match_method": "lifecycle_delta",
           "nodes_added": 3,
-          "nodes_modified": 10,
+          "nodes_modified": 9,
           "nodes_removed": 3,
-          "summary": "Modificato 1 articolo, 6 commi, 3 lettere, aggiunti 3 commi, abrogati 2 commi e 1 lettera (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+          "summary": "Modificato 1 articolo, 6 commi, 2 lettere, aggiunti 3 commi, abrogati 2 commi e 1 lettera (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
         },
         {
           "act_codice": "006G0171",
@@ -367,9 +319,9 @@
           "vigenza_date": "2026-01-01",
           "match_method": "lifecycle_delta",
           "nodes_added": 2,
-          "nodes_modified": 9,
+          "nodes_modified": 5,
           "nodes_removed": 4,
-          "summary": "Modificati 7 commi e 2 lettere, aggiunti 2 lettere, abrogati 4 commi (L. 30/12/2025, n. 199)"
+          "summary": "Modificati 5 commi, aggiunti 2 lettere, abrogati 4 commi (L. 30/12/2025, n. 199)"
         },
         {
           "act_codice": "22G00211",
@@ -378,9 +330,9 @@
           "vigenza_date": "2026-01-01",
           "match_method": "lifecycle_date",
           "nodes_added": 0,
-          "nodes_modified": 7,
+          "nodes_modified": 6,
           "nodes_removed": 0,
-          "summary": "Modificati 7 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+          "summary": "Modificati 6 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
         },
         {
           "act_codice": "23G00044",
@@ -389,9 +341,9 @@
           "vigenza_date": "2026-01-01",
           "match_method": "lifecycle_delta",
           "nodes_added": 0,
-          "nodes_modified": 3,
+          "nodes_modified": 1,
           "nodes_removed": 0,
-          "summary": "Modificati 3 commi (L. 30/12/2025, n. 199)"
+          "summary": "Modificato 1 comma (L. 30/12/2025, n. 199)"
         },
         {
           "act_codice": "23G00223",
@@ -422,9 +374,9 @@
           "vigenza_date": "2025-12-31",
           "match_method": "lifecycle_delta",
           "nodes_added": 0,
-          "nodes_modified": 5,
+          "nodes_modified": 2,
           "nodes_removed": 0,
-          "summary": "Modificati 5 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+          "summary": "Modificati 2 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
         },
         {
           "act_codice": "23G00223",
@@ -433,9 +385,9 @@
           "vigenza_date": "2025-12-31",
           "match_method": "lifecycle_delta",
           "nodes_added": 0,
-          "nodes_modified": 3,
+          "nodes_modified": 2,
           "nodes_removed": 0,
-          "summary": "Modificati 3 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+          "summary": "Modificati 2 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
         }
       ]
     }

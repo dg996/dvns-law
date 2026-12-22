@@ -137,6 +137,65 @@ def _clean_ws(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
+_SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:!?)\]])")
+_SPACE_AFTER_OPEN_RE = re.compile(r"([(\[])\s+")
+
+
+def strip_editorial_markers(value: str) -> str:
+    """Rimuove i marcatori editoriali ((...)) di Normattiva lasciando intatte le parentesi singole.
+
+    Normattiva racchiude tra doppie parentesi i brani aggiornati nella vigenza
+    corrente e le sposta a ogni modifica successiva: non fanno parte del testo
+    di legge. Le parentesi singole come (a), (1) o (omissis) restano invariate.
+    Gestisce anche marcatori spaiati ai margini di un nodo spezzato.
+    """
+    if not value or ("((" not in value and "))" not in value):
+        return value
+    out: list[str] = []
+    stack: list[str] = []  # "M" = marcatore ((, "S" = parentesi singola
+    i = 0
+    n = len(value)
+    while i < n:
+        ch = value[i]
+        if ch == "(":
+            if value.startswith("((", i):
+                stack.append("M")
+                out.append(" ")
+                i += 2
+                continue
+            stack.append("S")
+            out.append(ch)
+            i += 1
+            continue
+        if ch == ")":
+            pair = value.startswith("))", i)
+            if stack and stack[-1] == "S":
+                stack.pop()
+                out.append(ch)
+                i += 1
+                continue
+            if pair:
+                if stack:
+                    stack.pop()
+                out.append(" ")
+                i += 2
+                continue
+            if stack and stack[-1] == "M":
+                # ')' singola dentro un marcatore senza '(' corrispondente: testo originale
+                out.append(ch)
+                i += 1
+                continue
+            out.append(ch)
+            i += 1
+            continue
+        out.append(ch)
+        i += 1
+    text = re.sub(r"\s+", " ", "".join(out))
+    text = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", text)
+    text = _SPACE_AFTER_OPEN_RE.sub(r"\1", text)
+    return text.strip()
+
+
 def _full_text(elem: etree._Element | None) -> str:
     if elem is None:
         return ""
@@ -364,8 +423,8 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
                 eid=eid,
                 node_type=node_type,
                 num=num,
-                heading=heading,
-                text=text,
+                heading=strip_editorial_markers(heading),
+                text=strip_editorial_markers(text),
                 position=len(nodes),
             )
         )

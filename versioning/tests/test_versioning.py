@@ -22,6 +22,7 @@ from versioning.extract_akn import (
     parse_act_reference,
     parse_akn_bytes,
     read_xml_bytes,
+    strip_editorial_markers,
 )
 from versioning.pipeline import init_sqlite, load_into_sqlite, query_commit_timeline, query_inverse_view
 
@@ -225,5 +226,86 @@ class VersioningPipelineTests(unittest.TestCase):
             self.assertEqual(len(smp["inverse_view_examples"]), 2)
 
 
+class EditorialMarkerTests(unittest.TestCase):
+    def test_strips_double_markers_and_keeps_single_parentheses(self) -> None:
+        self.assertEqual(
+            strip_editorial_markers("limite del ((70 per cento)) del costo"),
+            "limite del 70 per cento del costo",
+        )
+        self.assertEqual(
+            strip_editorial_markers("lettera (a), comma (1) e (omissis) ((nuovo (b) testo))"),
+            "lettera (a), comma (1) e (omissis) nuovo (b) testo",
+        )
+        self.assertEqual(strip_editorial_markers("art. 3, lettera b)"), "art. 3, lettera b)")
+        self.assertEqual(strip_editorial_markers("art. 3 (b))"), "art. 3 (b))")
+        self.assertEqual(strip_editorial_markers(""), "")
+
+    def test_unbalanced_markers_and_punctuation_spacing(self) -> None:
+        self.assertEqual(strip_editorial_markers("testo finale))"), "testo finale")
+        self.assertEqual(strip_editorial_markers("((testo iniziale"), "testo iniziale")
+        self.assertEqual(strip_editorial_markers("primo)) e ((secondo"), "primo e secondo")
+        self.assertEqual(
+            strip_editorial_markers("articoli 583, ((primo comma,)) secondo comma ((e terzo comma)) , e 585"),
+            "articoli 583, primo comma, secondo comma e terzo comma, e 585",
+        )
+        self.assertEqual(strip_editorial_markers("a (( b )) ; c"), "a b; c")
+
+    def test_marker_shift_produces_no_diff(self) -> None:
+        v1 = _marker_xml("2025-01-01", "articoli 583, ((primo comma,)) secondo comma e terzo comma, e 585.", False)
+        v2 = _marker_xml("2025-03-01", "articoli 583, primo comma, secondo comma ((e terzo comma,)) e 585.", True)
+        p1, p2 = parse_akn_bytes(v1), parse_akn_bytes(v2)
+        n1 = next(n for n in p1.nodes if n.node_key.endswith("para_1"))
+        n2 = next(n for n in p2.nodes if n.node_key.endswith("para_1"))
+        self.assertEqual(n1.text, n2.text)
+        self.assertNotIn("((", n1.text)
+        self.assertEqual(
+            compute_node_hash(n1.node_type, n1.num, n1.heading, n1.text),
+            compute_node_hash(n2.node_type, n2.num, n2.heading, n2.text),
+        )
+
+        e1 = VersionIndexEntry("24G00229", "ORIGINALE_V0", "p1", "sha1", True, None, 0, "", "", "", "Manovra 2025", "LEGGE", "2024-12-30", "2024-12-31")
+        e2 = VersionIndexEntry("24G00229", "VIGENZA_2025-03-01_V1", "p2", "sha2", False, "2025-03-01", 1, "", "", "", "Manovra 2025", "LEGGE", "2024-12-30", "2024-12-31")
+        node_store: dict[str, StoredNode] = {}
+        res = build_act_history("24G00229", [(e1, p1), (e2, p2)], node_store)
+        self.assertEqual(len(res.commits), 2)
+        commit = res.commits[1]
+        self.assertEqual(commit.commit_type, "metadata_only")
+        self.assertEqual(commit.nodes_modified + commit.nodes_added + commit.nodes_removed, 0)
+
+
 if __name__ == "__main__":
     unittest.main()
+
+
+def _marker_xml(date: str, para_text: str, with_mod: bool) -> bytes:
+    refs = '<original eId="ro1" href="/akn/it/act/legge/stato/2024-12-30/207/!main" showAs="Originale"/>'
+    lifecycle = '<eventRef date="2024-12-31" eId="eventRef_0" source="ro1"/>'
+    if with_mod:
+        lifecycle += '<eventRef date="2025-02-28" eId="eventRef_1" source="rp1"/>'
+        refs += '<passiveRef eId="rp1" href="/akn/it/act/DECRETO-LEGGE/stato/2025-02-28/19/!main" showAs=""/>'
+    xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <act name="monovigente">
+    <meta>
+      <identification source="#source">
+        <FRBRWork><FRBRuri value="/akn/it/act/legge/stato/2024-12-30/207"/></FRBRWork>
+        <FRBRExpression><FRBRdate date="{date}" name=""/></FRBRExpression>
+      </identification>
+      <lifecycle source="#source">{lifecycle}</lifecycle>
+      <references source="#source">{refs}</references>
+    </meta>
+    <body>
+      <article eId="art_1">
+        <num>Art. 1.</num>
+        <heading>Disposizioni generali</heading>
+        <paragraph eId="art_1__para_1">
+          <num>1.</num>
+          <content><p>{para_text}</p></content>
+        </paragraph>
+      </article>
+    </body>
+  </act>
+</akomaNtoso>
+"""
+    return xml.encode("utf-8")
+
