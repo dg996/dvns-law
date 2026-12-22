@@ -41,6 +41,8 @@ Le correzioni cambiano hash e diff: il DB va **rigenerato da zero** (`--reset` o
 - **Date**: `effective_date` (dalle fonti affidabili) distinta da `vigenza_date` (data dello snapshot Normattiva).
 - **Fonti**: colonna `confidence` (`high`/`medium`/`low`); `lifecycle_date` solo nella finestra (vigenza precedente, vigenza corrente]; `textualMod` solo se nuove rispetto alla versione precedente e con `#rpN` risolto; circolari a bassa confidenza.
 - **Ricostruzione storica**: `old_position`, `new_position`, `prev_key` nei diff e `tree_digest` per versione; `--verify` ricostruisce ogni versione a ritroso e la confronta con l'impronta dell'XML.
+- **Riordini**: un nodo presente in due versioni che cambia posizione relativa produce una riga `change_type = 'moved'` (i nodi spostati sono il minimo necessario, calcolato con la sottosequenza crescente piu lunga). Senza queste righe 492 atti del corpus non si ricostruivano.
+- **Diff di sola punteggiatura**: contano 0 parole ma sono modifiche reali; `--verify` considera vuoto un diff solo se non ha righe `del`/`ins` e nessuna variazione in `meta_diff` (che ora registra anche il cambio di `node_type`).
 - **`--verify`**: i controlli che passavano per costruzione sono stati sostituiti (diff senza cambiamenti visibili, contatori dei commit, vigenze monotone, URN locali non risolti, round trip, copertura con `--expected-acts`), piu una sezione `data_quality_warnings` che non blocca.
 - **Schema**: `unique` su `version_id`, `parent_commit_id` e `(act_codice, version_seq)`; FK composite atto/versione; indice `(act_codice, node_key, commit_id)` per la storia di un articolo; `pg_trgm` sui titoli; RLS con sola lettura per `anon`/`authenticated`.
 

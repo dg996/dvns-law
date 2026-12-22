@@ -423,6 +423,7 @@ def build_commit_summary(
             ("modified", "modificato", "modificati"),
             ("added", "aggiunto", "aggiunti"),
             ("removed", "rimosso", "rimossi"),
+            ("moved", "spostato", "spostati"),
         ):
             text, total = _format_node_counts(diffs, change_type)
             if text:
@@ -468,7 +469,101 @@ def _meta_diff(prev_node: ExtractedNode, node: ExtractedNode) -> dict[str, list[
         meta["num"] = [prev_node.num, node.num]
     if canonical_text(prev_node.heading) != canonical_text(node.heading):
         meta["heading"] = [prev_node.heading, node.heading]
+    if prev_node.node_type != node.node_type:
+        meta["node_type"] = [prev_node.node_type, node.node_type]
     return meta or None
+
+
+def _stable_keys(prev_order: list[str], curr_order: list[str]) -> set[str]:
+    """Nodi comuni alle due versioni che mantengono l'ordine relativo (sottosequenza crescente piu lunga)."""
+    prev_pos = {k: i for i, k in enumerate(prev_order)}
+    common = [k for k in curr_order if k in prev_pos]
+    tails: list[int] = []  # indice in common dell'ultimo elemento di ogni lunghezza
+    parent: list[int] = [-1] * len(common)
+    for i, k in enumerate(common):
+        p = prev_pos[k]
+        lo, hi = 0, len(tails)
+        while lo < hi:
+            mid = (lo + hi) // 2
+            if prev_pos[common[tails[mid]]] < p:
+                lo = mid + 1
+            else:
+                hi = mid
+        parent[i] = tails[lo - 1] if lo > 0 else -1
+        if lo == len(tails):
+            tails.append(i)
+        else:
+            tails[lo] = i
+    stable: set[str] = set()
+    i = tails[-1] if tails else -1
+    while i != -1:
+        stable.add(common[i])
+        i = parent[i]
+    return stable
+
+
+def _diff_dicts(diffs: list[NodeDiffRecord]) -> list[dict[str, Any]]:
+    return [
+        {
+            "node_key": d.node_key,
+            "change_type": d.change_type,
+            "old_node_hash": d.old_node_hash,
+            "old_position": d.old_position,
+            "prev_key": d.prev_key,
+        }
+        for d in diffs
+    ]
+
+
+def _moved_diffs(
+    prev_order: list[str],
+    prev_map: dict[str, tuple[ExtractedNode, str]],
+    curr_order: list[str],
+    curr_map: dict[str, tuple[ExtractedNode, str]],
+    diffs: list[NodeDiffRecord],
+) -> list[NodeDiffRecord]:
+    """Righe 'moved' per i nodi presenti in entrambe le versioni che cambiano posizione relativa.
+
+    Senza queste righe un riordino di nodi invariati non lascia traccia e la versione precedente non si
+    ricostruisce. Il risultato e verificato: se la ricostruzione non torna, tutti i nodi comuni sono marcati.
+    """
+    prev_pos = {k: i for i, k in enumerate(prev_order)}
+    curr_pos = {k: i for i, k in enumerate(curr_order)}
+    prev_seq = [(k, prev_map[k][1]) for k in prev_order]
+    curr_seq = [(k, curr_map[k][1]) for k in curr_order]
+
+    def build(keys: list[str]) -> list[NodeDiffRecord]:
+        out = []
+        for k in keys:
+            node, curr_hash = curr_map[k]
+            old_idx = prev_pos[k]
+            out.append(
+                NodeDiffRecord(
+                    node_key=k,
+                    eid=node.eid,
+                    node_type=node.node_type,
+                    change_type="moved",
+                    old_node_hash=prev_map[k][1],
+                    new_node_hash=curr_hash,
+                    word_diff=None,
+                    words_added=0,
+                    words_deleted=0,
+                    old_position=old_idx,
+                    new_position=curr_pos[k],
+                    prev_key=prev_order[old_idx - 1] if old_idx > 0 else None,
+                )
+            )
+        return out
+
+    common = [k for k in curr_order if k in prev_pos]
+    stable = _stable_keys(prev_order, curr_order)
+    moved = build([k for k in common if k not in stable])
+    if reconstruct_previous_order(curr_seq, _diff_dicts(diffs + moved)) == prev_seq:
+        return moved
+    fallback = build(common)
+    if reconstruct_previous_order(curr_seq, _diff_dicts(diffs + fallback)) != prev_seq:
+        raise RuntimeError("ricostruzione dell'ordine dei nodi impossibile")
+    return fallback
 
 
 def build_act_history(
@@ -625,6 +720,9 @@ def build_act_history(
                     )
                 )
 
+            diffs.extend(_moved_diffs(prev_order, prev_map, curr_order, curr_map, diffs))
+            content_diffs = [d for d in diffs if d.change_type != "moved"]
+
             added_count = sum(1 for d in diffs if d.change_type == "added")
             modified_count = sum(1 for d in diffs if d.change_type in ("modified", "repealed"))
             removed_count = sum(1 for d in diffs if d.change_type == "removed")
@@ -632,7 +730,7 @@ def build_act_history(
 
             if not diffs:
                 commit_type = "metadata_only"
-            elif repealed_count and all(d.change_type in ("repealed", "removed") for d in diffs):
+            elif repealed_count and all(d.change_type in ("repealed", "removed") for d in content_diffs):
                 commit_type = "repeal"
             else:
                 commit_type = "modification"
@@ -686,24 +784,41 @@ def reconstruct_previous_order(
 
     Restituisce None se l'ordine non e ricostruibile (prev_key mancante).
     """
-    added = {d["node_key"] for d in diffs if d["change_type"] == "added"}
+    added = {d["node_key"] for d in diffs if d["change_type"] in ("added", "moved")}
     old_hash = {
         d["node_key"]: d["old_node_hash"] for d in diffs if d["change_type"] in ("modified", "repealed")
     }
     seq = [(k, old_hash.get(k, h)) for k, h in current if k not in added]
-    removed = sorted(
-        (d for d in diffs if d["change_type"] == "removed"),
+    reinsert = sorted(
+        (d for d in diffs if d["change_type"] in ("removed", "moved")),
         key=lambda d: d["old_position"] if d["old_position"] is not None else -1,
     )
-    for d in removed:
-        if d["prev_key"] is None:
-            seq.insert(0, (d["node_key"], d["old_node_hash"]))
-            continue
-        idx = next((i for i, (k, _) in enumerate(seq) if k == d["prev_key"]), None)
-        if idx is None:
+    if not reinsert:
+        return seq
+    # Lista collegata: ogni inserimento "dopo prev_key" costa O(1) anche sugli atti con decine di migliaia di nodi
+    hashes = dict(seq)
+    if len(hashes) != len(seq):
+        return None  # chiavi duplicate: ordine non ricostruibile in modo univoco
+    nxt: dict[str | None, str | None] = {}
+    prev: str | None = None
+    for k, _ in seq:
+        nxt[prev] = k
+        prev = k
+    nxt[prev] = None
+    nxt.setdefault(None, None)
+    for d in reinsert:
+        k, after = d["node_key"], d["prev_key"]
+        if k in hashes or (after is not None and after not in hashes):
             return None
-        seq.insert(idx + 1, (d["node_key"], d["old_node_hash"]))
-    return seq
+        nxt[k] = nxt[after]
+        nxt[after] = k
+        hashes[k] = d["old_node_hash"]
+    out: list[tuple[str, str]] = []
+    k = nxt[None]
+    while k is not None:
+        out.append((k, hashes[k]))
+        k = nxt[k]
+    return out
 
 
 def digest_sequence(seq: list[tuple[str, str]]) -> str:

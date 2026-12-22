@@ -147,7 +147,7 @@ CREATE TABLE IF NOT EXISTS law_node_diffs (
   node_key TEXT NOT NULL,
   eid TEXT NOT NULL DEFAULT '',
   node_type TEXT NOT NULL,
-  change_type TEXT NOT NULL CHECK (change_type IN ('added', 'modified', 'repealed', 'removed')),
+  change_type TEXT NOT NULL CHECK (change_type IN ('added', 'modified', 'repealed', 'removed', 'moved')),
   old_node_hash TEXT REFERENCES law_nodes(node_hash),
   new_node_hash TEXT REFERENCES law_nodes(node_hash),
   word_diff TEXT,
@@ -259,7 +259,8 @@ def init_sqlite(db_path: Path, *, reset: bool = False) -> sqlite3.Connection:
     existing = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type = 'table'")}
     if "law_node_diffs" in existing:
         cols = {r[1] for r in conn.execute("PRAGMA table_info(law_node_diffs)")}
-        if "prev_key" not in cols:
+        ddl = conn.execute("SELECT sql FROM sqlite_master WHERE name = 'law_node_diffs'").fetchone()[0] or ""
+        if "prev_key" not in cols or "'moved'" not in ddl:
             conn.close()
             raise RuntimeError(
                 f"{db_path} usa lo schema precedente (senza posizioni, meta_diff, confidence): "
@@ -664,6 +665,25 @@ def finalize_sqlite(conn: sqlite3.Connection) -> None:
     conn.execute("ANALYZE;")
 
 
+def _round_trip_mismatch(
+    conn: sqlite3.Connection, codice: str, tag: str, seq: list[tuple[str, str]] | None
+) -> dict[str, Any]:
+    """Descrive dove la ricostruzione diverge, cosi un errore e diagnosticabile senza riaprire il DB."""
+    out: dict[str, Any] = {"act_codice": codice, "version_tag": tag}
+    if seq is None:
+        out["reason"] = "prev_key_not_found"
+        return out
+    count = conn.execute(
+        "SELECT node_count FROM law_versions WHERE act_codice = ? AND tag = ?", (codice, tag)
+    ).fetchone()
+    out["reconstructed_nodes"] = len(seq)
+    out["expected_nodes"] = int(count[0]) if count else None
+    keys = [k for k, _ in seq]
+    out["duplicate_keys"] = len(keys) - len(set(keys))
+    out["reason"] = "node_count" if count and int(count[0]) != len(seq) else "order_or_hash"
+    return out
+
+
 def _verify_round_trip(conn: sqlite3.Connection, *, sample: int | None = None) -> dict[str, Any]:
     acts = [
         r[0]
@@ -708,7 +728,7 @@ def _verify_round_trip(conn: sqlite3.Connection, *, sample: int | None = None) -
             if seq is None or digest_sequence(seq) != digest:
                 acts_failed.add(codice)
                 if len(mismatches) < 50:
-                    mismatches.append({"act_codice": codice, "version_tag": tag})
+                    mismatches.append(_round_trip_mismatch(conn, codice, tag, seq))
                 break
             if idx + 1 < len(commits):
                 seq = reconstruct_previous_order(seq, diffs_by_commit.get(cid, []))
@@ -884,10 +904,13 @@ def verify_sqlite(
     empty_modified = int(
         conn.execute(
             """
-            SELECT COUNT(*) FROM law_node_diffs
-            WHERE change_type IN ('modified', 'repealed')
-              AND (old_node_hash = new_node_hash
-                   OR (words_added = 0 AND words_deleted = 0 AND meta_diff IS NULL))
+            SELECT COUNT(*) FROM law_node_diffs d
+            WHERE d.change_type IN ('modified', 'repealed')
+              AND (d.old_node_hash = d.new_node_hash
+                   OR (d.meta_diff IS NULL
+                       AND NOT EXISTS (
+                         SELECT 1 FROM json_each(COALESCE(d.word_diff, '[]')) j
+                         WHERE json_extract(j.value, '$[0]') IN ('del', 'ins'))))
             """
         ).fetchone()[0]
     )

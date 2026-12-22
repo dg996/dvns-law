@@ -109,11 +109,12 @@ create table if not exists law_versioning.law_node_diffs (
   node_key text not null,
   eid text not null default '',
   node_type text not null,
-  change_type text not null check (change_type in ('added', 'modified', 'repealed', 'removed')),
+  change_type text not null check (change_type in ('added', 'modified', 'repealed', 'removed', 'moved')),
   old_node_hash text references law_versioning.law_nodes(node_hash),
   new_node_hash text references law_versioning.law_nodes(node_hash),
   word_diff jsonb,
-  -- variazioni di num e rubrica: {"num": [old, new], "heading": [old, new]}
+  -- variazioni di num, rubrica e tipo: {"num": [old, new], "heading": [old, new], "node_type": [old, new]}
+  -- 'moved': nodo che cambia posizione relativa (serve a ricostruire l'ordine delle versioni storiche)
   meta_diff jsonb,
   words_added integer not null default 0,
   words_deleted integer not null default 0,

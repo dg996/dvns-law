@@ -242,6 +242,52 @@ class PipelineAndVerifyTests(unittest.TestCase):
             self.assertTrue(rep["passed"], rep["failures"])
             self.assertEqual(rep["checks"]["data_quality_warnings"]["acts_by_parse_status"]["stale_current"], 1)
 
+    def test_reordered_unchanged_nodes_round_trip(self) -> None:
+        # Run v2 sul corpus: 492 atti fallivano il round trip perche un riordino di nodi invariati
+        # non lasciava traccia nei diff
+        a1 = _art("Uno.")
+        a2 = _art("Due.", num="Art. 2.", eid="art_2")
+        a3 = _art("Tre.", num="Art. 3.", eid="art_3")
+        a4 = _art("Quattro.", num="Art. 4.", eid="art_4")
+        v1 = _xml(a1 + a2 + a3 + a4)
+        v2 = _xml(a3 + a1 + _art("Due cambiato.", num="Art. 2.", eid="art_2") + a4)  # riordino + modifica
+        v3 = _xml(a4 + a3 + a1 + _art("Due cambiato.", num="Art. 2.", eid="art_2"))  # solo riordino
+        res, store = _history(v1, v2, v3)
+        moved = [[d.node_key for d in c.diffs if d.change_type == "moved"] for c in res.commits]
+        self.assertEqual(moved[1], ["art_3", "art_3__para_1"])
+        self.assertEqual(moved[2], ["art_4", "art_4__para_1"])
+        self.assertEqual(res.commits[2].commit_type, "modification")
+        self.assertEqual(res.commits[2].nodes_modified, 0)
+        self.assertIn("postat", res.commits[2].summary)
+        with tempfile.TemporaryDirectory() as tmp:
+            db = Path(tmp) / "mv.sqlite"
+            conn = init_sqlite(db)
+            load_into_sqlite(conn, [res], store)
+            conn.close()
+            rep = verify_sqlite(db, expected_acts=1)
+            self.assertTrue(rep["passed"], rep["failures"])
+            self.assertEqual(rep["checks"]["round_trip"]["versions_checked"], 3)
+
+    def test_punctuation_only_change_is_not_an_empty_diff(self) -> None:
+        # Run v2: 6.042 diff segnalati come vuoti erano cambi di sola punteggiatura (0 parole)
+        res, store = _history(_xml(_art("dirigenti di prima fascia, purche' dipendenti")),
+                              _xml(_art("dirigenti di prima fascia; purche' dipendenti")))
+        d = res.commits[1].diffs[0]
+        self.assertEqual((d.words_added, d.words_deleted), (0, 0))
+        self.assertIn(["del", ", "], d.word_diff)
+        with tempfile.TemporaryDirectory() as tmp:
+            db = Path(tmp) / "p.sqlite"
+            conn = init_sqlite(db)
+            load_into_sqlite(conn, [res], store)
+            conn.close()
+            rep = verify_sqlite(db, expected_acts=1)
+            self.assertTrue(rep["passed"], rep["failures"])
+            conn = sqlite3.connect(db)
+            conn.execute("UPDATE law_node_diffs SET word_diff = '[[\"eq\", \"x\"]]'")
+            conn.commit()
+            conn.close()
+            self.assertEqual(verify_sqlite(db, expected_acts=1)["checks"]["zero_empty_modified_diffs"]["empty_modified_count"], 1)
+
     def test_round_trip_reconstructs_every_version_and_detects_tampering(self) -> None:
         v1 = _xml(_art("Uno.") + _art("Due.", num="Art. 2.", eid="art_2") + _art("Tre.", num="Art. 3.", eid="art_3"))
         v2 = _xml(_art("Uno modificato.") + _art("Nuovo.", num="Art. 1-bis.", eid="art_1-bis")
