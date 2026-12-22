@@ -1,0 +1,588 @@
+"""Estrazione strutturale e metadati di modifica da atti Akoma Ntoso 3.0.
+
+Riusa la logica di estrazione di articoli, commi e lettere escludendo le
+strutture citate (quotedStructure, mod, quotedText, embeddedStructure),
+aggiunge il supporto per gli allegati codicistici (<attachment><doc>) e
+estrae i metadati di ciclo di vita e modifiche passive (<lifecycle>,
+<passiveRef>, <passiveModifications>/<textualMod>).
+"""
+
+from __future__ import annotations
+
+import base64
+import gzip
+import json
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any
+
+from lxml import etree
+
+AKN_NS_URI = "http://docs.oasis-open.org/legaldocml/ns/akn/3.0"
+NS = "{" + AKN_NS_URI + "}"
+NS_MAP = {"akn": AKN_NS_URI}
+
+QUOTED_TAGS = frozenset({"quotedStructure", "mod", "quotedText", "embeddedStructure"})
+SKIP_OWN_TEXT = frozenset({"num", "heading"})
+STRUCTURAL_CHILDREN = frozenset({"paragraph", "point", "article"})
+
+TAG_VIGENZA_RE = re.compile(r"^VIGENZA_(\d{4}-\d{2}-\d{2})(?:_V(\d+))?$")
+TAG_ORIG_RE = re.compile(r"^ORIGINALE(?:_V(\d+))?$")
+AKN_HREF_RE = re.compile(
+    r"/akn/it/act/([^/]+)/[^/]+/(\d{4}-\d{2}-\d{2})/([^/!#]+)",
+    re.IGNORECASE,
+)
+NIR_URN_RE = re.compile(
+    r"urn:nir:[^:]+:([^:]+):(\d{4}-\d{2}-\d{2});([^#;]+)",
+    re.IGNORECASE,
+)
+AGGIORNAMENTO_RE = re.compile(r"^-*\s*AGGIORNAMENTO\s*\(\d+\)", re.IGNORECASE)
+HEADING_PAREN_RE = re.compile(r"^\s*(?:Art\.\s*[\w\-]+\.?\s*)?(\([^)]{2,180}\))", re.IGNORECASE)
+ART_NUM_PREFIX_RE = re.compile(r"^\s*(Art(?:icolo)?\.?\s*[\d]+(?:-[a-z]+)?\.?)", re.IGNORECASE)
+
+ACT_TYPE_ABBR = {
+    "DECRETO-LEGGE": "D.L.",
+    "DECRETO_LEGGE": "D.L.",
+    "DECRETO.LEGGE": "D.L.",
+    "DECRETO_LEGISLATIVO": "D.Lgs.",
+    "DECRETO.LEGISLATIVO": "D.Lgs.",
+    "DECRETO-LEGISLATIVO": "D.Lgs.",
+    "LEGGE": "L.",
+    "LEGGE_COSTITUZIONALE": "L. cost.",
+    "LEGGE.COSTITUZIONALE": "L. cost.",
+    "DECRETO_DEL_PRESIDENTE_DELLA_REPUBLICA": "D.P.R.",
+    "DECRETO_DEL_PRESIDENTE_DELLA_REPUBBLICA": "D.P.R.",
+    "DECRETO.DEL.PRESIDENTE.DELLA.REPUBBLICA": "D.P.R.",
+    "REGIO_DECRETO": "R.D.",
+    "REGIO.DECRETO": "R.D.",
+    "REGIO_DECRETO-LEGGE": "R.D.L.",
+    "REGIO_DECRETO_LEGGE": "R.D.L.",
+    "DECRETO_LEGISLATIVO_LUOGOTENENZIALE": "D.Lgs.Lgt.",
+    "DECRETO_LEGISLATIVO_DEL_CAPO_PROVVISORIO_DELLO_STATO": "D.Lgs.C.P.S.",
+    "DECRETO_MINISTERIALE": "D.M.",
+    "DECRETO": "D.",
+    "SENTENZA": "Sent.",
+}
+
+
+@dataclass(slots=True)
+class ExtractedNode:
+    node_key: str
+    eid: str
+    node_type: str
+    num: str
+    heading: str
+    text: str
+    position: int
+
+
+@dataclass(slots=True)
+class EventRefMeta:
+    eid: str
+    date: str
+    event_type: str
+    source_id: str
+    refers_to: str
+    source_urn: str
+    source_label: str
+    act_key: tuple[str, str, str] | None = None
+
+
+@dataclass(slots=True)
+class TextualModMeta:
+    eid: str
+    mod_type: str
+    source_href: str
+    destination_href: str
+    new_preview: str = ""
+
+
+@dataclass(slots=True)
+class ParsedVersion:
+    frbr_work_uri: str
+    frbr_expr_date: str
+    nodes: list[ExtractedNode] = field(default_factory=list)
+    events: list[EventRefMeta] = field(default_factory=list)
+    passive_refs: dict[str, str] = field(default_factory=dict)
+    textual_mods: list[TextualModMeta] = field(default_factory=list)
+    editorial_notes_count: int = 0
+
+
+@dataclass(slots=True)
+class VersionIndexEntry:
+    codice: str
+    tag: str
+    storage_path: str
+    sha256: str
+    is_original: bool
+    vigenza_date: str | None
+    version_num: int
+    urn: str
+    eli: str
+    frbr: str
+    titolo: str
+    tipo: str
+    data_atto: str
+    gu_date: str
+
+
+def _local_name(tag: Any) -> str:
+    if not isinstance(tag, str):
+        return ""
+    return tag.rsplit("}", 1)[-1]
+
+
+def _clean_ws(value: str) -> str:
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def _full_text(elem: etree._Element | None) -> str:
+    if elem is None:
+        return ""
+    return _clean_ws("".join(elem.itertext()))
+
+
+def _num_text(elem: etree._Element) -> str:
+    num_el = elem.find(NS + "num")
+    return _full_text(num_el) if num_el is not None else ""
+
+
+def _heading_text(elem: etree._Element) -> str:
+    heading_el = elem.find(NS + "heading")
+    return _full_text(heading_el) if heading_el is not None else ""
+
+
+def _own_text(elem: etree._Element) -> str:
+    """Estrae il testo diretto di un nodo escludendo num, heading e figli strutturali."""
+    parts: list[str] = []
+
+    def walk(node: etree._Element) -> None:
+        for child in node:
+            lname = _local_name(child.tag)
+            if lname in SKIP_OWN_TEXT:
+                if child.tail:
+                    parts.append(child.tail)
+                continue
+            if lname in STRUCTURAL_CHILDREN or lname in QUOTED_TAGS:
+                if child.tail:
+                    parts.append(child.tail)
+                continue
+            if child.text:
+                parts.append(child.text)
+            walk(child)
+            if child.tail:
+                parts.append(child.tail)
+
+    if elem.text:
+        parts.append(elem.text)
+    walk(elem)
+    return _clean_ws("".join(parts))
+
+
+def _norm_token(value: str) -> str:
+    cleaned = re.sub(r"[^a-z0-9]+", "_", value.lower()).strip("_")
+    return cleaned or "x"
+
+
+def _norm_act_type(raw_type: str) -> str:
+    return re.sub(r"[\s\.\-]+", "_", raw_type.strip().upper())
+
+
+def _format_it_date(iso_date: str) -> str:
+    parts = iso_date.split("-")
+    if len(parts) == 3:
+        return f"{parts[2]}/{parts[1]}/{parts[0]}"
+    return iso_date
+
+
+def parse_act_reference(href: str, show_as: str = "") -> tuple[str, str, tuple[str, str, str] | None]:
+    """Risolve un href AKN o URN NIR in (urn_canonica, etichetta_leggibile, chiave_lookup)."""
+    raw = (href or "").strip()
+    if not raw or raw == "#":
+        return "", (show_as or "").strip(), None
+
+    m_akn = AKN_HREF_RE.search(raw)
+    if m_akn:
+        raw_type, iso_date, num = m_akn.group(1), m_akn.group(2), m_akn.group(3)
+        type_norm = _norm_act_type(raw_type)
+        abbr = ACT_TYPE_ABBR.get(type_norm, ACT_TYPE_ABBR.get(raw_type.upper(), raw_type.replace("_", " ").title()))
+        canonical = f"/akn/it/act/{type_norm.lower()}/stato/{iso_date}/{num}"
+        label = show_as.strip() if show_as.strip() else f"{abbr} {_format_it_date(iso_date)}, n. {num}"
+        return canonical, label, (type_norm, iso_date, num.lower())
+
+    m_nir = NIR_URN_RE.search(raw)
+    if m_nir:
+        raw_type, iso_date, num = m_nir.group(1), m_nir.group(2), m_nir.group(3)
+        type_norm = _norm_act_type(raw_type)
+        abbr = ACT_TYPE_ABBR.get(type_norm, raw_type.replace(".", " ").title())
+        canonical = f"/akn/it/act/{type_norm.lower()}/stato/{iso_date}/{num}"
+        label = show_as.strip() if show_as.strip() else f"{abbr} {_format_it_date(iso_date)}, n. {num}"
+        return canonical, label, (type_norm, iso_date, num.lower())
+
+    label = show_as.strip() if show_as.strip() else raw
+    return raw, label, None
+
+
+def _decode_xml_bytes(raw: bytes) -> bytes:
+    cleaned = raw.strip(b" \t\r\n\x00\xef\xbb\xbf")
+    if not cleaned:
+        return b""
+    if not cleaned.startswith(b"<"):
+        try:
+            decoded = base64.b64decode(cleaned, validate=False).strip(b" \t\r\n\x00\xef\xbb\xbf")
+            if decoded.startswith(b"<"):
+                return decoded
+        except Exception:
+            pass
+        idx = cleaned.find(b"<")
+        if idx > 0:
+            return cleaned[idx:]
+    return cleaned
+
+
+def read_xml_bytes(path: str | Path) -> bytes:
+    p = Path(path)
+    if p.suffix == ".gz":
+        with gzip.open(p, "rb") as gz:
+            raw = gz.read()
+    else:
+        raw = p.read_bytes()
+    return _decode_xml_bytes(raw)
+
+
+def _has_quoted_ancestor(elem: etree._Element, stop_elem: etree._Element | None = None) -> bool:
+    for anc in elem.iterancestors():
+        if stop_elem is not None and anc is stop_elem:
+            return False
+        if _local_name(anc.tag) in QUOTED_TAGS:
+            return True
+    return False
+
+
+def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
+    """Estrae struttura normativa e metadati di modifica da bytes XML Akoma Ntoso 3.0."""
+    xml_data = _decode_xml_bytes(raw_bytes)
+    if not xml_data:
+        return ParsedVersion(frbr_work_uri="", frbr_expr_date="")
+
+    parser = etree.XMLParser(huge_tree=True, recover=True)
+    root = etree.fromstring(xml_data, parser)
+    if root is None or len(root) == 0:
+        return ParsedVersion(frbr_work_uri="", frbr_expr_date="")
+
+    act = root.find(NS + "act")
+    if act is None:
+        act = root[0]
+
+    frbr_work_uri = ""
+    frbr_expr_date = ""
+    passive_refs: dict[str, str] = {}
+    ref_show_as: dict[str, str] = {}
+    events: list[EventRefMeta] = []
+    textual_mods: list[TextualModMeta] = []
+
+    meta = act.find(NS + "meta")
+    if meta is not None:
+        work_uri_el = meta.find(f"{NS}identification/{NS}FRBRWork/{NS}FRBRuri")
+        if work_uri_el is not None:
+            frbr_work_uri = (work_uri_el.get("value") or "").strip()
+
+        expr_date_el = meta.find(f"{NS}identification/{NS}FRBRExpression/{NS}FRBRdate")
+        if expr_date_el is not None:
+            frbr_expr_date = (expr_date_el.get("date") or "").strip()
+
+        refs_el = meta.find(NS + "references")
+        if refs_el is not None:
+            for ref_tag in ("passiveRef", "original", "TLCEvent", "activeRef"):
+                for ref_el in refs_el.findall(NS + ref_tag):
+                    rid = (ref_el.get("eId") or "").strip()
+                    if not rid:
+                        continue
+                    href = (ref_el.get("href") or "").strip()
+                    show_as = (ref_el.get("showAs") or "").strip()
+                    if href:
+                        passive_refs[rid] = href
+                    elif rid not in passive_refs:
+                        passive_refs[rid] = ""
+                    if show_as:
+                        ref_show_as[rid] = show_as
+
+        lifecycle_el = meta.find(NS + "lifecycle")
+        if lifecycle_el is not None:
+            for ev in lifecycle_el.findall(NS + "eventRef"):
+                src_raw = (ev.get("source") or "").strip().lstrip("#")
+                href = passive_refs.get(src_raw, "")
+                show_as = ref_show_as.get(src_raw, "")
+                urn, label, act_key = parse_act_reference(href, show_as)
+                events.append(
+                    EventRefMeta(
+                        eid=(ev.get("eId") or "").strip(),
+                        date=(ev.get("date") or "").strip(),
+                        event_type=(ev.get("type") or "").strip(),
+                        source_id=src_raw,
+                        refers_to=(ev.get("refersTo") or "").strip(),
+                        source_urn=urn,
+                        source_label=label,
+                        act_key=act_key,
+                    )
+                )
+
+        analysis_el = meta.find(NS + "analysis")
+        if analysis_el is not None:
+            pmods_el = analysis_el.find(NS + "passiveModifications")
+            if pmods_el is not None:
+                for mod_el in pmods_el:
+                    lname = _local_name(mod_el.tag)
+                    if not lname.endswith("Mod"):
+                        continue
+                    src_el = mod_el.find(NS + "source")
+                    dst_el = mod_el.find(NS + "destination")
+                    new_el = mod_el.find(NS + "new")
+                    textual_mods.append(
+                        TextualModMeta(
+                            eid=(mod_el.get("eId") or "").strip(),
+                            mod_type=(mod_el.get("type") or lname).strip(),
+                            source_href=(src_el.get("href") or "").strip() if src_el is not None else "",
+                            destination_href=(dst_el.get("href") or "").strip() if dst_el is not None else "",
+                            new_preview=_full_text(new_el)[:160] if new_el is not None else "",
+                        )
+                    )
+
+    nodes: list[ExtractedNode] = []
+    seen_keys: dict[str, int] = {}
+    editorial_notes_count = 0
+
+    def add_node(node_key: str, eid: str, node_type: str, num: str, heading: str, text: str) -> None:
+        base_key = node_key
+        count = seen_keys.get(base_key, 0)
+        seen_keys[base_key] = count + 1
+        final_key = base_key if count == 0 else f"{base_key}__dup{count}"
+        nodes.append(
+            ExtractedNode(
+                node_key=final_key,
+                eid=eid,
+                node_type=node_type,
+                num=num,
+                heading=heading,
+                text=text,
+                position=len(nodes),
+            )
+        )
+
+    # 1. Estrazione struttura dal <body> principale
+    body = act.find(NS + "body")
+    if body is not None:
+        art_idx = 0
+        for art in body.iter(NS + "article"):
+            if _has_quoted_ancestor(art, stop_elem=body):
+                continue
+            art_idx += 1
+            art_eid = (art.get("eId") or "").strip()
+            art_num = _num_text(art)
+            art_heading = _heading_text(art)
+            art_text = _own_text(art)
+            art_key = art_eid if art_eid else f"art_{_norm_token(art_num or str(art_idx))}"
+            add_node(art_key, art_eid, "article", art_num, art_heading, art_text)
+
+            para_idx = 0
+            for para in art.iter(NS + "paragraph"):
+                if _has_quoted_ancestor(para, stop_elem=art):
+                    continue
+                para_idx += 1
+                p_eid = (para.get("eId") or "").strip()
+                p_num = _num_text(para)
+                p_text = _own_text(para)
+                p_key = p_eid if p_eid else f"{art_key}__para_{_norm_token(p_num or str(para_idx))}"
+                add_node(p_key, p_eid, "paragraph", p_num, "", p_text)
+
+                pt_idx = 0
+                for pt in para.iter(NS + "point"):
+                    if _has_quoted_ancestor(pt, stop_elem=para):
+                        continue
+                    pt_idx += 1
+                    pt_eid = (pt.get("eId") or "").strip()
+                    pt_num = _num_text(pt)
+                    pt_text = _own_text(pt)
+                    pt_key = pt_eid if pt_eid else f"{p_key}__pt_{_norm_token(pt_num or str(pt_idx))}"
+                    add_node(pt_key, pt_eid, "point", pt_num, "", pt_text)
+
+    # 2. Estrazione allegati normativi (<attachments><attachment><doc>)
+    attachments = act.find(NS + "attachments")
+    if attachments is not None:
+        doc_idx = 0
+        for doc in attachments.findall(f"{NS}attachment/{NS}doc"):
+            doc_idx += 1
+            doc_name = _clean_ws(doc.get("name") or f"allegato_{doc_idx}")
+            doc_eid = (doc.get("eId") or "").strip()
+            main_body = doc.find(NS + "mainBody")
+            if main_body is None:
+                continue
+
+            normative_parts: list[str] = []
+            for p in main_body.findall(f".//{NS}paragraph"):
+                p_txt = _full_text(p)
+                if not p_txt:
+                    continue
+                if AGGIORNAMENTO_RE.match(p_txt):
+                    editorial_notes_count += 1
+                    continue
+                normative_parts.append(p_txt)
+
+            if not normative_parts:
+                full_mb = _full_text(main_body)
+                if full_mb and not AGGIORNAMENTO_RE.match(full_mb):
+                    normative_parts.append(full_mb)
+
+            if not normative_parts:
+                continue
+
+            combined_text = "\n".join(normative_parts)
+            first_part = normative_parts[0]
+            m_num = ART_NUM_PREFIX_RE.match(first_part)
+            num_label = m_num.group(1).strip() if m_num else doc_name
+            m_head = HEADING_PAREN_RE.match(first_part)
+            heading_label = m_head.group(1).strip("() ") if m_head else ""
+            doc_key = doc_eid if doc_eid else f"att:{_norm_token(doc_name)}"
+            add_node(doc_key, doc_eid, "attachment_doc", num_label, heading_label, combined_text)
+
+    return ParsedVersion(
+        frbr_work_uri=frbr_work_uri,
+        frbr_expr_date=frbr_expr_date,
+        nodes=nodes,
+        events=events,
+        passive_refs=passive_refs,
+        textual_mods=textual_mods,
+        editorial_notes_count=editorial_notes_count,
+    )
+
+
+def parse_akn_file(path: str | Path) -> ParsedVersion:
+    return parse_akn_bytes(read_xml_bytes(path))
+
+
+def parse_version_tag(tag: str) -> tuple[bool, str | None, int]:
+    """Estrae (is_original, vigenza_date, version_num) dal tag Normattiva."""
+    m_orig = TAG_ORIG_RE.match(tag)
+    if m_orig:
+        return True, None, int(m_orig.group(1) or 0)
+    m_vig = TAG_VIGENZA_RE.match(tag)
+    if m_vig:
+        vnum = int(m_vig.group(2)) if m_vig.group(2) is not None else 0
+        return False, m_vig.group(1), (999999 if vnum == 0 else vnum)
+    return False, None, 0
+
+
+def deduplicate_and_sort_versions(entries: list[VersionIndexEntry]) -> list[VersionIndexEntry]:
+    """Deduplica per storage_path e sha256 e ordina cronologicamente (ORIGINALE poi VIGENZA asc)."""
+    by_path: dict[str, VersionIndexEntry] = {}
+    for entry in entries:
+        if entry.storage_path not in by_path:
+            by_path[entry.storage_path] = entry
+
+    ordered = sorted(
+        by_path.values(),
+        key=lambda e: (
+            0 if e.is_original else 1,
+            e.vigenza_date or "0000-00-00",
+            e.version_num,
+            e.tag,
+        ),
+    )
+
+    deduped: list[VersionIndexEntry] = []
+    seen_sha: set[str] = set()
+    for entry in ordered:
+        if entry.sha256 and entry.sha256 in seen_sha:
+            continue
+        if entry.sha256:
+            seen_sha.add(entry.sha256)
+        deduped.append(entry)
+    return deduped
+
+
+def load_act_versions(
+    corpus_dir: str | Path,
+    codici: list[str],
+) -> tuple[dict[str, list[VersionIndexEntry]], dict[str, int]]:
+    """Carica e deduplica le versioni degli atti richiesti dall'indice nm/versioni.jsonl."""
+    corpus_path = Path(corpus_dir)
+    index_path = corpus_path / "nm" / "versioni.jsonl"
+    target_set = set(codici)
+    raw_by_act: dict[str, list[VersionIndexEntry]] = {c: [] for c in codici}
+    raw_counts: dict[str, int] = {c: 0 for c in codici}
+
+    with index_path.open("r", encoding="utf-8") as fh:
+        for line in fh:
+            matched = False
+            for codice in codici:
+                if f'"{codice}"' in line:
+                    matched = True
+                    break
+            if not matched:
+                continue
+            row = json.loads(line)
+            codice = row.get("codice", "")
+            if codice not in target_set:
+                continue
+            raw_counts[codice] += 1
+            storage_path = row.get("storage_path") or ""
+            full_file = corpus_path / "store" / storage_path
+            if not storage_path or not full_file.exists():
+                continue
+            tag = row.get("tag") or ""
+            is_orig, vig_date, vnum = parse_version_tag(tag)
+            raw_by_act[codice].append(
+                VersionIndexEntry(
+                    codice=codice,
+                    tag=tag,
+                    storage_path=storage_path,
+                    sha256=row.get("sha256") or "",
+                    is_original=is_orig,
+                    vigenza_date=vig_date,
+                    version_num=vnum,
+                    urn=row.get("urn") or "",
+                    eli=row.get("eli") or "",
+                    frbr=row.get("frbr") or "",
+                    titolo=_clean_ws(row.get("titolo") or ""),
+                    tipo=(row.get("tipo") or "").strip(),
+                    data_atto=(row.get("data") or "").strip(),
+                    gu_date=(row.get("gu_date") or "").strip(),
+                )
+            )
+
+    deduped = {c: deduplicate_and_sort_versions(raw_by_act[c]) for c in codici}
+    return deduped, raw_counts
+
+
+def build_act_codice_lookup(
+    corpus_dir: str | Path,
+    needed_keys: set[tuple[str, str, str]],
+) -> dict[tuple[str, str, str], str]:
+    """Mappa (tipo_norm, data_iso, numero) -> codice redazionale leggendo nm/versioni.jsonl."""
+    if not needed_keys:
+        return {}
+    index_path = Path(corpus_dir) / "nm" / "versioni.jsonl"
+    needed_dates = {k[1] for k in needed_keys}
+    lookup: dict[tuple[str, str, str], str] = {}
+
+    date_in_data_re = re.compile(r'"data":\s*"(\d{4}-\d{2}-\d{2})"')
+    with index_path.open("r", encoding="utf-8") as fh:
+        for line in fh:
+            m_d = date_in_data_re.search(line)
+            if not m_d or m_d.group(1) not in needed_dates:
+                continue
+            row = json.loads(line)
+            codice = row.get("codice") or ""
+            if not codice:
+                continue
+            for field_name in ("frbr", "urn"):
+                val = row.get(field_name) or ""
+                if not val:
+                    continue
+                _, _, key = parse_act_reference(val)
+                if key and key in needed_keys and key not in lookup:
+                    lookup[key] = codice
+            if len(lookup) == len(needed_keys):
+                break
+    return lookup
