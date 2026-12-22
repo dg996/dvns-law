@@ -8,10 +8,10 @@ La cartella contiene tre blocchi modulari:
 
 1. **Estrazione Akoma Ntoso (`extract_akn.py`)**:
    - Legge i file `.xml` e `.xml.gz` (inclusi eventuali XML codificati in base64 dentro archivi gzip).
-   - Estrae la gerarchia normativa (`article`, `paragraph`, `point`) dal `<body>` escludendo le strutture citate (`quotedStructure`, `mod`, `quotedText`, `embeddedStructure`).
+   - Estrae la gerarchia normativa (`article`, `paragraph`, `point`) dal `<body>`. Le strutture citate (`quotedStructure`, `mod`, `quotedText`, `embeddedStructure`) restano nel testo del nodo che le contiene, senza diventare nodi.
    - Supporta gli allegati codicistici (`<attachments><attachment><doc>`), indispensabili per i codici approvati come allegato (es. Codice Penale e Codice Civile), separando le note editoriali `AGGIORNAMENTO (N)` dal testo normativo.
    - Estrae i metadati di ciclo di vita (`<lifecycle>/<eventRef>`), i riferimenti passivi (`<passiveRef>`) e le modifiche testuali (`<passiveModifications>/<textualMod>`), risolvendo gli identificativi in URN canoniche, etichette leggibili e codici redazionali.
-   - Deduplica le versioni dell'indice `nm/versioni.jsonl` per percorso e `sha256`, ordinandole in senso cronologico (`ORIGINALE` seguito dalle `VIGENZA_YYYY-MM-DD`) in un singolo passaggio O(N).
+   - Deduplica le versioni dell'indice `nm/versioni.jsonl` per percorso e per `sha256` uguale alla versione precedente (un ritorno a un testo gia visto resta), ordinandole in senso cronologico (`ORIGINALE` seguito dalle `VIGENZA_YYYY-MM-DD`) in un singolo passaggio O(N).
 
 2. **Motore commit, diff e indice inverso (`diff_engine.py`)**:
    - Archiviazione **content-addressed**: ogni nodo e identificato da `sha256(node_type|num|heading|text)`, cosi i nodi invariati tra centinaia di versioni occupano una sola riga in `law_nodes`.
@@ -38,7 +38,9 @@ Le correzioni cambiano hash e diff: il DB va **rigenerato da zero** (`--reset` o
 - **XML**: parser rigoroso prima, `recover` solo come fallback segnalato (`law_versions.recovered`, warning in `pipeline_errors`); pagine HTML e radici non Akoma Ntoso sono errori, non atti vuoti.
 - **Stato dell'atto** in `law_acts.parse_status`: `ok`, `partial`, `stale_current` (ultima versione illeggibile: il testo corrente NON e quello vigente), `unparsed` (atto mantenuto con i soli metadati).
 - **Diff**: variazioni di num/rubrica in `meta_diff`; confronto che ignora gli spazi; pulizia semantica; abrogazioni integrali come blocco unico con `change_type = 'repealed'` e `commit_type = 'repeal'`.
-- **Date**: `effective_date` (dalle fonti affidabili) distinta da `vigenza_date` (data dello snapshot Normattiva).
+- **Date**: le date degli eventi Normattiva sono la pubblicazione in Gazzetta, non l'entrata in vigore. `effective_date` e quindi la vigenza della versione; solo per le fotografie alla data del download (`_V0`) o per una vigenza oltre un anno dopo la fonte si usa la Gazzetta. `date_precision` dice alla UI cosa scrivere: `vigenza` = "in vigore dal", `gazzetta` = "pubblicata il", `snapshot` = "entro il".
+- **Abrogazioni parziali**: "PERIODO ABROGATO DAL ..." in fondo a un comma e una modifica, non l'abrogazione del comma.
+- **Copertura del testo**: `python3 -m versioning.check_text_coverage --corpus-dir CORPUS --sample 5000 --out coverage.json` confronta l'XML con i nodi. `--verify` non puo vedere testo perso dal parser, perche confronta il DB con se stesso.
 - **Fonti**: colonna `confidence` (`high`/`medium`/`low`); `lifecycle_date` solo nella finestra (vigenza precedente, vigenza corrente]; `textualMod` solo se nuove rispetto alla versione precedente e con `#rpN` risolto; circolari a bassa confidenza.
 - **Ricostruzione storica**: `old_position`, `new_position`, `prev_key` nei diff e `tree_digest` per versione; `--verify` ricostruisce ogni versione a ritroso e la confronta con l'impronta dell'XML.
 - **Riordini**: un nodo presente in due versioni che cambia posizione relativa produce una riga `change_type = 'moved'` (i nodi spostati sono il minimo necessario, calcolato con la sottosequenza crescente piu lunga). Senza queste righe 492 atti del corpus non si ricostruivano.

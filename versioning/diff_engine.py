@@ -10,6 +10,7 @@ from datetime import date
 from typing import Any
 
 from .extract_akn import (
+    SNAPSHOT_VERSION_NUM,
     EventRefMeta,
     ExtractedNode,
     ParsedVersion,
@@ -76,8 +77,9 @@ class CommitRecord:
     nodes_removed: int
     diffs: list[NodeDiffRecord] = field(default_factory=list)
     sources: list[CommitSourceRecord] = field(default_factory=list)
-    # Data in cui la modifica ha effetto (dalle fonti), distinta dalla data dello snapshot
+    # Data da mostrare in timeline e quanto e affidabile (vedi compute_effective_date)
     effective_date: str | None = None
+    date_precision: str = "vigenza"  # "vigenza" | "gazzetta" | "snapshot"
 
 
 @dataclass(slots=True)
@@ -120,11 +122,20 @@ def compute_tree_digest(node_refs: list[tuple[str, str, str, int]]) -> str:
 
 
 REPEAL_RE = re.compile(r"\b(?:ABROGAT[OAIE]|SOPPRESS[OAIE])\b")
+# "PERIODO SOPPRESSO DAL ..." toglie una parte del nodo, non il nodo
+_PARTIAL_REPEAL_RE = re.compile(r"\b(?:PERIOD[OI]|PAROL[AE]|INCIS[OI]|CAPOVERS[OI]|ALINEA)\b")
 
 
 def is_repeal_text(text: str) -> bool:
     """Testo sostitutivo di Normattiva per nodi abrogati ("COMMA ABROGATO DAL ...", "PROVVEDIMENTO ABROGATO ...")."""
-    return bool(text) and bool(REPEAL_RE.search(text)) and _count_words(text) <= 40
+    if not text or _count_words(text) > 40:
+        return False
+    m = REPEAL_RE.search(text)
+    if m is None:
+        return False
+    # La formula deve aprire il nodo (al piu dopo un titolo breve: "Convenzione-art. 1 PROVVEDIMENTO ABROGATO")
+    before = text[: m.start()]
+    return _count_words(before) <= 12 and not _PARTIAL_REPEAL_RE.search(before)
 
 
 def compute_commit_hash(act_codice: str, version_tag: str, xml_sha256: str, parent_hash: str | None) -> str:
@@ -272,6 +283,9 @@ def _source_confidence(ev_date: date | None, prev_d: date | None, curr_d: date |
         return "low"  # una circolare non modifica il testo di un atto normativo
     if ev_d_is_in_window(ev_date, prev_d, curr_d):
         return "high" if prev_d is not None else "medium"
+    if ev_date is not None and curr_d is not None and ev_date <= curr_d:
+        # Pubblicata prima della vigenza precedente ma comparsa solo ora: modifica con efficacia differita
+        return "medium"
     return "low"
 
 
@@ -295,8 +309,8 @@ def _resolve_commit_sources(
     Ogni fonte ha una confidenza:
     - high: textualMod nuova con destinazione fra i nodi cambiati, oppure evento nuovo con data
       nella finestra (vigenza precedente, vigenza corrente];
-    - medium: evento nuovo rispetto all'ORIGINALE (finestra senza estremo inferiore);
-    - low: evento fuori finestra, fallback per sola data, circolari.
+    - medium: evento nuovo rispetto all'ORIGINALE (finestra senza estremo inferiore) o con efficacia differita;
+    - low: evento successivo alla vigenza, fallback per sola data, circolari.
     """
     sources_by_urn: dict[str, CommitSourceRecord] = {}
     curr_d = _parse_iso_date(curr_vigenza)
@@ -444,23 +458,46 @@ def build_commit_summary(
     return base
 
 
-def compute_effective_date(sources: list[CommitSourceRecord], vigenza: str | None) -> str | None:
-    """Data in cui la modifica ha effetto: la piu recente fonte affidabile non successiva alla vigenza.
+# Oltre questo scarto fra Gazzetta e vigenza, dopo l'ORIGINALE, la vigenza non e la data della modifica
+SNAPSHOT_GAP_DAYS = 365
 
-    Per gli atti con solo ORIGINALE + snapshot (es. VIGENZA_2026-01-07) la vigenza e la data del
-    download, non della modifica: la timeline deve usare questa data.
+
+def compute_effective_date(
+    sources: list[CommitSourceRecord],
+    vigenza: str | None,
+    *,
+    is_snapshot: bool,
+    after_original: bool,
+) -> tuple[str | None, str]:
+    """Data da mostrare in timeline e sua precisione.
+
+    - "vigenza": la data della versione Normattiva, cioe l'entrata in vigore. Vale per tutte le versioni
+      multivigenti (V1, V2, ...). La data degli eventi NON va usata qui: e la pubblicazione in Gazzetta e
+      farebbe risultare in vigore una modifica giorni o mesi prima (L. 25/02/2022 n. 15: GU 28/02, vigenza 01/03).
+    - "gazzetta": la versione e una fotografia alla data del download (V0): la modifica e avvenuta prima e
+      la data migliore e la Gazzetta della fonte affidabile piu recente. E approssimata per difetto.
+    - "snapshot": fotografia senza fonti affidabili: si sa solo "entro questa data".
     """
     vig_d = _parse_iso_date(vigenza)
     best: date | None = None
     for s in sources:
-        if s.confidence == "low":
-            continue
         ev_d = _parse_iso_date(s.event_date)
-        if ev_d is None or (vig_d is not None and ev_d > vig_d):
+        if s.confidence == "low" or ev_d is None or (vig_d is not None and ev_d > vig_d):
             continue
         if best is None or ev_d > best:
             best = ev_d
-    return best.isoformat() if best is not None else vigenza
+    late = after_original and best is not None and vig_d is not None and (vig_d - best).days > SNAPSHOT_GAP_DAYS
+    if not is_snapshot and not late:
+        return vigenza, "vigenza"
+    if best is not None:
+        return best.isoformat(), "gazzetta"
+    return vigenza, "snapshot"
+
+
+def _initial_precision(entry: VersionIndexEntry) -> str:
+    if entry.vigenza_date is None:
+        return "gazzetta"
+    return "snapshot" if entry.version_num == SNAPSHOT_VERSION_NUM else "vigenza"
 
 
 def _meta_diff(prev_node: ExtractedNode, node: ExtractedNode) -> dict[str, list[str]] | None:
@@ -637,6 +674,7 @@ def build_act_history(
                     diffs=[],
                     sources=[],
                     effective_date=initial_date,
+                    date_precision=_initial_precision(entry),
                 )
             )
         else:
@@ -742,6 +780,12 @@ def build_act_history(
                 changed_eids=changed_eids,
             )
             summary = build_commit_summary(commit_type, len(parsed.nodes), diffs, sources)
+            effective_date, date_precision = compute_effective_date(
+                sources,
+                entry.vigenza_date,
+                is_snapshot=entry.version_num == SNAPSHOT_VERSION_NUM,
+                after_original=prev_entry.vigenza_date is None,
+            )
             commits.append(
                 CommitRecord(
                     commit_hash=commit_hash,
@@ -757,7 +801,8 @@ def build_act_history(
                     nodes_removed=removed_count,
                     diffs=diffs,
                     sources=sources,
-                    effective_date=compute_effective_date(sources, entry.vigenza_date),
+                    effective_date=effective_date,
+                    date_precision=date_precision,
                 )
             )
 

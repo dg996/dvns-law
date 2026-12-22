@@ -82,10 +82,12 @@ create table if not exists law_versioning.law_commits (
   version_id bigint not null unique,
   parent_commit_id bigint unique references law_versioning.law_commits(id) on delete set null,
   commit_type text not null check (commit_type in ('initial', 'modification', 'repeal', 'metadata_only')),
-  -- vigenza_date: data dello snapshot Normattiva ("rilevato al"); effective_date: data in cui la
-  -- modifica ha effetto secondo le fonti. La UI deve mostrare effective_date.
+  -- vigenza_date: data della versione Normattiva. La UI mostra effective_date secondo date_precision:
+  -- vigenza = "in vigore dal"; gazzetta = "pubblicata il" (vigenza_date e solo la data del download);
+  -- snapshot = "entro il" (data della modifica sconosciuta).
   vigenza_date date,
   effective_date date,
+  date_precision text not null default 'vigenza' check (date_precision in ('vigenza', 'gazzetta', 'snapshot')),
   summary text not null,
   nodes_added integer not null default 0,
   nodes_modified integer not null default 0,

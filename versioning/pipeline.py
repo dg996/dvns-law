@@ -128,6 +128,8 @@ CREATE TABLE IF NOT EXISTS law_commits (
   commit_type TEXT NOT NULL CHECK (commit_type IN ('initial', 'modification', 'repeal', 'metadata_only')),
   vigenza_date TEXT,
   effective_date TEXT,
+  -- vigenza = entrata in vigore; gazzetta = pubblicazione della fonte (approssimata); snapshot = solo "entro il"
+  date_precision TEXT NOT NULL DEFAULT 'vigenza' CHECK (date_precision IN ('vigenza', 'gazzetta', 'snapshot')),
   summary TEXT NOT NULL,
   nodes_added INTEGER NOT NULL DEFAULT 0,
   nodes_modified INTEGER NOT NULL DEFAULT 0,
@@ -260,10 +262,11 @@ def init_sqlite(db_path: Path, *, reset: bool = False) -> sqlite3.Connection:
     if "law_node_diffs" in existing:
         cols = {r[1] for r in conn.execute("PRAGMA table_info(law_node_diffs)")}
         ddl = conn.execute("SELECT sql FROM sqlite_master WHERE name = 'law_node_diffs'").fetchone()[0] or ""
-        if "prev_key" not in cols or "'moved'" not in ddl:
+        commit_cols = {r[1] for r in conn.execute("PRAGMA table_info(law_commits)")}
+        if "prev_key" not in cols or "'moved'" not in ddl or "date_precision" not in commit_cols:
             conn.close()
             raise RuntimeError(
-                f"{db_path} usa lo schema precedente (senza posizioni, meta_diff, confidence): "
+                f"{db_path} usa lo schema precedente: "
                 "rilanciare con --reset o su un nuovo file, perche hash e diff sono cambiati."
             )
     conn.executescript(SQLITE_SCHEMA)
@@ -535,8 +538,8 @@ def write_act_payload(
                 """
                 INSERT INTO law_commits
                   (commit_hash, act_codice, version_id, parent_commit_id, commit_type,
-                   vigenza_date, effective_date, summary, nodes_added, nodes_modified, nodes_removed)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                   vigenza_date, effective_date, date_precision, summary, nodes_added, nodes_modified, nodes_removed)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     commit.commit_hash,
@@ -546,6 +549,7 @@ def write_act_payload(
                     commit.commit_type,
                     commit.vigenza_date,
                     commit.effective_date,
+                    commit.date_precision,
                     commit.summary,
                     commit.nodes_added,
                     commit.nodes_modified,
@@ -1085,7 +1089,7 @@ def verify_sqlite(
 def query_commit_timeline(conn: sqlite3.Connection, act_codice: str, limit: int = 10) -> list[dict[str, Any]]:
     cur = conn.execute(
         """
-        SELECT c.commit_hash, c.commit_type, c.vigenza_date, c.effective_date, c.summary,
+        SELECT c.commit_hash, c.commit_type, c.vigenza_date, c.effective_date, c.date_precision, c.summary,
                c.nodes_added, c.nodes_modified, c.nodes_removed, v.tag
         FROM law_commits c
         JOIN law_versions v ON v.id = c.version_id
@@ -1103,7 +1107,7 @@ def query_inverse_view(conn: sqlite3.Connection, source_urn: str) -> list[dict[s
     cur = conn.execute(
         """
         SELECT s.source_urn, s.source_codice, s.source_label, s.event_date, s.match_method, s.confidence,
-               c.act_codice, a.titolo AS act_titolo, c.commit_hash, c.vigenza_date, c.effective_date,
+               c.act_codice, a.titolo AS act_titolo, c.commit_hash, c.vigenza_date, c.effective_date, c.date_precision,
                c.nodes_added, c.nodes_modified, c.nodes_removed, c.summary
         FROM law_commit_sources s
         JOIN law_commits c ON c.id = s.commit_id
@@ -1626,6 +1630,9 @@ def run_pipeline(
             ),
             "commits_by_type": dict(
                 conn.execute("SELECT commit_type, COUNT(*) FROM law_commits GROUP BY commit_type").fetchall()
+            ),
+            "commits_by_date_precision": dict(
+                conn.execute("SELECT date_precision, COUNT(*) FROM law_commits GROUP BY date_precision").fetchall()
             ),
             "sources_by_confidence": dict(
                 conn.execute("SELECT confidence, COUNT(*) FROM law_commit_sources GROUP BY confidence").fetchall()

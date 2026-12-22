@@ -1,8 +1,8 @@
 """Estrazione strutturale e metadati di modifica da atti Akoma Ntoso 3.0.
 
-Riusa la logica di estrazione di articoli, commi e lettere escludendo le
-strutture citate (quotedStructure, mod, quotedText, embeddedStructure),
-aggiunge il supporto per gli allegati codicistici (<attachment><doc>) e
+Riusa la logica di estrazione di articoli, commi e lettere: le strutture citate
+(quotedStructure, mod, quotedText, embeddedStructure) restano nel testo del nodo
+che le contiene ma non diventano nodi. Aggiunge il supporto per gli allegati codicistici (<attachment><doc>) e
 estrae i metadati di ciclo di vita e modifiche passive (<lifecycle>,
 <passiveRef>, <passiveModifications>/<textualMod>).
 """
@@ -26,10 +26,17 @@ NS_MAP = {"akn": AKN_NS_URI}
 QUOTED_TAGS = frozenset({"quotedStructure", "mod", "quotedText", "embeddedStructure"})
 # Note editoriali e rimandi a nota: non fanno parte del testo di legge
 EDITORIAL_TAGS = frozenset({"authorialNote", "noteRef"})
+# Elementi che vanno a capo: senza uno spazio le parole ai due lati si incollano ("riga<br/>nuova")
+BLOCK_TAGS = frozenset(
+    {"p", "br", "eol", "li", "ul", "ol", "table", "tr", "td", "th", "block", "tblock", "content", "intro",
+     "wrapUp", "list", "paragraph", "point", "article", "num", "heading", "div", "blockList", "item"}
+)
 SKIP_OWN_TEXT = frozenset({"num", "heading"})
 STRUCTURAL_CHILDREN = frozenset({"paragraph", "point", "article"})
 
 TAG_VIGENZA_RE = re.compile(r"^VIGENZA_(\d{4}-\d{2}-\d{2})(?:_V(\d+))?$")
+# VIGENZA_<data>_V0: fotografia del testo vigente alla data del download, non una modifica con quella data
+SNAPSHOT_VERSION_NUM = 999999
 TAG_ORIG_RE = re.compile(r"^ORIGINALE(?:_V(\d+))?$")
 AKN_HREF_RE = re.compile(
     r"/akn/it/act/([^/]+)/[^/]+/(\d{4}-\d{2}-\d{2})/([^/!#]+)",
@@ -157,7 +164,8 @@ _SPACE_AFTER_OPEN_RE = re.compile(r"([(\[])\s+")
 # al massimo una per lato e i rimandi sono al massimo 4. Cosi il tempo resta lineare anche su testi tabellari
 # pieni di numeri (con la versione precedente un allegato con "51129 51129 51646" bloccava il worker).
 _TRAILING_NOTE_ANCHOR_RE = re.compile(
-    r"(?<![\w')\]»])(?P<word>[\w')\]»]{1,60})(?P<punct>[.;:])(?P<anchors>(?:\s*\(?\d{1,4}(?!\d)[a-z]?\)?){1,4})\s*$", re.UNICODE
+    r"(?<![\w')\]»])(?P<word>[\w')\]»]{1,60})(?P<punct>[.;:])(?P<anchors>(?:\s*\(?\d{1,4}(?!\d)[a-zA-Z]?\)?){1,4})\s*$",
+    re.UNICODE,
 )
 _ANCHOR_TAIL_CHARS = 120
 # Le "Note all'art. N:" di Normattiva sono redazionali: si taglia da li alla fine del nodo
@@ -176,8 +184,9 @@ def _normalize_spacing(text: str) -> str:
 def _strip_trailing_note_anchor(text: str) -> str:
     """Rimuove un numero di nota in coda al nodo dopo la fine di un periodo.
 
-    Per non toccare abbreviazioni come "n. 5" o "art. 3" la parola prima del punto
-    deve avere almeno 5 caratteri oppure essere un anno a 4 cifre.
+    Un numero senza parentesi e tolto solo se e uno solo, viene dopo un punto fermo e la parola prima
+    ha almeno 5 caratteri o e un anno: "n. 5" e "art. 3" restano. Dopo ":" o ";" un numero nudo e un
+    valore ("Numero dei posti: 25") e piu numeri nudi in fila sono una riga di tabella: non si toccano.
     """
     # Il rimando sta in coda: basta guardare gli ultimi caratteri (costo costante anche su allegati enormi)
     offset = max(0, len(text) - _ANCHOR_TAIL_CHARS)
@@ -185,8 +194,10 @@ def _strip_trailing_note_anchor(text: str) -> str:
     if not m:
         return text
     anchors = m.group("anchors")
-    # Piu rimandi in fila ("(65) 91") o un rimando fra parentesi sono sempre note
-    sure_note = "(" in anchors or len(re.findall(r"\d+", anchors)) > 1
+    # Un rimando fra parentesi, anche in fila con altri ("(65) 91"), e sempre una nota
+    sure_note = "(" in anchors
+    if not sure_note and (m.group("punct") != "." or len(re.findall(r"\d+", anchors)) > 1):
+        return text
     # "dell'art." -> "art": conta la parola dopo l'ultimo apostrofo
     word = m.group("word").strip("')]»").split("'")[-1]
     if not (sure_note or len(word) >= 5 or re.fullmatch(r"\d{4}", word)):
@@ -245,10 +256,15 @@ def strip_editorial_markers(value: str) -> str:
     return _normalize_spacing("".join(out))
 
 
-def clean_node_text(value: str) -> str:
-    """Testo normativo di un nodo: marcatori, note redazionali e rimandi a nota rimossi."""
+def clean_node_text(value: str, *, attachment: bool = False) -> str:
+    """Testo normativo di un nodo: marcatori, note redazionali e rimandi a nota rimossi.
+
+    Negli allegati "Nota all'art. N:" puo essere testo di legge (es. tariffe) e il taglio fino alla
+    fine cancellerebbe tutto l'allegato: li non si applica.
+    """
     text = strip_editorial_markers(value)
-    text = _NOTE_ALL_ART_RE.sub("", text).strip()
+    if not attachment:
+        text = _NOTE_ALL_ART_RE.sub("", text).strip()
     text = _AGGIORNAMENTO_TAIL_RE.sub("", text).strip()
     return _strip_trailing_note_anchor(text)
 
@@ -260,8 +276,13 @@ def _text_excluding(elem: etree._Element, excluded: frozenset[str]) -> str:
         if node.text:
             parts.append(node.text)
         for child in node:
-            if _local_name(child.tag) not in excluded:
+            lname = _local_name(child.tag)
+            if lname and lname not in excluded:
+                if lname in BLOCK_TAGS:
+                    parts.append(" ")
                 walk(child)
+                if lname in BLOCK_TAGS:
+                    parts.append(" ")
             if child.tail:
                 parts.append(child.tail)
 
@@ -296,13 +317,24 @@ def _own_text(elem: etree._Element) -> str:
                 if child.tail:
                     parts.append(child.tail)
                 continue
-            if lname in STRUCTURAL_CHILDREN or lname in QUOTED_TAGS or lname in EDITORIAL_TAGS:
+            if not lname or lname in STRUCTURAL_CHILDREN or lname in EDITORIAL_TAGS:
                 if child.tail:
                     parts.append(child.tail)
                 continue
+            if lname in QUOTED_TAGS:
+                # Il testo citato ("e' sostituito dal seguente: ...") e testo di legge: resta nel nodo
+                # che lo contiene. I suoi articoli e commi non diventano nodi propri.
+                parts.append(" " + _text_excluding(child, EDITORIAL_TAGS) + " ")
+                if child.tail:
+                    parts.append(child.tail)
+                continue
+            if lname in BLOCK_TAGS:
+                parts.append(" ")
             if child.text:
                 parts.append(child.text)
             walk(child)
+            if lname in BLOCK_TAGS:
+                parts.append(" ")
             if child.tail:
                 parts.append(child.tail)
 
@@ -509,7 +541,7 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
     editorial_notes_count = 0
 
     def add_node(node_key: str, eid: str, node_type: str, num: str, heading: str, text: str) -> None:
-        cleaned = clean_node_text(text)
+        cleaned = clean_node_text(text, attachment=node_type == "attachment_doc")
         # Un comma o una lettera fatti solo di note redazionali non sono testo normativo
         if node_type != "article" and text.strip() and not cleaned and _AGGIORNAMENTO_TAIL_RE.search(
             strip_editorial_markers(text)
@@ -547,6 +579,7 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
             add_node(art_key, art_eid, "article", art_num, art_heading, art_text)
 
             para_idx = 0
+            in_body_notes = False
             for para in art.iter(NS + "paragraph"):
                 if _has_quoted_ancestor(para, stop_elem=art):
                     continue
@@ -555,6 +588,15 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
                 p_num = _num_text(para)
                 p_text = _own_text(para)
                 p_key = p_eid if p_eid else f"{art_key}__para_{_norm_token(p_num or str(para_idx))}"
+                # Una nota AGGIORNAMENTO sta in coda all'articolo e puo occupare piu paragrafi: dopo la
+                # prima, i paragrafi senza numero (e le loro lettere) sono ancora nota.
+                if in_body_notes and not p_num:
+                    editorial_notes_count += 1
+                    continue
+                in_body_notes = not p_num and bool(p_text) and not clean_node_text(p_text)
+                if in_body_notes:
+                    editorial_notes_count += 1
+                    continue
                 add_node(p_key, p_eid, "paragraph", p_num, "", p_text)
 
                 pt_idx = 0
@@ -603,8 +645,6 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
             for p in main_body.iter(NS + "paragraph"):
                 # Paragrafi annidati: il testo e gia nel paragrafo esterno
                 if _has_ancestor(p, "paragraph", stop_elem=main_body):
-                    continue
-                if _has_quoted_ancestor(p, stop_elem=main_body):
                     continue
                 p_txt = _full_text(p)
                 if not p_txt:
@@ -661,12 +701,16 @@ def parse_version_tag(tag: str) -> tuple[bool, str | None, int]:
     m_vig = TAG_VIGENZA_RE.match(tag)
     if m_vig:
         vnum = int(m_vig.group(2)) if m_vig.group(2) is not None else 0
-        return False, m_vig.group(1), (999999 if vnum == 0 else vnum)
+        return False, m_vig.group(1), (SNAPSHOT_VERSION_NUM if vnum == 0 else vnum)
     return False, None, 0
 
 
 def deduplicate_and_sort_versions(entries: list[VersionIndexEntry]) -> list[VersionIndexEntry]:
-    """Deduplica per storage_path e sha256 e ordina cronologicamente (ORIGINALE poi VIGENZA asc)."""
+    """Deduplica per storage_path e sha256 e ordina cronologicamente (ORIGINALE poi VIGENZA asc).
+
+    Lo sha256 si confronta solo con la versione precedente: se il testo torna a uno stato gia visto
+    (es. decreto-legge non convertito) quel ritorno e una modifica e va tenuto.
+    """
     by_path: dict[str, VersionIndexEntry] = {}
     for entry in entries:
         if entry.storage_path not in by_path:
@@ -683,12 +727,9 @@ def deduplicate_and_sort_versions(entries: list[VersionIndexEntry]) -> list[Vers
     )
 
     deduped: list[VersionIndexEntry] = []
-    seen_sha: set[str] = set()
     for entry in ordered:
-        if entry.sha256 and entry.sha256 in seen_sha:
+        if deduped and entry.sha256 and entry.sha256 == deduped[-1].sha256:
             continue
-        if entry.sha256:
-            seen_sha.add(entry.sha256)
         deduped.append(entry)
     return deduped
 

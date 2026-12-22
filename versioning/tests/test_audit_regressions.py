@@ -8,14 +8,25 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from versioning.check_text_coverage import coverage_of
 from versioning.diff_engine import (
+    CommitSourceRecord,
     StoredNode,
     build_act_history,
     build_commit_summary,
+    compute_effective_date,
     compute_node_hash,
     compute_word_diff,
+    is_repeal_text,
 )
-from versioning.extract_akn import VersionIndexEntry, clean_node_text, parse_akn_bytes, strip_editorial_markers
+from versioning.extract_akn import (
+    VersionIndexEntry,
+    clean_node_text,
+    deduplicate_and_sort_versions,
+    parse_akn_bytes,
+    parse_version_tag,
+    strip_editorial_markers,
+)
 from versioning.pipeline import init_sqlite, load_into_sqlite, run_pipeline, verify_sqlite
 
 NS = 'xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"'
@@ -208,7 +219,7 @@ class DiffTests(unittest.TestCase):
         self.assertIn(["del", "100 "], hunks)
 
     def test_summary_grammar(self) -> None:
-        from versioning.diff_engine import CommitSourceRecord, NodeDiffRecord
+        from versioning.diff_engine import NodeDiffRecord
 
         def d(ct: str, nt: str) -> NodeDiffRecord:
             return NodeDiffRecord("k", "", nt, ct, None, None, None, 0, 0)
@@ -257,6 +268,75 @@ class SourceTests(unittest.TestCase):
         res, _ = _history(v1, v1, v2, vigenze=[None, "2021-06-01", "2021-06-10"])
         # Evento del 20/05 anteriore alla vigenza precedente (01/06): niente fonte per il commit del 10/06
         self.assertEqual(res.commits[2].sources, [])
+
+
+class SecondReviewTests(unittest.TestCase):
+    """Errori trovati rileggendo tutto da zero: --verify non li vedeva perche confronta il DB con se stesso."""
+
+    def test_numeric_values_at_end_are_not_note_anchors(self) -> None:
+        for t in ("Numero dei posti in organico: 25", "Stipendio annuo lire: 1200 1500",
+                  "Segretari di prima classe; 12", "Totale generale. 120 45"):
+            self.assertEqual(clean_node_text(t), t)
+        self.assertEqual(clean_node_text("la propria moglie. 355"), "la propria moglie.")
+        self.assertEqual(clean_node_text("comma 6. (65) 91"), "comma 6.")
+
+    def test_nota_all_art_in_attachment_does_not_truncate(self) -> None:
+        t = "Art. 3 lire 5. Nota all'art. 3: tassa dovuta anche per le copie. Art. 4 lire 10"
+        self.assertEqual(clean_node_text(t, attachment=True), t)
+        self.assertEqual(clean_node_text(t), "Art. 3 lire 5.")
+
+    def test_quoted_text_is_kept_in_containing_node(self) -> None:
+        p = parse_akn_bytes(_xml(_art(
+            "L'articolo 5 e' sostituito dal seguente: <mod><quotedStructure><article eId=\"q\"><num>Art. 5.</num>"
+            "<paragraph><content><p>Testo nuovo.</p></content></paragraph></article></quotedStructure></mod>")))
+        self.assertEqual([n.text for n in p.nodes],
+                         ["", "L'articolo 5 e' sostituito dal seguente: Art. 5. Testo nuovo."])
+
+    def test_line_breaks_do_not_glue_words(self) -> None:
+        p = parse_akn_bytes(_xml(_art("prima riga<br/>seconda riga")))
+        self.assertEqual(p.nodes[1].text, "prima riga seconda riga")
+
+    def test_multi_paragraph_note_in_body_is_fully_removed(self) -> None:
+        note = ("<paragraph><content><p>--- AGGIORNAMENTO (2) La Corte ha dichiarato:</p></content></paragraph>"
+                "<paragraph><content><p>l'illegittimita' dell'art. 1.</p></content></paragraph>")
+        p = parse_akn_bytes(_xml(_art("Testo.").replace("</article>", note + "</article>")))
+        self.assertEqual([n.text for n in p.nodes], ["", "Testo."])
+
+    def test_points_of_paragraph_without_own_text_are_kept(self) -> None:
+        body = _art("Testo.").replace("</article>", "<paragraph><list><point eId='a'><num>a)</num><content>"
+                                      "<p>lettera.</p></content></point></list></paragraph></article>")
+        p = parse_akn_bytes(_xml(body))
+        self.assertIn("lettera.", [n.text for n in p.nodes])
+
+    def test_partial_repeal_is_not_a_repeal(self) -> None:
+        self.assertFalse(is_repeal_text("Il Ministro provvede. PERIODO ABROGATO DAL D.LGS. 26 MARZO 2018, N. 32."))
+        self.assertTrue(is_repeal_text("COMMA ABROGATO DAL D.LGS. 26 MARZO 2018, N. 32"))
+        self.assertTrue(is_repeal_text("Convenzione-art. 1 PROVVEDIMENTO ABROGATO DAL D.LGS. 13 DICEMBRE 2010, N. 212"))
+
+    def test_effective_date_is_vigenza_unless_snapshot(self) -> None:
+        src = [CommitSourceRecord("u", None, "L. 15/2022", "2022-02-28", "lifecycle_delta", confidence="high")]
+        def f(vig, snap=False, orig=False, s=src):
+            return compute_effective_date(s, vig, is_snapshot=snap, after_original=orig)
+        self.assertEqual(f("2022-03-01"), ("2022-03-01", "vigenza"))
+        self.assertEqual(f("2022-03-01", orig=True), ("2022-03-01", "vigenza"))
+        self.assertEqual(f("2026-01-07", snap=True), ("2022-02-28", "gazzetta"))
+        self.assertEqual(f("2025-10-14", orig=True), ("2022-02-28", "gazzetta"))
+        self.assertEqual(f("2026-01-07", snap=True, s=[]), ("2026-01-07", "snapshot"))
+
+    def test_return_to_previous_text_is_kept(self) -> None:
+        def e(tag: str, sha: str) -> VersionIndexEntry:
+            orig, vig, n = parse_version_tag(tag)
+            return VersionIndexEntry("X", tag, tag, sha, orig, vig, n, "", "", "", "", "", "", "")
+        got = deduplicate_and_sort_versions([
+            e("ORIGINALE_V0", "a"), e("VIGENZA_2020-01-01_V1", "a"),
+            e("VIGENZA_2021-01-01_V2", "b"), e("VIGENZA_2022-01-01_V3", "a")])
+        self.assertEqual([v.sha256 for v in got], ["a", "b", "a"])
+
+    def test_text_coverage_detects_lost_text(self) -> None:
+        ok = coverage_of(_xml(_art("Testo ((nuovo)) del comma.")))
+        self.assertEqual(ok["lost"], 0)
+        lost = coverage_of(_xml(_art("Uno.") + "<section><p>Testo fuori dagli articoli.</p></section>"))
+        self.assertIn("Testo fuori dagli articoli.", [t for _, t in lost["missing"]])
 
 
 class PipelineAndVerifyTests(unittest.TestCase):
