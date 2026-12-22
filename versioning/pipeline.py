@@ -23,6 +23,7 @@ from .diff_engine import (
     build_act_history,
     build_inverse_index,
     digest_sequence,
+    is_act_repealed,
     reconstruct_previous_order,
 )
 from .extract_akn import (
@@ -75,7 +76,10 @@ CREATE TABLE IF NOT EXISTS law_acts (
   -- ok | partial (una versione intermedia illeggibile) | stale_current (ultima versione illeggibile:
   -- law_current_nodes NON e il testo vigente) | unparsed (nessuna versione leggibile, solo metadati)
   parse_status TEXT NOT NULL DEFAULT 'ok' CHECK (parse_status IN ('ok', 'partial', 'stale_current', 'unparsed')),
-  failed_versions INTEGER NOT NULL DEFAULT 0
+  failed_versions INTEGER NOT NULL DEFAULT 0,
+  -- '' = non risulta abrogato | testo = lo dice l'ultima versione | elenco = lo dice l'elenco degli atti
+  -- abrogati di Normattiva (il testo in law_current_nodes puo essere quello di prima dell'abrogazione)
+  repealed_by TEXT NOT NULL DEFAULT '' CHECK (repealed_by IN ('', 'testo', 'elenco'))
 );
 
 CREATE TABLE IF NOT EXISTS law_versions (
@@ -226,6 +230,7 @@ class ActWorkerPayload:
     total_node_instances: int
     unique_nodes_count: int
     parse_status: str = "ok"
+    repealed_by: str = ""
     failed_versions: int = 0
 
 
@@ -262,8 +267,9 @@ def init_sqlite(db_path: Path, *, reset: bool = False) -> sqlite3.Connection:
     if "law_node_diffs" in existing:
         cols = {r[1] for r in conn.execute("PRAGMA table_info(law_node_diffs)")}
         ddl = conn.execute("SELECT sql FROM sqlite_master WHERE name = 'law_node_diffs'").fetchone()[0] or ""
+        act_cols = {r[1] for r in conn.execute("PRAGMA table_info(law_acts)")}
         commit_cols = {r[1] for r in conn.execute("PRAGMA table_info(law_commits)")}
-        if "prev_key" not in cols or "'moved'" not in ddl or "date_precision" not in commit_cols:
+        if "prev_key" not in cols or "'moved'" not in ddl or "date_precision" not in commit_cols or "repealed_by" not in act_cols:
             conn.close()
             raise RuntimeError(
                 f"{db_path} usa lo schema precedente: "
@@ -403,6 +409,7 @@ def _process_act_worker(
         unique_nodes_count=len(used_hashes),
         parse_status=parse_status,
         failed_versions=len(failed_tags),
+        repealed_by="testo" if is_act_repealed([local_node_store[r[1]] for r in current_refs]) else "",
     )
 
 
@@ -445,8 +452,8 @@ ON CONFLICT(act_codice) DO UPDATE SET
 """
 
 _INSERT_ACT_SQL = """
-INSERT INTO law_acts (codice, urn, eli, frbr_uri, tipo, data_atto, gu_date, titolo, parse_status, failed_versions)
-VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+INSERT INTO law_acts (codice, urn, eli, frbr_uri, tipo, data_atto, gu_date, titolo, parse_status, failed_versions, repealed_by)
+VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
 """
 
 
@@ -465,7 +472,7 @@ def write_act_payload(
             conn.execute("DELETE FROM pipeline_errors WHERE act_codice = ?", (payload.codice,))
             if payload.act_meta is not None:
                 # Atto illeggibile: resta in anagrafica con i metadati dell'indice (link a Normattiva in UI)
-                conn.execute(_INSERT_ACT_SQL, (payload.codice, *payload.act_meta, "unparsed", payload.failed_versions))
+                conn.execute(_INSERT_ACT_SQL, (payload.codice, *payload.act_meta, "unparsed", payload.failed_versions, payload.repealed_by))
             if payload.errors:
                 conn.executemany(_INSERT_ERROR_SQL, _error_rows(payload.codice, payload.errors, now_iso))
             conn.execute(_UPSERT_PROGRESS_SQL, (payload.codice, "error", 0, 0, payload.duration_ms, now_iso))
@@ -500,7 +507,7 @@ def write_act_payload(
                 ],
             )
 
-        cur.execute(_INSERT_ACT_SQL, (payload.codice, *payload.act_meta, payload.parse_status, payload.failed_versions))
+        cur.execute(_INSERT_ACT_SQL, (payload.codice, *payload.act_meta, payload.parse_status, payload.failed_versions, payload.repealed_by))
 
         version_id_by_tag: dict[str, int] = {}
         latest_vid = -1
@@ -1002,6 +1009,17 @@ def verify_sqlite(
             conn.execute("SELECT parse_status, COUNT(*) FROM law_acts GROUP BY parse_status").fetchall()
         ),
         "acts_not_ok_sample": stale,
+        "acts_by_repealed_by": dict(
+            conn.execute("SELECT repealed_by, COUNT(*) FROM law_acts GROUP BY repealed_by").fetchall()
+        ),
+        # Atti separati perche condividono il codice redazionale con un atto di un altro secolo
+        "acts_split_by_codice": int(conn.execute("SELECT COUNT(*) FROM law_acts WHERE codice LIKE '%~%'").fetchone()[0]),
+        # Ultima versione non ancora in vigore: law_current_nodes e testo futuro, non quello vigente oggi
+        "acts_with_future_latest_version": int(
+            conn.execute(
+                "SELECT COUNT(DISTINCT act_codice) FROM law_versions WHERE vigenza_date > date('now')"
+            ).fetchone()[0]
+        ),
         "acts_without_nodes": int(
             conn.execute(
                 """
@@ -1333,6 +1351,17 @@ def _collect_act_report_entry(
     }
 
 
+def load_repealed_list(path: Path) -> set[tuple[str, str]]:
+    """Atti abrogati secondo Normattiva: JSONL con "codice" e "gu_date". Chiave (codice, anno di Gazzetta)."""
+    out: set[tuple[str, str]] = set()
+    with path.open("r", encoding="utf-8") as fh:
+        for line in fh:
+            if line.strip():
+                row = json.loads(line)
+                out.add((row["codice"], row["gu_date"][:4]))
+    return out
+
+
 def run_pipeline(
     corpus_dir: Path,
     codici: list[str] | None,
@@ -1343,6 +1372,7 @@ def run_pipeline(
     workers: int = DEFAULT_WORKERS,
     reset: bool = False,
     min_free_gb: float = DEFAULT_MIN_FREE_GB,
+    repealed_list: Path | None = None,
     verbose: bool = True,
 ) -> dict[str, Any]:
     """Esegue la pipeline parallela con checkpoint/resume e salvaguardia spazio disco."""
@@ -1361,7 +1391,8 @@ def run_pipeline(
         versions_by_act, raw_counts = load_act_versions(corpus_dir, codici, check_exists=True)
         codice_lookup = {}
 
-    all_codici = codici if codici is not None else sorted(versions_by_act.keys())
+    # Un codice usato da due atti diversi ("071U0323" e "071U0323~1871") da due voci
+    all_codici = list(versions_by_act)
     idx_elapsed = round(time.perf_counter() - t_idx, 3)
 
     if verbose:
@@ -1413,6 +1444,8 @@ def run_pipeline(
     mem_inverse_urns: dict[str, str | None] = {}
     deferred_payloads: list[ActWorkerPayload] = []
 
+    repealed = load_repealed_list(repealed_list) if repealed_list is not None else set()
+
     def _consume_payload(payload: ActWorkerPayload) -> None:
         nonlocal tot_unique_versions, tot_commits, tot_mod_commits, tot_meta_commits
         nonlocal tot_node_instances, tot_node_diffs, tot_word_diffs
@@ -1422,6 +1455,10 @@ def run_pipeline(
         if deferred_lookup:
             deferred_payloads.append(payload)
             return
+
+        if not payload.repealed_by and payload.act_meta is not None:
+            if (payload.codice.split("~")[0], (payload.act_meta[5] or "")[:4]) in repealed:
+                payload.repealed_by = "elenco"
 
         if conn is not None:
             final_status = write_act_payload(conn, payload, codice_lookup)
@@ -1718,6 +1755,7 @@ def main() -> None:
     parser.add_argument("--workers", type=int, default=DEFAULT_WORKERS, help=f"Numero di worker paralleli (default: {DEFAULT_WORKERS})")
     parser.add_argument("--reset", action="store_true", help="Ricrea il DB SQLite da zero invece di fare resume")
     parser.add_argument("--min-free-gb", type=float, default=DEFAULT_MIN_FREE_GB, help="Soglia minima di spazio libero in GB (default: 2.5)")
+    parser.add_argument("--repealed-list", help="JSONL degli atti abrogati secondo Normattiva (codice, gu_date)")
     parser.add_argument("--sqlite-out", help="Percorso del DB SQLite locale")
     parser.add_argument("--report-out", help="Percorso del report JSON di riepilogo")
     parser.add_argument("--samples-out", help="Percorso del JSON con gli esempi di commit/diff e vista inversa")
@@ -1760,6 +1798,7 @@ def main() -> None:
         workers=args.workers,
         reset=args.reset,
         min_free_gb=args.min_free_gb,
+        repealed_list=Path(args.repealed_list) if args.repealed_list else None,
     )
     print(json.dumps(report["totals"], ensure_ascii=False, indent=2))
 

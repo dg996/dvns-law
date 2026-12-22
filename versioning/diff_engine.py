@@ -461,6 +461,15 @@ def build_commit_summary(
     return base
 
 
+def is_act_repealed(nodes: list[StoredNode]) -> bool:
+    """True se il testo stesso dice che l'intero atto e abrogato ("PROVVEDIMENTO ABROGATO DAL ...")."""
+    texts = [n.text_body for n in nodes if n.node_type != "division" and n.text_body]
+    if not any(re.search(r"\bPROVVEDIMENTO (?:ABROGATO|SOPPRESSO)\b", t) for t in texts):
+        return False
+    # Restano a volte il titolo di un allegato o la formula finale: basta che quasi tutto sia abrogato
+    return sum(is_repeal_text(t) for t in texts) >= 0.8 * len(texts)
+
+
 # Oltre questo scarto fra Gazzetta e vigenza, dopo l'ORIGINALE, la vigenza non e la data della modifica
 SNAPSHOT_GAP_DAYS = 365
 

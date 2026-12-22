@@ -21,8 +21,10 @@ from versioning.diff_engine import (
 )
 from versioning.extract_akn import (
     VersionIndexEntry,
+    build_act_codice_lookup,
     clean_node_text,
     deduplicate_and_sort_versions,
+    load_act_versions,
     parse_akn_bytes,
     parse_version_tag,
     strip_editorial_markers,
@@ -364,6 +366,55 @@ class SecondReviewTests(unittest.TestCase):
         self.assertEqual(coverage_of(body("Principi"))["found"], [])
         res, _ = _history(body("Principi"), body("Principi generali"))
         self.assertIn("Modificato 1 titolo o capo", res.commits[1].summary)
+
+
+class SameCodeAndRepealTests(unittest.TestCase):
+    def test_amounts_before_note_anchor_are_not_cut(self) -> None:
+        # 095G0426: "L. 20.495.000 (2)" diventava "L. 20.495."
+        for t in ("IX L. 20.495.000 (2)", "apertura alle ore 10:30 (2)"):
+            self.assertEqual(clean_node_text(t), t)
+        self.assertEqual(clean_node_text("fine del periodo.(3)"), "fine del periodo.")
+
+    def test_two_acts_with_same_code_are_split_and_repealed_list_applied(self) -> None:
+        gone = "PROVVEDIMENTO ABROGATO DAL D.LGS. 30 APRILE 1992, N. 285"
+        rows = [
+            ("071U0323", "ORIGINALE_V0", "1971-06-09", "Regolamento sui fumi."),
+            ("071U0323", "VIGENZA_2025-07-30_V0", "1971-06-09", gone),
+            ("071U0323", "VIGENZA_2026-01-07_V0", "1871-07-19", "Regio decreto del 1871."),
+            ("019U0331", "ORIGINALE_V0", "1919-03-20", "Testo ancora originale."),
+            ("20G00001", "ORIGINALE_V0", "2020-01-02", "Testo vigente."),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "nm").mkdir()
+            (root / "store").mkdir()
+            with (root / "nm" / "versioni.jsonl").open("w") as fh:
+                for i, (codice, tag, gu, text) in enumerate(rows):
+                    raw = _xml(_art(text))
+                    (root / "store" / f"{i}.xml").write_bytes(raw)
+                    fh.write(json.dumps({"codice": codice, "tag": tag, "storage_path": f"{i}.xml", "sha256": f"s{i}",
+                                         "gu_date": gu, "data": gu, "titolo": "T",
+                                         "urn": f"urn:nir:stato:legge:{gu};{i}"}) + "\n")
+            (root / "abrogati.jsonl").write_text('{"codice": "019U0331", "gu_date": "1919-03-20"}\n')
+            for acts in (None, ["071U0323", "019U0331", "20G00001"]):
+                db = root / f"db_{acts is None}.sqlite"
+                run_pipeline(root, acts, db, workers=1, min_free_gb=0, verbose=False,
+                             repealed_list=root / "abrogati.jsonl")
+                conn = sqlite3.connect(db)
+                got = conn.execute(
+                    "SELECT codice, gu_date, repealed_by, (SELECT COUNT(*) FROM law_versions v WHERE v.act_codice = codice)"
+                    " FROM law_acts ORDER BY codice").fetchall()
+                conn.close()
+                self.assertEqual(got, [
+                    ("019U0331", "1919-03-20", "elenco", 1),
+                    ("071U0323", "1971-06-09", "testo", 2),
+                    ("071U0323~1871", "1871-07-19", "", 1),
+                    ("20G00001", "2020-01-02", "", 1),
+                ])
+                self.assertTrue(verify_sqlite(db, expected_acts=4)["passed"])
+            _, _, lookup = load_act_versions(root, None, return_codice_lookup=True)
+            self.assertIn("071U0323~1871", lookup.values())
+            self.assertEqual(set(build_act_codice_lookup(root, set(lookup)).values()), set(lookup.values()))
 
 
 class PipelineAndVerifyTests(unittest.TestCase):

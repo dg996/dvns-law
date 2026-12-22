@@ -21,6 +21,9 @@ create table if not exists law_versioning.law_acts (
   parse_status text not null default 'ok'
     check (parse_status in ('ok', 'partial', 'stale_current', 'unparsed')),
   failed_versions integer not null default 0,
+  -- '' = non risulta abrogato | testo = lo dice l'ultima versione | elenco = elenco atti abrogati di
+  -- Normattiva: law_current_nodes puo contenere il testo di prima, la UI deve scrivere "abrogato"
+  repealed_by text not null default '' check (repealed_by in ('', 'testo', 'elenco')),
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
@@ -62,6 +65,8 @@ alter table law_versioning.law_nodes alter column text_body set compression lz4;
 
 -- 4. Albero dei nodi della versione corrente (piu recente) di ciascun atto
 -- Le vigenze storiche si ricostruiscono a ritroso con law_node_diffs (posizioni e prev_key).
+-- Testo dell'ultima versione nota. Se la sua vigenza_date e futura non e il testo in vigore oggi: la UI deve
+-- scrivere "in vigore dal ..." e ricostruire la versione precedente dai diff.
 create table if not exists law_versioning.law_current_nodes (
   act_codice text not null references law_versioning.law_acts(codice) on delete cascade,
   version_id bigint not null,
