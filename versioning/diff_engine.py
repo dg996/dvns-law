@@ -406,6 +406,7 @@ def _format_node_counts(diffs: list[NodeDiffRecord], change_type: str) -> tuple[
         "article": sum(1 for d in filtered if d.node_type in ("article", "attachment_doc")),
         "paragraph": sum(1 for d in filtered if d.node_type == "paragraph"),
         "point": sum(1 for d in filtered if d.node_type == "point"),
+        "division": sum(1 for d in filtered if d.node_type == "division"),
     }
     pieces: list[str] = []
     if by_type["article"]:
@@ -414,6 +415,8 @@ def _format_node_counts(diffs: list[NodeDiffRecord], change_type: str) -> tuple[
         pieces.append(_plural_it(by_type["paragraph"], "comma", "commi"))
     if by_type["point"]:
         pieces.append(_plural_it(by_type["point"], "lettera", "lettere"))
+    if by_type["division"]:
+        pieces.append(_plural_it(by_type["division"], "titolo o capo", "titoli o capi"))
     if not pieces:
         pieces.append(_plural_it(len(filtered), "nodo", "nodi"))
     return _join_it(pieces), len(filtered)

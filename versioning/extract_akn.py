@@ -31,6 +31,11 @@ BLOCK_TAGS = frozenset(
     {"p", "br", "eol", "li", "ul", "ol", "table", "tr", "td", "th", "block", "tblock", "content", "intro",
      "wrapUp", "list", "paragraph", "point", "article", "num", "heading", "div", "blockList", "item"}
 )
+# Partizioni sopra l'articolo (Parte, Titolo, Capo, Sezione): num e rubrica sono testo di legge
+DIVISION_TAGS = frozenset(
+    {"book", "tome", "part", "subpart", "title", "subtitle", "chapter", "subchapter", "section", "subsection",
+     "division", "subdivision"}
+)
 SKIP_OWN_TEXT = frozenset({"num", "heading"})
 STRUCTURAL_CHILDREN = frozenset({"paragraph", "point", "article"})
 
@@ -567,8 +572,19 @@ def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
     body = act.find(NS + "body")
     if body is not None:
         art_idx = 0
-        for art in body.iter(NS + "article"):
+        for art in body.iter(NS + "article", *(NS + t for t in sorted(DIVISION_TAGS))):
             if _has_quoted_ancestor(art, stop_elem=body):
+                continue
+            lname = _local_name(art.tag)
+            if lname != "article":
+                if _has_ancestor(art, "article", stop_elem=body):
+                    continue
+                div_eid = (art.get("eId") or "").strip()
+                div_num = _num_text(art)
+                div_heading = _heading_text(art)
+                if div_num or div_heading:
+                    add_node(div_eid or f"{lname}_{_norm_token(div_num or div_heading[:60])}", div_eid, "division",
+                             div_num, div_heading, "")
                 continue
             art_idx += 1
             art_eid = (art.get("eId") or "").strip()

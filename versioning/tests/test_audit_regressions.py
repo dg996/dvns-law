@@ -333,10 +333,37 @@ class SecondReviewTests(unittest.TestCase):
         self.assertEqual([v.sha256 for v in got], ["a", "b", "a"])
 
     def test_text_coverage_detects_lost_text(self) -> None:
-        ok = coverage_of(_xml(_art("Testo ((nuovo)) del comma.")))
-        self.assertEqual(ok["lost"], 0)
-        lost = coverage_of(_xml(_art("Uno.") + "<section><p>Testo fuori dagli articoli.</p></section>"))
-        self.assertIn("Testo fuori dagli articoli.", [t for _, t in lost["missing"]])
+        def kinds(xml: bytes) -> dict[str, list[str]]:
+            out: dict[str, list[str]] = {}
+            for kind, _, text in coverage_of(xml)["found"]:
+                out.setdefault(kind, []).append(text)
+            return out
+
+        self.assertEqual(kinds(_xml(_art("Testo ((nuovo)) del comma."))), {})
+        lost = kinds(_xml(_art("Uno.") + "<hcontainer><p>Testo fuori dagli articoli.</p></hcontainer>"))
+        self.assertEqual(lost, {"lost": ["Testo fuori dagli articoli."]})
+        self.assertEqual(kinds(_xml(_art("Il difensore civico vigila. (40)"))), {"anchor": [" (40)"]})
+        # Una nota che comincia a meta frammento, con un <ref> e il paragrafo dopo, non e testo perso
+        note = kinds(_xml(_art("Testo. ------- AGGIORNAMENTO (2) La <ref>L. 10 febbraio 1989, n.48</ref>, dispone.")))
+        self.assertEqual(set(note), {"aggiornamento"})
+        # ... ma il comma dell'articolo successivo si
+        two = _art("Uno. --- AGGIORNAMENTO (1) Nota.") + "<hcontainer><p>Perso.</p></hcontainer>"
+        self.assertEqual(kinds(_xml(two))["lost"], ["Perso."])
+        self.assertEqual(set(kinds(_xml(_art("Testo. Nota all'art. 1: L'art. 5 recita.")))), {"nota_all_art"})
+
+    def test_divisions_become_nodes_in_order(self) -> None:
+        def body(h: str) -> bytes:
+            return _xml(f'<chapter eId="c1"><num>Capo I</num><heading>{h}</heading>{_art("Uno.")}</chapter>'
+                        f'<chapter eId="c2"><num>Capo II</num><heading>Finali</heading>'
+                        f'{_art("Due.", num="Art. 2.", eid="art_2")}</chapter>')
+
+        p = parse_akn_bytes(body("Principi"))
+        self.assertEqual([n.node_key for n in p.nodes],
+                         ["c1", "art_1", "art_1__para_1", "c2", "art_2", "art_2__para_1"])
+        self.assertEqual((p.nodes[0].node_type, p.nodes[0].num, p.nodes[0].heading), ("division", "Capo I", "Principi"))
+        self.assertEqual(coverage_of(body("Principi"))["found"], [])
+        res, _ = _history(body("Principi"), body("Principi generali"))
+        self.assertIn("Modificato 1 titolo o capo", res.commits[1].summary)
 
 
 class PipelineAndVerifyTests(unittest.TestCase):

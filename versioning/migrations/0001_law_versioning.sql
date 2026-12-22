@@ -45,12 +45,12 @@ create table if not exists law_versioning.law_versions (
   unique (act_codice, id)
 );
 
--- 3. Nodi normativi content-addressed (articoli, commi, lettere, allegati)
+-- 3. Nodi normativi content-addressed (titoli e capi, articoli, commi, lettere, allegati)
 -- L'hash ignora gli spazi: testi che differiscono solo per spaziatura condividono la riga.
 create table if not exists law_versioning.law_nodes (
   node_hash text primary key,
   node_type text not null check (
-    node_type in ('article', 'paragraph', 'point', 'attachment_doc', 'attachment_paragraph')
+    node_type in ('article', 'paragraph', 'point', 'attachment_doc', 'attachment_paragraph', 'division')
   ),
   num text not null default '',
   heading text not null default '',
