@@ -322,12 +322,14 @@ def _has_quoted_ancestor(elem: etree._Element, stop_elem: etree._Element | None 
 def parse_akn_bytes(raw_bytes: bytes) -> ParsedVersion:
     """Estrae struttura normativa e metadati di modifica da bytes XML Akoma Ntoso 3.0."""
     xml_data = _decode_xml_bytes(raw_bytes)
-    if not xml_data:
-        return ParsedVersion(frbr_work_uri="", frbr_expr_date="")
+    if not xml_data or not xml_data.lstrip().startswith(b"<"):
+        raise ValueError("Contenuto XML vuoto o non valido")
 
     parser = etree.XMLParser(huge_tree=True, recover=True)
     root = etree.fromstring(xml_data, parser)
-    if root is None or len(root) == 0:
+    if root is None:
+        raise ValueError("Impossibile analizzare il documento XML")
+    if len(root) == 0:
         return ParsedVersion(frbr_work_uri="", frbr_expr_date="")
 
     act = root.find(NS + "act")
@@ -560,77 +562,142 @@ def deduplicate_and_sort_versions(entries: list[VersionIndexEntry]) -> list[Vers
     return deduped
 
 
+def _row_to_version_entry(row: dict[str, Any], codice: str, storage_path: str) -> VersionIndexEntry:
+    tag = row.get("tag") or ""
+    is_orig, vig_date, vnum = parse_version_tag(tag)
+    return VersionIndexEntry(
+        codice=codice,
+        tag=tag,
+        storage_path=storage_path,
+        sha256=row.get("sha256") or "",
+        is_original=is_orig,
+        vigenza_date=vig_date,
+        version_num=vnum,
+        urn=row.get("urn") or "",
+        eli=row.get("eli") or "",
+        frbr=row.get("frbr") or "",
+        titolo=_clean_ws(row.get("titolo") or ""),
+        tipo=(row.get("tipo") or "").strip(),
+        data_atto=(row.get("data") or "").strip(),
+        gu_date=(row.get("gu_date") or "").strip(),
+    )
+
+
 def load_act_versions(
     corpus_dir: str | Path,
-    codici: list[str],
-) -> tuple[dict[str, list[VersionIndexEntry]], dict[str, int]]:
-    """Carica e deduplica le versioni degli atti richiesti dall'indice nm/versioni.jsonl."""
+    codici: list[str] | None = None,
+    *,
+    check_exists: bool = True,
+    return_codice_lookup: bool = False,
+) -> (
+    tuple[dict[str, list[VersionIndexEntry]], dict[str, int]]
+    | tuple[dict[str, list[VersionIndexEntry]], dict[str, int], dict[tuple[str, str, str], str]]
+):
+    """Carica e deduplica le versioni degli atti dall'indice nm/versioni.jsonl.
+
+    Se codici e None, carica tutti gli atti presenti nell'indice in un singolo passaggio O(N).
+    Se return_codice_lookup e True, restituisce anche la mappa globale (tipo, data, numero) -> codice.
+    """
     corpus_path = Path(corpus_dir)
     index_path = corpus_path / "nm" / "versioni.jsonl"
-    target_set = set(codici)
-    raw_by_act: dict[str, list[VersionIndexEntry]] = {c: [] for c in codici}
-    raw_counts: dict[str, int] = {c: 0 for c in codici}
+    target_set: set[str] | None = set(codici) if codici is not None else None
+    raw_by_act: dict[str, list[VersionIndexEntry]] = {c: [] for c in codici} if codici is not None else {}
+    raw_counts: dict[str, int] = {c: 0 for c in codici} if codici is not None else {}
+    codice_lookup: dict[tuple[str, str, str], str] = {}
+
+    codice_re = re.compile(r'"codice":\s*"([^"]+)"')
+    use_small_filter = target_set is not None and not return_codice_lookup and len(target_set) <= 25
 
     with index_path.open("r", encoding="utf-8") as fh:
         for line in fh:
-            matched = False
-            for codice in codici:
-                if f'"{codice}"' in line:
-                    matched = True
-                    break
-            if not matched:
+            if not line.strip():
                 continue
-            row = json.loads(line)
-            codice = row.get("codice", "")
-            if codice not in target_set:
-                continue
-            raw_counts[codice] += 1
-            storage_path = row.get("storage_path") or ""
-            full_file = corpus_path / "store" / storage_path
-            if not storage_path or not full_file.exists():
-                continue
-            tag = row.get("tag") or ""
-            is_orig, vig_date, vnum = parse_version_tag(tag)
-            raw_by_act[codice].append(
-                VersionIndexEntry(
-                    codice=codice,
-                    tag=tag,
-                    storage_path=storage_path,
-                    sha256=row.get("sha256") or "",
-                    is_original=is_orig,
-                    vigenza_date=vig_date,
-                    version_num=vnum,
-                    urn=row.get("urn") or "",
-                    eli=row.get("eli") or "",
-                    frbr=row.get("frbr") or "",
-                    titolo=_clean_ws(row.get("titolo") or ""),
-                    tipo=(row.get("tipo") or "").strip(),
-                    data_atto=(row.get("data") or "").strip(),
-                    gu_date=(row.get("gu_date") or "").strip(),
-                )
-            )
+            if use_small_filter and codici is not None:
+                matched = False
+                for c in codici:
+                    if f'"{c}"' in line:
+                        matched = True
+                        break
+                if not matched:
+                    continue
+            elif target_set is not None and not return_codice_lookup:
+                m_c = codice_re.search(line)
+                if not m_c or m_c.group(1) not in target_set:
+                    continue
 
-    deduped = {c: deduplicate_and_sort_versions(raw_by_act[c]) for c in codici}
+            row = json.loads(line)
+            codice = row.get("codice") or ""
+            if not codice:
+                continue
+
+            if return_codice_lookup:
+                for field_name in ("frbr", "urn"):
+                    val = row.get(field_name) or ""
+                    if not val:
+                        continue
+                    _, _, key = parse_act_reference(val)
+                    if key and key not in codice_lookup:
+                        codice_lookup[key] = codice
+
+            if target_set is not None and codice not in target_set:
+                continue
+
+            raw_counts[codice] = raw_counts.get(codice, 0) + 1
+            storage_path = row.get("storage_path") or ""
+            if not storage_path:
+                continue
+            if check_exists:
+                full_file = corpus_path / "store" / storage_path
+                if not full_file.exists():
+                    continue
+
+            entry = _row_to_version_entry(row, codice, storage_path)
+            if codice in raw_by_act:
+                raw_by_act[codice].append(entry)
+            else:
+                raw_by_act[codice] = [entry]
+
+    keys_order = codici if codici is not None else sorted(raw_by_act.keys())
+    deduped = {c: deduplicate_and_sort_versions(raw_by_act.get(c, [])) for c in keys_order}
+    if return_codice_lookup:
+        return deduped, raw_counts, codice_lookup
     return deduped, raw_counts
+
+
+def list_all_act_codici(corpus_dir: str | Path) -> list[str]:
+    """Restituisce la lista ordinata di tutti i codici redazionali distinti in nm/versioni.jsonl."""
+    index_path = Path(corpus_dir) / "nm" / "versioni.jsonl"
+    codice_re = re.compile(r'"codice":\s*"([^"]+)"')
+    seen: set[str] = set()
+    with index_path.open("r", encoding="utf-8") as fh:
+        for line in fh:
+            m = codice_re.search(line)
+            if m:
+                seen.add(m.group(1))
+    return sorted(seen)
 
 
 def build_act_codice_lookup(
     corpus_dir: str | Path,
-    needed_keys: set[tuple[str, str, str]],
+    needed_keys: set[tuple[str, str, str]] | None = None,
 ) -> dict[tuple[str, str, str], str]:
-    """Mappa (tipo_norm, data_iso, numero) -> codice redazionale leggendo nm/versioni.jsonl."""
-    if not needed_keys:
+    """Mappa (tipo_norm, data_iso, numero) -> codice redazionale leggendo nm/versioni.jsonl.
+
+    Se needed_keys e None, costruisce la mappa completa dell'intero indice.
+    """
+    if needed_keys is not None and not needed_keys:
         return {}
     index_path = Path(corpus_dir) / "nm" / "versioni.jsonl"
-    needed_dates = {k[1] for k in needed_keys}
+    needed_dates = {k[1] for k in needed_keys} if needed_keys is not None else None
     lookup: dict[tuple[str, str, str], str] = {}
 
     date_in_data_re = re.compile(r'"data":\s*"(\d{4}-\d{2}-\d{2})"')
     with index_path.open("r", encoding="utf-8") as fh:
         for line in fh:
-            m_d = date_in_data_re.search(line)
-            if not m_d or m_d.group(1) not in needed_dates:
-                continue
+            if needed_dates is not None:
+                m_d = date_in_data_re.search(line)
+                if not m_d or m_d.group(1) not in needed_dates:
+                    continue
             row = json.loads(line)
             codice = row.get("codice") or ""
             if not codice:
@@ -640,8 +707,9 @@ def build_act_codice_lookup(
                 if not val:
                     continue
                 _, _, key = parse_act_reference(val)
-                if key and key in needed_keys and key not in lookup:
-                    lookup[key] = codice
-            if len(lookup) == len(needed_keys):
+                if key and key not in lookup:
+                    if needed_keys is None or key in needed_keys:
+                        lookup[key] = codice
+            if needed_keys is not None and len(lookup) == len(needed_keys):
                 break
     return lookup

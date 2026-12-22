@@ -51,18 +51,23 @@ create table if not exists law_versioning.law_nodes (
   char_len integer not null default 0
 );
 
--- 4. Albero dei nodi appartenenti a una specifica versione
-create table if not exists law_versioning.law_version_nodes (
+-- 4. Albero dei nodi appartenenti alla versione corrente (piu recente) di ciascun atto
+-- Le vigenze storiche sono ricostruibili a ritroso tramite law_commits e law_node_diffs.
+create table if not exists law_versioning.law_current_nodes (
+  act_codice text not null references law_versioning.law_acts(codice) on delete cascade,
   version_id bigint not null references law_versioning.law_versions(id) on delete cascade,
   node_key text not null,
   node_hash text not null references law_versioning.law_nodes(node_hash),
   eid text not null default '',
   position integer not null,
-  primary key (version_id, node_key)
+  primary key (act_codice, node_key)
 );
 
-create index if not exists law_version_nodes_node_hash_idx
-  on law_versioning.law_version_nodes (node_hash);
+create index if not exists law_current_nodes_node_hash_idx
+  on law_versioning.law_current_nodes (node_hash);
+
+create index if not exists law_current_nodes_version_id_idx
+  on law_versioning.law_current_nodes (version_id);
 
 -- 5. Commit cronologici (timeline stile GitHub per ogni atto)
 create table if not exists law_versioning.law_commits (

@@ -1,5 +1,10 @@
 {
   "acts_count": 11,
+  "workers": 6,
+  "resumed_skipped": 0,
+  "processed_ok": 11,
+  "processed_error": 0,
+  "stopped_for_disk_space": false,
   "totals": {
     "index_rows": 2625,
     "unique_xml_versions": 1903,
@@ -17,17 +22,18 @@
     "inverse_links_total": 1968,
     "distinct_modifying_acts": 1045,
     "distinct_modifying_acts_with_codice": 1006,
-    "total_elapsed_sec": 548.302
+    "total_elapsed_sec": 151.474
   },
   "sqlite_verification": {
-    "load_sec": 53.781,
-    "db_size_mb": 1195.25,
-    "timeline_smoke_check": 5
+    "db_size_mb": 95.28,
+    "timeline_smoke_check": 5,
+    "current_nodes_total": 27115
   },
   "acts": [
     {
       "codice": "030U1398",
       "label": "Codice Penale",
+      "status": "ok",
       "index_rows": 408,
       "unique_xml_versions": 402,
       "commits_total": 402,
@@ -41,11 +47,12 @@
       "commits_with_source": 313,
       "source_linking_pct": 78.1,
       "inverse_links_count": 386,
-      "elapsed_sec": 67.03
+      "elapsed_sec": 69.155
     },
     {
       "codice": "042U0262",
       "label": "Codice Civile",
+      "status": "ok",
       "index_rows": 357,
       "unique_xml_versions": 351,
       "commits_total": 351,
@@ -59,11 +66,12 @@
       "commits_with_source": 258,
       "source_linking_pct": 73.7,
       "inverse_links_count": 338,
-      "elapsed_sec": 148.569
+      "elapsed_sec": 144.878
     },
     {
       "codice": "088G0492",
       "label": "Codice di Procedura Penale",
+      "status": "ok",
       "index_rows": 345,
       "unique_xml_versions": 339,
       "commits_total": 339,
@@ -77,11 +85,12 @@
       "commits_with_source": 226,
       "source_linking_pct": 66.9,
       "inverse_links_count": 283,
-      "elapsed_sec": 66.665
+      "elapsed_sec": 61.995
     },
     {
       "codice": "092G0306",
       "label": "Codice della Strada",
+      "status": "ok",
       "index_rows": 525,
       "unique_xml_versions": 259,
       "commits_total": 259,
@@ -95,11 +104,12 @@
       "commits_with_source": 212,
       "source_linking_pct": 82.2,
       "inverse_links_count": 257,
-      "elapsed_sec": 58.398
+      "elapsed_sec": 50.913
     },
     {
       "codice": "006G0171",
       "label": "Codice dell'Ambiente",
+      "status": "ok",
       "index_rows": 469,
       "unique_xml_versions": 228,
       "commits_total": 228,
@@ -113,11 +123,12 @@
       "commits_with_source": 203,
       "source_linking_pct": 89.4,
       "inverse_links_count": 288,
-      "elapsed_sec": 110.521
+      "elapsed_sec": 102.816
     },
     {
       "codice": "000G0304",
       "label": "TUEL",
+      "status": "ok",
       "index_rows": 301,
       "unique_xml_versions": 147,
       "commits_total": 147,
@@ -131,11 +142,12 @@
       "commits_with_source": 127,
       "source_linking_pct": 87.0,
       "inverse_links_count": 172,
-      "elapsed_sec": 16.215
+      "elapsed_sec": 13.601
     },
     {
       "codice": "23G00044",
       "label": "Codice dei Contratti Pubblici 2023",
+      "status": "ok",
       "index_rows": 49,
       "unique_xml_versions": 21,
       "commits_total": 21,
@@ -149,11 +161,12 @@
       "commits_with_source": 20,
       "source_linking_pct": 100.0,
       "inverse_links_count": 22,
-      "elapsed_sec": 8.799
+      "elapsed_sec": 7.569
     },
     {
       "codice": "22G00211",
       "label": "Legge di Bilancio 2023",
+      "status": "ok",
       "index_rows": 65,
       "unique_xml_versions": 62,
       "commits_total": 62,
@@ -167,11 +180,12 @@
       "commits_with_source": 59,
       "source_linking_pct": 96.7,
       "inverse_links_count": 90,
-      "elapsed_sec": 5.655
+      "elapsed_sec": 4.378
     },
     {
       "codice": "23G00223",
       "label": "Legge di Bilancio 2024",
+      "status": "ok",
       "index_rows": 44,
       "unique_xml_versions": 41,
       "commits_total": 41,
@@ -185,11 +199,12 @@
       "commits_with_source": 40,
       "source_linking_pct": 100.0,
       "inverse_links_count": 58,
-      "elapsed_sec": 2.791
+      "elapsed_sec": 2.015
     },
     {
       "codice": "24G00229",
       "label": "Legge di Bilancio 2025",
+      "status": "ok",
       "index_rows": 37,
       "unique_xml_versions": 33,
       "commits_total": 33,
@@ -203,11 +218,12 @@
       "commits_with_source": 30,
       "source_linking_pct": 93.8,
       "inverse_links_count": 50,
-      "elapsed_sec": 2.783
+      "elapsed_sec": 2.234
     },
     {
       "codice": "25G00212",
       "label": "Legge di Bilancio 2026",
+      "status": "ok",
       "index_rows": 25,
       "unique_xml_versions": 20,
       "commits_total": 20,
@@ -221,7 +237,7 @@
       "commits_with_source": 18,
       "source_linking_pct": 94.7,
       "inverse_links_count": 24,
-      "elapsed_sec": 2.379
+      "elapsed_sec": 1.56
     }
   ]
 }

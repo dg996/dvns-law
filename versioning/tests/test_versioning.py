@@ -24,7 +24,14 @@ from versioning.extract_akn import (
     read_xml_bytes,
     strip_editorial_markers,
 )
-from versioning.pipeline import init_sqlite, load_into_sqlite, query_commit_timeline, query_inverse_view
+from versioning.pipeline import (
+    init_sqlite,
+    load_into_sqlite,
+    query_commit_timeline,
+    query_inverse_view,
+    run_pipeline,
+    verify_sqlite,
+)
 
 SAMPLE_XML_V1 = b"""<?xml version="1.0" encoding="UTF-8"?>
 <akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
@@ -271,6 +278,167 @@ class EditorialMarkerTests(unittest.TestCase):
         commit = res.commits[1]
         self.assertEqual(commit.commit_type, "metadata_only")
         self.assertEqual(commit.nodes_modified + commit.nodes_added + commit.nodes_removed, 0)
+
+
+
+
+class ProductionPipelineTests(unittest.TestCase):
+    def _build_mini_corpus(self, root: Path, *, include_corrupt: bool = False) -> Path:
+        (root / "nm").mkdir(parents=True, exist_ok=True)
+        store = root / "store" / "normattiva"
+        (store / "24G00229").mkdir(parents=True, exist_ok=True)
+        (store / "24G00229" / "ORIGINALE_V0.xml").write_bytes(SAMPLE_XML_V1)
+        (store / "24G00229" / "VIGENZA_2025-03-01_V1.xml").write_bytes(SAMPLE_XML_V2)
+
+        rows = [
+            {
+                "codice": "24G00229",
+                "tag": "ORIGINALE_V0",
+                "storage_path": "normattiva/24G00229/ORIGINALE_V0.xml",
+                "sha256": "sha_229_v0",
+                "urn": "urn:nir:stato:legge:2024-12-30;207",
+                "eli": "eli/id/2024/12/31/24G00229/ORIGINAL",
+                "frbr": "/akn/it/act/legge/stato/2024-12-30/207",
+                "titolo": "Legge di Bilancio 2025",
+                "tipo": "LEGGE",
+                "data": "2024-12-30",
+                "gu_date": "2024-12-31",
+            },
+            {
+                "codice": "24G00229",
+                "tag": "VIGENZA_2025-03-01_V1",
+                "storage_path": "normattiva/24G00229/VIGENZA_2025-03-01_V1.xml",
+                "sha256": "sha_229_v1",
+                "urn": "urn:nir:stato:legge:2024-12-30;207",
+                "eli": "eli/id/2024/12/31/24G00229/VIGENZA",
+                "frbr": "/akn/it/act/legge/stato/2024-12-30/207",
+                "titolo": "Legge di Bilancio 2025",
+                "tipo": "LEGGE",
+                "data": "2024-12-30",
+                "gu_date": "2024-12-31",
+            },
+        ]
+
+        if include_corrupt:
+            (store / "99G00001").mkdir(parents=True, exist_ok=True)
+            (store / "99G00001" / "ORIGINALE_V0.xml.gz").write_bytes(b"not-a-valid-gzip-stream")
+            rows.append(
+                {
+                    "codice": "99G00001",
+                    "tag": "ORIGINALE_V0",
+                    "storage_path": "normattiva/99G00001/ORIGINALE_V0.xml.gz",
+                    "sha256": "sha_bad_v0",
+                    "urn": "urn:nir:stato:legge:2025-01-01;1",
+                    "eli": "",
+                    "frbr": "/akn/it/act/legge/stato/2025-01-01/1",
+                    "titolo": "Atto con XML corrotto",
+                    "tipo": "LEGGE",
+                    "data": "2025-01-01",
+                    "gu_date": "2025-01-02",
+                }
+            )
+
+        with (root / "nm" / "versioni.jsonl").open("w", encoding="utf-8") as fh:
+            for r in rows:
+                fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+        return root
+
+    def test_law_current_nodes_stores_only_latest_version(self) -> None:
+        e1 = VersionIndexEntry("24G00229", "ORIGINALE_V0", "p1", "sha1", True, None, 0, "", "", "", "Manovra 2025", "LEGGE", "2024-12-30", "2024-12-31")
+        e2 = VersionIndexEntry("24G00229", "VIGENZA_2025-03-01_V1", "p2", "sha2", False, "2025-03-01", 1, "", "", "", "Manovra 2025", "LEGGE", "2024-12-30", "2024-12-31")
+        node_store: dict[str, StoredNode] = {}
+        p1, p2 = parse_akn_bytes(SAMPLE_XML_V1), parse_akn_bytes(SAMPLE_XML_V2)
+        res = build_act_history("24G00229", [(e1, p1), (e2, p2)], node_store)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "curr.sqlite"
+            conn = init_sqlite(db_path)
+            load_into_sqlite(conn, [res], node_store)
+
+            latest_vid = conn.execute(
+                "SELECT id FROM law_versions WHERE act_codice = '24G00229' ORDER BY version_seq DESC LIMIT 1"
+            ).fetchone()[0]
+            curr_rows = conn.execute(
+                "SELECT version_id, node_key FROM law_current_nodes WHERE act_codice = '24G00229'"
+            ).fetchall()
+            self.assertEqual(len(curr_rows), len(p2.nodes))
+            self.assertTrue(all(r[0] == latest_vid for r in curr_rows))
+            # Il comma 2 rimosso in V2 non deve comparire in law_current_nodes
+            self.assertFalse(any("para_2" in r[1] for r in curr_rows))
+            conn.close()
+
+            vrep = verify_sqlite(db_path, expected_acts=1)
+            self.assertTrue(vrep["passed"], vrep["failures"])
+
+    def test_idempotent_resume_skips_completed_acts(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._build_mini_corpus(Path(tmp) / "corpus")
+            db_path = Path(tmp) / "resume.sqlite"
+
+            rep1 = run_pipeline(root, ["24G00229"], sqlite_out=db_path, workers=1, verbose=False)
+            self.assertEqual(rep1["processed_ok"], 1)
+            self.assertEqual(rep1["resumed_skipped"], 0)
+
+            rep2 = run_pipeline(root, ["24G00229"], sqlite_out=db_path, workers=1, verbose=False)
+            self.assertEqual(rep2["resumed_skipped"], 1)
+            self.assertEqual(rep2["processed_ok"], 0)
+            self.assertEqual(rep2["totals"]["commits_total"], 2)
+
+            vrep = verify_sqlite(db_path, expected_acts=1)
+            self.assertTrue(vrep["passed"], vrep["failures"])
+            self.assertEqual(vrep["table_stats"]["law_acts"]["rows"], 1)
+            self.assertEqual(vrep["table_stats"]["law_commits"]["rows"], 2)
+
+    def test_corrupt_xml_logged_in_pipeline_errors_without_crashing(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._build_mini_corpus(Path(tmp) / "corpus", include_corrupt=True)
+            db_path = Path(tmp) / "err.sqlite"
+
+            rep = run_pipeline(root, None, sqlite_out=db_path, workers=2, verbose=False)
+            self.assertEqual(rep["acts_count"], 2)
+            self.assertEqual(rep["processed_ok"], 1)
+            self.assertEqual(rep["processed_error"], 1)
+
+            vrep = verify_sqlite(db_path, expected_acts=2)
+            self.assertTrue(vrep["passed"], vrep["failures"])
+            self.assertEqual(vrep["checks"]["coverage"]["acts_ok"], 1)
+            self.assertEqual(vrep["checks"]["coverage"]["acts_error"], 1)
+            self.assertEqual(vrep["checks"]["coverage"]["errors_total"], 1)
+            self.assertEqual(vrep["checks"]["coverage"]["errors_by_type"][0]["stage"], "parse_xml")
+
+    def test_verify_sqlite_catches_orphans_and_noop_diffs(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._build_mini_corpus(Path(tmp) / "corpus")
+            db_path = Path(tmp) / "neg.sqlite"
+            vrep_path = Path(tmp) / "verify_report.json"
+
+            run_pipeline(root, ["24G00229"], sqlite_out=db_path, workers=1, verbose=False)
+            clean = verify_sqlite(db_path, expected_acts=1, report_out=vrep_path)
+            self.assertTrue(clean["passed"], clean["failures"])
+            self.assertTrue(vrep_path.exists())
+            self.assertIn("law_current_nodes", clean["table_stats"])
+
+            # Inietta un nodo orfano e un diff modified con hash identici
+            import sqlite3 as _sqlite3
+            conn = _sqlite3.connect(str(db_path))
+            conn.execute(
+                "INSERT INTO law_nodes (node_hash, node_type, num, heading, text_body, char_len) VALUES ('orphan_h', 'paragraph', '99', '', 'orfano', 6)"
+            )
+            cid = conn.execute("SELECT id FROM law_commits WHERE commit_type = 'modification' LIMIT 1").fetchone()[0]
+            existing_h = conn.execute("SELECT node_hash FROM law_current_nodes LIMIT 1").fetchone()[0]
+            conn.execute(
+                "INSERT INTO law_node_diffs (commit_id, node_key, eid, node_type, change_type, old_node_hash, new_node_hash, word_diff, words_added, words_deleted) VALUES (?, 'k_noop', '', 'paragraph', 'modified', ?, ?, '[]', 0, 0)",
+                (cid, existing_h, existing_h),
+            )
+            conn.commit()
+            conn.close()
+
+            broken = verify_sqlite(db_path, expected_acts=1)
+            self.assertFalse(broken["passed"])
+            self.assertFalse(broken["checks"]["zero_orphan_law_nodes"]["passed"])
+            self.assertEqual(broken["checks"]["zero_orphan_law_nodes"]["orphan_nodes_count"], 1)
+            self.assertFalse(broken["checks"]["zero_noop_modified_diffs"]["passed"])
+            self.assertEqual(broken["checks"]["zero_noop_modified_diffs"]["noop_modified_count"], 1)
 
 
 if __name__ == "__main__":
