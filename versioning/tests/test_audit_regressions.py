@@ -26,6 +26,8 @@ from versioning.extract_akn import (
     deduplicate_and_sort_versions,
     load_act_versions,
     parse_akn_bytes,
+    _valid_date,
+    act_identity,
     parse_version_tag,
     split_act_ids,
     strip_editorial_markers,
@@ -428,6 +430,13 @@ class ActIdentityTests(unittest.TestCase):
         # Ripubblicazione dello stesso atto, o identita sconosciuta: un atto solo
         self.assertEqual(set(split_act_ids("X", {"2003-02-12": {a}, "2004-01-28": {a}}).values()), {"X"})
         self.assertEqual(set(split_act_ids("X", {"2003-02-12": {a}, "2004-01-28": set()}).values()), {"X"})
+        # La Costituzione non ha data ne numero: non va unita alla L. cost. 1/1947, che ha lo stesso codice
+        cost = act_identity("urn:nir:stato:costituzione")
+        self.assertEqual(cost, act_identity("/akn/it/act/costituzione/stato/0000-00-00/0"))
+        self.assertEqual(act_identity("urn:nir:stato:legge.costituzionale:1947-02-21;1"), ("1947-02-21", "1"))
+        self.assertEqual(split_act_ids("047U0001", {"1947-12-27": {cost}, "1947-02-22": {("1947-02-21", "1")}}),
+                         {"": "047U0001", "1947-12-27": "047U0001", "1947-02-22": "047U0001~1947-02-22"})
+        self.assertEqual([_valid_date(v) for v in ("0000-00-00", None, "1947-02-21")], ["", "", "1947-02-21"])
         # Secoli diversi: sempre separati
         self.assertEqual(split_act_ids("X", {"1871-07-19": set(), "1971-06-09": set()})["1871-07-19"], "X~1871")
 

@@ -14,6 +14,7 @@ import gzip
 import json
 import re
 from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -767,7 +768,7 @@ def _row_to_version_entry(row: dict[str, Any], codice: str, storage_path: str) -
         frbr=row.get("frbr") or "",
         titolo=_clean_ws(row.get("titolo") or ""),
         tipo=(row.get("tipo") or "").strip(),
-        data_atto=(row.get("data") or "").strip(),
+        data_atto=_valid_date(row.get("data")),
         gu_date=(row.get("gu_date") or "").strip(),
     )
 
@@ -777,6 +778,15 @@ def _row_to_version_entry(row: dict[str, Any], codice: str, storage_path: str) -
 # Righe con date di Gazzetta diverse sono lo stesso atto solo se hanno in comune data e numero dell'atto
 # (es. ripubblicazione) o se mancano; oltre questo scarto sono sempre atti diversi.
 CODICE_COLLISION_YEARS = 50
+
+
+def _valid_date(value: Any) -> str:
+    """La data ISO se esiste davvero, altrimenti "": Normattiva scrive 0000-00-00 e Postgres la rifiuta."""
+    text = str(value or "").strip()
+    try:
+        return text if date.fromisoformat(text).isoformat() == text else ""
+    except ValueError:
+        return ""
 
 
 def _row_gu_date(row: dict[str, Any]) -> str:
@@ -790,6 +800,8 @@ def _row_gu_date(row: dict[str, Any]) -> str:
 def act_identity(*references: str) -> tuple[str, str] | None:
     """(data, numero) dell'atto dal primo riferimento FRBR o URN leggibile."""
     for ref in references:
+        if re.search(r"[:/]costituzione\b", ref or "", re.IGNORECASE):
+            return "1947-12-27", "0"  # su Normattiva ha data 0000-00-00 nel FRBR e un URN senza data ne numero
         _, _, key = parse_act_reference(ref or "")
         if key:
             return key[1], key[2]
