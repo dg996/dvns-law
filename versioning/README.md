@@ -118,3 +118,17 @@ Esecuzione completa con schema `law_current_nodes` e pulizia dei marcatori `((..
 | `23G00223` | Legge di Bilancio 2024 | 44 | 41 | 39 | 37.823 | 1190 | 31,78x | 337 | 100,0% | 58 | 2,02 |
 | `24G00229` | Legge di Bilancio 2025 | 37 | 33 | 31 | 47.927 | 1740 | 27,54x | 391 | 93,8% | 50 | 2,23 |
 | `25G00212` | Legge di Bilancio 2026 | 25 | 20 | 19 | 30.333 | 1638 | 18,52x | 123 | 94,7% | 24 | 1,56 |
+
+## Caricamento su Postgres/Supabase
+
+`load_postgres.py` copia il DB SQLite con COPY tramite `psql`, senza altre dipendenze. Non cancella e non sovrascrive mai righe: se si interrompe basta rilanciarlo, e se trova dati di un altro caricamento si ferma prima di scrivere.
+
+```bash
+python3 -m versioning.load_postgres --sqlite db.sqlite --check
+```
+
+```bash
+DATABASE_URL='postgresql://...' python3 -m versioning.load_postgres --sqlite db.sqlite --apply-migration --report-out report_caricamento.json
+```
+
+Alla fine confronta il numero di righe di ogni tabella e, per 300 atti a campione, tutte le righe una per una; il report contiene anche lo spazio occupato. Su Supabase serve la connessione diretta o il session pooler, non il transaction pooler.
