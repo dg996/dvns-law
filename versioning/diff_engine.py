@@ -444,7 +444,10 @@ def build_commit_summary(
         ):
             text, total = _format_node_counts(diffs, change_type)
             if text:
-                parts.append(f"{sing if total == 1 else plur} {text}")
+                verb = sing if total == 1 else plur
+                if re.fullmatch(r"\d+ letter[ae]", text):  # solo lettere: "aggiunte 3 lettere"
+                    verb = verb[:-1] + ("a" if total == 1 else "e")
+                parts.append(f"{verb} {text}")
         base = "; ".join(parts) if parts else "Aggiornamento testo"
         base = base[0].upper() + base[1:]
 

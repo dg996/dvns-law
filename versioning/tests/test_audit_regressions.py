@@ -234,6 +234,10 @@ class DiffTests(unittest.TestCase):
         srcs = [CommitSourceRecord(f"/u{i}", None, f"L. {i}", None, "lifecycle_delta") for i in range(3)]
         s = build_commit_summary("modification", 30, diffs, srcs)
         self.assertEqual(s, "Modificato 1 articolo; aggiunti 1 articolo e 19 commi (L. 0, L. 1 e 1 altro)")
+        letters = [d("repealed", "point"), d("added", "point"), d("added", "point"), d("modified", "point"),
+                   d("modified", "paragraph")]
+        self.assertEqual(build_commit_summary("modification", 30, letters, []),
+                         "Abrogata 1 lettera; modificati 1 comma e 1 lettera; aggiunte 2 lettere")
 
 
 class SourceTests(unittest.TestCase):
