@@ -28,6 +28,7 @@ from .diff_engine import (
 )
 from .extract_akn import (
     VersionIndexEntry,
+    act_identity,
     build_act_codice_lookup,
     list_all_act_codici,
     load_act_versions,
@@ -326,6 +327,12 @@ def _process_act_worker(
         try:
             parsed = parse_akn_file(xml_path)
             parsed_pairs.append((entry, parsed))
+            expected = act_identity(entry.frbr, entry.urn)
+            found = act_identity(parsed.frbr_work_uri)
+            if expected and found and expected != found:
+                # Il file contiene un altro atto (es. sovrascritto da un atto con lo stesso codice redazionale)
+                errors.append(("identity_mismatch", "WrongActInFile", f"indice {expected}, file {found}",
+                               entry.storage_path, "warning"))
             if parsed.recovered:
                 errors.append(("parse_xml_recovered", "XMLSyntaxError", parsed.recover_error, entry.storage_path, "warning"))
         except Exception as exc:
@@ -1012,7 +1019,11 @@ def verify_sqlite(
         "acts_by_repealed_by": dict(
             conn.execute("SELECT repealed_by, COUNT(*) FROM law_acts GROUP BY repealed_by").fetchall()
         ),
-        # Atti separati perche condividono il codice redazionale con un atto di un altro secolo
+        # Versioni il cui file contiene un atto diverso da quello indicato nell'indice
+        "wrong_act_in_file": int(
+            conn.execute("SELECT COUNT(*) FROM pipeline_errors WHERE stage = 'identity_mismatch'").fetchone()[0]
+        ),
+        # Atti separati perche condividono il codice redazionale con un altro atto
         "acts_split_by_codice": int(conn.execute("SELECT COUNT(*) FROM law_acts WHERE codice LIKE '%~%'").fetchone()[0]),
         # Ultima versione non ancora in vigore: law_current_nodes e testo futuro, non quello vigente oggi
         "acts_with_future_latest_version": int(
@@ -1352,13 +1363,13 @@ def _collect_act_report_entry(
 
 
 def load_repealed_list(path: Path) -> set[tuple[str, str]]:
-    """Atti abrogati secondo Normattiva: JSONL con "codice" e "gu_date". Chiave (codice, anno di Gazzetta)."""
+    """Atti abrogati secondo Normattiva: JSONL con "codice" e "gu_date". Chiave (codice, data di Gazzetta)."""
     out: set[tuple[str, str]] = set()
     with path.open("r", encoding="utf-8") as fh:
         for line in fh:
             if line.strip():
                 row = json.loads(line)
-                out.add((row["codice"], row["gu_date"][:4]))
+                out.add((row["codice"], row["gu_date"]))
     return out
 
 
@@ -1456,8 +1467,10 @@ def run_pipeline(
             deferred_payloads.append(payload)
             return
 
-        if not payload.repealed_by and payload.act_meta is not None:
-            if (payload.codice.split("~")[0], (payload.act_meta[5] or "")[:4]) in repealed:
+        if repealed and not payload.repealed_by:
+            # Tutte le date di Gazzetta dell'atto: con una ripubblicazione possono essere due
+            base = payload.codice.split("~")[0]
+            if any((base, e.gu_date) in repealed for e in versions_by_act.get(payload.codice, [])):
                 payload.repealed_by = "elenco"
 
         if conn is not None:

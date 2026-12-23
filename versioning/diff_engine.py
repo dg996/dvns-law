@@ -470,22 +470,18 @@ def is_act_repealed(nodes: list[StoredNode]) -> bool:
     return sum(is_repeal_text(t) for t in texts) >= 0.8 * len(texts)
 
 
-# Oltre questo scarto fra Gazzetta e vigenza, dopo l'ORIGINALE, la vigenza non e la data della modifica
-SNAPSHOT_GAP_DAYS = 365
-
-
 def compute_effective_date(
     sources: list[CommitSourceRecord],
     vigenza: str | None,
     *,
     is_snapshot: bool,
-    after_original: bool,
 ) -> tuple[str | None, str]:
     """Data da mostrare in timeline e sua precisione.
 
     - "vigenza": la data della versione Normattiva, cioe l'entrata in vigore. Vale per tutte le versioni
       multivigenti (V1, V2, ...). La data degli eventi NON va usata qui: e la pubblicazione in Gazzetta e
-      farebbe risultare in vigore una modifica giorni o mesi prima (L. 25/02/2022 n. 15: GU 28/02, vigenza 01/03).
+      farebbe risultare in vigore una modifica giorni o anni prima (D.Lgs. 33/2025: GU 26/03/2025, vigenza 01/01/2027;
+      L. 25/02/2022 n. 15: GU 28/02, vigenza 01/03).
     - "gazzetta": la versione e una fotografia alla data del download (V0): la modifica e avvenuta prima e
       la data migliore e la Gazzetta della fonte affidabile piu recente. E approssimata per difetto.
     - "snapshot": fotografia senza fonti affidabili: si sa solo "entro questa data".
@@ -498,8 +494,7 @@ def compute_effective_date(
             continue
         if best is None or ev_d > best:
             best = ev_d
-    late = after_original and best is not None and vig_d is not None and (vig_d - best).days > SNAPSHOT_GAP_DAYS
-    if not is_snapshot and not late:
+    if not is_snapshot:
         return vigenza, "vigenza"
     if best is not None:
         return best.isoformat(), "gazzetta"
@@ -796,7 +791,6 @@ def build_act_history(
                 sources,
                 entry.vigenza_date,
                 is_snapshot=entry.version_num == SNAPSHOT_VERSION_NUM,
-                after_original=prev_entry.vigenza_date is None,
             )
             commits.append(
                 CommitRecord(

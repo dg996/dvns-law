@@ -772,25 +772,53 @@ def _row_to_version_entry(row: dict[str, Any], codice: str, storage_path: str) -
     )
 
 
-# Il codice redazionale ha solo tre cifre per l'anno: "071U0323" e sia un R.D. del 1871 sia un D.P.R. del 1971.
-# Oltre questo scarto fra le date di Gazzetta sono due atti diversi, non due versioni dello stesso.
+# Lo stesso codice redazionale puo indicare due atti: l'anno ha tre cifre ("071U0323" e un R.D. del 1871 e
+# un D.P.R. del 1971) e in qualche anno la numerazione e ripartita (R.D. n. 1 di gennaio e di novembre 1943).
+# Righe con date di Gazzetta diverse sono lo stesso atto solo se hanno in comune data e numero dell'atto
+# (es. ripubblicazione) o se mancano; oltre questo scarto sono sempre atti diversi.
 CODICE_COLLISION_YEARS = 50
 
 
-def _gu_year(row: dict[str, Any]) -> int | None:
+def _row_gu_date(row: dict[str, Any]) -> str:
     for field_name in ("gu_date", "data"):
-        m = re.match(r"\d{4}", str(row.get(field_name) or ""))
-        if m:
-            return int(m.group(0))
+        value = str(row.get(field_name) or "").strip()
+        if re.match(r"\d{4}-\d{2}-\d{2}$", value):
+            return value
+    return ""
+
+
+def act_identity(*references: str) -> tuple[str, str] | None:
+    """(data, numero) dell'atto dal primo riferimento FRBR o URN leggibile."""
+    for ref in references:
+        _, _, key = parse_act_reference(ref or "")
+        if key:
+            return key[1], key[2]
     return None
 
 
-def act_id(codice: str, year: int | None, years: set[int]) -> str:
-    """Identificativo dell'atto: il codice, o "codice~anno" per l'atto piu vecchio che riusa lo stesso codice."""
-    if year is None or not years or max(years) - year < CODICE_COLLISION_YEARS:
-        return codice
-    oldest = min(y for y in years if max(years) - y >= CODICE_COLLISION_YEARS)
-    return f"{codice}~{oldest}"
+def split_act_ids(codice: str, dates: dict[str, set[tuple[str, str]]]) -> dict[str, str]:
+    """Data di Gazzetta -> identificativo dell'atto. dates: identita trovate nelle righe con quella data.
+
+    L'atto piu recente tiene il codice; gli altri diventano "codice~anno", o "codice~data" se l'anno non basta.
+    """
+    clusters: list[tuple[list[str], set[tuple[str, str]]]] = []
+    for gu in sorted((d for d in dates if d), reverse=True):
+        for members, ids in clusters:
+            near = int(members[0][:4]) - int(gu[:4]) < CODICE_COLLISION_YEARS
+            if near and (not ids or not dates[gu] or ids & dates[gu]):
+                members.append(gu)
+                ids |= dates[gu]
+                break
+        else:
+            clusters.append(([gu], set(dates[gu])))
+    out = {"": codice}
+    firsts = [min(members) for members, _ in clusters]
+    for pos, (members, _) in enumerate(clusters):
+        year = firsts[pos][:4]
+        unique = sum(f[:4] == year for f in firsts) == 1
+        name = codice if pos == 0 else f"{codice}~{year if unique else firsts[pos]}"
+        out.update(dict.fromkeys(members, name))
+    return out
 
 
 def load_act_versions(
@@ -813,8 +841,8 @@ def load_act_versions(
     target_set: set[str] | None = set(codici) if codici is not None else None
     raw_by_act: dict[str, list[VersionIndexEntry]] = {c: [] for c in codici} if codici is not None else {}
     raw_counts: dict[str, int] = {c: 0 for c in codici} if codici is not None else {}
-    lookup_raw: dict[tuple[str, str, str], tuple[str, int | None]] = {}
-    years_by_codice: dict[str, set[int]] = {}
+    lookup_raw: dict[tuple[str, str, str], tuple[str, str]] = {}
+    dates_by_codice: dict[str, dict[str, set[tuple[str, str]]]] = {}
 
     codice_re = re.compile(r'"codice":\s*"([^"]+)"')
     use_small_filter = target_set is not None and not return_codice_lookup and len(target_set) <= 25
@@ -841,9 +869,11 @@ def load_act_versions(
             if not codice:
                 continue
 
-            year = _gu_year(row)
-            if year is not None:
-                years_by_codice.setdefault(codice, set()).add(year)
+            gu = _row_gu_date(row)
+            ids = dates_by_codice.setdefault(codice, {}).setdefault(gu, set())
+            identity = act_identity(row.get("frbr") or "", row.get("urn") or "")
+            if identity:
+                ids.add(identity)
 
             if return_codice_lookup:
                 for field_name in ("frbr", "urn"):
@@ -852,7 +882,7 @@ def load_act_versions(
                         continue
                     _, _, key = parse_act_reference(val)
                     if key and key not in lookup_raw:
-                        lookup_raw[key] = (codice, year)
+                        lookup_raw[key] = (codice, gu)
 
             if target_set is not None and codice not in target_set:
                 continue
@@ -874,16 +904,19 @@ def load_act_versions(
 
     # Separa gli atti diversi che condividono il codice redazionale
     for codice in list(raw_by_act):
-        years = years_by_codice.get(codice, set())
-        if not years or max(years) - min(years) < CODICE_COLLISION_YEARS:
+        names = split_act_ids(codice, dates_by_codice.get(codice, {}))
+        if len(set(names.values())) == 1:
             continue
         entries = raw_by_act.pop(codice)
         raw_counts.pop(codice, None)
         for entry in entries:
-            entry.codice = act_id(codice, _gu_year({"gu_date": entry.gu_date, "data": entry.data_atto}), years)
+            entry.codice = names[_row_gu_date({"gu_date": entry.gu_date, "data": entry.data_atto})]
             raw_by_act.setdefault(entry.codice, []).append(entry)
             raw_counts[entry.codice] = raw_counts.get(entry.codice, 0) + 1
-    codice_lookup = {k: act_id(c, y, years_by_codice.get(c, set())) for k, (c, y) in lookup_raw.items()}
+    codice_lookup = {
+        k: c if len(dates_by_codice[c]) == 1 else split_act_ids(c, dates_by_codice[c])[gu]
+        for k, (c, gu) in lookup_raw.items()
+    }
 
     if codici is None:
         keys_order = sorted(raw_by_act)
@@ -924,7 +957,7 @@ def build_act_codice_lookup(
         return {}
     index_path = Path(corpus_dir) / "nm" / "versioni.jsonl"
     needed_dates = {k[1] for k in needed_keys} if needed_keys is not None else None
-    lookup: dict[tuple[str, str, str], tuple[str, int | None]] = {}
+    lookup: dict[tuple[str, str, str], tuple[str, str]] = {}
 
     date_in_data_re = re.compile(r'"data":\s*"(\d{4}-\d{2}-\d{2})"')
     with index_path.open("r", encoding="utf-8") as fh:
@@ -944,19 +977,21 @@ def build_act_codice_lookup(
                 _, _, key = parse_act_reference(val)
                 if key and key not in lookup:
                     if needed_keys is None or key in needed_keys:
-                        lookup[key] = (codice, _gu_year(row))
+                        lookup[key] = (codice, _row_gu_date(row))
             if needed_keys is not None and len(lookup) == len(needed_keys):
                 break
 
-    # Seconda lettura: anni di Gazzetta dei codici trovati, per i codici usati da due atti
+    # Seconda lettura: date e identita dei codici trovati, per i codici usati da due atti
     found = {c for c, _ in lookup.values()}
-    years: dict[str, set[int]] = {}
+    dates: dict[str, dict[str, set[tuple[str, str]]]] = {}
     codice_re = re.compile(r'"codice":\s*"([^"]+)"')
     with index_path.open("r", encoding="utf-8") as fh:
         for line in fh:
             m_c = codice_re.search(line)
             if m_c and m_c.group(1) in found:
-                y = _gu_year(json.loads(line))
-                if y is not None:
-                    years.setdefault(m_c.group(1), set()).add(y)
-    return {k: act_id(c, y, years.get(c, set())) for k, (c, y) in lookup.items()}
+                row = json.loads(line)
+                ids = dates.setdefault(m_c.group(1), {}).setdefault(_row_gu_date(row), set())
+                identity = act_identity(row.get("frbr") or "", row.get("urn") or "")
+                if identity:
+                    ids.add(identity)
+    return {k: split_act_ids(c, dates[c])[gu] for k, (c, gu) in lookup.items()}

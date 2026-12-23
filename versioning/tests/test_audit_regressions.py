@@ -27,6 +27,7 @@ from versioning.extract_akn import (
     load_act_versions,
     parse_akn_bytes,
     parse_version_tag,
+    split_act_ids,
     strip_editorial_markers,
 )
 from versioning.pipeline import init_sqlite, load_into_sqlite, run_pipeline, verify_sqlite
@@ -58,12 +59,13 @@ def _entry(tag: str, vigenza: str | None, seq: int) -> VersionIndexEntry:
     )
 
 
-def _history(*xmls: bytes, vigenze: list[str | None] | None = None):
+def _history(*xmls: bytes, vigenze: list[str | None] | None = None, snapshot: bool = False):
     vigenze = vigenze or [None] + [f"202{i}-06-01" for i in range(1, len(xmls))]
     pairs = []
     for i, x in enumerate(xmls):
-        tag = "ORIGINALE_V0" if vigenze[i] is None else f"VIGENZA_{vigenze[i]}_V{i}"
-        pairs.append((_entry(tag, vigenze[i], i), parse_akn_bytes(x)))
+        num = 0 if snapshot else i
+        tag = "ORIGINALE_V0" if vigenze[i] is None else f"VIGENZA_{vigenze[i]}_V{num}"
+        pairs.append((_entry(tag, vigenze[i], parse_version_tag(tag)[2]), parse_akn_bytes(x)))
     store: dict[str, StoredNode] = {}
     return build_act_history("20G00001", pairs, store), store
 
@@ -240,10 +242,10 @@ class SourceTests(unittest.TestCase):
         refs = ('<passiveRef eId="rp1" href="/akn/it/act/regio_decreto/stato/1904-04-24/200/!main"/>'
                 '<passiveRef eId="rp2" href="/akn/it/act/decreto_legislativo/stato/2010-12-13/212/!main"/>')
         res, _ = _history(_xml(_art("Testo originale.")), _xml(_art("Testo cambiato."), lifecycle=lc, refs=refs),
-                          vigenze=[None, "2026-01-07"])
+                          vigenze=[None, "2026-01-07"], snapshot=True)
         c = res.commits[1]
         self.assertEqual(c.vigenza_date, "2026-01-07")
-        self.assertEqual(c.effective_date, "2010-12-15")
+        self.assertEqual((c.effective_date, c.date_precision), ("2010-12-15", "gazzetta"))
         self.assertEqual({s.confidence for s in c.sources}, {"medium"})
 
     def test_textual_mod_local_href_resolved_and_not_reattributed(self) -> None:
@@ -317,12 +319,12 @@ class SecondReviewTests(unittest.TestCase):
 
     def test_effective_date_is_vigenza_unless_snapshot(self) -> None:
         src = [CommitSourceRecord("u", None, "L. 15/2022", "2022-02-28", "lifecycle_delta", confidence="high")]
-        def f(vig, snap=False, orig=False, s=src):
-            return compute_effective_date(s, vig, is_snapshot=snap, after_original=orig)
+        def f(vig, snap=False, s=src):
+            return compute_effective_date(s, vig, is_snapshot=snap)
         self.assertEqual(f("2022-03-01"), ("2022-03-01", "vigenza"))
-        self.assertEqual(f("2022-03-01", orig=True), ("2022-03-01", "vigenza"))
+        # Efficacia differita di anni: il testo unico del D.Lgs. 33/2025 vale dal 2027
+        self.assertEqual(f("2027-01-01"), ("2027-01-01", "vigenza"))
         self.assertEqual(f("2026-01-07", snap=True), ("2022-02-28", "gazzetta"))
-        self.assertEqual(f("2025-10-14", orig=True), ("2022-02-28", "gazzetta"))
         self.assertEqual(f("2026-01-07", snap=True, s=[]), ("2026-01-07", "snapshot"))
 
     def test_return_to_previous_text_is_kept(self) -> None:
@@ -394,7 +396,7 @@ class SameCodeAndRepealTests(unittest.TestCase):
                     (root / "store" / f"{i}.xml").write_bytes(raw)
                     fh.write(json.dumps({"codice": codice, "tag": tag, "storage_path": f"{i}.xml", "sha256": f"s{i}",
                                          "gu_date": gu, "data": gu, "titolo": "T",
-                                         "urn": f"urn:nir:stato:legge:{gu};{i}"}) + "\n")
+                                         "urn": f"urn:nir:stato:legge:{gu};1"}) + "\n")
             (root / "abrogati.jsonl").write_text('{"codice": "019U0331", "gu_date": "1919-03-20"}\n')
             for acts in (None, ["071U0323", "019U0331", "20G00001"]):
                 db = root / f"db_{acts is None}.sqlite"
@@ -415,6 +417,32 @@ class SameCodeAndRepealTests(unittest.TestCase):
             _, _, lookup = load_act_versions(root, None, return_codice_lookup=True)
             self.assertIn("071U0323~1871", lookup.values())
             self.assertEqual(set(build_act_codice_lookup(root, set(lookup)).values()), set(lookup.values()))
+
+
+class ActIdentityTests(unittest.TestCase):
+    def test_split_by_act_identity(self) -> None:
+        a, b = ("1943-01-04", "1"), ("1943-11-10", "1")
+        # Stesso anno, atti diversi
+        self.assertEqual(split_act_ids("043U0001", {"1943-01-22": {a}, "1943-11-18": {b}}),
+                         {"": "043U0001", "1943-11-18": "043U0001", "1943-01-22": "043U0001~1943-01-22"})
+        # Ripubblicazione dello stesso atto, o identita sconosciuta: un atto solo
+        self.assertEqual(set(split_act_ids("X", {"2003-02-12": {a}, "2004-01-28": {a}}).values()), {"X"})
+        self.assertEqual(set(split_act_ids("X", {"2003-02-12": {a}, "2004-01-28": set()}).values()), {"X"})
+        # Secoli diversi: sempre separati
+        self.assertEqual(split_act_ids("X", {"1871-07-19": set(), "1971-06-09": set()})["1871-07-19"], "X~1871")
+
+    def test_file_with_another_act_is_reported(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "nm").mkdir()
+            (root / "store").mkdir()
+            (root / "store" / "a.xml").write_bytes(_xml(_art("Testo.")))  # FRBR: 2020-01-01/1
+            row = {"codice": "X", "tag": "ORIGINALE_V0", "storage_path": "a.xml", "sha256": "s", "titolo": "T",
+                   "frbr": "/akn/it/act/legge/stato/1871-06-20/323"}
+            (root / "nm" / "versioni.jsonl").write_text(json.dumps(row) + "\n")
+            db = root / "db.sqlite"
+            run_pipeline(root, None, db, workers=1, min_free_gb=0, verbose=False)
+            self.assertEqual(verify_sqlite(db)["checks"]["data_quality_warnings"]["wrong_act_in_file"], 1)
 
 
 class PipelineAndVerifyTests(unittest.TestCase):
