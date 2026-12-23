@@ -8,7 +8,7 @@ Il progetto ha due versioni:
 - **v2** ha controllato tutti i 116.748 commi statali su cui la v1 basava la stima e ha certificato un errore in 3.002 commi, nessuno dei quali era già tra i 1.647.
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-blue)](lean-toolchain)
-[![Codice: MIT](https://img.shields.io/badge/codice-MIT-green)](LICENSE)
+[![Codice: AGPL-3.0](https://img.shields.io/badge/codice-AGPL--3.0-green)](LICENSE)
 [![Dati: CC BY 4.0](https://img.shields.io/badge/dati-CC%20BY%204.0-lightgrey)](LICENSE-DATI)
 
 > DVNS Law è un prototipo di ricerca di [Dove Vanno I Nostri Soldi](https://dovevannoinostrisoldi.com) e non ha valore di parere legale. Gli errori «certi» sono confermati sul testo ufficiale. Quelli «probabili» vanno ancora verificati.
@@ -181,7 +181,7 @@ Serve [elan](https://github.com/leanprover/elan). La versione di Lean è fissata
 
 ## Licenza e fonti
 
-- Codice (Lean e script): **MIT**, vedi [LICENSE](LICENSE).
+- Codice (Lean e script): **GNU Affero GPL v3** con condizioni aggiuntive, vedi [LICENSE](LICENSE). Per uso proprietario senza gli obblighi AGPL, vedi [COMMERCIAL.md](COMMERCIAL.md).
 - Dati in `risultati/` (conteggi, classificazioni, teoremi): **CC BY 4.0**, vedi [LICENSE-DATI](LICENSE-DATI).
 - I testi di legge sono atti ufficiali (art. 5, legge 633/1941). Le brevi frasi citate nei file restano soggette alle condizioni della fonte da cui provengono. Elenco e licenze sono in [FONTI.md](FONTI.md). Normattiva rilascia i suoi dati con licenza CC BY 4.0 dal 1° gennaio 2026.
 - Il testo che fa fede è quello della Gazzetta Ufficiale.

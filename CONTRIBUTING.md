@@ -34,4 +34,4 @@ Per rigenerare i dati dalle fonti vedi [RIPRODURRE.md](RIPRODURRE.md).
 
 ## Licenza
 
-Il codice è distribuito con licenza MIT ([LICENSE](LICENSE)), i dati in `risultati/` con licenza CC BY 4.0 ([LICENSE-DATI](LICENSE-DATI)).
+Il codice è distribuito sotto GNU Affero GPL v3 ([LICENSE](LICENSE)), con licenza commerciale separata per alcuni usi ([COMMERCIAL.md](COMMERCIAL.md)). I dati in `risultati/` sono sotto licenza CC BY 4.0 ([LICENSE-DATI](LICENSE-DATI)).
