@@ -1,0 +1,395 @@
+{
+  "commit_diff_examples": [
+    {
+      "act_codice": "030U1398",
+      "act_label": "Codice Penale",
+      "commit_hash": "83bdf72215a25382c59b3b7d360c42d1",
+      "version_tag": "VIGENZA_2026-11-11_V0",
+      "vigenza_date": "2026-11-11",
+      "summary": "Modificati 9 articoli, aggiunti 4 articoli (D.Lgs. 25/09/2026, n. 186, D.L. 22/10/2026, n. 190)",
+      "counts": {
+        "nodes_added": 4,
+        "nodes_modified": 9,
+        "nodes_removed": 0
+      },
+      "sources": [
+        {
+          "source_urn": "/akn/it/act/decreto_legislativo/stato/2026-09-25/186",
+          "source_codice": null,
+          "source_label": "D.Lgs. 25/09/2026, n. 186",
+          "event_date": "2026-10-16",
+          "match_method": "lifecycle_delta"
+        },
+        {
+          "source_urn": "/akn/it/act/decreto_legge/stato/2026-10-22/190",
+          "source_codice": "26G00214",
+          "source_label": "D.L. 22/10/2026, n. 190",
+          "event_date": "2026-10-22",
+          "match_method": "lifecycle_delta"
+        }
+      ],
+      "sample_node_diff": {
+        "node_key": "att:codice_penale_art_582",
+        "eid": "",
+        "node_type": "attachment_doc",
+        "num": "Art. 582.",
+        "heading": "Lesione personale",
+        "words_added": 2,
+        "words_deleted": 0,
+        "inline_preview": "Art. 582. (Lesione personale) Chiunque cagiona ad alcuno una [...] ostanze aggravanti previste negli articoli 583, 583-quater, [+primo comma, +]secondo comma, primo periodo, e terzo comma, e 585, ad eccez [...] commesso contro persona incapace, per eta' o per infermita'.",
+        "word_diff_hunks": [
+          [
+            "eq",
+            "Art. 582. (Lesione personale) Chiunque cagiona ad alcuno una lesione personale, dalla quale deriva una malattia nel corpo o nella mente, e' punito, a querela della persona offesa, con la reclusione da sei mesi a tre anni. Si procede tuttavia d'ufficio se ricorre taluna delle circostanze aggravanti previste negli articoli 583, 583-quater, "
+          ],
+          [
+            "ins",
+            "primo comma, "
+          ],
+          [
+            "eq",
+            "secondo comma, primo periodo, e terzo comma, e 585, ad eccezione di quelle indicate nel primo comma, numero 1), e nel secondo comma dell'articolo 577. Si procede altresi' d'ufficio se la malattia ha una durata superiore a venti giorni quando il fatto e' commesso contro persona incapace, per eta' o per infermita'."
+          ]
+        ]
+      }
+    },
+    {
+      "act_codice": "24G00229",
+      "act_label": "Legge di Bilancio 2025",
+      "commit_hash": "06359ad55be743a2c905435115f1eca0",
+      "version_tag": "VIGENZA_2026-11-12_V32",
+      "vigenza_date": "2026-11-12",
+      "summary": "Modificati 4 commi (D.L. 08/10/2026, n. 177, D.L. 22/10/2026, n. 190 e altri 1)",
+      "counts": {
+        "nodes_added": 0,
+        "nodes_modified": 4,
+        "nodes_removed": 0
+      },
+      "sources": [
+        {
+          "source_urn": "/akn/it/act/decreto_legge/stato/2026-10-08/177",
+          "source_codice": "26G00199",
+          "source_label": "D.L. 08/10/2026, n. 177",
+          "event_date": "2026-10-08",
+          "match_method": "lifecycle_delta"
+        },
+        {
+          "source_urn": "/akn/it/act/decreto_legge/stato/2026-10-22/190",
+          "source_codice": "26G00214",
+          "source_label": "D.L. 22/10/2026, n. 190",
+          "event_date": "2026-10-22",
+          "match_method": "lifecycle_delta"
+        },
+        {
+          "source_urn": "/akn/it/act/decreto_legge/stato/2026-11-11/205",
+          "source_codice": "26G00225",
+          "source_label": "D.L. 11/11/2026, n. 205",
+          "event_date": "2026-11-11",
+          "match_method": "lifecycle_delta"
+        }
+      ],
+      "sample_node_diff": {
+        "node_key": "art_1__para_695",
+        "eid": "art_1__para_695",
+        "node_type": "paragraph",
+        "num": "695.",
+        "heading": "",
+        "words_added": 29,
+        "words_deleted": 0,
+        "inline_preview": "Il contributo di cui al comma 694 e' concesso per metro quad [...]  contributo e' concesso nel limite massimo del 70 per cento [+o, limitatamente agli istanti titolari di un reddito imponibile a fini fiscali, al netto del reddito dell'abitazione principale, inferiore a 28.000 euro, del 100 per cento +]del costo da sostenere e ritenuto ammissibile in applicazione dei criteri stabiliti con il decreto di cui al comma 701. (42)[+ 46+]",
+        "word_diff_hunks": [
+          [
+            "eq",
+            "Il contributo di cui al comma 694 e' concesso per metro quadrato di superficie complessiva dell'edificio, come individuata ai sensi dell'articolo 3, comma 1, lettera ff), dell'allegato 1 all'ordinanza del Commissario straordinario del Governo n. 130 del 15 dicembre 2022 ai fini della ricostruzione nei territori interessati dagli eventi sismici verificatisi a far data dal 24 agosto 2016, pubblicata nella Gazzetta Ufficiale n. 20 del 25 gennaio 2023, al proprietario o all'usufruttuario dell'unita' immobiliare interessata ovvero al conduttore a tal fine delegato dal proprietario o dall'usufruttuario dell'unita' immobiliare; in tale ultimo caso il conduttore presenta, unitamente alla domanda di contributo, l'atto di delega alla riqualificazione sismica dell'immobile rilasciato dal proprietario o dall'usufruttuario. Per ogni unita' immobiliare e' ammissibile una sola domanda di contributo. Il contributo e' concesso nel limite massimo del 70 per cento "
+          ],
+          [
+            "ins",
+            "o, limitatamente agli istanti titolari di un reddito imponibile a fini fiscali, al netto del reddito dell'abitazione principale, inferiore a 28.000 euro, del 100 per cento "
+          ],
+          [
+            "eq",
+            "del costo da sostenere e ritenuto ammissibile in applicazione dei criteri stabiliti con il decreto di cui al comma 701. (42)"
+          ],
+          [
+            "ins",
+            " 46"
+          ]
+        ]
+      }
+    },
+    {
+      "act_codice": "092G0306",
+      "act_label": "Codice della Strada",
+      "commit_hash": "21c368c215eda4cba11b991285cd8ffc",
+      "version_tag": "VIGENZA_2026-04-25_V258",
+      "vigenza_date": "2026-04-25",
+      "summary": "Modificati 8 commi e 1 lettera, aggiunti 6 commi e 8 lettere, abrogati 11 commi (L. 24/04/2026, n. 54)",
+      "counts": {
+        "nodes_added": 14,
+        "nodes_modified": 9,
+        "nodes_removed": 11
+      },
+      "sources": [
+        {
+          "source_urn": "/akn/it/act/legge/stato/2026-04-24/54",
+          "source_codice": "26G00078",
+          "source_label": "L. 24/04/2026, n. 54",
+          "event_date": "2026-04-24",
+          "match_method": "lifecycle_delta"
+        }
+      ],
+      "sample_node_diff": {
+        "node_key": "art_192__para_7-bis",
+        "eid": "art_192__para_7-bis",
+        "node_type": "paragraph",
+        "num": "7-bis.",
+        "heading": "",
+        "words_added": 0,
+        "words_deleted": 9,
+        "inline_preview": "Chiunque, in violazione degli obblighi di cui ai commi 1 o 4 [...] nistrativa accessoria della confisca del veicolo, salvo che [-non -]appartenga a persona estranea al reato. Si applicano le disposizioni di cui al Titolo VI, Capo II, Sezione II[- del decreto legislativo 30 aprile 1992, n. 285.-][+....+]",
+        "word_diff_hunks": [
+          [
+            "eq",
+            "Chiunque, in violazione degli obblighi di cui ai commi 1 o 4, si dia alla fuga con modalita' tali da mettere in pericolo l'altrui incolumita', e' punito con la reclusione da sei mesi a cinque anni. Si applicano la sanzione amministrativa accessoria della sospensione della patente di guida da uno a due anni e la sanzione amministrativa accessoria della confisca del veicolo, salvo che "
+          ],
+          [
+            "del",
+            "non "
+          ],
+          [
+            "eq",
+            "appartenga a persona estranea al reato. Si applicano le disposizioni di cui al Titolo VI, Capo II, Sezione II"
+          ],
+          [
+            "del",
+            " del decreto legislativo 30 aprile 1992, n. 285."
+          ],
+          [
+            "ins",
+            "...."
+          ]
+        ]
+      }
+    }
+  ],
+  "inverse_view_examples": [
+    {
+      "source_urn": "/akn/it/act/decreto_legge/stato/2025-12-31/200",
+      "source_codice": "25G00213",
+      "source_label": "D.L. 31/12/2025, n. 200",
+      "acts_touched_in_mvp": 7,
+      "commits_count": 10,
+      "total_nodes_changed": 78,
+      "impacted_commits": [
+        {
+          "act_codice": "24G00229",
+          "act_label": "Legge di Bilancio 2025",
+          "commit_hash": "426cbf3b94a81850310f213c1bf64374",
+          "vigenza_date": "2026-03-01",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 0,
+          "nodes_modified": 3,
+          "nodes_removed": 0,
+          "summary": "Modificati 3 commi (D.L. 31/12/2025, n. 200, L. 27/02/2026, n. 26)"
+        },
+        {
+          "act_codice": "25G00212",
+          "act_label": "Legge di Bilancio 2026",
+          "commit_hash": "6f33212754eea41d38ebb3de7ec351b6",
+          "vigenza_date": "2026-02-27",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 1,
+          "nodes_modified": 4,
+          "nodes_removed": 0,
+          "summary": "Modificati 4 commi, aggiunto 1 comma (D.L. 31/12/2025, n. 200, D.L. 27/02/2026, n. 25)"
+        },
+        {
+          "act_codice": "006G0171",
+          "act_label": "Codice dell'Ambiente",
+          "commit_hash": "51f5e8bab8fdefb55dce685773be1bfe",
+          "vigenza_date": "2026-02-20",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 3,
+          "nodes_modified": 6,
+          "nodes_removed": 1,
+          "summary": "Modificati 6 commi, aggiunti 3 commi, abrogato 1 comma (D.L. 31/12/2025, n. 200, D.L. 19/02/2026, n. 19)"
+        },
+        {
+          "act_codice": "000G0304",
+          "act_label": "TUEL",
+          "commit_hash": "6c93edd407819d0021710aeddec228b2",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 3,
+          "nodes_modified": 9,
+          "nodes_removed": 3,
+          "summary": "Modificato 1 articolo, 6 commi, 2 lettere, aggiunti 3 commi, abrogati 2 commi e 1 lettera (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "22G00211",
+          "act_label": "Legge di Bilancio 2023",
+          "commit_hash": "de6e1218825a22b8e98d37e576c48100",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_date",
+          "nodes_added": 0,
+          "nodes_modified": 6,
+          "nodes_removed": 0,
+          "summary": "Modificati 6 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "23G00223",
+          "act_label": "Legge di Bilancio 2024",
+          "commit_hash": "66cfe2ba6acc5d9af563d0e4686715ec",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_date",
+          "nodes_added": 8,
+          "nodes_modified": 13,
+          "nodes_removed": 1,
+          "summary": "Modificati 12 commi e 1 lettera, aggiunti 5 commi e 3 lettere, abrogato 1 comma (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "25G00212",
+          "act_label": "Legge di Bilancio 2026",
+          "commit_hash": "d56c3f5d24fb52df3361d65d95b508c9",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 1,
+          "nodes_modified": 6,
+          "nodes_removed": 4,
+          "summary": "Modificati 6 commi, aggiunto 1 comma, abrogati 4 lettere (D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "092G0306",
+          "act_label": "Codice della Strada",
+          "commit_hash": "2f0de994261a8aa8be4ad440b780e43f",
+          "vigenza_date": "2025-12-31",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 0,
+          "nodes_modified": 2,
+          "nodes_removed": 0,
+          "summary": "Modificati 2 commi (D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "22G00211",
+          "act_label": "Legge di Bilancio 2023",
+          "commit_hash": "9c2293f56f6d34b08416d87dc5e6e358",
+          "vigenza_date": "2025-12-31",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 0,
+          "nodes_modified": 2,
+          "nodes_removed": 0,
+          "summary": "Modificati 2 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "23G00223",
+          "act_label": "Legge di Bilancio 2024",
+          "commit_hash": "6a52565da1d3d1e8a0759c5d22dd45d1",
+          "vigenza_date": "2025-12-31",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 0,
+          "nodes_modified": 2,
+          "nodes_removed": 0,
+          "summary": "Modificati 2 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        }
+      ]
+    },
+    {
+      "source_urn": "/akn/it/act/legge/stato/2025-12-30/199",
+      "source_codice": "25G00212",
+      "source_label": "L. 30/12/2025, n. 199",
+      "acts_touched_in_mvp": 6,
+      "commits_count": 8,
+      "total_nodes_changed": 112,
+      "impacted_commits": [
+        {
+          "act_codice": "000G0304",
+          "act_label": "TUEL",
+          "commit_hash": "6c93edd407819d0021710aeddec228b2",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 3,
+          "nodes_modified": 9,
+          "nodes_removed": 3,
+          "summary": "Modificato 1 articolo, 6 commi, 2 lettere, aggiunti 3 commi, abrogati 2 commi e 1 lettera (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "006G0171",
+          "act_label": "Codice dell'Ambiente",
+          "commit_hash": "a6aef726b4ad4f8e50dd652d62883bbf",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 2,
+          "nodes_modified": 5,
+          "nodes_removed": 4,
+          "summary": "Modificati 5 commi, aggiunti 2 lettere, abrogati 4 commi (L. 30/12/2025, n. 199)"
+        },
+        {
+          "act_codice": "22G00211",
+          "act_label": "Legge di Bilancio 2023",
+          "commit_hash": "de6e1218825a22b8e98d37e576c48100",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_date",
+          "nodes_added": 0,
+          "nodes_modified": 6,
+          "nodes_removed": 0,
+          "summary": "Modificati 6 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "23G00044",
+          "act_label": "Codice dei Contratti Pubblici 2023",
+          "commit_hash": "a00bcf954341474a15c90942fb4eb204",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 0,
+          "nodes_modified": 1,
+          "nodes_removed": 0,
+          "summary": "Modificato 1 comma (L. 30/12/2025, n. 199)"
+        },
+        {
+          "act_codice": "23G00223",
+          "act_label": "Legge di Bilancio 2024",
+          "commit_hash": "66cfe2ba6acc5d9af563d0e4686715ec",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_date",
+          "nodes_added": 8,
+          "nodes_modified": 13,
+          "nodes_removed": 1,
+          "summary": "Modificati 12 commi e 1 lettera, aggiunti 5 commi e 3 lettere, abrogato 1 comma (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "24G00229",
+          "act_label": "Legge di Bilancio 2025",
+          "commit_hash": "407f6cf0af98e902731dd91504a99661",
+          "vigenza_date": "2026-01-01",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 8,
+          "nodes_modified": 44,
+          "nodes_removed": 1,
+          "summary": "Modificati 44 commi, aggiunti 6 commi e 2 lettere, abrogato 1 comma (L. 30/12/2025, n. 199)"
+        },
+        {
+          "act_codice": "22G00211",
+          "act_label": "Legge di Bilancio 2023",
+          "commit_hash": "9c2293f56f6d34b08416d87dc5e6e358",
+          "vigenza_date": "2025-12-31",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 0,
+          "nodes_modified": 2,
+          "nodes_removed": 0,
+          "summary": "Modificati 2 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        },
+        {
+          "act_codice": "23G00223",
+          "act_label": "Legge di Bilancio 2024",
+          "commit_hash": "6a52565da1d3d1e8a0759c5d22dd45d1",
+          "vigenza_date": "2025-12-31",
+          "match_method": "lifecycle_delta",
+          "nodes_added": 0,
+          "nodes_modified": 2,
+          "nodes_removed": 0,
+          "summary": "Modificati 2 commi (L. 30/12/2025, n. 199, D.L. 31/12/2025, n. 200)"
+        }
+      ]
+    }
+  ]
+}
