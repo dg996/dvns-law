@@ -1,25 +1,37 @@
 # DVNS Law
 
-DVNS Law rappresenta in Lean 4 il diritto italiano statale e regionale, in vigore e storico, e cerca gli errori nei testi di legge: rinvii a norme che non esistono più, date e atti citati in modo sbagliato, parole ripetute. Ogni errore pubblicato è confermato sul testo ufficiale e provato da un teorema che il kernel di Lean verifica.
+DVNS Law studia i testi delle leggi italiane: cerca gli errori che contengono e ricostruisce come sono cambiati nel tempo.
 
-Il progetto ha due versioni:
+Il progetto è nato come **analisi degli errori nei testi di legge**. Da quel lavoro è nata una seconda parte: **la storia delle leggi dello Stato, versione per versione**, dal 1861 a oggi. Per ogni modifica si vede che cosa è cambiato e quando. Se la fonte lo indica, si vede anche quale legge l'ha decisa.
 
-- **v1** ha analizzato 245.190 atti statali e regionali dal 1861 con controlli automatici e ha pubblicato 1.647 errori.
-- **v2** ha controllato tutti i 116.748 commi statali su cui la v1 basava la stima e ha certificato un errore in 3.002 commi, nessuno dei quali era già tra i 1.647.
+| | Che cosa fa | Numeri principali | Stato |
+|---|---|---|---|
+| **1. Gli errori nelle leggi** | Cerca rinvii a norme che non esistono più, date e atti sbagliati, parole ripetute, e prova ogni errore in Lean 4 | 4.681 teoremi verificati | Codice e risultati in questo repository |
+| **2. La storia delle leggi** | Ricostruisce ogni versione di ogni atto e confronta le versioni parola per parola | 205.125 atti, 351.421 versioni | Studio completato. Codice qui a gennaio 2027 |
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-blue)](lean-toolchain)
 [![Codice: AGPL-3.0](https://img.shields.io/badge/codice-AGPL--3.0-green)](LICENSE)
 [![Dati: CC BY 4.0](https://img.shields.io/badge/dati-CC%20BY%204.0-lightgrey)](LICENSE-DATI)
 
-> DVNS Law è un prototipo di ricerca di [Dove Vanno I Nostri Soldi](https://dovevannoinostrisoldi.com) e non ha valore di parere legale. Gli errori «certi» sono confermati sul testo ufficiale. Quelli «probabili» vanno ancora verificati.
+> DVNS Law è un prototipo di ricerca di [Dove Vanno I Nostri Soldi](https://dovevannoinostrisoldi.com) e non ha valore di parere legale. Fa fede il testo pubblicato in Gazzetta Ufficiale. Gli errori «certi» sono confermati sul testo ufficiale. Quelli «probabili» vanno ancora verificati.
 
 ## Dove trovare i risultati
 
-- Pagina del progetto: [dovevannoinostrisoldi.com/studi/dvns-law](https://dovevannoinostrisoldi.com/studi/dvns-law) 
-- Report completo: [dovevannoinostrisoldi.com/studi/dvns-law/report](https://dovevannoinostrisoldi.com/studi/dvns-law/report) 
-- Avanzamento: [issue #995](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi/issues/995)
-- Sito e codice del sito: [dovevannoinostrisoldi.com](https://dovevannoinostrisoldi.com) · [Italian-Builders-Org/DoveVannoINostriSoldi](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi)
+- La storia delle leggi: [dovevannoinostrisoldi.com/dvns-law/normativa](https://dovevannoinostrisoldi.com/dvns-law/normativa)
+- Gli errori nelle leggi: [dovevannoinostrisoldi.com/studi/dvns-law](https://dovevannoinostrisoldi.com/studi/dvns-law)
+- Report completo sugli errori: [dovevannoinostrisoldi.com/studi/dvns-law/report](https://dovevannoinostrisoldi.com/studi/dvns-law/report)
 - Tutti gli errori in questo repository: [risultati/](risultati/)
+- Avanzamento dell'analisi degli errori: [issue #995](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi/issues/995)
+- Sito e codice del sito: [dovevannoinostrisoldi.com](https://dovevannoinostrisoldi.com) · [Italian-Builders-Org/DoveVannoINostriSoldi](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi)
+
+## Da dove siamo partiti: gli errori nelle leggi
+
+Questa parte rappresenta in Lean 4 il diritto italiano statale e regionale, in vigore e storico, e cerca gli errori nei testi di legge: rinvii a norme che non esistono più, date e atti citati in modo sbagliato, parole ripetute. Ogni errore pubblicato è confermato sul testo ufficiale e provato da un teorema che il kernel di Lean verifica.
+
+L'analisi ha due versioni:
+
+- **v1** ha analizzato 245.190 atti statali e regionali dal 1861 con controlli automatici e ha pubblicato 1.647 errori.
+- **v2** ha controllato tutti i 116.748 commi statali su cui la v1 basava la stima e ha certificato un errore in 3.002 commi, nessuno dei quali era già tra i 1.647.
 
 Ispirato a [Lexifina](https://github.com/lexifina/lean-us-law) e al suo articolo [Logical errors in US law](https://lexifina.com/blog/logical-errors-in-us-law). Data di riferimento: 8 dicembre 2026.
 
@@ -30,7 +42,81 @@ Ispirato a [Lexifina](https://github.com/lexifina/lean-us-law) e al suo articolo
 
 I 1.647 errori della v1 sono quelli che i controlli automatici riconoscono, in gran parte rinvii a norme abrogate. Ognuno è provato in Lean e confermato sul testo ufficiale. Sono quindi un limite inferiore. Il 96,9% è la quota del diritto passata da questi controlli. La stima di circa 17.400 commi viene da una misura diversa. Abbiamo letto due volte un campione casuale di 400 commi con rinvii (200 statali e 200 regionali) e trovato errori in 11 statali e 12 regionali, circa il 5,5% e il 6%. Applicata a tutti i commi in vigore con rinvii, quella quota dà circa 17.400. L'intervallo è ampio (9.000-32.900) perché il campione è piccolo.
 
+## In che cosa si trasforma: la storia delle leggi
+
+Per dire che un rinvio è rotto bisogna sapere quando la norma citata è cambiata e chi l'ha cambiata. Una fotografia delle leggi di oggi non basta, serve la loro storia. Per questo abbiamo ricostruito le versioni degli atti dello Stato pubblicate su Normattiva e le abbiamo messe in ordine, come fa GitHub con le versioni di un programma.
+
+| GitHub | DVNS Law |
+|---|---|
+| File | Una legge |
+| Commit | Una nuova versione della legge, con la data in cui entra in vigore |
+| Diff | Le parole aggiunte e quelle tolte |
+| Autore della modifica | La legge che ha deciso il cambiamento, quando la fonte la indica |
+
+### I numeri
+
+Dati al 23 dicembre 2026.
+
+| Che cosa | Quanti |
+|---|---:|
+| Atti dello Stato, dal 1861 | 205.125 |
+| Versioni ricostruite | 351.421 |
+| Testi diversi di articoli, commi e altre parti | 2.001.023 |
+| Modifiche a singole parti del testo | 1.075.295 |
+| Collegamenti tra una modifica e la legge che l'ha decisa | 165.618 |
+
+Il Codice penale è del 1930, ma il testo di oggi è il risultato di 346 modifiche. Il Codice civile ne ha avute 300, il Codice della strada 173. Contiamo solo le versioni in cui cambia almeno una parola o un numero.
+
+### Un esempio
+
+L'articolo 9 della Costituzione, in vigore in questa forma dal 9 marzo 2022, modificato dalla legge costituzionale 11 febbraio 2022, n. 1:
+
+```diff
+  La Repubblica promuove lo sviluppo della cultura e la ricerca scientifica e tecnica.
+  Tutela il paesaggio e il patrimonio storico e artistico della Nazione.
++ Tutela l'ambiente, la biodiversità e gli ecosistemi, anche nell'interesse delle future generazioni.
++ La legge dello Stato disciplina i modi e le forme di tutela degli animali.
+```
+
+### Come è costruita
+
+1. **Raccolta.** Partiamo dai testi pubblici di Normattiva, in formato Akoma Ntoso (XML).
+2. **Scomposizione.** Ogni versione è divisa in articoli, commi e lettere. Le note della fonte sono separate dal testo di legge.
+3. **Confronto.** Le versioni sono in ordine di data. Ogni parte è confrontata con la versione precedente, parola per parola.
+4. **Collegamento.** Ogni modifica è collegata alla legge che l'ha decisa, quando la fonte la indica. Si può leggere anche al contrario: da una legge a tutti gli atti che ha modificato.
+5. **Controllo.** Controlli automatici ricostruiscono le versioni passate a partire dalle modifiche e le confrontano con l'originale. Un campione è confrontato con il testo di Normattiva.
+
+### Come sono organizzati i dati
+
+I dati stanno in un database con sette tabelle:
+
+| Tabella | Contenuto |
+|---|---|
+| `law_acts` | gli atti: tipo, numero, data, titolo, stato |
+| `law_versions` | le versioni di ogni atto |
+| `law_nodes` | i testi di articoli, commi e altre parti. Un testo identico è salvato una sola volta |
+| `law_current_nodes` | la struttura dell'ultima versione di ogni atto |
+| `law_commits` | la cronologia delle modifiche |
+| `law_node_diffs` | che cosa cambia in ogni parte, parola per parola |
+| `law_commit_sources` | le leggi che hanno deciso ogni modifica |
+
+### Limiti di questa parte
+
+- Ci sono solo gli atti dello Stato pubblicati su Normattiva. Le leggi regionali sono nell'analisi degli errori, ma non qui.
+- La legge che ha deciso una modifica è indicata solo quando la fonte la riporta.
+- Tra le modifiche contate può restare qualche riorganizzazione del testo fatta dalla fonte.
+- Il totale degli atti è diverso da quello dell'analisi degli errori, perché i due lavori usano raccolte e date diverse.
+
+### Che cosa arriva a gennaio 2027
+
+Il codice che ricostruisce le versioni, le confronta e controlla il risultato, con i test e lo schema del database, sarà pubblicato in questo repository nella cartella `versioning/`. Fino ad allora i risultati si possono vedere [sul sito](https://dovevannoinostrisoldi.com/dvns-law/normativa).
+
 ## Contenuto
+
+- [Da dove siamo partiti: gli errori nelle leggi](#da-dove-siamo-partiti-gli-errori-nelle-leggi)
+- [In che cosa si trasforma: la storia delle leggi](#in-che-cosa-si-trasforma-la-storia-delle-leggi)
+
+Il dettaglio dell'analisi degli errori:
 
 - [La v2: tutti i commi statali](#la-v2-tutti-i-commi-statali)
 - [Risultati della v1](#risultati-della-v1)
@@ -189,3 +275,5 @@ Serve [elan](https://github.com/leanprover/elan). La versione di Lean è fissata
 ## English summary
 
 DVNS Law is an experiment by Dove Vanno I Nostri Soldi, inspired by [Lexifina's work on US law](https://github.com/lexifina/lean-us-law). It models Italian state and regional law in Lean 4 and looks for logical and formal faults, mostly cross-references to repealed provisions. As of 8 December 2026, it has analysed 245,190 acts (96.9% of all Italian law since 1861, 95.4% of law in force), 1,647 published faults (770 in state law in force, 302 in repealed state law, 575 in regional law), each backed by a Lean theorem checked by the kernel and by the official text. We estimate between about 9,000 and 32,900 subsections in force contain such a fault (central estimate 17,400, extrapolated from a sample). Version 2 checked all 116,748 state subsections behind that estimate and certified a fault in 3,002 of them (3,034 Lean theorems: repealed cross-references, wrong dates, references to articles or acts that do not exist, repeated words), none already among the 1,647. This is a lower bound; details are in [contributi/v2/REPORT.md](contributi/v2/REPORT.md). The project page and full report are on [dovevannoinostrisoldi.com/studi/dvns-law](https://dovevannoinostrisoldi.com/studi/dvns-law). Results are in [risultati/](risultati/). Build with `lake build`.
+
+The project now has a second part: the full amendment history of Italian state law. As of 23 December 2026 it covers 205,125 acts since 1861 and 351,421 versions, compared word by word, with 165,618 links between changes and the laws that made them. The results are on [dovevannoinostrisoldi.com/dvns-law/normativa](https://dovevannoinostrisoldi.com/dvns-law/normativa). The code will be published in this repository in January 2027.
